@@ -21,7 +21,8 @@ import re
 import subprocess
 from pathlib import Path
 from urllib.parse import urlparse
-from public_learning_discovery import rewrite as preserve_discovery
+from update_topic_learning_seo import copy_for, metadata as apply_topic_metadata
+from apply_free_sample_topic_seo import targets
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://skillrhub.com"
@@ -161,8 +162,8 @@ def replace_or_insert_meta(text: str, regex: re.Pattern[str], replacement: str) 
 
 def main():
     units = {u["code"].upper(): u for u in json.loads(MANIFEST.read_text(encoding="utf-8"))["units"]}
-    seo_overrides = json.loads(SEO_OVERRIDES.read_text(encoding="utf-8"))["overrides"] if SEO_OVERRIDES.exists() else {}
     mappings = state_mappings()
+    samples = targets()
     changed = []
     skipped = []
     missing_manifest = []
@@ -185,32 +186,15 @@ def main():
             missing_manifest.append({"code": code, "page": str(page.relative_to(ROOT)), "reason": "empty descriptor"})
             continue
 
-        y = year_label(folder)
-        s = SUBJECT_LABEL[subject]
         mapping = mappings.get(code, {})
         victoria_code = mapping.get("victoria", {}).get("code", "")
         nsw_code = mapping.get("nsw", {}).get("code", "")
-        topic = descriptor
-        title = seo_title(code, topic, y, s)
-        description = seo_description(code, descriptor, y, s, victoria_code, nsw_code)
-        # Retain explicitly reviewed, complete topic phrases and concise search
-        # copy during future rebuilds; URLs and full curriculum wording stay put.
-        override = seo_overrides.get(code)
-        if override:
-            assert override["url"] == SITE + expected_self_path(page), code
-            title = override["title"]
-            description = override["description"]
+        canonical_path = expected_self_path(page)
+        policy_unit = dict(unit, url=canonical_path)
+        title, description = copy_for(raw, policy_unit, sample=code in samples)
+        out = apply_topic_metadata(raw, policy_unit, sample=code in samples)
 
-        out = raw
-        out = TITLE_RE.sub(f"<title>{esc(title)}</title>", out, count=1)
-        out = replace_or_insert_meta(out, DESC_RE, f'<meta name="description" content="{esc(description)}">')
-        out = replace_or_insert_meta(out, OG_TITLE_RE, f'<meta property="og:title" content="{esc(title)}">')
-        out = replace_or_insert_meta(out, OG_DESC_RE, f'<meta property="og:description" content="{esc(description)}">')
-
-        # Keep the visible main heading aligned where the page owns a static H1.
-        if H1_RE.search(out):
-            out = preserve_discovery(out, code, expected_self_path(page))
-        else:
+        if not H1_RE.search(out):
             h1_not_static.append({"code": code, "page": str(page.relative_to(ROOT))})
 
         if out != raw:
@@ -236,7 +220,7 @@ def main():
                 "Year + subject + curriculum",
                 "Year + subject + topics",
             ],
-            "rule": "human-readable Year + subject + concise Australian Curriculum v9 topic title with exact AC code; Victoria and NSW identifiers remain in the meta description, visible alignment table and structured data; authored topic heading is retained with the exact AC v9 code; descriptor remains in teaching content",
+            "rule": "shared topic search copy and reviewed overrides; authored headings, curriculum descriptors and verified state alignments remain in teaching content",
         },
         "summary": {
             "manifest_codes": len(units),

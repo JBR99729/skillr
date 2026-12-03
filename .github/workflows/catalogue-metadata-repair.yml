@@ -16,12 +16,21 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Baseline audit
         run: python3 scripts/audit_full_metadata.py --output baseline.csv --strict
       - name: Execute catalogue repair
         run: python3 scripts/repair_sitewide_metadata.py --write --output metadata-repair.csv
       - name: Validate repaired inventory
         run: python3 scripts/audit_full_metadata.py --output repaired.csv --strict
+      - name: Verify topic and product SEO
+        run: |
+          python3 scripts/test_topic_learning_seo.py
+          python3 scripts/test_free_sample_topic_seo.py
+          python3 scripts/validate_tpt_catalogue.py
+          node scripts/audit_years1_7_curriculum_resources.mjs
+          node scripts/audit_curriculum_route_integrity.mjs
       - name: Verify content and capture candidate patch
         run: |
           git diff --check
@@ -41,16 +50,24 @@ jobs:
         if: success() && github.ref == 'refs/heads/fix/common-search-phrases-20261204'
         run: |
           python3 - <<'PY'
-          import subprocess
+          import json, subprocess
           rows=subprocess.check_output(['git','diff','--name-status'],text=True).splitlines()
           assert rows, 'No generated changes'
-          assert all(r.startswith('M\t') and r.endswith('.html') for r in rows), rows[:20]
+          catalogue = 'data/print-and-go-products.json'
+          assert all(r.startswith('M\t') and (r.endswith('.html') or r == f'M\t{catalogue}') for r in rows), rows[:20]
+          before = json.loads(subprocess.check_output(['git', 'show', 'HEAD:' + catalogue]))
+          with open(catalogue) as current:
+              after = json.load(current)
+          assert len(before) == len(after)
+          for old, new in zip(before, after):
+              assert old == {**new, 'metaDescription': old['metaDescription']}, old['id']
           assert not subprocess.check_output(['git','diff','--','CNAME','sitemap.xml','robots.txt'])
           PY
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -u
           git commit -m 'Apply validated catalogue metadata repairs'
+          node scripts/check_release_integrity.mjs origin/main HEAD
           git diff --exit-code HEAD^ HEAD -- CNAME sitemap.xml robots.txt
           test "$(git ls-tree -r --name-only HEAD | wc -l)" = "$(git ls-tree -r --name-only HEAD^ | wc -l)"
           git push origin HEAD:refs/heads/fix/common-search-phrases-20261204

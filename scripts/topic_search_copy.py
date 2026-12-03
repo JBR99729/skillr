@@ -30,7 +30,19 @@ def natural_copy(source, unit, sample=False):
     title = prefix+title_topic[:1].upper()+title_topic[1:]+suffix
     description = f'{year} {subject}: {topic[:1].upper()+topic[1:]}. Free topic explanations and examples ({code}).'
     if sample:
-        description += ' Free TpT worksheet sample; account required.'
+        description += ' Free sample worksheet on TpT; account required.'
     else:
-        description += ' Explore online practice where available.'
+        practice = ' Explore online practice where available.'
+        if len(description + practice) <= 180:
+            description += practice
+        elif len(description) > 180:
+            description = f'{year} {subject}: {topic[:1].upper()+topic[1:]}. Free examples ({code}).'
     return title, description
+
+
+def resource_variant_description(description, variant):
+    # Reuse verified listing counts to distinguish otherwise identical summaries.
+    match = re.search(r'\b(Slides|Worksheets)(?=\s*\()', description)
+    if not match or variant.casefold() in description.casefold():
+        return description
+    return description[:match.start()] + variant + ' ' + description[match.start():]
