@@ -33,8 +33,12 @@ def topic_title(row):
     elif len(parts) > 1:
         return old
     core = re.sub(r'\s*\(?\b' + re.escape(code) + r'\b\)?\s*', ' ', core, flags=re.I)
-    candidate = clean(core).strip(' :-–|') + ' | ' + code
-    return candidate if len(candidate) <= 70 and clean(core) else old
+    core = clean(core).strip(' :-–|')
+    candidate = core + ' | ' + code
+    if len(candidate) > 70:
+        core = re.sub(r'\band\b', '&', core, flags=re.I)
+        candidate = core + ' | ' + code
+    return candidate if len(candidate) <= 70 and core else old
 
 def topic_description(row):
     old = row['description']
@@ -44,6 +48,17 @@ def topic_description(row):
     candidate = old.replace(' Read the topic guide, try learning activities and explore available online practice.', ' Read the guide and try available practice.')
     candidate = re.sub(r'\b(AC9[A-Z0-9]+)\s+\(\1\)', r'(\1)', candidate, flags=re.I)
     candidate = candidate.replace('Free examples and practice for ', 'Free examples for ', 1) if candidate.startswith('Free examples and practice for ') and 'available practice' in candidate else candidate
+    # Match the exact sitewide copy template. Keep the authored topic and access facts.
+    match = re.fullmatch(r'Free examples (?:and practice )?for (.+?)\. Read the (?:topic guide, try learning activities and explore available online practice|guide and try available practice)\. Paid worksheet packs are optional\.', candidate)
+    if match:
+        short = 'Free examples: ' + match[1] + '. Try available practice. Paid worksheet packs optional.'
+        if len(short) < len(candidate):
+            candidate = short
+    match = re.fullmatch(r'Free examples and practice for (.+?)\. Free sample worksheet on TpT; account needed to download\. Complete paid packs are optional\.', candidate)
+    if match:
+        short = 'Free examples: ' + match[1] + '. Free TpT sample (account required). Paid packs optional.'
+        if len(short) < len(candidate):
+            candidate = short
     return candidate if len(candidate) < len(old) else old
 
 def update_head(head, title, description):
@@ -88,10 +103,12 @@ def main():
     duplicates = Counter(r['description'].casefold() for r in rows)
     plan = []
     unresolved = []
+    # Never alter a URL with an existing canonical/indexability defect.
+    unsafe = {'canonical differs or duplicated', 'indexing directive blocks'}
     for row in rows:
         path = local_html(row['url'])
-        if not path or not row['title'] or not row['description']:
-            unresolved.append((row['url'],'missing source/title/description'))
+        if unsafe.intersection(row['issues']) or not path or not row['title'] or not row['description']:
+            unresolved.append((row['url'],'missing source/title/description or unsafe canonical/indexability'))
             continue
         title, desc = row['title'], row['description']
         if row['category'] == 'topic':
