@@ -5,9 +5,19 @@ import unittest
 from update_topic_learning_seo import ROOT, topic_units, metadata, copy_for
 from apply_free_sample_topic_seo import targets, update
 from normalize_resource_messaging import transform
+from topic_search_copy import natural_copy
 
 
 class TopicLearningSEOTests(unittest.TestCase):
+    def test_generated_topic_description_uses_one_prefix_and_sentence_ending(self):
+        unit = {'code': 'AC9E7LA07', 'levelLabel': 'Year 7', 'subjectSlug': 'english'}
+        for heading in ('How does perspective work?', 'Year 7 English: How does perspective work?'):
+            with self.subTest(heading=heading):
+                source = f'<title>Perspective in Visual Texts</title><h1>{heading}</h1>'
+                _, description = natural_copy(source, unit)
+                self.assertTrue(description.startswith('Year 7 English: How does perspective work? Free'))
+                self.assertEqual(description.count('Year 7 English:'), 1)
+
     def test_every_canonical_topic_has_accurate_free_learning_copy(self):
         samples = targets(); seen = set()
         for unit in topic_units():

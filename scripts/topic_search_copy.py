@@ -28,7 +28,12 @@ def natural_copy(source, unit, sample=False):
     if len(prefix+title_topic+suffix)>70 and len(prefix+topic+suffix)<len(prefix+title_topic+suffix):
         title_topic=topic
     title = prefix+title_topic[:1].upper()+title_topic[1:]+suffix
-    description = f'{year} {subject}: {topic[:1].upper()+topic[1:]}. Free topic explanations and examples ({code}).'
+    description_topic = re.sub(r'^' + re.escape(prefix), '', topic, flags=re.I) or topic
+    description_topic = description_topic[:1].upper() + description_topic[1:]
+    sentence = prefix + description_topic
+    if not sentence.endswith(('?', '!', '.')):
+        sentence += '.'
+    description = f'{sentence} Free topic explanations and examples ({code}).'
     if sample:
         description += ' Free sample worksheet on TpT; account required.'
     else:
@@ -36,7 +41,7 @@ def natural_copy(source, unit, sample=False):
         if len(description + practice) <= 180:
             description += practice
         elif len(description) > 180:
-            description = f'{year} {subject}: {topic[:1].upper()+topic[1:]}. Free examples ({code}).'
+            description = f'{sentence} Free examples ({code}).'
     return title, description
 
 
