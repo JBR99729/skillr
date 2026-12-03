@@ -7,6 +7,7 @@ on:
       - 'scripts/audit_topic_indexability.py'
       - 'scripts/tests/test_audit_topic_indexability.py'
       - '.github/workflows/seo-health-report.yml'
+      - 'homeschooling-australia/index.html'
   schedule:
     - cron: '40 16 * * *'
 
