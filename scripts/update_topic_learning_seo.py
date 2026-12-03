@@ -76,28 +76,13 @@ def legacy_copy_for(source, unit, sample=False):
     return title, REVIEWED_DESCRIPTIONS.get(unit['code'], description)
 
 
-def compact_topic_title(title, unit):
-    """Keep the authored natural-language topic, remove repetitive SEO suffixes."""
-    code = unit['code']
-    core = title.split(' | ', 1)[0].strip()
-    core = re.sub(r'\s*\(?\b' + re.escape(code) + r'\b\)?\s*', ' ', core, flags=re.I).strip(' :-–|')
-    core = re.sub(r'\s+', ' ', core)
-    year = unit['levelLabel']
-    if not core.lower().startswith(year.lower() + ' '):
-        core = year + ' ' + core
-    if not core or core == year:
-        raise ValueError('Missing meaningful title for ' + code)
-    suffix = ' | ' + code
-    # Preserve the authored skill rather than silently truncating a concept.
-    # Long natural-language cores require explicit review.
-    if len(core + suffix) > 70:
-        raise ValueError('Manual title review required: ' + code + ' ' + core)
-    return core + suffix
-
-
 def copy_for(source, unit, sample=False):
+    # Use the same conservative metadata rules as the canonical repair.
+    # Preserve longer authored exceptions for editorial review.
+    from repair_canonical_metadata import topic_title, topic_description
     title, description = legacy_copy_for(source, unit, sample)
-    return compact_topic_title(title, unit), description
+    row = {'title': title, 'description': description, 'url': unit['url']}
+    return topic_title(row), topic_description(row)
 
 
 def metadata(source, unit, sample=False):
