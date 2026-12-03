@@ -6,6 +6,7 @@ on:
     paths:
       - 'scripts/audit_topic_indexability.py'
       - 'scripts/audit_all_metadata.py'
+      - 'scripts/repair_canonical_metadata.py'
       - 'scripts/update_topic_learning_seo.py'
       - 'scripts/tests/test_audit_topic_indexability.py'
       - '.github/workflows/seo-health-report.yml'
@@ -61,3 +62,75 @@ jobs:
       - name: Check Bing metadata and heading regressions
         if: ${{ !cancelled() }}
         run: python3 scripts/check_bing_seo.py
+
+  repair-candidate:
+    # This one branch is the owner-authorized SEO repair candidate. Never push main.
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'fix/p0-topic-indexability-audit-20261204'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Apply metadata-only repairs to candidate
+        run: |
+          python3 scripts/repair_canonical_metadata.py --write
+          python3 scripts/audit_topic_indexability.py
+          python3 scripts/audit_all_metadata.py
+          git diff --check
+      - name: Verify teaching content and protected metadata are unchanged
+        run: |
+          python3 - <<'PY'
+          import subprocess, sys
+          from pathlib import Path
+          sys.path.insert(0, 'scripts')
+          from repair_canonical_metadata import HEAD, TITLE, META, ATTR
+          from audit_topic_indexability import Head
+          import html, re
+          allowed = {'description', 'og:title', 'og:description', 'twitter:title', 'twitter:description'}
+          def stripped(s):
+              def meta(m):
+                  attrs = {a.lower(): html.unescape(v) for a,q,v in ATTR.findall(m[0])}
+                  key = (attrs.get('name') or attrs.get('property') or '').lower()
+                  return '' if key in allowed else m[0]
+              return re.sub(r'\s+', '', META.sub(meta, TITLE.sub('', s)))
+          paths = subprocess.check_output(['git','diff','--name-only','-z']).decode().split('\0')
+          for name in filter(None, paths):
+              assert name.endswith('.html'), name
+              before = subprocess.check_output(['git','show','HEAD:'+name]).decode()
+              after = Path(name).read_text(encoding='utf-8')
+              a,b = HEAD.search(before), HEAD.search(after)
+              assert a and b, name
+              assert before[:a.start()] == after[:b.start()] and before[a.end():] == after[b.end():], name
+              assert stripped(a[0]) == stripped(b[0]), name
+              old,new = Head(),Head()
+              old.feed(a[0]); new.feed(b[0])
+              assert (old.canonicals,old.robots,old.refresh) == (new.canonicals,new.robots,new.refresh), name
+          print('Verified metadata-only diff for', len(list(filter(None,paths))), 'pages.')
+          PY
+      - name: Upload post-repair metadata inventory
+        uses: actions/upload-artifact@v4
+        with:
+          name: metadata-after-repair
+          path: metadata-review.csv
+          if-no-files-found: error
+      - name: Commit verified candidate pages without touching production
+        env:
+          BRANCH: fix/p0-topic-indexability-audit-20261204
+        run: |
+          git add -- '*.html'
+          if git diff --cached --quiet; then exit 0; fi
+          base=$(git rev-parse HEAD)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Repair canonical page titles descriptions and sharing metadata'
+          node scripts/check_release_integrity.mjs "$base" HEAD
+          git fetch origin main "$BRANCH"
+          test "$(git rev-parse "origin/$BRANCH")" = "$base"
+          node scripts/check_release_integrity.mjs origin/main HEAD
+          git push origin "HEAD:refs/heads/$BRANCH"
