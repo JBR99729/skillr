@@ -14,6 +14,7 @@ from urllib.parse import urlencode, urlsplit
 
 from bs4 import BeautifulSoup
 import sync_missing_tpt_products as folders
+from topic_search_copy import resource_variant_description
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://skillrhub.com'
@@ -104,7 +105,7 @@ def metadata(p):
     budget = 159 - len(suffix)
     stem = base
     if len(stem) > budget: stem = stem[:budget - 1].rsplit(' ', 1)[0].rstrip(' ,:;–-') + '…'
-    return title, stem.rstrip('.') + suffix
+    return title, resource_variant_description(stem.rstrip('.') + suffix, detail) if detail else stem.rstrip('.') + suffix
 
 
 def learn_schema(p, url, old_id=None):

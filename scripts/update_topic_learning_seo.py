@@ -21,6 +21,21 @@ EXACT_CURRICULUM_HEADINGS = {
 # Page-specific copy reviewed against Bing's reported >70-character title warning.
 # Preserve unrelated topic titles during this focused maintenance change.
 REVIEWED_TITLES = {
+    'AC9EFLA08': 'Foundation English: Vocabulary for Familiar Places | AC9EFLA08',
+    'AC9EFLE04': 'Foundation English: Rhymes and Sound Patterns | AC9EFLE04',
+    'AC9EFLY10': 'Foundation English: Blend and Segment Sounds | AC9EFLY10',
+    'AC9MFM01': 'Foundation Maths: Length, Mass, Capacity & Time | AC9MFM01',
+    'AC9E3LE01': 'Year 3 English: Characters, Events and Settings | AC9E3LE01',
+    'AC9E3LY02': 'Year 3 English: Conversation and Discussion Skills | AC9E3LY02',
+    'AC9E4LA01': 'Year 4 English: Formal and Informal Language | AC9E4LA01',
+    'AC9E4LY04': 'Year 4 English: Reading Fluency and Self-Correction | AC9E4LY04',
+    'AC9E5LA05': 'Year 5 English: Clauses in Complex Sentences | AC9E5LA05',
+    'AC9E5LE05': 'Year 5 English: Writing with Figurative Language | AC9E5LE05',
+    'AC9M2M01': "Year 2 Maths: Measuring Length, Capacity & Mass | AC9M2M01",
+    'AC9M4N05': "Year 4 Maths: Multiply & Divide by Multiples of 10 | AC9M4N05",
+    'AC9M4M04': "Year 4 Maths: Types of Angles & Estimation | AC9M4M04",
+    'AC9M5M02': "Year 5 Maths: Perimeter & Area of Shapes | AC9M5M02",
+    'AC9M5M01': "Year 5 Maths: Metric Units & Measurement | AC9M5M01",
     'AC9E4LA10': 'Year 4 Framing, Placement & Salience | Free Examples | AC9E4LA10',
     'AC9E6LA06': 'Year 6 Verbs & Adverb Groups | Free Examples & Practice | AC9E6LA06',
     'AC9M1N03': 'Year 1 Skip Counting in Twos | Free Sample & Practice | AC9M1N03',
@@ -36,6 +51,11 @@ REVIEWED_TITLES = {
 }
 
 REVIEWED_DESCRIPTIONS = {
+    'AC9M2M01': "Learn to measure and compare length, capacity and mass with Year 2 Maths examples and practice (AC9M2M01). Free TpT sample; account needed to download.",
+    'AC9M4N05': "Learn how to multiply and divide by multiples of 10 with Year 4 Maths worked examples and practice (AC9M4N05). Explore optional paid worksheet packs.",
+    'AC9M4M04': "Learn to identify, estimate and compare angles with Year 4 Maths examples and practice (AC9M4M04). Explore optional paid worksheet packs.",
+    'AC9M5M02': "Learn how to find the perimeter and area of regular and irregular shapes with Year 5 Maths examples and practice (AC9M5M02). Paid worksheets optional.",
+    'AC9M5M01': "Learn to choose metric units and measure length, mass and capacity accurately with Year 5 Maths examples and practice (AC9M5M01). Paid worksheets optional.",
     'AC9M1N03': 'Learn Year 1 counting in twos with explanations, worked examples and online practice. Free sample worksheets on TpT; complete paid packs are optional.',
     'AC9M1N06': 'Learn Year 1 equal sharing and grouping with explanations, worked examples and online practice. Free sample worksheets on TpT; complete paid packs are optional.',
     'AC9M1SP02': 'Learn Year 1 position and direction with explanations, worked examples and online practice. Free sample worksheets on TpT; complete paid packs are optional.',
@@ -50,6 +70,12 @@ REVIEWED_DESCRIPTIONS = {
 
 
 def copy_for(source, unit, sample=False):
+    # Keep the live, reviewed copy that superseded the original experiment record.
+    if unit['code'] == 'AC9M5A01':
+        return (
+            "Year 5 Maths: Multiplication & Division | AC9M5A01",
+            "Learn how multiplication and division are inverse operations and build fact families with Year 5 Maths worked examples. AC9M5A01.",
+        )
     exact = EXACT_CURRICULUM_HEADINGS.get(unit['code'])
     if exact:
         assert exact['path'] == unit['url'].strip('/') + '/index.html', unit['code']
@@ -64,16 +90,14 @@ def copy_for(source, unit, sample=False):
             assert treatment['path'] == regional['path'], unit['code']
             return regional['title'], treatment['description']
         return regional['title'], regional['description']
-    old = html.unescape(re.search(r'<title>(.*?)</title>', source, re.S)[1])
-    core = re.split(r'\s+\|\s+', old)[0]
-    suffix = 'Free Examples, Practice & Sample Worksheet' if sample else 'Free Examples & Practice'
-    title = REVIEWED_TITLES.get(unit['code'], core + ' | ' + suffix + ' | ' + unit['code'])
-    topic = html.unescape(re.sub('<[^>]+>', '', re.search(r'<h1[^>]*>(.*?)</h1>', source, re.S)[1]))
-    year = unit['levelLabel']
-    subject = {'maths': 'Maths', 'english': 'English', 'science': 'Science'}[unit['subjectSlug']]
-    description = f"Free examples and practice for {year} {subject}: {topic} ({unit['code']})."
-    description += ' Free sample worksheet on TpT; account needed to download. Complete paid packs are optional.' if sample else ' Read the topic guide, try learning activities and explore available online practice. Paid worksheet packs are optional.'
-    return title, REVIEWED_DESCRIPTIONS.get(unit['code'], description)
+    from topic_search_copy import natural_copy
+    title, description = natural_copy(source, unit, sample)
+    code = unit['code']
+    title = REVIEWED_TITLES.get(code, title)
+    description = REVIEWED_DESCRIPTIONS.get(code, description)
+    if code not in title and code not in description:
+        description += f' ({code})'
+    return title, description
 
 
 def metadata(source, unit, sample=False):
@@ -88,6 +112,13 @@ def metadata(source, unit, sample=False):
             tag = re.sub(r'content=([\"\']).*?\1', lambda _: 'content="' + html.escape(value, quote=True) + '"', tag, flags=re.S)
         return tag
     source = re.sub(r'<meta\b[^>]*>', meta, source, flags=re.I)
+    return sync_learning_schema(source, unit, old_title, title, description)
+
+
+def sync_learning_schema(source, unit, old_title, title, description):
+    # Protected experiment pages can carry deliberately different curriculum excerpts.
+    if unit['code'] in EXACT_CURRICULUM_HEADINGS or unit['code'] in STATE_TOPIC_SEO:
+        return source
     canonical = 'https://skillrhub.com' + unit['url']
     def schema(m):
         obj = json.loads(m[2]); original = json.dumps(obj, sort_keys=True)

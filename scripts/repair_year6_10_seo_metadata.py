@@ -13,6 +13,11 @@ from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 
+from apply_free_sample_topic_seo import targets
+from update_topic_learning_seo import (
+    EXACT_CURRICULUM_HEADINGS, STATE_TOPIC_SEO, copy_for, topic_units,
+)
+
 ROOT = Path(__file__).resolve().parents[1]
 OVERRIDES = ROOT / 'data/year6-10-seo-metadata.json'
 REPORT = ROOT / 'reports/year6-10-seo-metadata-2026-10-04.json'
@@ -70,6 +75,8 @@ def main():
     parser.add_argument('--write', action='store_true')
     args = parser.parse_args()
     overrides = json.loads(OVERRIDES.read_text())['overrides']
+    units = {unit['code']: unit for unit in topic_units()}
+    samples = targets()
     seen = set()
     changes = []
     counts = Counter()
@@ -99,12 +106,10 @@ def main():
                 override = overrides[code]
                 assert override['url'] == url, (code, url)
                 seen.add(code)
-                title = override['title']
-                description = override['description']
-                assert code in title and code in description and len(title) <= 70, code
-                for state_code in re.findall(r'\b(?:VC2[A-Z0-9]+|(?:MA|SC|EN)[A-Z0-9-]+)\b', meta['description']):
-                    assert state_code in description, (code, state_code)
-                head = TITLE.sub(lambda m: f'<title>{html.escape(title, quote=True)}</title>', head, count=1)
+                if code not in EXACT_CURRICULUM_HEADINGS and code not in STATE_TOPIC_SEO:
+                    title, description = copy_for(raw, units[code], sample=code in samples)
+                if title != old_title:
+                    head = TITLE.sub(lambda m: f'<title>{html.escape(title, quote=True)}</title>', head, count=1)
                 if description != meta['description']:
                     head = set_meta(head, 'description', description)
             for name, value in [('og:title', title), ('og:description', description), ('og:url', url)]:

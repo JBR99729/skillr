@@ -6,7 +6,7 @@ import re
 import sys
 from collections import defaultdict
 from build_free_tpt_samples import ROOT, resources
-from update_topic_learning_seo import copy_for
+from update_topic_learning_seo import copy_for, sync_learning_schema
 
 MARKER = r'<!-- free-topic-samples:start -->[\s\S]*?<!-- free-topic-samples:end -->'
 
@@ -47,19 +47,11 @@ def update(source, unit, rows):
     else:
         source, count = re.subn(r'(<h1\b[^>]*>[\s\S]*?</h1>\s*<p\b[^>]*>[\s\S]*?</p>)', lambda m: m[1] + block, source, count=1)
         assert count == 1, unit['code']
-    canonical = 'https://skillrhub.com' + unit['url']
+    source = sync_learning_schema(source, unit, old_title, title, description)
+
     def schema(m):
         obj = json.loads(m[2])
         original = json.dumps(obj, sort_keys=True)
-        def visit(value):
-            if isinstance(value, list):
-                for x in value: visit(x)
-            elif isinstance(value, dict):
-                if value.get('@type') == 'LearningResource' and value.get('url') == canonical and not str(value.get('@id', '')).endswith('#curriculum-equivalents'):
-                    if 'description' in value: value['description'] = description
-                    if value.get('name') == old_title: value['name'] = title
-                for x in value.values(): visit(x)
-        visit(obj)
         if 'id="skillrhub-learning-resource-jsonld"' in m[1]:
             parts = obj.setdefault('hasPart', [])
             urls = {p['tptUrl'] for p in rows}
