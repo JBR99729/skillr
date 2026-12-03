@@ -49,7 +49,7 @@ REVIEWED_DESCRIPTIONS = {
 }
 
 
-def copy_for(source, unit, sample=False):
+def legacy_copy_for(source, unit, sample=False):
     exact = EXACT_CURRICULUM_HEADINGS.get(unit['code'])
     if exact:
         assert exact['path'] == unit['url'].strip('/') + '/index.html', unit['code']
@@ -74,6 +74,30 @@ def copy_for(source, unit, sample=False):
     description = f"Free examples and practice for {year} {subject}: {topic} ({unit['code']})."
     description += ' Free sample worksheet on TpT; account needed to download. Complete paid packs are optional.' if sample else ' Read the topic guide, try learning activities and explore available online practice. Paid worksheet packs are optional.'
     return title, REVIEWED_DESCRIPTIONS.get(unit['code'], description)
+
+
+def compact_topic_title(title, unit):
+    """Keep the authored natural-language topic, remove repetitive SEO suffixes."""
+    code = unit['code']
+    core = title.split(' | ', 1)[0].strip()
+    core = re.sub(r'\s*\(?\b' + re.escape(code) + r'\b\)?\s*', ' ', core, flags=re.I).strip(' :-–|')
+    core = re.sub(r'\s+', ' ', core)
+    year = unit['levelLabel']
+    if not core.lower().startswith(year.lower() + ' '):
+        core = year + ' ' + core
+    if not core or core == year:
+        raise ValueError('Missing meaningful title for ' + code)
+    suffix = ' | ' + code
+    # Preserve the authored skill rather than silently truncating a concept.
+    # Long natural-language cores require explicit review.
+    if len(core + suffix) > 70:
+        raise ValueError('Manual title review required: ' + code + ' ' + core)
+    return core + suffix
+
+
+def copy_for(source, unit, sample=False):
+    title, description = legacy_copy_for(source, unit, sample)
+    return compact_topic_title(title, unit), description
 
 
 def metadata(source, unit, sample=False):
