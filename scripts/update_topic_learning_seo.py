@@ -21,6 +21,11 @@ EXACT_CURRICULUM_HEADINGS = {
 # Page-specific copy reviewed against Bing's reported >70-character title warning.
 # Preserve unrelated topic titles during this focused maintenance change.
 REVIEWED_TITLES = {
+    'AC9M2M01': "Year 2 Maths: Measuring Length, Capacity & Mass | AC9M2M01",
+    'AC9M4N05': "Year 4 Maths: Multiply & Divide by Multiples of 10 | AC9M4N05",
+    'AC9M4M04': "Year 4 Maths: Types of Angles & Estimation | AC9M4M04",
+    'AC9M5M02': "Year 5 Maths: Perimeter & Area of Shapes | AC9M5M02",
+    'AC9M5M01': "Year 5 Maths: Metric Units & Measurement | AC9M5M01",
     'AC9E4LA10': 'Year 4 Framing, Placement & Salience | Free Examples | AC9E4LA10',
     'AC9E6LA06': 'Year 6 Verbs & Adverb Groups | Free Examples & Practice | AC9E6LA06',
     'AC9M1N03': 'Year 1 Skip Counting in Twos | Free Sample & Practice | AC9M1N03',
@@ -36,6 +41,11 @@ REVIEWED_TITLES = {
 }
 
 REVIEWED_DESCRIPTIONS = {
+    'AC9M2M01': "Learn to measure and compare length, capacity and mass with Year 2 Maths examples and practice (AC9M2M01). Free TpT sample; account needed to download.",
+    'AC9M4N05': "Learn how to multiply and divide by multiples of 10 with Year 4 Maths worked examples and practice (AC9M4N05). Explore optional paid worksheet packs.",
+    'AC9M4M04': "Learn to identify, estimate and compare angles with Year 4 Maths examples and practice (AC9M4M04). Explore optional paid worksheet packs.",
+    'AC9M5M02': "Learn how to find the perimeter and area of regular and irregular shapes with Year 5 Maths examples and practice (AC9M5M02). Paid worksheets optional.",
+    'AC9M5M01': "Learn to choose metric units and measure length, mass and capacity accurately with Year 5 Maths examples and practice (AC9M5M01). Paid worksheets optional.",
     'AC9M1N03': 'Learn Year 1 counting in twos with explanations, worked examples and online practice. Free sample worksheets on TpT; complete paid packs are optional.',
     'AC9M1N06': 'Learn Year 1 equal sharing and grouping with explanations, worked examples and online practice. Free sample worksheets on TpT; complete paid packs are optional.',
     'AC9M1SP02': 'Learn Year 1 position and direction with explanations, worked examples and online practice. Free sample worksheets on TpT; complete paid packs are optional.',
