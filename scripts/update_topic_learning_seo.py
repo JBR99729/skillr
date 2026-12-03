@@ -21,6 +21,7 @@ EXACT_CURRICULUM_HEADINGS = {
 # Page-specific copy reviewed against Bing's reported >70-character title warning.
 # Preserve unrelated topic titles during this focused maintenance change.
 REVIEWED_TITLES = {
+    'AC9S8I06': 'Year 8 Science: Evaluating Scientific Claims | AC9S8I06',
     'AC9EFLA08': 'Foundation English: Vocabulary for Familiar Places | AC9EFLA08',
     'AC9EFLE04': 'Foundation English: Rhymes and Sound Patterns | AC9EFLE04',
     'AC9EFLY10': 'Foundation English: Blend and Segment Sounds | AC9EFLY10',
@@ -51,6 +52,7 @@ REVIEWED_TITLES = {
 }
 
 REVIEWED_DESCRIPTIONS = {
+    'AC9S8I06': 'Learn how to evaluate scientific claims in Year 8 Science. Use worked examples to assess methods, assumptions and errors and see what the evidence supports (AC9S8I06).',
     'AC9M2M01': "Learn to measure and compare length, capacity and mass with Year 2 Maths examples and practice (AC9M2M01). Free TpT sample; account needed to download.",
     'AC9M4N05': "Learn how to multiply and divide by multiples of 10 with Year 4 Maths worked examples and practice (AC9M4N05). Explore optional paid worksheet packs.",
     'AC9M4M04': "Learn to identify, estimate and compare angles with Year 4 Maths examples and practice (AC9M4M04). Explore optional paid worksheet packs.",
