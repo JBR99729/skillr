@@ -2,6 +2,11 @@ name: SEO health report
 
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/audit_topic_indexability.py'
+      - 'scripts/tests/test_audit_topic_indexability.py'
+      - '.github/workflows/seo-health-report.yml'
   schedule:
     - cron: '40 16 * * *'
 
@@ -19,7 +24,6 @@ jobs:
       - name: Checkout current main
         uses: actions/checkout@v4
         with:
-          ref: main
           fetch-depth: 0
 
       - name: Setup Python
@@ -27,11 +31,18 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Check public topic and quiz indexing policy
+      - name: Check P0 curriculum topic indexability
+        run: python3 scripts/audit_topic_indexability.py
+
+      - name: Report legacy metadata policy drift
+        if: ${{ !cancelled() }}
+        continue-on-error: true
         run: python3 scripts/public_learning_discovery.py
 
       - name: Run repository SEO health report
+        if: ${{ !cancelled() }}
         run: python3 scripts/audit_seo.py
 
       - name: Check Bing metadata and heading regressions
+        if: ${{ !cancelled() }}
         run: python3 scripts/check_bing_seo.py
