@@ -53,6 +53,10 @@ REVIEWED_TITLES = {
 }
 
 REVIEWED_DESCRIPTIONS = {
+    'AC9SFU03': 'Explore materials and their properties in Foundation Science. Use free examples to compare what familiar objects are made from and why those materials suit their jobs (AC9SFU03).',
+    'AC9S5U02': 'See how weathering breaks down rock, erosion moves fragments and deposition leaves sediment behind, with Year 5 Science examples (AC9S5U02).',
+    'AC9SFU01': 'Explore observable features of plants and animals in Foundation Science. Use free examples to group living things by features such as leaf shape (AC9SFU01).',
+    'AC9E8LY06': 'Explore Year 8 multimodal writing examples. Plan, write, edit and publish texts that combine words and visuals for different purposes and audiences (AC9E8LY06).',
     'AC9E5LY06': 'Plan, write, edit and publish multimodal texts in Year 5 English. Use free examples to combine words and visuals in stories, reports and persuasive texts (AC9E5LY06).',
     'AC9S8I06': 'Learn how to evaluate scientific claims in Year 8 Science. Use worked examples to assess methods, assumptions and errors and see what the evidence supports (AC9S8I06).',
     'AC9M2M01': "Learn to measure and compare length, capacity and mass with Year 2 Maths examples and practice (AC9M2M01). Free TpT sample; account needed to download.",
