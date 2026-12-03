@@ -5,6 +5,8 @@ on:
   pull_request:
     paths:
       - 'scripts/audit_topic_indexability.py'
+      - 'scripts/audit_all_metadata.py'
+      - 'scripts/update_topic_learning_seo.py'
       - 'scripts/tests/test_audit_topic_indexability.py'
       - '.github/workflows/seo-health-report.yml'
       - 'homeschooling-australia/index.html'
@@ -34,6 +36,18 @@ jobs:
 
       - name: Check P0 curriculum topic indexability
         run: python3 scripts/audit_topic_indexability.py
+
+      - name: Inventory all canonical titles and descriptions
+        if: ${{ !cancelled() }}
+        run: python3 scripts/audit_all_metadata.py
+
+      - name: Upload page-level metadata inventory
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: metadata-review
+          path: metadata-review.csv
+          if-no-files-found: error
 
       - name: Report legacy metadata policy drift
         if: ${{ !cancelled() }}
