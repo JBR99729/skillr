@@ -74,16 +74,9 @@ def copy_for(source, unit, sample=False):
             assert treatment['path'] == regional['path'], unit['code']
             return regional['title'], treatment['description']
         return regional['title'], regional['description']
-    old = html.unescape(re.search(r'<title>(.*?)</title>', source, re.S)[1])
-    core = re.split(r'\s+\|\s+', old)[0]
-    suffix = 'Free Examples, Practice & Sample Worksheet' if sample else 'Free Examples & Practice'
-    title = REVIEWED_TITLES.get(unit['code'], core + ' | ' + suffix + ' | ' + unit['code'])
-    topic = html.unescape(re.sub('<[^>]+>', '', re.search(r'<h1[^>]*>(.*?)</h1>', source, re.S)[1]))
-    year = unit['levelLabel']
-    subject = {'maths': 'Maths', 'english': 'English', 'science': 'Science'}[unit['subjectSlug']]
-    description = f"Free examples and practice for {year} {subject}: {topic} ({unit['code']})."
-    description += ' Free sample worksheet on TpT; account needed to download. Complete paid packs are optional.' if sample else ' Read the topic guide, try learning activities and explore available online practice. Paid worksheet packs are optional.'
-    return title, REVIEWED_DESCRIPTIONS.get(unit['code'], description)
+    from topic_search_copy import natural_copy
+    title, description = natural_copy(source, unit, sample)
+    return REVIEWED_TITLES.get(unit['code'], title), REVIEWED_DESCRIPTIONS.get(unit['code'], description)
 
 
 def metadata(source, unit, sample=False):
