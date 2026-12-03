@@ -1,0 +1,29 @@
+name: Full metadata audit
+on:
+  pull_request:
+    paths:
+      - 'scripts/audit_full_metadata.py'
+      - '.github/workflows/full-metadata-audit.yml'
+      - '**/*.html'
+      - 'sitemap*.xml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit repository metadata
+        run: python3 scripts/audit_full_metadata.py --output repository-metadata.csv --strict
+      - name: Audit production responses
+        if: ${{ !cancelled() }}
+        run: python3 scripts/audit_full_metadata.py --live --output production-metadata.csv --strict
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: metadata-audit
+          path: |
+            *-metadata.csv
+            *-metadata.csv.json
