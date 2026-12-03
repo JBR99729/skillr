@@ -49,7 +49,7 @@ REVIEWED_DESCRIPTIONS = {
 }
 
 
-def copy_for(source, unit, sample=False):
+def legacy_copy_for(source, unit, sample=False):
     exact = EXACT_CURRICULUM_HEADINGS.get(unit['code'])
     if exact:
         assert exact['path'] == unit['url'].strip('/') + '/index.html', unit['code']
@@ -74,6 +74,15 @@ def copy_for(source, unit, sample=False):
     description = f"Free examples and practice for {year} {subject}: {topic} ({unit['code']})."
     description += ' Free sample worksheet on TpT; account needed to download. Complete paid packs are optional.' if sample else ' Read the topic guide, try learning activities and explore available online practice. Paid worksheet packs are optional.'
     return title, REVIEWED_DESCRIPTIONS.get(unit['code'], description)
+
+
+def copy_for(source, unit, sample=False):
+    # Use the same conservative metadata rules as the canonical repair.
+    # Preserve longer authored exceptions for editorial review.
+    from repair_canonical_metadata import topic_title, topic_description
+    title, description = legacy_copy_for(source, unit, sample)
+    row = {'title': title, 'description': description, 'url': unit['url']}
+    return topic_title(row), topic_description(row)
 
 
 def metadata(source, unit, sample=False):
