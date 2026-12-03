@@ -53,6 +53,8 @@ REVIEWED_TITLES = {
 }
 
 REVIEWED_DESCRIPTIONS = {
+    'AC9E3LY06': 'Plan, write and edit Year 3 stories, reports and persuasive texts. Use free examples to group ideas into paragraphs and combine words with visuals (AC9E3LY06).',
+    'AC9E6LY06': 'Plan, write and publish Year 6 written and multimodal texts. Use free examples to organise paragraphs, vary sentences and combine words with visuals (AC9E6LY06).',
     'AC9SFU03': 'Explore materials and their properties in Foundation Science. Use free examples to compare what familiar objects are made from and why those materials suit their jobs (AC9SFU03).',
     'AC9S5U02': 'See how weathering breaks down rock, erosion moves fragments and deposition leaves sediment behind, with Year 5 Science examples (AC9S5U02).',
     'AC9SFU01': 'Explore observable features of plants and animals in Foundation Science. Use free examples to group living things by features such as leaf shape (AC9SFU01).',
