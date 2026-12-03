@@ -1,0 +1,50 @@
+name: Catalogue metadata repair
+on:
+  push:
+    branches:
+      - fix/common-search-phrases-20261204
+    paths:
+      - '.github/workflows/catalogue-metadata-repair.yml'
+      - 'scripts/repair_sitewide_metadata.py'
+      - 'scripts/topic_search_copy.py'
+      - 'scripts/update_topic_learning_seo.py'
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baseline audit
+        run: python3 scripts/audit_full_metadata.py --output baseline.csv --strict
+      - name: Execute catalogue repair
+        run: python3 scripts/repair_sitewide_metadata.py --write --output metadata-repair.csv
+      - name: Validate repaired inventory
+        run: python3 scripts/audit_full_metadata.py --output repaired.csv --strict
+      - name: Verify content and capture candidate patch
+        run: |
+          git diff --check
+          git diff --name-status > changed-files.txt
+          git diff --binary > catalogue-metadata.patch
+          git diff --stat
+      - name: Check regeneration stability
+        run: |
+          python3 scripts/repair_sitewide_metadata.py --output second-pass.csv
+          python3 - <<'PY'
+          import csv
+          rows=list(csv.DictReader(open('second-pass.csv')))
+          changed=[r for r in rows if r['status']=='changed']
+          assert not changed, f'{len(changed)} non-idempotent changes'
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: catalogue-metadata-candidate
+          path: |
+            baseline.csv*
+            repaired.csv*
+            metadata-repair.csv
+            second-pass.csv
+            changed-files.txt
+            catalogue-metadata.patch
