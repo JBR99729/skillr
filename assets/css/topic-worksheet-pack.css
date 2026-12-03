@@ -1,0 +1,51 @@
+.topic-worksheet-pack {
+  display: grid;
+  grid-template-columns: clamp(5rem, 16vw, 9rem) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(.875rem, 3vw, 1.5rem);
+  margin: 1.25rem 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  color: #173e37;
+  background: #edf6f0;
+  border: 1px solid #bfd9ca;
+  border-radius: 1rem;
+  scroll-margin-top: 1.25rem;
+}
+.topic-worksheet-pack img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border-radius: .4rem;
+  background: #fff;
+}
+.topic-worksheet-pack__body { min-width: 0; }
+.topic-worksheet-pack__body > * { margin: 0; }
+.topic-worksheet-pack__body > * + * { margin-top: .4rem; }
+.topic-worksheet-pack__label, .topic-worksheet-pack__facts {
+  color: #39534a;
+  font-size: .875rem;
+  font-weight: 650;
+}
+.topic-worksheet-pack h2 { font-size: clamp(1.15rem, 2.6vw, 1.55rem); line-height: 1.2; }
+.topic-worksheet-pack a.topic-worksheet-pack__cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .55rem .9rem;
+  margin-top: .75rem;
+  color: #fff;
+  background: #155447;
+  border-radius: .5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.topic-worksheet-pack a.topic-worksheet-pack__cta:hover { background: #103b33; }
+.topic-worksheet-pack a.topic-worksheet-pack__cta:focus-visible { outline: 3px solid #11776b; outline-offset: 3px; }
+@media (max-width: 390px) {
+  .topic-worksheet-pack { grid-template-columns: 4.5rem minmax(0, 1fr); gap: .65rem; padding: .85rem; }
+}
+@media print {
+  .topic-worksheet-pack { display: none; }
+}
