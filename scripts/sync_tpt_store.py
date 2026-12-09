@@ -5,7 +5,7 @@ Only catalogue records, product pages and their discovery surfaces are updated.
 Existing article sections and product URLs survive; no topic page is rebuilt.
 """
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
 import html
 import json
 from pathlib import Path
@@ -262,6 +262,60 @@ def new_page(p, units):
 '''
 
 
+def update_topic_discovery(products, units):
+    us_topics = defaultdict(dict)
+    for product in products:
+        if product.get('available') and product.get('market') == 'us':
+            for code in product.get('curriculumCodes', []):
+                us_topics[code][pid(product)] = product
+
+    path = ROOT / 'us-resources/index.html'
+    source = path.read_text()
+    sections = []
+    for code, matches in sorted(us_topics.items()):
+        anchor = 'standard-' + re.sub(r'[^a-z0-9]+', '-', code.lower())
+        items = sorted(matches.values(), key=lambda product: (folders.resource_format(product), product['title']))
+        links = ''.join(
+            '<li><a href="' + esc(product['url']) + '">' + esc(product['title']) + '</a></li>'
+            for product in items
+        )
+        sections.append('<details id="' + anchor + '"><summary>' + esc(code) + '</summary><ul>' + links + '</ul></details>')
+    block = ('<!-- skillr-us-standard-links:start --><section class="support">'
+             '<h2>Resources by US Common Core standard</h2>' + ''.join(sections) +
+             '</section><!-- skillr-us-standard-links:end -->')
+    source, count = re.subn(r'<!-- skillr-us-standard-links:start -->[\s\S]*?<!-- skillr-us-standard-links:end -->',
+                            lambda _: block, source, count=1)
+    assert count == 1
+    path.write_text(source)
+
+    active_urls = {pid(product): product['tptUrl'] for product in products if product.get('available')}
+    checkout = re.compile(r'https://www\.teacherspayteachers\.com/Product/[^"\s<>?]+?-(\d+)(?=["\s<>?])')
+    changed = []
+    for unit in units.values():
+        route = unit['url']
+        topic = ROOT / route.lstrip('/') / 'index.html'
+        if not topic.is_file():
+            continue
+        original = topic.read_text()
+        current = checkout.sub(lambda match: active_urls.get(match[1], match[0]), original)
+        if current != original:
+            topic.write_text(current)
+            changed.append(topic.relative_to(ROOT).as_posix())
+
+    lesson = ROOT / 'us-resources/grade-1/numbers-to-120/index.html'
+    original = lesson.read_text()
+    current = checkout.sub(lambda match: active_urls.get(match[1], match[0]), original)
+    anchor = '/us-resources/#standard-1-nbt-a-1'
+    if '1.NBT.A.1' in us_topics and anchor not in current:
+        marker = '<li><a href="/year1/maths/ac9m1n01-numbers-to-120/">'
+        assert current.count(marker) == 1
+        current = current.replace(marker, '<li><a href="' + anchor + '">See all matching US printables, teaching slides and bundles</a>.</li>\n          ' + marker)
+    if current != original:
+        lesson.write_text(current)
+        changed.append(lesson.relative_to(ROOT).as_posix())
+    return changed, len(us_topics)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('snapshot', type=Path)
@@ -278,18 +332,20 @@ def main():
         ident = row['productId']; text = row['title'] + ' ' + row['description']
         ac = sorted({c for c in AC.findall(text) if c in units})
         us = sorted(set(US.findall(text)))
+        if ident in bundles and bundles[ident].get('commonCoreCodes'):
+            us = bundles[ident]['commonCoreCodes']
         if ident not in existing:
             ac = bundles.get(ident, {}).get('curriculumCodes', ac)
             assert ac or us, ('Missing verified curriculum reference', ident)
             assert not row['free'], ('New free resource requires collection reconciliation', ident)
             market = 'au' if ac else 'us'
             year = units[ac[0]]['yearNumber'] if ac else 0 if us[0].startswith('K.') else int(us[0].split('.')[0])
-            slides = bool(re.search(r'slides?|powerpoint|presentation', row['title'], re.I))
+            slides = bool(re.search(r'slides?|powerpoint|presentation', row['title'], re.I)) or (row['isBundle'] and bool(re.search(r'teaching slides|slide decks?|powerpoint', row['description'], re.I)))
             printables = bool(row['isBundle'] or not slides or re.search(r'worksheets?|workbooks?', row['title'], re.I))
             sentences = re.split(r'(?<=[.!?])\s+', re.sub(r'\s+', ' ', row['description']).strip())
             desc = ' '.join(sentences[:2])
             if len(desc)>500: desc = desc[:450].rsplit(' ',1)[0].rstrip(' ,:;') + '… Preview the complete contents on TpT.'
-            p = {'id':'tpt-'+ident,'year':year,'subject':'maths','curriculumCodes':ac or us,'market':market,
+            p = {'id':'tpt-'+ident,'year':year,'subject':units[ac[0]]['subjectSlug'] if ac else 'maths','curriculumCodes':ac or us,'market':market,
                  'url':'/products/tpt-'+ident+'/', 'description':clean_copy(desc), 'resourceType':'bundle' if row['isBundle'] else 'teaching-slides' if slides else 'worksheet',
                  'isBundle':row['isBundle'],'hasSlides':slides,'hasPrintables':printables,'available':True,'listingConfirmedAt':date,
                  'topics':sorted(set(re.findall(r'\b[a-z]{3,}\b',row['title'].lower())))}
@@ -299,7 +355,7 @@ def main():
         p.update(title=row['title'], tptUrl=row['url'], image=row['image'], free=row['free'], tptObservedAt=date)
         if not p['url'].startswith('/'): p['url']=row['url']
         if p['market']=='us':
-            p['curriculumCodes']=us or [c for c in p.get('curriculumCodes',[]) if US.fullmatch(c)]
+            p['curriculumCodes'] = sorted({c for c in p.get('curriculumCodes', []) if US.fullmatch(c)} or set(us))
             p['usGrade']='K' if int(p['year'])==0 else str(p['year'])
             p['usUseNote']='US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.'
         else:
@@ -344,6 +400,8 @@ def main():
                 result=clean_page(source,p,SITE+p['url'] if p else None)
                 if result!=source:path.write_text(result);changed.append(relative)
     folders.update_folders(products)
+    refreshed_topics, us_standards = update_topic_discovery(products, units)
+    changed.extend(refreshed_topics)
     inventory={'auditedAt':date,'storefront':snapshot['storefront'],'activeProductCount':len(rows),
                'pricePolicy':'View price on TpT; no numerical prices published.',
                'retainedCatalogueIdsNotInStore':sorted(set(existing)-{r['productId'] for r in rows}),
@@ -367,7 +425,7 @@ def main():
             'activeByMarket':dict(Counter(p['market'] for p in products if p.get('available'))),
             'catalogueEntries':len(products),'activeEntries':sum(bool(p.get('available')) for p in products),
             'retainedInactiveIds':inventory['retainedCatalogueIdsNotInStore'],'pricePolicy':inventory['pricePolicy'],
-            'newPages':len(new),'updatedCommercePages':len(set(changed)),'topicPagesModified':0}
+            'newPages':len(new),'updatedCommercePages':len(set(changed)),'topicPagesModified':len(refreshed_topics), 'usStandardsLinked':us_standards}
     report_path=ROOT/f'docs/qa/{date}-tpt-sync.json'
     if report_path.exists():
         previous=read(report_path)
