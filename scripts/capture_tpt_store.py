@@ -37,9 +37,9 @@ def fetch(page):
 
 
 def count(source):
-    match = re.search(r'placeholder="Search all\s+(\d+)\s+resources"', source)
+    match = re.search(r'placeholder="Search all\s+([\d,]+)\s+resources"', source)
     if not match: raise ValueError('Cannot verify live store count')
-    return int(match[1])
+    return int(match[1].replace(',', ''))
 
 
 def parse(page, source, date):

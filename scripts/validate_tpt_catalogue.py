@@ -48,6 +48,29 @@ def nodes(value):
         for child in value:yield from nodes(child)
 
 
+class StandardLinks(HTMLParser):
+    def __init__(self, source):
+        super().__init__(convert_charrefs=True)
+        self.active = None
+        self.groups = {}
+        self.duplicates = []
+        self.feed(source)
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == 'details' and attrs.get('id', '').startswith('standard-'):
+            self.active = attrs['id']
+            if self.active in self.groups:
+                self.duplicates.append(self.active)
+            self.groups[self.active] = []
+        if tag == 'a' and self.active and attrs.get('href'):
+            self.groups[self.active].append(attrs['href'])
+
+    def handle_endtag(self, tag):
+        if tag == 'details' and self.active:
+            self.active = None
+
+
 def validate():
     products=json.loads((ROOT/'data/print-and-go-products.json').read_text())
     inventory=json.loads((ROOT/'data/tpt-active-product-inventory.json').read_text())
@@ -60,6 +83,21 @@ def validate():
     if len(products)!=len({ident(p) for p in products}):errors.append('Duplicate TpT IDs')
     if {ident(p) for p in active}!=set(observed):errors.append('Active catalogue differs from observed store')
     if len(active)!=inventory['activeProductCount'] or len(active)!=snapshot['expectedCount']:errors.append('Inventory count mismatch')
+    expected_topics = {}
+    for product in active:
+        if product['market'] != 'us':
+            continue
+        for code in product.get('curriculumCodes', []):
+            anchor = 'standard-' + re.sub(r'[^a-z0-9]+', '-', code.lower())
+            expected_topics.setdefault(anchor, set()).add(product['url'])
+    topics = StandardLinks((ROOT/'us-resources/index.html').read_text())
+    if topics.duplicates or set(topics.groups) != set(expected_topics):
+        errors.append('Missing or duplicate US standard groups')
+    for anchor, expected in expected_topics.items():
+        links = topics.groups.get(anchor, [])
+        if len(links) != len(set(links)) or set(links) != expected:
+            errors.append(anchor + ': missing, duplicate or incorrect product links')
+
     if any(PRICE_KEYS & p.keys() for p in products):errors.append('Numerical price fields in public catalogue')
     if any(PRICE_KEYS & p.keys() for p in inventory['products']):errors.append('Numerical price fields in current inventory')
     for p in products:
