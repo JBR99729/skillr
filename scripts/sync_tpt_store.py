@@ -19,7 +19,7 @@ from topic_search_copy import resource_variant_description
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://skillrhub.com'
 AC = re.compile(r'\bAC9[EMS](?:F|\d{1,2})[A-Z]+\d{2}\b')
-US = re.compile(r'\b(?:K|\d{1,2})\.[A-Z]{1,3}\.[A-Z]\.\d+[a-z]?\b')
+US = re.compile(r'\b(?:K|\d{1,2}|HS[A-Z])\.[A-Z]{1,3}\.[A-Z]\.\d+[a-z]?\b')
 PRICE_KEYS = {'price', 'listPrice', 'regularPrice', 'salePrice', 'originalPrice', 'discountPrice', 'bundlePrice', 'priceCurrency'}
 
 
@@ -250,7 +250,14 @@ def new_page(p, units):
     graph = {'@context': 'https://schema.org', '@graph': [learn_schema(p, url), breadcrumb]}
     nav = '<nav class="breadcrumbs" aria-label="Breadcrumb">' + ' · '.join('<span aria-current="page">' + esc(name) + '</span>' if i == len(crumbs)-1 else '<a href="' + esc(href) + '">' + esc(name) + '</a>' for i,(name,href) in enumerate(crumbs)) + '</nav>'
     links = ''.join('<li><a href="' + esc(units[c]['url']) + '">' + esc(c + ' — ' + units[c]['title']) + '</a></li>' for c in p['curriculumCodes'] if c in units)
-    related = '<section><h2>Matching topic guides</h2><ul>' + links + '</ul></section>' if links else '<p><a href="/us-resources/?' + esc(urlencode({'year':p['year'],'subject':'maths','q':p['curriculumCodes'][0]})) + '">Browse related US curriculum resources</a></p>'
+    related = '<section><h2>Matching topic guides</h2><ul>' + links + '</ul></section>' if links else ''
+    if p['market'] == 'us':
+        links = ''.join(
+            '<li><a href="/us-resources/#' + standard_anchor(code) + '">' + esc(code) + ' resources</a></li>'
+            for code in p['curriculumCodes']
+        )
+        related = '<section><h2>Resources by standard</h2><ul>' + links + '</ul></section>'
+
     framework = 'US Common Core' if p['market'] == 'us' else 'Australian Curriculum v9'
     return f'''<!doctype html>
 <html lang="{'en-US' if p['market']=='us' else 'en-AU'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -262,18 +269,28 @@ def new_page(p, units):
 '''
 
 
+def standard_anchor(code):
+    return 'standard-' + re.sub(r'[^a-z0-9]+', '-', code.lower())
+
+
 def update_topic_discovery(products, units):
+    au_topics = defaultdict(list)
     us_topics = defaultdict(dict)
     for product in products:
-        if product.get('available') and product.get('market') == 'us':
-            for code in product.get('curriculumCodes', []):
+        if not product.get('available'):
+            continue
+        codes = product.get('curriculumCodes', [])
+        if product['market'] == 'us':
+            for code in codes:
                 us_topics[code][pid(product)] = product
+        elif len(codes) == 1 and codes[0] in units:
+            au_topics[codes[0]].append(product)
 
     path = ROOT / 'us-resources/index.html'
     source = path.read_text()
     sections = []
     for code, matches in sorted(us_topics.items()):
-        anchor = 'standard-' + re.sub(r'[^a-z0-9]+', '-', code.lower())
+        anchor = standard_anchor(code)
         items = sorted(matches.values(), key=lambda product: (folders.resource_format(product), product['title']))
         links = ''.join(
             '<li><a href="' + esc(product['url']) + '">' + esc(product['title']) + '</a></li>'
@@ -291,13 +308,30 @@ def update_topic_discovery(products, units):
     active_urls = {pid(product): product['tptUrl'] for product in products if product.get('available')}
     checkout = re.compile(r'https://www\.teacherspayteachers\.com/Product/[^"\s<>?]+?-(\d+)(?=["\s<>?])')
     changed = []
-    for unit in units.values():
+    links_marker = re.compile(r'<!-- skillr-topic-resource-links:start -->[\s\S]*?<!-- skillr-topic-resource-links:end -->')
+    for code, unit in units.items():
         route = unit['url']
         topic = ROOT / route.lstrip('/') / 'index.html'
         if not topic.is_file():
             continue
         original = topic.read_text()
         current = checkout.sub(lambda match: active_urls.get(match[1], match[0]), original)
+        current = links_marker.sub('', current)
+        existing_checkout_ids = {match[1] for match in checkout.finditer(current)}
+        matches = [
+            product for product in au_topics[code]
+            if pid(product) not in existing_checkout_ids and product['url'] not in current
+            and product['url'].startswith('/')
+        ]
+        if matches and '</main>' in current:
+            items = ''.join(
+                '<li><a href="' + esc(product['url']) + '">' + esc(product['title']) + '</a></li>'
+                for product in sorted(matches, key=lambda product: (folders.resource_format(product), product['title']))
+            )
+            block = ('<!-- skillr-topic-resource-links:start --><aside class="support" aria-label="Matching teaching resources">'
+                     '<details><summary>More resources for ' + esc(code) + '</summary><ul>' + items +
+                     '</ul></details></aside><!-- skillr-topic-resource-links:end -->')
+            current = current.replace('</main>', block + '</main>', 1)
         if current != original:
             topic.write_text(current)
             changed.append(topic.relative_to(ROOT).as_posix())
@@ -339,7 +373,15 @@ def main():
             assert ac or us, ('Missing verified curriculum reference', ident)
             assert not row['free'], ('New free resource requires collection reconciliation', ident)
             market = 'au' if ac else 'us'
-            year = units[ac[0]]['yearNumber'] if ac else 0 if us[0].startswith('K.') else int(us[0].split('.')[0])
+            if ac:
+                year = units[ac[0]]['yearNumber']
+            elif us[0].startswith('HS'):
+                grade = re.search(r'\b(\d{1,2})(?:st|nd|rd|th) Grade\b', row['title'], re.I)
+                if not grade:
+                    raise ValueError(f'High-school listing needs an explicit grade: {ident}')
+                year = int(grade[1])
+            else:
+                year = 0 if us[0].startswith('K.') else int(us[0].split('.')[0])
             slides = bool(re.search(r'slides?|powerpoint|presentation', row['title'], re.I)) or (row['isBundle'] and bool(re.search(r'teaching slides|slide decks?|powerpoint', row['description'], re.I)))
             printables = bool(row['isBundle'] or not slides or re.search(r'worksheets?|workbooks?', row['title'], re.I))
             sentences = re.split(r'(?<=[.!?])\s+', re.sub(r'\s+', ' ', row['description']).strip())
@@ -352,7 +394,7 @@ def main():
             if row.get('packCount'): p['packCount']=row['packCount']
             new.append(p); products.append(p); existing[ident]=p
         else: p = existing[ident]
-        p.update(title=row['title'], tptUrl=row['url'], image=row['image'], free=row['free'], tptObservedAt=date)
+        p.update(title=row['title'], tptUrl=row['url'], image=row['image'], free=row['free'], tptObservedAt=row['observedAt'])
         if not p['url'].startswith('/'): p['url']=row['url']
         if p['market']=='us':
             p['curriculumCodes'] = sorted({c for c in p.get('curriculumCodes', []) if US.fullmatch(c)} or set(us))
@@ -413,6 +455,14 @@ def main():
         needle='<loc>'+SITE+p['url']+'</loc>'
         assert needle not in source,p['id'];source=source.replace('</urlset>','<url>'+needle+'<lastmod>'+date+'</lastmod></url>\n</urlset>',1)
     site.write_text(source)
+    if new:
+        sitemap = ROOT / 'sitemap.xml'
+        source, replacements = re.subn(
+            r'(<loc>https://skillrhub\.com/sitemap-site\.xml</loc>\s*<lastmod>)[^<]+',
+            lambda match: match[1] + date, sitemap.read_text(), count=1
+        )
+        assert replacements == 1
+        sitemap.write_text(source)
     from generate_sitemap import page_title,visible_search_text
     path=ROOT/'assets/site-search-index.json';index=read(path);byurl={x['u']:x for x in index['items'] if not x.get('e')}
     for relative in set(changed)|{p['url'].lstrip('/')+'index.html' for p in new}|{'products/index.html','us-resources/index.html','teach-and-explain.html'}:
