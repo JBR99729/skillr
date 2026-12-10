@@ -21,6 +21,22 @@ EXACT_CURRICULUM_HEADINGS = {
 # Page-specific copy reviewed against Bing's reported >70-character title warning.
 # Preserve unrelated topic titles during this focused maintenance change.
 REVIEWED_TITLES = {
+    'AC9E1LY03': 'Year 1 English: Three Text Purposes | AC9E1LY03',
+    'AC9E1LY11': 'Year 1 English: Vowel Sounds, Blends and Digraphs | AC9E1LY11',
+    'AC9E3LA05': 'Year 3 English: Print and Digital Text Features | AC9E3LA05',
+    'AC9E3LY06': 'Year 3 English: Plan, Edit and Publish Texts | AC9E3LY06',
+    'AC9E4LA03': 'Year 4 English: Text Structures Across Subjects | AC9E4LA03',
+    'AC9E4LE01': 'Year 4 English: Storylines Across Contexts | AC9E4LE01',
+    'AC9E4LE02': 'Year 4 English: Literary Structure and Language | AC9E4LE02',
+    'AC9E4LY07': 'Year 4 English: Oral and Multimodal Presentations | AC9E4LY07',
+    'AC9E4LY11': 'Year 4 English: High-Frequency Words and Homophones | AC9E4LY11',
+    'AC9E5LA01': 'Year 5 English: Language and Social Identity | AC9E5LA01',
+    'AC9E5LA02': 'Year 5 English: Supporting Opinions with Evidence | AC9E5LA02',
+    'AC9E5LA09': 'Year 5 English: Commas and Possessive Apostrophes | AC9E5LA09',
+    'AC9E5LE01': 'Year 5 English: Cultural Contexts in Literature | AC9E5LE01',
+    'AC9E5LE02': 'Year 5 English: Viewpoints about Literary Texts | AC9E5LE02',
+    'AC9E5LY03': 'Year 5 English: Text Features and Hybrid Purposes | AC9E5LY03',
+    'AC9E5LY08': 'Year 5 English: Letter Patterns and Pronunciation | AC9E5LY08',
     'AC9E5LY06': 'Year 5 English: Writing and Publishing Multimodal Texts | AC9E5LY06',
     'AC9S8I06': 'Year 8 Science: Evaluating Scientific Claims | AC9S8I06',
     'AC9EFLA08': 'Foundation English: Vocabulary for Familiar Places | AC9EFLA08',
