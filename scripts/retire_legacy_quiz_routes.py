@@ -50,6 +50,7 @@ def moved_page(path, banks):
     label = html.escape((' — '+code) if code else '')
     # Preserve reviewed descriptions only on the explicitly Bing-reported routes.
     reviewed_descriptions = {
+        'quiz/year-7/math/ac9m7n09/practice/index.html': 'Year 7 mathematical modelling practice (AC9M7N09) has moved to the SkillrHub app. Sign in to open the matching activity.',
         'quiz/year-1/math/ac9m1n01/practice/index.html': 'Year 1 numbers to 120 practice (AC9M1N01) has moved to the SkillrHub app. Open the matching activity to continue practising.',
         'quiz/year-7/math/ac9m7n05/practice/index.html': 'Year 7 rounding and estimation with decimals practice (AC9M7N05) has moved to the SkillrHub app. Sign in to open the matching activity.',
     }

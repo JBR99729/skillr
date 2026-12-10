@@ -119,9 +119,15 @@ def target_for(value, relative, routes):
 
 def moved_page(target, relative=None):
     escaped = html.escape(ORIGIN + target, quote=True)
-    # Retain the bounded description repair on the Bing-reported Year 9 entrance.
-    description = ('<meta name="description" content="Browse Year 9 Maths, English and Science topics in the SkillrHub learning catalogue. This older year page now opens the selected Year 9 view.">\n'
-                   if relative == 'year9/index.html' else '')
+    reviewed_descriptions = {
+        'year1/curriculum/index.html': 'Browse Year 1 Maths, English and Science in the SkillrHub learning catalogue.',
+        'year3/index.html': 'Browse Year 3 Maths, English and Science in the SkillrHub learning catalogue.',
+        'year9/index.html': 'Browse Year 9 Maths, English and Science topics in the SkillrHub learning catalogue. This older year page now opens the selected Year 9 view.',
+        'year9/curriculum/english/index.html': 'Browse Year 9 English topic guides in the SkillrHub learning catalogue.',
+    }
+    description = ''
+    if relative in reviewed_descriptions:
+        description = '<meta name="description" content="' + html.escape(reviewed_descriptions[relative], quote=True) + '">\n'
     # The filtered destination and the shared catalogue agree on /learn/ as canonical.
     return f'''<!doctype html>
 <html lang="en-AU" {MARKER}><head>

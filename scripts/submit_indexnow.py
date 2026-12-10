@@ -7,8 +7,7 @@ Usage:
 
 Normal pushes submit only changed public URLs. Manual ``--all`` mode performs a
 reconciliation from the root sitemap index only, so IndexNow receives the same
-canonical search inventory used by mainstream search engines. A change to this
-script or the IndexNow workflow also triggers one reconciliation automatically.
+canonical search inventory used by mainstream search engines.
 """
 from __future__ import annotations
 
@@ -32,18 +31,6 @@ ENDPOINT = "https://api.indexnow.org/indexnow"
 STREAM_LIMIT = 100
 LARGE_RELEASE_BATCH_SIZE = 500
 MAX_RETRIES = 3
-INDEXNOW_MACHINERY = {
-    ".github/workflows/indexnow.yml",
-    "scripts/submit_indexnow.py",
-}
-
-def sitemap_inventory_changed(paths: list[str]) -> bool:
-    return any(
-        path == "sitemap.xml"
-        or (path.startswith("sitemap-") and path.endswith(".xml"))
-        for path in paths
-    )
-
 EXCLUDED_PREFIXES = (
     ".git/",
     ".github/",
@@ -300,14 +287,7 @@ def main() -> None:
 
     before, after = sys.argv[1:]
     paths = changed_paths(before, after)
-    urls = sorted({url for path in paths for url in public_urls(path)})
-
-    if INDEXNOW_MACHINERY.intersection(paths) or sitemap_inventory_changed(paths):
-        urls = sorted(set(urls).union(sitemap_urls()))
-        if INDEXNOW_MACHINERY.intersection(paths):
-            print("IndexNow machinery changed; including one authoritative sitemap backfill.")
-        else:
-            print("Sitemap inventory changed; including one authoritative sitemap backfill.")
+    urls = sorted({url for path in paths for url in public_urls(path) if is_search_indexable(url)})
 
     if not urls:
         print("No changed indexable public URLs to submit to IndexNow.")
