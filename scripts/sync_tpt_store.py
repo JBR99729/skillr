@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://skillrhub.com'
 AC = re.compile(r'\bAC9[EMS](?:F|\d{1,2})[A-Z]+\d{2}\b')
 US = re.compile(r'\b(?:K|\d{1,2}|HS[A-Z])\.[A-Z]{1,3}\.[A-Z]\.\d+[a-z]?\b')
+US_LISTING = re.compile(r'\b(K|\d{1,2}|HS[A-Z])[.-]([A-Z]{1,3})\.([A-Z])\.?(\d+[a-z]?)\b')
 PRICE_KEYS = {'price', 'listPrice', 'regularPrice', 'salePrice', 'originalPrice', 'discountPrice', 'bundlePrice', 'priceCurrency'}
 
 
@@ -65,6 +66,7 @@ def phrase(p):
     part = re.search(r'\bPart\s+\d+\b', p['title'], re.I)
     if part and part[0].lower() not in base.lower(): base += ' ' + part[0]
     if p['market'] == 'us':
+        base = re.sub(r'^High School\s+', '', base, flags=re.I)
         base = re.sub(r'\bYear\s+\d+\b', '', base, flags=re.I).strip()
         if not re.search(r'\b(?:grade|kindergarten)\b', base, re.I): base = p['yearLabel'] + ' ' + base
     elif not re.search(r'\b(?:Year\s+\d+|Foundation)\b', base, re.I): base = p['yearLabel'] + ' ' + base
@@ -273,7 +275,7 @@ def standard_anchor(code):
     return 'standard-' + re.sub(r'[^a-z0-9]+', '-', code.lower())
 
 
-def update_topic_discovery(products, units):
+def update_topic_discovery(products, units, verified_au_bundles):
     au_topics = defaultdict(list)
     us_topics = defaultdict(dict)
     for product in products:
@@ -283,8 +285,10 @@ def update_topic_discovery(products, units):
         if product['market'] == 'us':
             for code in codes:
                 us_topics[code][pid(product)] = product
-        elif len(codes) == 1 and codes[0] in units:
-            au_topics[codes[0]].append(product)
+        else:
+            for code in codes if len(codes) == 1 else verified_au_bundles.get(pid(product), ()):
+                if code in units:
+                    au_topics[code].append(product)
 
     path = ROOT / 'us-resources/index.html'
     source = path.read_text()
@@ -365,7 +369,7 @@ def main():
     for row in rows:
         ident = row['productId']; text = row['title'] + ' ' + row['description']
         ac = sorted({c for c in AC.findall(text) if c in units})
-        us = sorted(set(US.findall(text)))
+        us = sorted({'.'.join(match) for match in US_LISTING.findall(text)})
         if ident in bundles and bundles[ident].get('commonCoreCodes'):
             us = bundles[ident]['commonCoreCodes']
         if ident not in existing:
@@ -376,10 +380,11 @@ def main():
             if ac:
                 year = units[ac[0]]['yearNumber']
             elif us[0].startswith('HS'):
+                grades = bundles.get(ident, {}).get('grades', [])
                 grade = re.search(r'\b(\d{1,2})(?:st|nd|rd|th) Grade\b', row['title'], re.I)
-                if not grade:
-                    raise ValueError(f'High-school listing needs an explicit grade: {ident}')
-                year = int(grade[1])
+                if not grades and not grade:
+                    raise ValueError(f'High-school listing needs an explicit TpT grade: {ident}')
+                year = grades[0] if grades else int(grade[1])
             else:
                 year = 0 if us[0].startswith('K.') else int(us[0].split('.')[0])
             slides = bool(re.search(r'slides?|powerpoint|presentation', row['title'], re.I)) or (row['isBundle'] and bool(re.search(r'teaching slides|slide decks?|powerpoint', row['description'], re.I)))
@@ -442,7 +447,11 @@ def main():
                 result=clean_page(source,p,SITE+p['url'] if p else None)
                 if result!=source:path.write_text(result);changed.append(relative)
     folders.update_folders(products)
-    refreshed_topics, us_standards = update_topic_discovery(products, units)
+    verified_au_bundles = {
+        ident: evidence['curriculumCodes']
+        for ident, evidence in bundles.items() if evidence.get('curriculumCodes')
+    }
+    refreshed_topics, us_standards = update_topic_discovery(products, units, verified_au_bundles)
     changed.extend(refreshed_topics)
     inventory={'auditedAt':date,'storefront':snapshot['storefront'],'activeProductCount':len(rows),
                'pricePolicy':'View price on TpT; no numerical prices published.',
