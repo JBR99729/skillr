@@ -1,0 +1,39 @@
+name: Mobile practice entry
+on:
+  pull_request:
+    paths:
+      - index.html
+      - assets/home-clean.css
+      - assets/home-topic-search.js
+      - tests/mobile-practice-entry.spec.cjs
+      - .github/workflows/mobile-practice-entry.yml
+permissions:
+  contents: read
+jobs:
+  practice-entry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Check responsive practice links and search
+        env:
+          BROWSER: ${{ matrix.browser }}
+        run: |
+          node scripts/test_home_topic_search.cjs
+          python3 -m http.server 8176 --bind 127.0.0.1 > /tmp/mobile-practice-http.log 2>&1 &
+          trap 'kill $!' EXIT
+          for attempt in {1..20}; do
+            if curl --fail --silent http://127.0.0.1:8176/ > /dev/null; then break; fi
+            sleep 1
+          done
+          npx playwright test tests/mobile-practice-entry.spec.cjs --project "$BROWSER" --workers 2 --reporter=line
