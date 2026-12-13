@@ -36,4 +36,4 @@ jobs:
             if curl --fail --silent http://127.0.0.1:8176/ > /dev/null; then break; fi
             sleep 1
           done
-          npx playwright test tests/mobile-practice-entry.spec.cjs --browser "$BROWSER" --workers 2
+          npx playwright test tests/mobile-practice-entry.spec.cjs --project "$BROWSER" --workers 2 --reporter=line
