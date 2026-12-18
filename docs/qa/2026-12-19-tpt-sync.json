@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-19",
+  "storeListings": 1384,
+  "addedListings": 165,
+  "updatedListings": 15,
+  "duplicateProductIds": 0,
+  "addedByMarket": {
+    "us": 130,
+    "au": 35
+  },
+  "addedByFormat": {
+    "bundle": 44,
+    "worksheet": 80,
+    "teaching-slides": 41
+  },
+  "topicPagesUpdated": 35,
+  "usStandardGroups": 383,
+  "usScienceStandards": [
+    "K-ESS2-2",
+    "K-ESS3-1",
+    "K-ESS3-2",
+    "K-ESS3-3",
+    "K-LS1-1",
+    "K-PS2-1",
+    "K-PS2-2",
+    "K-PS3-1",
+    "K-PS3-2"
+  ]
+}
