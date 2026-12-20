@@ -1,0 +1,22 @@
+{
+  "auditedAt": "2026-12-20",
+  "activeStoreListings": 1520,
+  "activeCatalogueListings": 1519,
+  "added": 135,
+  "duplicateListings": {
+    "18863083": "18864209"
+  },
+  "duplicateEvidence": "Both Year 10 AC9M10M01 listings have identical titles and full descriptions, including 72 pages, 90 practice questions, and 15 assessment questions.",
+  "addedByMarket": {
+    "us": 73,
+    "au": 62
+  },
+  "addedByFormat": {
+    "bundle": 32,
+    "worksheet": 75,
+    "teaching-slides": 28
+  },
+  "auTopicPagesUpdated": 62,
+  "usStandardGroupsUpdated": 36,
+  "usStandardGroupsTotal": 395
+}

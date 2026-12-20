@@ -77,12 +77,19 @@ def validate():
     stamp=inventory['auditedAt'].replace('-','')
     snapshot=json.loads((ROOT/f'data/tpt-observed-store-{stamp}.json').read_text())
     observed={p['productId']:p for p in snapshot['products']}
+    aliases=snapshot.get('duplicateListings', {})
     active=[p for p in products if p.get('available')]
     ident=lambda p:re.search(r'-(\d+)$',p['tptUrl'])[1]
     errors=[];sitemap=sitemap_urls();static=[]
     if len(products)!=len({ident(p) for p in products}):errors.append('Duplicate TpT IDs')
-    if {ident(p) for p in active}!=set(observed):errors.append('Active catalogue differs from observed store')
-    if len(active)!=inventory['activeProductCount'] or len(active)!=snapshot['expectedCount']:errors.append('Inventory count mismatch')
+    active_ids={ident(p) for p in active}
+    if active_ids!=set(observed)-aliases.keys():errors.append('Active catalogue differs from observed store')
+    for duplicate, canonical in aliases.items():
+        if duplicate not in observed or canonical not in active_ids:
+            errors.append(duplicate+': invalid duplicate listing reference')
+        elif any(observed[duplicate][key]!=observed[canonical][key] for key in ('title', 'description', 'free')):
+            errors.append(duplicate+': duplicate listing evidence does not match')
+    if len(observed)!=inventory['activeProductCount'] or len(observed)!=snapshot['expectedCount']:errors.append('Inventory count mismatch')
     expected_topics = {}
     for product in active:
         if product['market'] != 'us':

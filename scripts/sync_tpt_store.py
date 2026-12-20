@@ -111,7 +111,7 @@ def metadata(p):
 
 
 def learn_schema(p, url, old_id=None):
-    framework = 'Common Core State Standards for Mathematics' if p['market'] == 'us' else 'Australian Curriculum v9.0'
+    framework = curriculum_framework(p, structured=True)
     value = {'@context': 'https://schema.org', '@type': 'LearningResource', '@id': old_id or url + '#resource',
              'name': p['title'], 'description': p['description'], 'url': url, 'identifier': p['id'],
              'image': [p['image'] if p['image'].startswith('https://') else SITE + p['image']],
@@ -123,6 +123,14 @@ def learn_schema(p, url, old_id=None):
         value['educationalAlignment'] = [{'@type': 'AlignmentObject', 'alignmentType': 'teaches',
             'educationalFramework': framework, 'targetName': c} for c in p['curriculumCodes']]
     return value
+
+
+def curriculum_framework(product, structured=False):
+    if product['market'] == 'au':
+        return 'Australian Curriculum v9.0' if structured else 'Australian Curriculum v9'
+    if product['subject'] == 'science':
+        return 'Next Generation Science Standards' if structured else 'NGSS'
+    return 'Common Core State Standards for Mathematics' if structured else 'US Common Core'
 
 
 def breadcrumb(p):
@@ -245,7 +253,8 @@ def clean_page(source, product=None, url=None):
 
 
 def new_page(p, units):
-    title, description = metadata(p); url = SITE + p['url']
+    title, description = p['seoTitle'], p['metaDescription']
+    url = SITE + p['url']
     parent = '/products/?' + urlencode({'market': p['market'], 'year': p['year'], 'subject': p['subject']})
     crumbs = [('Home', '/'), ('Resource library', '/products/'), (p['yearLabel'] + ' ' + p['subjectLabel'], parent), (p['title'], p['url'])]
     breadcrumb = {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': name, 'item': SITE + href} for i, (name, href) in enumerate(crumbs)]}
@@ -260,7 +269,7 @@ def new_page(p, units):
         )
         related = '<section><h2>Resources by standard</h2><ul>' + links + '</ul></section>'
 
-    framework = 'US Common Core' if p['market'] == 'us' else 'Australian Curriculum v9'
+    framework = curriculum_framework(p)
     return f'''<!doctype html>
 <html lang="{'en-US' if p['market']=='us' else 'en-AU'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(description)}"><meta name="robots" content="index,follow"><link rel="canonical" href="{url}">
@@ -302,7 +311,7 @@ def update_topic_discovery(products, units, verified_au_bundles):
         )
         sections.append('<details id="' + anchor + '"><summary>' + esc(code) + '</summary><ul>' + links + '</ul></details>')
     block = ('<!-- skillr-us-standard-links:start --><section class="support">'
-             '<h2>Resources by US Common Core standard</h2>' + ''.join(sections) +
+             '<h2>Resources by US standard</h2>' + ''.join(sections) +
              '</section><!-- skillr-us-standard-links:end -->')
     source, count = re.subn(r'<!-- skillr-us-standard-links:start -->[\s\S]*?<!-- skillr-us-standard-links:end -->',
                             lambda _: block, source, count=1)
