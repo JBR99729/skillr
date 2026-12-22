@@ -1,0 +1,33 @@
+{
+  "added": 16,
+  "activeStoreListings": 1536,
+  "activeCatalogueListings": 1535,
+  "ids": [
+    "tpt-18913252",
+    "tpt-18913163",
+    "tpt-18900503",
+    "tpt-18899979",
+    "tpt-18899918",
+    "tpt-18899705",
+    "tpt-18899639",
+    "tpt-18897318",
+    "tpt-18897093",
+    "tpt-18870018",
+    "tpt-18869955",
+    "tpt-18869837",
+    "tpt-18869765",
+    "tpt-18869493",
+    "tpt-18869297",
+    "tpt-18868962"
+  ],
+  "byMarket": {
+    "us": 14,
+    "au": 2
+  },
+  "auTopicPages": 2,
+  "updatedUSStandardGroups": 38,
+  "totalUSStandardGroups": 403,
+  "retainedDuplicateExclusion": {
+    "18863083": "18864209"
+  }
+}

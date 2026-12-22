@@ -1,12 +1,140 @@
 {
-  "auditedAt": "2026-12-20",
+  "auditedAt": "2026-12-23",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1520,
+  "activeProductCount": 1536,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907"
   ],
   "products": [
+    {
+      "productId": "18913252",
+      "title": "7th Grade Constructing Triangles Bundle | Slides & Worksheets | 7.G.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Constructing-Triangles-Bundle-Slides-Worksheets-7GA2-18913252",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Constructing-Triangles-Bundle-Slides-Worksheets-7-G-A-2-18913252-1797902106/original-18913252-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
+    {
+      "productId": "18913163",
+      "title": "7th Grade Constructing Triangles Teaching Slides | 7.G.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Constructing-Triangles-Teaching-Slides-7GA2-18913163",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Constructing-Triangles-Teaching-Slides-7-G-A-2-18913163-1797899733/original-18913163-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
+    {
+      "productId": "18900503",
+      "title": "9th & 10th Grade Algebra Assessments | High School Math Tests | Common Core HSA",
+      "url": "https://www.teacherspayteachers.com/Product/9th-10th-Grade-Algebra-Assessments-High-School-Math-Tests-Common-Core-HSA-18900503",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-10th-Grade-Algebra-Assessments-High-School-Math-Tests-Common-Core-HSA-18900503-1797833890/original-18900503-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
+    {
+      "productId": "18899979",
+      "title": "Year 10 Maths Conditional Probability Worksheets | Python Simulation | AC9M10P02",
+      "url": "https://www.teacherspayteachers.com/Product/Year-10-Maths-Conditional-Probability-Worksheets-Python-Simulation-AC9M10P02-18899979",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-10-Maths-Conditional-Probability-Worksheets-Python-Simulation-AC9M10P02-18899979-1797830050/original-18899979-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
+    {
+      "productId": "18899918",
+      "title": "Year 10: Conditional Probability Worksheets | Venn and Tree Diagrams | AC9M10P01",
+      "url": "https://www.teacherspayteachers.com/Product/Year-10-Conditional-Probability-Worksheets-Venn-and-Tree-Diagrams-AC9M10P01-18899918",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-10-Conditional-Probability-Worksheets-Venn-and-Tree-Diagrams-AC9M10P01-18899918-1797829751/original-18899918-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
+    {
+      "productId": "18899705",
+      "title": "7th Grade Scale Drawings Bundle | Slides & Worksheets | 7.G.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Scale-Drawings-Bundle-Slides-Worksheets-7GA1-18899705",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Scale-Drawings-Bundle-Slides-Worksheets-7-G-A-1-18899705-1797828534/original-18899705-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
+    {
+      "productId": "18899639",
+      "title": "7th Grade Scale Drawings Teaching Slides | Scale Factors & Area | 7.G.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Scale-Drawings-Teaching-Slides-Scale-Factors-Area-7GA1-18899639",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Scale-Drawings-Teaching-Slides-Scale-Factors-Area-7-G-A-1-18899639-1797828071/original-18899639-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
+    {
+      "productId": "18897318",
+      "title": "Grade 7 Two-Step Equations & Inequalities | Slides & Worksheets Bundle 7.EE.B.4",
+      "url": "https://www.teacherspayteachers.com/Product/Grade-7-Two-Step-Equations-Inequalities-Slides-Worksheets-Bundle-7EEB4-18897318",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Grade-7-Two-Step-Equations-Inequalities-Slides-Worksheets-Bundle-7-EE-B-4-18897318-1797817992/original-18897318-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
+    {
+      "productId": "18897093",
+      "title": "7th Grade Two-Step Equations & Inequalities Slides | Word Problems | 7.EE.B.4",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Two-Step-Equations-Inequalities-Slides-Word-Problems-7EEB4-18897093",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Two-Step-Equations-Inequalities-Slides-Word-Problems-7-EE-B-4-18897093-1797817141/original-18897093-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
+    {
+      "productId": "18870018",
+      "title": "1st Grade Science Term 4 Bundle | Sun, Moon, Stars & Seasonal Daylight",
+      "url": "https://www.teacherspayteachers.com/Product/1st-Grade-Science-Term-4-Bundle-Sun-Moon-Stars-Seasonal-Daylight-18870018",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/1st-Grade-Science-Term-4-Bundle-Sun-Moon-Stars-Seasonal-Daylight-18870018-1797755521/original-18870018-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
+    {
+      "productId": "18869955",
+      "title": "1st Grade Science Term 3 Bundle | Light, Shadows & Reflection",
+      "url": "https://www.teacherspayteachers.com/Product/1st-Grade-Science-Term-3-Bundle-Light-Shadows-Reflection-18869955",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/1st-Grade-Science-Term-3-Bundle-Light-Shadows-Reflection-18869955-1797755308/original-18869955-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
+    {
+      "productId": "18869837",
+      "title": "1st Grade Science Term 2 Bundle | Sound, Vibrations & Communication",
+      "url": "https://www.teacherspayteachers.com/Product/1st-Grade-Science-Term-2-Bundle-Sound-Vibrations-Communication-18869837",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/1st-Grade-Science-Term-2-Bundle-Sound-Vibrations-Communication-18869837-1797755049/original-18869837-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
+    {
+      "productId": "18869765",
+      "title": "1st Grade Science Term 1 Bundle | Living Things, Animal Families & Traits",
+      "url": "https://www.teacherspayteachers.com/Product/1st-Grade-Science-Term-1-Bundle-Living-Things-Animal-Families-Traits-18869765",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/1st-Grade-Science-Term-1-Bundle-Living-Things-Animal-Families-Traits-18869765-1797754888/original-18869765-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
+    {
+      "productId": "18869493",
+      "title": "1st Grade Daylight Through the Year | Slides & Worksheets | NGSS 1-ESS1-2",
+      "url": "https://www.teacherspayteachers.com/Product/1st-Grade-Daylight-Through-the-Year-Slides-Worksheets-NGSS-1-ESS1-2-18869493",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/1st-Grade-Daylight-Through-the-Year-Slides-Worksheets-NGSS-1-ESS1-2-18869493-1797754052/original-18869493-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
+    {
+      "productId": "18869297",
+      "title": "1st Grade Daylight Through the Year Worksheets | Sunrise & Sunset | 1-ESS1-2",
+      "url": "https://www.teacherspayteachers.com/Product/1st-Grade-Daylight-Through-the-Year-Worksheets-Sunrise-Sunset-1-ESS1-2-18869297",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/1st-Grade-Daylight-Through-the-Year-Worksheets-Sunrise-Sunset-1-ESS1-2-18869297-1797753484/original-18869297-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
+    {
+      "productId": "18868962",
+      "title": "1st Grade Daylight Through the Year Science Slides | Sunrise & Sunset | 1-ESS1-2",
+      "url": "https://www.teacherspayteachers.com/Product/1st-Grade-Daylight-Through-the-Year-Science-Slides-Sunrise-Sunset-1-ESS1-2-18868962",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/1st-Grade-Daylight-Through-the-Year-Science-Slides-Sunrise-Sunset-1-ESS1-2-18868962-1797752681/original-18868962-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-23"
+    },
     {
       "productId": "18867898",
       "title": "1st Grade Sun, Moon & Star Patterns Slides and Worksheets | NGSS 1-ESS1-1",
