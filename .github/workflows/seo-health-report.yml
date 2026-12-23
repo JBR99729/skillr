@@ -2,6 +2,13 @@ name: SEO health report
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/seo-health-report.yml'
+      - 'scripts/check_bing_seo.py'
+      - 'scripts/audit_seo.py'
+      - 'scripts/audit_search_ai_integrity.mjs'
   schedule:
     - cron: '40 16 * * *'
 
@@ -27,11 +34,18 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Check public topic and quiz indexing policy
-        run: python3 scripts/public_learning_discovery.py
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check current canonical sitemap and indexing policy
+        run: node scripts/audit_search_ai_integrity.mjs
 
       - name: Run repository SEO health report
+        if: success() || failure()
         run: python3 scripts/audit_seo.py
 
       - name: Check Bing metadata and heading regressions
+        if: success() || failure()
         run: python3 scripts/check_bing_seo.py
