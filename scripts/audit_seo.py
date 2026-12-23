@@ -9,6 +9,7 @@ so it can be introduced safely; warnings are visible in GitHub Actions logs.
 """
 from __future__ import annotations
 
+import html
 import json
 import re
 import xml.etree.ElementTree as ET
@@ -85,7 +86,7 @@ def main() -> None:
         if not title_match:
             warnings.append(f"missing title: {url}")
         elif CURRICULUM_TOPIC_URL_RE.match(urlparse(url).path):
-            title = re.sub(r"\s+", " ", title_match.group(1)).strip()
+            title = re.sub(r"\s+", " ", html.unescape(title_match.group(1))).strip()
             if len(title) > MAX_CURRICULUM_TITLE_LENGTH:
                 warnings.append(f"curriculum title exceeds {MAX_CURRICULUM_TITLE_LENGTH} characters ({len(title)}): {url}")
             if STATE_CODE_IN_TITLE_RE.search(title):
