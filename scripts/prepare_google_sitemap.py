@@ -70,6 +70,27 @@ def main() -> None:
         sample = "\n".join(sorted(set(duplicate_urls))[:20])
         raise SystemExit(f"Duplicate URLs found across Google child sitemaps:\n{sample}")
 
+    # The historical SEO pillar map remains available for old submissions, but
+    # must never advertise a retired or noncanonical route absent from the
+    # authoritative child sitemaps. Do not alter AI-specific discovery files.
+    pillar_file = ROOT / "sitemap-seo-pillars.xml"
+    if pillar_file.is_file():
+        pillar_tree = ET.parse(pillar_file)
+        pillar_root = pillar_tree.getroot()
+        if pillar_root.tag != f"{{{SITEMAP_NS}}}urlset":
+            raise SystemExit("sitemap-seo-pillars.xml is not a URL set")
+        retired = []
+        for entry in list(pillar_root.findall(f"{{{SITEMAP_NS}}}url")):
+            loc = entry.find(loc_tag)
+            url = (loc.text or "").strip() if loc is not None else ""
+            if url not in seen_urls:
+                pillar_root.remove(entry)
+                retired.append(url)
+        if retired:
+            ET.indent(pillar_tree, space="  ")
+            pillar_tree.write(pillar_file, encoding="utf-8", xml_declaration=True)
+            print(f"Pruned {len(retired)} retired URLs from legacy SEO pillar sitemap.")
+
     print(
         "Prepared Google sitemap index: "
         f"{len(referenced)} child sitemaps, {len(seen_urls)} crawl-priority URLs; "
