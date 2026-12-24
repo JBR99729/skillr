@@ -1,7 +1,7 @@
 {
   "auditedAt": "2026-12-25",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1538,
+  "activeProductCount": 1541,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907"
@@ -12310,6 +12310,30 @@
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/6th-Grade-Volume-Bundle-Rectangular-Prisms-Fractional-Edges-6-G-A-2-18838578-1797616146/original-18838578-1.jpg",
       "free": false,
       "observedAt": "2026-12-19"
+    },
+    {
+      "productId": "18955503",
+      "title": "FREE Year 8 Index Laws Worksheet | Same-Base Powers | AC9M8N02",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-8-Index-Laws-Worksheet-Same-Base-Powers-AC9M8N02-18955503",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-8-Index-Laws-Worksheet-Same-Base-Powers-AC9M8N02-18955503-1798127055/original-18955503-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955539",
+      "title": "FREE Year 8 Algebra Worksheet | Expand One Bracket | AC9M8A01",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-8-Algebra-Worksheet-Expand-One-Bracket-AC9M8A01-18955539",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-8-Algebra-Worksheet-Expand-One-Bracket-AC9M8A01-18955539-1798127149/original-18955539-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955553",
+      "title": "FREE Year 8 Pythagoras Worksheet | Find the Hypotenuse | AC9M8M06",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-8-Pythagoras-Worksheet-Find-the-Hypotenuse-AC9M8M06-18955553",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-8-Pythagoras-Worksheet-Find-the-Hypotenuse-AC9M8M06-18955553-1798127202/original-18955553-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-25"
     }
   ],
   "duplicateListings": {

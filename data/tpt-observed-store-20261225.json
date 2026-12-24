@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-25",
-  "expectedCount": 1538,
+  "expectedCount": 1541,
   "pages": 1,
-  "source": "Most Recent storefront page and public retail product pages checked against the previous verified inventory.",
+  "source": "Most Recent storefront page and public retail product pages checked against the previous verified inventory. Three additional Year 8 free worksheets were individually published and verified on 25 December 2026.",
   "priorSnapshot": "data/tpt-observed-store-20261223.json",
   "duplicateListings": {
     "18863083": "18864209"
@@ -19735,6 +19735,39 @@
       "text": "6th Grade Volume Bundle | Rectangular Prisms & Fractional Edges | 6.G.A.2\nTeach sixth graders to find the volume of right rectangular prisms with fractional edge lengths. This Common Core 6.G.A.2 bundle pairs 84 PowerPoint teaching slides with a 144-page printable workbook. Start by packing prisms with cubes whose fractional edge lengths fit exactly. Then connect the cube count and the volume of each cube to the volume formulas. Students use length × width × height or base area × height, write answers in cubic units, and choose the relevant dimensions in real-world pr",
       "observedAt": "2026-12-19",
       "storePage": 1
+    },
+    {
+      "productId": "18955503",
+      "title": "FREE Year 8 Index Laws Worksheet | Same-Base Powers | AC9M8N02",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-8-Index-Laws-Worksheet-Same-Base-Powers-AC9M8N02-18955503",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-8-Index-Laws-Worksheet-Same-Base-Powers-AC9M8N02-18955503-1798127055/original-18955503-1.jpg",
+      "free": true,
+      "isBundle": false,
+      "description": "Practise multiplying and dividing powers with the same base. This free Year 8 A4 worksheet has 10 questions and a separate answer key.",
+      "text": "FREE Year 8 Index Laws Worksheet | Same-Base Powers | AC9M8N02\nCreated by\nSkillrhub\nPractise multiplying and dividing powers with the same base. This free Year 8 A4 worksheet has 10 questions and a separate answer key.\nFREE\nLog in to Download",
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955539",
+      "title": "FREE Year 8 Algebra Worksheet | Expand One Bracket | AC9M8A01",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-8-Algebra-Worksheet-Expand-One-Bracket-AC9M8A01-18955539",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-8-Algebra-Worksheet-Expand-One-Bracket-AC9M8A01-18955539-1798127149/original-18955539-1.jpg",
+      "free": true,
+      "isBundle": false,
+      "description": "Practise expanding one bracket and collecting like terms. This free Year 8 A4 worksheet has 10 questions and a separate answer key.",
+      "text": "FREE Year 8 Algebra Worksheet | Expand One Bracket | AC9M8A01\nCreated by\nSkillrhub\nPractise expanding one bracket and collecting like terms. This free Year 8 A4 worksheet has 10 questions and a separate answer key.\nFREE\nLog in to Download",
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955553",
+      "title": "FREE Year 8 Pythagoras Worksheet | Find the Hypotenuse | AC9M8M06",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-8-Pythagoras-Worksheet-Find-the-Hypotenuse-AC9M8M06-18955553",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-8-Pythagoras-Worksheet-Find-the-Hypotenuse-AC9M8M06-18955553-1798127202/original-18955553-1.jpg",
+      "free": true,
+      "isBundle": false,
+      "description": "Practise using Pythagoras’ theorem to find the hypotenuse. This free Year 8 A4 worksheet has 10 questions and a separate answer key.",
+      "text": "FREE Year 8 Pythagoras Worksheet | Find the Hypotenuse | AC9M8M06\nCreated by\nSkillrhub\nPractise using Pythagoras’ theorem to find the hypotenuse. This free Year 8 A4 worksheet has 10 questions and a separate answer key.\nFREE\nLog in to Download",
+      "observedAt": "2026-12-25"
     }
   ]
 }
