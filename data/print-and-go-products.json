@@ -61325,5 +61325,76 @@
       "year"
     ],
     "usGrade": "1"
+  },
+  {
+    "id": "tpt-18922792",
+    "title": "7th Grade Cross Sections Bundle | Slides & Worksheets | 7.G.A.3",
+    "year": 7,
+    "yearLabel": "Grade 7",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "7",
+    "curriculumCodes": [
+      "7.G.A.3"
+    ],
+    "url": "/products/tpt-18922792/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Cross-Sections-Bundle-Slides-Worksheets-7GA3-18922792",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Cross-Sections-Bundle-Slides-Worksheets-7-G-A-3-18922792-1797952318/original-18922792-1.jpg",
+    "available": true,
+    "free": false,
+    "description": "Teach cross sections of right rectangular prisms and pyramids with 90 PowerPoint slides and a 147-page worksheet pack. Students compare cuts parallel to the base, vertical cuts, and tilted cuts.",
+    "seoTitle": "Grade 7 Cross Sections Bundle | 7.G.A.3 | SkillrHub",
+    "metaDescription": "Teach cross sections of right rectangular prisms and pyramids with 90 PowerPoint slides and a 147-page worksheet pack.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "listingConfirmedAt": "2026-12-25",
+    "tptObservedAt": "2026-12-25",
+    "topics": [
+      "geometry",
+      "cross sections",
+      "prisms",
+      "pyramids",
+      "cutting planes"
+    ],
+    "packCount": 2
+  },
+  {
+    "id": "tpt-18922744",
+    "title": "7th Grade Cross Sections of 3D Solids Teaching Slides | 7.G.A.3",
+    "year": 7,
+    "yearLabel": "Grade 7",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "7",
+    "curriculumCodes": [
+      "7.G.A.3"
+    ],
+    "url": "/products/tpt-18922744/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Cross-Sections-of-3D-Solids-Teaching-Slides-7GA3-18922744",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Cross-Sections-of-3D-Solids-Teaching-Slides-7-G-A-3-18922744-1797951929/original-18922744-1.jpg",
+    "available": true,
+    "free": false,
+    "description": "Use 90 teaching slides to trace cuts through prisms and pyramids, identify the resulting 2D shapes, and explain how the cutting plane changes each shape.",
+    "seoTitle": "Grade 7 Cross Sections Teaching Slides | 7.G.A.3 | SkillrHub",
+    "metaDescription": "Use 90 teaching slides to trace cuts through prisms and pyramids, identify the resulting 2D shapes, and explain how the cutting plane changes each shape.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "listingConfirmedAt": "2026-12-25",
+    "tptObservedAt": "2026-12-25",
+    "topics": [
+      "geometry",
+      "cross sections",
+      "prisms",
+      "pyramids",
+      "cutting planes"
+    ]
   }
 ]

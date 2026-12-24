@@ -1,0 +1,17 @@
+{
+  "auditedAt": "2026-12-25",
+  "added": 2,
+  "activeStoreListings": 1538,
+  "activeCatalogueListings": 1537,
+  "ids": [
+    "tpt-18922792",
+    "tpt-18922744"
+  ],
+  "updatedUSStandardGroups": [
+    "7.G.A.3"
+  ],
+  "totalUSStandardGroups": 403,
+  "retainedDuplicateExclusion": {
+    "18863083": "18864209"
+  }
+}
