@@ -125,7 +125,7 @@ def learn_schema(p, url, old_id=None):
     for code in p.get('usCurriculumCodes', []):
         value.setdefault('educationalAlignment', []).append({
             '@type': 'AlignmentObject', 'alignmentType': 'educationalSubject',
-            'educationalFramework': 'Common Core State Standards for Mathematics', 'targetName': code,
+            'educationalFramework': curriculum_framework(dict(p, market='us'), structured=True), 'targetName': code,
             'targetDescription': p['usCurriculumNote'],
         })
     return value

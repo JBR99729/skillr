@@ -12,7 +12,7 @@ from update_topic_learning_seo import copy_for
 class TopicSampleSEOTests(unittest.TestCase):
     def test_exact_scope_and_content_preservation(self):
         eligible = targets()
-        self.assertEqual(len(eligible), 69)
+        self.assertEqual(len(eligible), 72)
         for code, (u, rows) in eligible.items():
             name = u['url'].strip('/') + '/index.html'
             source = (ROOT / name).read_text()

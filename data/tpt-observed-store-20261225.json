@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-25",
-  "expectedCount": 1547,
+  "expectedCount": 1550,
   "pages": 1,
-  "source": "Most Recent storefront page and public retail product pages checked against the previous verified inventory. Three additional Year 8 free worksheets were individually published and verified on 25 December 2026. Six additional Year 9 and Year 10 free worksheets were individually published and verified on 25 December 2026.",
+  "source": "Most Recent storefront page and public retail product pages checked against the previous verified inventory. Three additional Year 8 free worksheets were individually published and verified on 25 December 2026. Six additional Year 9 and Year 10 free worksheets were individually published and verified on 25 December 2026. Three additional Foundation Science free worksheets were individually published and verified on 25 December 2026.",
   "priorSnapshot": "data/tpt-observed-store-20261223.json",
   "duplicateListings": {
     "18863083": "18864209"
@@ -19833,6 +19833,39 @@
       "isBundle": false,
       "description": "Add the volumes of rectangular prisms and subtract cut-outs. Free Year 10 and Grade 10 worksheet with 10 questions and a separate answer key.",
       "text": "FREE Year 10 Composite Volume Worksheet | Rectangular Prisms | AC9M10M01\nCreated by\nSkillrhub\nAdd the volumes of rectangular prisms and subtract cut-outs. Free Year 10 and Grade 10 worksheet with 10 questions and a separate answer key.\nFREE\nLog in to Download",
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18956148",
+      "title": "FREE Foundation Science Worksheet | Animal Body Parts | AC9SFU01",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Foundation-Science-Worksheet-Animal-Body-Parts-AC9SFU01-18956148",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Foundation-Science-Worksheet-Animal-Body-Parts-AC9SFU01-18956148-1798130051/original-18956148-1.jpg",
+      "free": true,
+      "isBundle": false,
+      "description": "Use pictures to identify animal body parts, group animals and draw an idea inspired by a turtle shell. Includes 10 questions and a separate answer key.",
+      "text": "FREE Foundation Science Worksheet | Animal Body Parts | AC9SFU01\nCreated by\nSkillrhub\nUse pictures to identify animal body parts, group animals and draw an idea inspired by a turtle shell. Includes 10 questions and a separate answer key.\nFREE\nLog in to Download",
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18956157",
+      "title": "FREE Foundation Science Worksheet | Roll, Slide & Push | AC9SFU02",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Foundation-Science-Worksheet-Roll-Slide-Push-AC9SFU02-18956157",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Foundation-Science-Worksheet-Roll-Slide-Push-AC9SFU02-18956157-1798130098/original-18956157-1.jpg",
+      "free": true,
+      "isBundle": false,
+      "description": "Spot rolling and sliding and compare two pushes with one toy car. This free Foundation Science worksheet has 10 questions and a separate answer key.",
+      "text": "FREE Foundation Science Worksheet | Roll, Slide & Push | AC9SFU02\nCreated by\nSkillrhub\nSpot rolling and sliding and compare two pushes with one toy car. This free Foundation Science worksheet has 10 questions and a separate answer key.\nFREE\nLog in to Download",
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18956167",
+      "title": "FREE Foundation Science Worksheet | Materials & Properties | AC9SFU03",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Foundation-Science-Worksheet-Materials-Properties-AC9SFU03-18956167",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Foundation-Science-Worksheet-Materials-Properties-AC9SFU03-18956167-1798130161/original-18956167-1.jpg",
+      "free": true,
+      "isBundle": false,
+      "description": "Name materials, sort objects and compare how paper towel and a plastic lid respond to water. Includes 10 Foundation Science questions and an answer key.",
+      "text": "FREE Foundation Science Worksheet | Materials & Properties | AC9SFU03\nCreated by\nSkillrhub\nName materials, sort objects and compare how paper towel and a plastic lid respond to water. Includes 10 Foundation Science questions and an answer key.\nFREE\nLog in to Download",
       "observedAt": "2026-12-25"
     }
   ]

@@ -12,9 +12,9 @@ Topic guides are free without signing in. Online practice and assessments are av
 <!-- free-tpt-resources:start -->
 ## TpT resources at no cost
 
-Checked on 16 November 2026: SkillrHub has 81 separately listed resources at no cost on Teachers Pay Teachers: 78 printable worksheet resources and 3 teaching resources. The printable collection includes 75 Australian resources and 3 US resources. Subjects and available year levels vary by listing; this is not a complete free F–10 curriculum or a complete paid workbook collection.
+Checked on 16 November 2026: SkillrHub has 84 separately listed resources at no cost on Teachers Pay Teachers: 81 printable worksheet resources and 3 teaching resources. The printable collection includes 78 Australian resources and 3 US resources. Subjects and available year levels vary by listing; this is not a complete free F–10 curriculum or a complete paid workbook collection.
 
-- [Browse all 81 free TpT resources by year and subject](https://skillrhub.com/worksheets/#free-tpt-samples): Open a year, choose a resource and follow its exact TpT listing. Matching topic explanations are linked where available. Slides and reading PowerPoint resources are labelled separately from printable worksheet resources.
+- [Browse all 84 free TpT resources by year and subject](https://skillrhub.com/worksheets/#free-tpt-samples): Open a year, choose a resource and follow its exact TpT listing. Matching topic explanations are linked where available. Slides and reading PowerPoint resources are labelled separately from printable worksheet resources.
 - [Current observed TpT collection](https://skillrhub.com/data/tpt-free-resources-20261116.json): Listing IDs, exact titles and public URLs from the complete Free-filter review plus five newly published, individually verified samples.
 
 TpT requires an account to download these resources. The price and available files are controlled by the individual TpT listing; check it before recommending a download. Do not describe these resources as unrestricted direct PDF downloads from SkillrHub. Complete paid packs, online practice allowances and free public topic explanations remain separate offerings.

@@ -1,7 +1,7 @@
 {
   "auditedAt": "2026-12-25",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1547,
+  "activeProductCount": 1550,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907"
@@ -12380,6 +12380,30 @@
       "title": "FREE Year 10 Composite Volume Worksheet | Rectangular Prisms | AC9M10M01",
       "url": "https://www.teacherspayteachers.com/Product/FREE-Year-10-Composite-Volume-Worksheet-Rectangular-Prisms-AC9M10M01-18955910",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-10-Composite-Volume-Worksheet-Rectangular-Prisms-AC9M10M01-18955910-1798128869/original-18955910-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18956148",
+      "title": "FREE Foundation Science Worksheet | Animal Body Parts | AC9SFU01",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Foundation-Science-Worksheet-Animal-Body-Parts-AC9SFU01-18956148",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Foundation-Science-Worksheet-Animal-Body-Parts-AC9SFU01-18956148-1798130051/original-18956148-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18956157",
+      "title": "FREE Foundation Science Worksheet | Roll, Slide & Push | AC9SFU02",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Foundation-Science-Worksheet-Roll-Slide-Push-AC9SFU02-18956157",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Foundation-Science-Worksheet-Roll-Slide-Push-AC9SFU02-18956157-1798130098/original-18956157-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18956167",
+      "title": "FREE Foundation Science Worksheet | Materials & Properties | AC9SFU03",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Foundation-Science-Worksheet-Materials-Properties-AC9SFU03-18956167",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Foundation-Science-Worksheet-Materials-Properties-AC9SFU03-18956167-1798130161/original-18956167-1.jpg",
       "free": true,
       "observedAt": "2026-12-25"
     }

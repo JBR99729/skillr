@@ -131,7 +131,8 @@
     const body = make('div', '', 'shop-card-body');
     const type = product.format === 'bundle' && product.packCount ? product.packCount + '-resource bundle' : formatLabels[product.format];
     const region = product.usCurriculumCodes?.length ? 'Australia & US' : marketLabels[product.market];
-    const level = product.usCurriculumCodes?.length && state.market === 'us' ? 'Grade ' + product.year : product.yearLabel;
+    const level = product.usCurriculumCodes?.length && state.market === 'us'
+      ? (product.year ? 'Grade ' + product.year : 'Kindergarten') : product.yearLabel;
     const meta = [region, level, product.free ? 'Free sample' : type].filter(Boolean).join(' · ');
     const title = make('h3');
     title.append(marketplaceLink(product.title));

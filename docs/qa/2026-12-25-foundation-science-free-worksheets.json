@@ -1,0 +1,28 @@
+{
+  "productIds": [
+    "18956148",
+    "18956157",
+    "18956167"
+  ],
+  "codes": [
+    "AC9SFU01",
+    "AC9SFU02",
+    "AC9SFU03"
+  ],
+  "practiceQuestionsPerWorksheet": 10,
+  "pagesPerWorksheet": 4,
+  "teacherPages": [
+    "Answer key",
+    "Premium paid pack and classroom licence"
+  ],
+  "usStandardConnections": {
+    "AC9SFU01": "1-LS1-1",
+    "AC9SFU02": "K-PS2-1",
+    "AC9SFU03": "2-PS1-1"
+  },
+  "qa": "Independent blind review of all 30 answers, plus picture, child language and test directions review. Verified every matching premium PDF link.",
+  "catalogueActive": 1549,
+  "verifiedFreeListings": 84,
+  "remainingToF10Minimum": 27,
+  "usGradeNotes": "1-LS1-1 and 2-PS1-1 are early connections only. All three listings are browsable under US Kindergarten."
+}
