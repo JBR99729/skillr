@@ -920,10 +920,10 @@
   ],
   "free_tpt_resources": {
     "verified_at": "2026-11-16",
-    "total_resources": 75,
-    "printable_worksheet_resources": 72,
+    "total_resources": 81,
+    "printable_worksheet_resources": 78,
     "teaching_resources": 3,
-    "australian_printable_resources": 69,
+    "australian_printable_resources": 75,
     "us_printable_resources": 3,
     "collection_url": "https://skillrhub.com/worksheets/#free-tpt-samples",
     "observed_listing_manifest": "https://skillrhub.com/data/tpt-free-resources-20261116.json",

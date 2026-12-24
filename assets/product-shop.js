@@ -6,6 +6,8 @@
   const marketLabels = { au: 'Australia', us: 'US' };
   const subjectLabels = { maths: 'Maths / Math', english: 'English', science: 'Science' };
   const formatLabels = { worksheets: 'Worksheets & workbooks', slides: 'Teaching slides', bundle: 'Bundle' };
+  const matchesMarket = (product, market) => !market || product.market === market ||
+    (market === 'us' && Boolean(product.usCurriculumCodes?.length));
   const accessLabels = { paid: 'Paid resources', free: 'Free samples' };
 
   function parseState(params) {
@@ -45,10 +47,11 @@
       const id = listingId(product.tptUrl);
       if (!product.available || !id || unique.has(id)) continue;
       const format = formatOf(product);
+      const standards = [...(product.curriculumCodes || []), ...(product.usCurriculumCodes || [])];
       unique.set(id, {
         ...product, id, format,
-        tokens: [product.title, ...(product.curriculumCodes || []), ...(product.topics || [])].join(' ').toLowerCase(),
-        codes: (product.curriculumCodes || []).map(compactCode),
+        tokens: [product.title, ...standards, ...(product.topics || [])].join(' ').toLowerCase(),
+        codes: standards.map(compactCode),
       });
     }
     return [...unique.values()];
@@ -64,7 +67,7 @@
     const code = compactCode(query);
     const exact = product => code && product.codes.includes(code);
     return products.filter(product =>
-      (!state.market || product.market === state.market) &&
+      matchesMarket(product, state.market) &&
       (!state.year || String(product.year) === state.year) &&
       (!state.subject || product.subject === state.subject) &&
       (!state.format || state.format === 'all' || product.format === state.format) &&
@@ -127,7 +130,9 @@
     cover.append(image);
     const body = make('div', '', 'shop-card-body');
     const type = product.format === 'bundle' && product.packCount ? product.packCount + '-resource bundle' : formatLabels[product.format];
-    const meta = [marketLabels[product.market], product.yearLabel, product.free ? 'Free sample' : type].filter(Boolean).join(' · ');
+    const region = product.usCurriculumCodes?.length ? 'Australia & US' : marketLabels[product.market];
+    const level = product.usCurriculumCodes?.length && state.market === 'us' ? 'Grade ' + product.year : product.yearLabel;
+    const meta = [region, level, product.free ? 'Free sample' : type].filter(Boolean).join(' · ');
     const title = make('h3');
     title.append(marketplaceLink(product.title));
     body.append(make('p', meta, 'shop-card-meta'), title);
@@ -146,7 +151,7 @@
 
   function setLevels() {
     const select = form.elements.namedItem('year');
-    const levels = [...new Set(products.filter(p => !state.market || p.market === state.market).map(p => Number(p.year)))].sort((a, b) => a - b);
+    const levels = [...new Set(products.filter(p => matchesMarket(p, state.market)).map(p => Number(p.year)))].sort((a, b) => a - b);
     select.replaceChildren(new Option('All levels', ''));
     for (const level of levels) {
       const label = state.market === 'us' ? (level ? 'Grade ' + level : 'Kindergarten') :

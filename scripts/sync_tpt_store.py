@@ -122,6 +122,12 @@ def learn_schema(p, url, old_id=None):
     if p.get('curriculumCodes'):
         value['educationalAlignment'] = [{'@type': 'AlignmentObject', 'alignmentType': 'teaches',
             'educationalFramework': framework, 'targetName': c} for c in p['curriculumCodes']]
+    for code in p.get('usCurriculumCodes', []):
+        value.setdefault('educationalAlignment', []).append({
+            '@type': 'AlignmentObject', 'alignmentType': 'educationalSubject',
+            'educationalFramework': 'Common Core State Standards for Mathematics', 'targetName': code,
+            'targetDescription': p['usCurriculumNote'],
+        })
     return value
 
 
@@ -262,12 +268,14 @@ def new_page(p, units):
     nav = '<nav class="breadcrumbs" aria-label="Breadcrumb">' + ' · '.join('<span aria-current="page">' + esc(name) + '</span>' if i == len(crumbs)-1 else '<a href="' + esc(href) + '">' + esc(name) + '</a>' for i,(name,href) in enumerate(crumbs)) + '</nav>'
     links = ''.join('<li><a href="' + esc(units[c]['url']) + '">' + esc(c + ' — ' + units[c]['title']) + '</a></li>' for c in p['curriculumCodes'] if c in units)
     related = '<section><h2>Matching topic guides</h2><ul>' + links + '</ul></section>' if links else ''
-    if p['market'] == 'us':
+    us_codes = p['curriculumCodes'] if p['market'] == 'us' else p.get('usCurriculumCodes', [])
+    if us_codes:
         links = ''.join(
             '<li><a href="/us-resources/#' + standard_anchor(code) + '">' + esc(code) + ' resources</a></li>'
-            for code in p['curriculumCodes']
+            for code in us_codes
         )
-        related = '<section><h2>Resources by standard</h2><ul>' + links + '</ul></section>'
+        us_note = '<p>' + esc(p['usCurriculumNote']) + '</p>' if p.get('usCurriculumNote') else ''
+        related += '<section><h2>Resources by US standard</h2>' + us_note + '<ul>' + links + '</ul></section>'
 
     framework = curriculum_framework(p)
     return f'''<!doctype html>
@@ -291,10 +299,9 @@ def update_topic_discovery(products, units, verified_au_bundles):
         if not product.get('available'):
             continue
         codes = product.get('curriculumCodes', [])
-        if product['market'] == 'us':
-            for code in codes:
-                us_topics[code][pid(product)] = product
-        else:
+        for code in codes if product['market'] == 'us' else product.get('usCurriculumCodes', []):
+            us_topics[code][pid(product)] = product
+        if product['market'] == 'au':
             for code in codes if len(codes) == 1 else verified_au_bundles.get(pid(product), ()):
                 if code in units:
                     au_topics[code].append(product)

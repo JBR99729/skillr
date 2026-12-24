@@ -122,7 +122,7 @@ def native_folders(products, market='', format=''):
         return '<details class="rl-native-folder"><summary>' + ESC(label) + '</summary>' + body + '</details>'
     body = ''
     for country in ([market] if market else ['au', 'us']):
-        subset = [p for p in products if p.get('available') and p.get('market') == country and (not format or resource_format(p) == format)]
+        subset = [p for p in products if p.get('available') and (p.get('market') == country or (market == 'us' and p.get('usCurriculumCodes'))) and (not format or resource_format(p) == format)]
         years = ''
         for year in sorted(set(p['year'] for p in subset), key=int):
             rows = [p for p in subset if p['year'] == year]; subjects = ''

@@ -2,9 +2,11 @@
   'use strict';
   const formatOf = p => p.isBundle || p.resourceType === 'bundle' ? 'bundle' : p.hasSlides || ['teaching-slides','teaching-sample'].includes(p.resourceType) ? 'slides' : 'worksheets';
   const uniqueProducts = rows => [...new Map(rows.filter(p => p.available).map(p => [(p.tptUrl || '').match(/\d+$/)?.[0] || p.id, p])).values()];
+  const matchesMarket = (product, market) => !market || product.market === market ||
+    (market === 'us' && Boolean(product.usCurriculumCodes?.length));
   function filterProducts(rows, state) {
     const terms = (state.query || '').toLowerCase().trim().split(/\s+/).filter(Boolean);
-    return rows.filter(p => (!state.market || p.market === state.market) && (state.year === '' || state.year === undefined || String(p.year) === String(state.year)) && (!state.subject || p.subject === state.subject) && (!state.format || state.format === 'all' || formatOf(p) === state.format) && terms.every(t => [p.title,...(p.curriculumCodes || []),...(p.topics || [])].join(' ').toLowerCase().includes(t)));
+    return rows.filter(p => matchesMarket(p, state.market) && (state.year === '' || state.year === undefined || String(p.year) === String(state.year)) && (!state.subject || p.subject === state.subject) && (!state.format || state.format === 'all' || formatOf(p) === state.format) && terms.every(t => [p.title,...(p.curriculumCodes || []),...(p.usCurriculumCodes || []),...(p.topics || [])].join(' ').toLowerCase().includes(t)));
   }
   if (typeof module !== 'undefined' && module.exports) module.exports = {formatOf, uniqueProducts, filterProducts};
   if (typeof document === 'undefined') return;
@@ -50,7 +52,7 @@
     const link=node('a','','rl-cover');link.href=p.tptUrl;link.target='_blank';link.rel='noopener noreferrer';
     const image=node('img');image.src=p.image;image.alt=p.title+' cover';image.width=525;image.height=525;image.loading='lazy';link.append(image);
     const copy=node('div','','rl-product-copy');const title=node('h3');const titleLink=node('a',p.title);titleLink.href=p.tptUrl;titleLink.target='_blank';titleLink.rel='noopener noreferrer';title.append(titleLink);
-    const meta=node('p',yearLabel(p.year,p.market)+' · '+formatLabel(formatOf(p)),'rl-product-meta');
+    const meta=node('p',yearLabel(p.year,p.usCurriculumCodes?.length && state.market === 'us' ? 'us' : p.market)+' · '+formatLabel(formatOf(p)),'rl-product-meta');
     const buy=node('a',p.free ? 'Free sample on TpT ↗' : 'View price on TpT ↗','rl-product-link');buy.href=p.tptUrl;buy.target='_blank';buy.rel='noopener noreferrer';
     copy.append(meta,title);
     if (p.url && p.url.startsWith('/') && p.url.endsWith('/')) {const details=node('a','Resource details','rl-product-link');details.href=p.url;copy.append(details,node('span',' · '));}
@@ -77,7 +79,7 @@
     if(state.market){const form=node('form','','rl-search');form.setAttribute('role','search');const label=node('label','Search this folder');label.htmlFor='rl-query';const row=node('div');const input=node('input');input.id='rl-query';input.type='search';input.placeholder='Topic, title or curriculum code';input.maxLength=160;input.value=state.query;const submit=node('button','Search');submit.type='submit';row.append(input,submit);form.append(label,row);form.addEventListener('submit',e=>{e.preventDefault();go({query:input.value.trim()});});root.append(form);}
     if(stage==='market'){
       const grid=node('div','','rl-folders rl-markets');
-      grid.append(folder('Australia','Australian Curriculum · Foundation & Years',products.filter(p=>p.market==='au' && (!defaultFormat || formatOf(p)===defaultFormat)).length,{market:'au',year:'',subject:'',format:defaultFormat,query:''},'AU'),folder('United States','US resources · Kindergarten & Grades',products.filter(p=>p.market==='us' && (!defaultFormat || formatOf(p)===defaultFormat)).length,{market:'us',year:'',subject:'',format:defaultFormat,query:''},'US'));root.append(grid);
+      grid.append(folder('Australia','Australian Curriculum · Foundation & Years',products.filter(p=>p.market==='au' && (!defaultFormat || formatOf(p)===defaultFormat)).length,{market:'au',year:'',subject:'',format:defaultFormat,query:''},'AU'),folder('United States','US resources · Kindergarten & Grades',products.filter(p=>matchesMarket(p,'us') && (!defaultFormat || formatOf(p)===defaultFormat)).length,{market:'us',year:'',subject:'',format:defaultFormat,query:''},'US'));root.append(grid);
     } else if(stage==='year'){
       const grid=node('div','','rl-folders');const years=[...new Set(scoped.map(p=>String(p.year)))].sort((a,b)=>Number(a)-Number(b));
       for(const year of years){const rows=scoped.filter(p=>String(p.year)===year);grid.append(folder(yearLabel(year,state.market),'Browse subjects',rows.length,{year,subject:'',format:state.format || defaultFormat,query:''}));}root.append(grid);

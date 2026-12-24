@@ -92,9 +92,8 @@ def validate():
     if len(observed)!=inventory['activeProductCount'] or len(observed)!=snapshot['expectedCount']:errors.append('Inventory count mismatch')
     expected_topics = {}
     for product in active:
-        if product['market'] != 'us':
-            continue
-        for code in product.get('curriculumCodes', []):
+        us_codes = product.get('curriculumCodes', []) if product['market'] == 'us' else product.get('usCurriculumCodes', [])
+        for code in us_codes:
             anchor = 'standard-' + re.sub(r'[^a-z0-9]+', '-', code.lower())
             expected_topics.setdefault(anchor, set()).add(product['url'])
     topics = StandardLinks((ROOT/'us-resources/index.html').read_text())
@@ -146,7 +145,7 @@ def validate():
     for relative,market,kind in [('products/index.html',None,None),('us-resources/index.html','us',None),('teach-and-explain.html',None,'slides')]:
         page=Page((ROOT/relative).read_text())
         resource_type=lambda p:'bundle' if p.get('isBundle') or p['resourceType']=='bundle' else 'slides' if p.get('hasSlides') or p['resourceType'] in ('teaching-slides','teaching-sample') else 'worksheets'
-        expected={ident(p) for p in active if (not market or p['market']==market) and (not kind or resource_type(p)==kind)}
+        expected={ident(p) for p in active if (not market or p['market']==market or (market=='us' and p.get('usCurriculumCodes'))) and (not kind or resource_type(p)==kind)}
         if len(page.cards)!=len(set(page.cards)) or set(page.cards)!=expected:errors.append(relative+': missing/duplicate folder cards')
         for p,_ in static:
             if ident(p) in expected and p['url'] not in page.links:errors.append(relative+': missing internal product-details link '+p['url'])

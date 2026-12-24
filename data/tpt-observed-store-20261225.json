@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-25",
-  "expectedCount": 1541,
+  "expectedCount": 1547,
   "pages": 1,
-  "source": "Most Recent storefront page and public retail product pages checked against the previous verified inventory. Three additional Year 8 free worksheets were individually published and verified on 25 December 2026.",
+  "source": "Most Recent storefront page and public retail product pages checked against the previous verified inventory. Three additional Year 8 free worksheets were individually published and verified on 25 December 2026. Six additional Year 9 and Year 10 free worksheets were individually published and verified on 25 December 2026.",
   "priorSnapshot": "data/tpt-observed-store-20261223.json",
   "duplicateListings": {
     "18863083": "18864209"
@@ -19767,6 +19767,72 @@
       "isBundle": false,
       "description": "Practise using Pythagoras’ theorem to find the hypotenuse. This free Year 8 A4 worksheet has 10 questions and a separate answer key.",
       "text": "FREE Year 8 Pythagoras Worksheet | Find the Hypotenuse | AC9M8M06\nCreated by\nSkillrhub\nPractise using Pythagoras’ theorem to find the hypotenuse. This free Year 8 A4 worksheet has 10 questions and a separate answer key.\nFREE\nLog in to Download",
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955843",
+      "title": "FREE Year 9 Expanding Binomials Worksheet | AC9M9A02",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-9-Expanding-Binomials-Worksheet-AC9M9A02-18955843",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-9-Expanding-Binomials-Worksheet-AC9M9A02-18955843-1798128562/original-18955843-1.jpg",
+      "free": true,
+      "isBundle": false,
+      "description": "Practise multiplying binomials and collecting like terms with 10 Year 9 and Grade 9 questions, a separate answer key and links to the full pack.",
+      "text": "FREE Year 9 Expanding Binomials Worksheet | AC9M9A02\nCreated by\nSkillrhub\nPractise multiplying binomials and collecting like terms with 10 Year 9 and Grade 9 questions, a separate answer key and links to the full pack.\nFREE\nLog in to Download",
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955869",
+      "title": "FREE Year 9 Gradient Worksheet | Two Points | AC9M9A03",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-9-Gradient-Worksheet-Two-Points-AC9M9A03-18955869",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-9-Gradient-Worksheet-Two-Points-AC9M9A03-18955869-1798128687/original-18955869-1.jpg",
+      "free": true,
+      "isBundle": false,
+      "description": "Calculate the slope between points and compare parallel and perpendicular lines with 10 Year 9 and Grade 9 questions and an answer key.",
+      "text": "FREE Year 9 Gradient Worksheet | Two Points | AC9M9A03\nCreated by\nSkillrhub\nCalculate the slope between points and compare parallel and perpendicular lines with 10 Year 9 and Grade 9 questions and an answer key.\nFREE\nLog in to Download",
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955881",
+      "title": "FREE Year 9 Scientific Notation Worksheet | AC9M9M02",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-9-Scientific-Notation-Worksheet-AC9M9M02-18955881",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-9-Scientific-Notation-Worksheet-AC9M9M02-18955881-1798128735/original-18955881-1.jpg",
+      "free": true,
+      "isBundle": false,
+      "description": "Write measurements in scientific notation and compare their sizes. Free Year 9 worksheet with 10 questions and answers, also suitable for US Grade 9 review.",
+      "text": "FREE Year 9 Scientific Notation Worksheet | AC9M9M02\nCreated by\nSkillrhub\nWrite measurements in scientific notation and compare their sizes. Free Year 9 worksheet with 10 questions and answers, also suitable for US Grade 9 review.\nFREE\nLog in to Download",
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955893",
+      "title": "FREE Year 10 Simultaneous Equations Worksheet | Elimination | AC9M10A02",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-10-Simultaneous-Equations-Worksheet-Elimination-AC9M10A02-18955893",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-10-Simultaneous-Equations-Worksheet-Elimination-AC9M10A02-18955893-1798128782/original-18955893-1.jpg",
+      "free": true,
+      "isBundle": false,
+      "description": "Solve simultaneous linear equations by adding to eliminate one variable. Free Year 10 and Grade 10 worksheet with 10 questions and a separate answer key.",
+      "text": "FREE Year 10 Simultaneous Equations Worksheet | Elimination | AC9M10A02\nCreated by\nSkillrhub\nSolve simultaneous linear equations by adding to eliminate one variable. Free Year 10 and Grade 10 worksheet with 10 questions and a separate answer key.\nFREE\nLog in to Download",
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955901",
+      "title": "FREE Year 10 Conditional Probability Worksheet | Two-Way Tables | AC9M10P01",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-10-Conditional-Probability-Worksheet-Two-Way-Tables-AC9M10P01-18955901",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-10-Conditional-Probability-Worksheet-Two-Way-Tables-AC9M10P01-18955901-1798128827/original-18955901-1.jpg",
+      "free": true,
+      "isBundle": false,
+      "description": "Use a two-way table to find conditional probabilities. Free Year 10 and Grade 10 worksheet with 10 questions and a separate answer key.",
+      "text": "FREE Year 10 Conditional Probability Worksheet | Two-Way Tables | AC9M10P01\nCreated by\nSkillrhub\nUse a two-way table to find conditional probabilities. Free Year 10 and Grade 10 worksheet with 10 questions and a separate answer key.\nFREE\nLog in to Download",
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955910",
+      "title": "FREE Year 10 Composite Volume Worksheet | Rectangular Prisms | AC9M10M01",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-10-Composite-Volume-Worksheet-Rectangular-Prisms-AC9M10M01-18955910",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-10-Composite-Volume-Worksheet-Rectangular-Prisms-AC9M10M01-18955910-1798128869/original-18955910-1.jpg",
+      "free": true,
+      "isBundle": false,
+      "description": "Add the volumes of rectangular prisms and subtract cut-outs. Free Year 10 and Grade 10 worksheet with 10 questions and a separate answer key.",
+      "text": "FREE Year 10 Composite Volume Worksheet | Rectangular Prisms | AC9M10M01\nCreated by\nSkillrhub\nAdd the volumes of rectangular prisms and subtract cut-outs. Free Year 10 and Grade 10 worksheet with 10 questions and a separate answer key.\nFREE\nLog in to Download",
       "observedAt": "2026-12-25"
     }
   ]

@@ -1,0 +1,37 @@
+{
+  "productIds": [
+    "18955843",
+    "18955869",
+    "18955881",
+    "18955893",
+    "18955901",
+    "18955910"
+  ],
+  "codes": [
+    "AC9M9A02",
+    "AC9M9A03",
+    "AC9M9M02",
+    "AC9M10A02",
+    "AC9M10P01",
+    "AC9M10M01"
+  ],
+  "practiceQuestionsPerWorksheet": 10,
+  "pagesPerWorksheet": 4,
+  "teacherPages": [
+    "Answer key",
+    "Premium paid pack and classroom licence"
+  ],
+  "usStandardConnections": {
+    "AC9M9A02": "HSA.APR.A.1",
+    "AC9M9A03": "HSG.GPE.B.5",
+    "AC9M9M02": "8.EE.A.3",
+    "AC9M10A02": "HSA.REI.C.6",
+    "AC9M10P01": "HSS.CP.B.6",
+    "AC9M10M01": "HSG.MG.A.1"
+  },
+  "qa": "Independent blind solve and comparison of all 60 questions, followed by an independent check of four revisions. Reviewed definitions and final page renders.",
+  "catalogueActive": 1546,
+  "verifiedFreeListings": 81,
+  "remainingToF10Minimum": 30,
+  "usGrade9Review": "8.EE.A.3 is a Grade 8 Common Core standard offered here as Grade 9 review."
+}

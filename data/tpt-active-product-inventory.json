@@ -1,7 +1,7 @@
 {
   "auditedAt": "2026-12-25",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1541,
+  "activeProductCount": 1547,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907"
@@ -12332,6 +12332,54 @@
       "title": "FREE Year 8 Pythagoras Worksheet | Find the Hypotenuse | AC9M8M06",
       "url": "https://www.teacherspayteachers.com/Product/FREE-Year-8-Pythagoras-Worksheet-Find-the-Hypotenuse-AC9M8M06-18955553",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-8-Pythagoras-Worksheet-Find-the-Hypotenuse-AC9M8M06-18955553-1798127202/original-18955553-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955843",
+      "title": "FREE Year 9 Expanding Binomials Worksheet | AC9M9A02",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-9-Expanding-Binomials-Worksheet-AC9M9A02-18955843",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-9-Expanding-Binomials-Worksheet-AC9M9A02-18955843-1798128562/original-18955843-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955869",
+      "title": "FREE Year 9 Gradient Worksheet | Two Points | AC9M9A03",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-9-Gradient-Worksheet-Two-Points-AC9M9A03-18955869",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-9-Gradient-Worksheet-Two-Points-AC9M9A03-18955869-1798128687/original-18955869-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955881",
+      "title": "FREE Year 9 Scientific Notation Worksheet | AC9M9M02",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-9-Scientific-Notation-Worksheet-AC9M9M02-18955881",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-9-Scientific-Notation-Worksheet-AC9M9M02-18955881-1798128735/original-18955881-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955893",
+      "title": "FREE Year 10 Simultaneous Equations Worksheet | Elimination | AC9M10A02",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-10-Simultaneous-Equations-Worksheet-Elimination-AC9M10A02-18955893",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-10-Simultaneous-Equations-Worksheet-Elimination-AC9M10A02-18955893-1798128782/original-18955893-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955901",
+      "title": "FREE Year 10 Conditional Probability Worksheet | Two-Way Tables | AC9M10P01",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-10-Conditional-Probability-Worksheet-Two-Way-Tables-AC9M10P01-18955901",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-10-Conditional-Probability-Worksheet-Two-Way-Tables-AC9M10P01-18955901-1798128827/original-18955901-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "18955910",
+      "title": "FREE Year 10 Composite Volume Worksheet | Rectangular Prisms | AC9M10M01",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Year-10-Composite-Volume-Worksheet-Rectangular-Prisms-AC9M10M01-18955910",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Year-10-Composite-Volume-Worksheet-Rectangular-Prisms-AC9M10M01-18955910-1798128869/original-18955910-1.jpg",
       "free": true,
       "observedAt": "2026-12-25"
     }
