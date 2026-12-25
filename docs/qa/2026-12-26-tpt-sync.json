@@ -1,0 +1,40 @@
+{
+  "auditedAt": "2026-12-26",
+  "added": 16,
+  "activeStoreListings": 1566,
+  "activeCatalogueListings": 1565,
+  "ids": [
+    "tpt-18969706",
+    "tpt-18969671",
+    "tpt-18968452",
+    "tpt-18968376",
+    "tpt-18962157",
+    "tpt-18962080",
+    "tpt-18961099",
+    "tpt-18961078",
+    "tpt-18960755",
+    "tpt-18960718",
+    "tpt-18960496",
+    "tpt-18960470",
+    "tpt-18959984",
+    "tpt-18959942",
+    "tpt-18959419",
+    "tpt-18959384"
+  ],
+  "teachingSlides": 8,
+  "bundles": 8,
+  "updatedUSStandardGroups": [
+    "7.G.B.4",
+    "7.G.B.5",
+    "7.G.B.6",
+    "7.SP.A.1",
+    "7.SP.A.2",
+    "7.SP.B.3",
+    "7.SP.B.4",
+    "7.SP.C.5"
+  ],
+  "retainedDuplicateExclusion": {
+    "18863083": "18864209"
+  },
+  "totalUSStandardGroups": 405
+}

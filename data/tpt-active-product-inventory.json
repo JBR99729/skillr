@@ -1,12 +1,140 @@
 {
-  "auditedAt": "2026-12-25",
+  "auditedAt": "2026-12-26",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1550,
+  "activeProductCount": 1566,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907"
   ],
   "products": [
+    {
+      "productId": "18969706",
+      "title": "7th Grade Probability & Likelihood Bundle | Slides & Worksheets | 7.SP.C.5",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Probability-Likelihood-Bundle-Slides-Worksheets-7SPC5-18969706",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Probability-Likelihood-Bundle-Slides-Worksheets-7-SP-C-5-18969706-1798223615/original-18969706-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
+    {
+      "productId": "18969671",
+      "title": "7th Grade Probability & Likelihood Teaching Slides | 7.SP.C.5",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Probability-Likelihood-Teaching-Slides-7SPC5-18969671",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Probability-Likelihood-Teaching-Slides-7-SP-C-5-18969671-1798223261/original-18969671-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
+    {
+      "productId": "18968452",
+      "title": "7th Grade Comparing Populations Bundle | Slides & Worksheets | 7.SP.B.4",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Comparing-Populations-Bundle-Slides-Worksheets-7SPB4-18968452",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Comparing-Populations-Bundle-Slides-Worksheets-7-SP-B-4-18968452-1798217177/original-18968452-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
+    {
+      "productId": "18968376",
+      "title": "7th Grade Comparing Populations Slides | Random Samples | 7.SP.B.4",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Comparing-Populations-Slides-Random-Samples-7SPB4-18968376",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Comparing-Populations-Slides-Random-Samples-7-SP-B-4-18968376-1798216691/original-18968376-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
+    {
+      "productId": "18962157",
+      "title": "7th Grade Comparing Distributions Bundle | Slides & Worksheets | 7.SP.B.3",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Comparing-Distributions-Bundle-Slides-Worksheets-7SPB3-18962157",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Comparing-Distributions-Bundle-Slides-Worksheets-7-SP-B-3-18962157-1798179747/original-18962157-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
+    {
+      "productId": "18962080",
+      "title": "7th Grade Comparing Distributions Slides | Dot Plots & MAD | 7.SP.B.3",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Comparing-Distributions-Slides-Dot-Plots-MAD-7SPB3-18962080",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Comparing-Distributions-Slides-Dot-Plots-MAD-7-SP-B-3-18962080-1798178888/original-18962080-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
+    {
+      "productId": "18961099",
+      "title": "7th Grade Population Estimates Bundle | Slides & Worksheets | 7.SP.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Population-Estimates-Bundle-Slides-Worksheets-7SPA2-18961099",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Population-Estimates-Bundle-Slides-Worksheets-7-SP-A-2-18961099-1798167902/original-18961099-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
+    {
+      "productId": "18961078",
+      "title": "7th Grade Random Sampling & Population Estimates Teaching Slides | 7.SP.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Random-Sampling-Population-Estimates-Teaching-Slides-7SPA2-18961078",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Random-Sampling-Population-Estimates-Teaching-Slides-7-SP-A-2-18961078-1798167563/original-18961078-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
+    {
+      "productId": "18960755",
+      "title": "7th Grade Random Sampling Bundle | Teaching Slides & Worksheets | 7.SP.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Random-Sampling-Bundle-Teaching-Slides-Worksheets-7SPA1-18960755",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Random-Sampling-Bundle-Teaching-Slides-Worksheets-7-SP-A-1-18960755-1798164759/original-18960755-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
+    {
+      "productId": "18960718",
+      "title": "7th Grade Populations, Samples & Random Sampling Teaching Slides | 7.SP.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Populations-Samples-Random-Sampling-Teaching-Slides-7SPA1-18960718",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Populations-Samples-Random-Sampling-Teaching-Slides-7-SP-A-1-18960718-1798164395/original-18960718-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
+    {
+      "productId": "18960496",
+      "title": "7th Grade Area, Surface Area & Volume Bundle | Slides & Worksheets | 7.G.B.6",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Area-Surface-Area-Volume-Bundle-Slides-Worksheets-7GB6-18960496",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Area-Surface-Area-Volume-Bundle-Slides-Worksheets-7-G-B-6-18960496-1798162199/original-18960496-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
+    {
+      "productId": "18960470",
+      "title": "7th Grade Area, Surface Area & Volume Teaching Slides | 7.G.B.6",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Area-Surface-Area-Volume-Teaching-Slides-7GB6-18960470",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Area-Surface-Area-Volume-Teaching-Slides-7-G-B-6-18960470-1798161817/original-18960470-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
+    {
+      "productId": "18959984",
+      "title": "7th Grade Angle Relationships Bundle | Slides & Worksheets | 7.G.B.5",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Angle-Relationships-Bundle-Slides-Worksheets-7GB5-18959984",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Angle-Relationships-Bundle-Slides-Worksheets-7-G-B-5-18959984-1798158670/original-18959984-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
+    {
+      "productId": "18959942",
+      "title": "7th Grade Angle Relationships & Equations Teaching Slides | 7.G.B.5",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Angle-Relationships-Equations-Teaching-Slides-7GB5-18959942",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Angle-Relationships-Equations-Teaching-Slides-7-G-B-5-18959942-1798158294/original-18959942-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
+    {
+      "productId": "18959419",
+      "title": "7th Grade Circle Circumference & Area Bundle | Slides & Worksheets | 7.G.B.4",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Circle-Circumference-Area-Bundle-Slides-Worksheets-7GB4-18959419",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Circle-Circumference-Area-Bundle-Slides-Worksheets-7-G-B-4-18959419-1798153828/original-18959419-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
+    {
+      "productId": "18959384",
+      "title": "7th Grade Circle Circumference & Area Teaching Slides | 7.G.B.4",
+      "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Circle-Circumference-Area-Teaching-Slides-7GB4-18959384",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/7th-Grade-Circle-Circumference-Area-Teaching-Slides-7-G-B-4-18959384-1798153299/original-18959384-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-26"
+    },
     {
       "productId": "18922792",
       "title": "7th Grade Cross Sections Bundle | Slides & Worksheets | 7.G.A.3",
