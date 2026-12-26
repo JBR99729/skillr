@@ -1,0 +1,104 @@
+.homeschool-maths-guide {
+  background: #f4f7fc;
+  color: #18324f;
+}
+
+.hm-guide.container {
+  max-width: 820px;
+  margin: 1.5rem auto;
+  padding: clamp(1rem, 4vw, 2.5rem);
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.hm-guide h1 {
+  margin: 0 0 .75rem;
+  font-size: clamp(1.9rem, 5vw, 3rem);
+  line-height: 1.15;
+}
+
+.hm-guide h2 {
+  margin: 0 0 .6rem;
+  font-size: clamp(1.3rem, 3vw, 1.65rem);
+  line-height: 1.25;
+}
+
+.hm-guide h3 {
+  margin: 1.15rem 0 .35rem;
+  font-size: 1.15rem;
+}
+
+.hm-guide .hm-subtitle {
+  margin: 0 0 .75rem;
+  color: #244c88;
+  font-size: clamp(1.2rem, 3vw, 1.55rem);
+  font-weight: 650;
+}
+
+.hm-guide .hm-byline, .hm-guide .hm-standards {
+  color: #4a5b73;
+  font-size: .9rem;
+}
+
+.hm-guide .hm-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  padding: .7rem 0;
+  border-block: 1px solid #d8e3f1;
+}
+
+.hm-guide section {
+  margin-top: 1.6rem;
+}
+
+.hm-guide .hm-resources {
+  padding: clamp(.9rem, 3vw, 1.5rem);
+  background: #f2f6fd;
+  border: 1px solid #d8e3f1;
+  border-radius: .85rem;
+}
+
+.hm-guide .hm-resources ul {
+  margin: .75rem 0;
+  padding-inline-start: 1.3rem;
+}
+
+.hm-guide .hm-resources li + li {
+  margin-top: .65rem;
+}
+
+.hm-guide .hm-resources li strong {
+  display: block;
+}
+
+.hm-guide a, .hm-directory a {
+  color: #174b94;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+
+.hm-guide a:focus-visible, .hm-directory a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.hm-directory .hm-directory-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: .75rem 1.5rem;
+}
+
+.hm-directory ul {
+  margin: .4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hm-directory li {
+  display: grid;
+  grid-template-columns: minmax(7.5rem, 1fr) minmax(0, 2.5fr);
+  gap: .5rem;
+  padding: .4rem 0;
+  border-bottom: 1px solid #e0e8f3;
+}
