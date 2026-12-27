@@ -1,12 +1,28 @@
 {
   "auditedAt": "2026-12-27",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1607,
+  "activeProductCount": 1609,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907"
   ],
   "products": [
+    {
+      "productId": "18984130",
+      "title": "8th Grade Functions Teaching Slides | Inputs, Outputs & Graphs | 8.F.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Functions-Teaching-Slides-Inputs-Outputs-Graphs-8FA1-18984130",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Functions-Teaching-Slides-Inputs-Outputs-Graphs-8-F-A-1-18984130-1798333839/original-18984130-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-27"
+    },
+    {
+      "productId": "18984198",
+      "title": "9th Grade Interpreting Expressions Slides | Algebra 1 | HSA-SSE.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Interpreting-Expressions-Slides-Algebra-1-HSA-SSEA1-18984198",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/The-8-F-A-1-Copilot-prompt-passed-independent-review-and-is-ready-to-paste-into-18984198-1798333954/original-18984198-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-27"
+    },
     {
       "productId": "18984185",
       "title": "8th Grade Functions Bundle | Inputs, Outputs & Graphs | 8.F.A.1",

@@ -1,12 +1,34 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-27",
-  "expectedCount": 1607,
+  "expectedCount": 1609,
   "pages": 1,
-  "source": "Public Most Recent storefront and product detail pages reconciled by listing ID with the previous published inventory.",
+  "source": "Public Most Recent storefront with the two corrected TpT listing IDs reverified directly after seller edits.",
   "priorSnapshot": "data/tpt-observed-store-20261225.json",
   "duplicateListings": {},
   "products": [
+    {
+      "productId": "18984130",
+      "title": "8th Grade Functions Teaching Slides | Inputs, Outputs & Graphs | 8.F.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Functions-Teaching-Slides-Inputs-Outputs-Graphs-8FA1-18984130",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Functions-Teaching-Slides-Inputs-Outputs-Graphs-8-F-A-1-18984130-1798333839/original-18984130-1.jpg",
+      "free": false,
+      "isBundle": false,
+      "description": "Use 98 teaching slides to check the one-output rule in ordered pairs, tables, mappings, rules and graphs.",
+      "text": "8th Grade Functions Teaching Slides | Inputs, Outputs & Graphs | 8.F.A.1\nUse 98 teaching slides to check the one-output rule in ordered pairs, tables, mappings, rules and graphs.",
+      "observedAt": "2026-12-27"
+    },
+    {
+      "productId": "18984198",
+      "title": "9th Grade Interpreting Expressions Slides | Algebra 1 | HSA-SSE.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Interpreting-Expressions-Slides-Algebra-1-HSA-SSEA1-18984198",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/The-8-F-A-1-Copilot-prompt-passed-independent-review-and-is-ready-to-paste-into-18984198-1798333954/original-18984198-1.jpg",
+      "free": false,
+      "isBundle": false,
+      "description": "Use 74 Algebra 1 slides to interpret terms, factors and coefficients and explain what grouped parts of expressions represent.",
+      "text": "9th Grade Interpreting Expressions Slides | Algebra 1 | HSA-SSE.A.1\nUse 74 Algebra 1 slides to interpret terms, factors and coefficients and explain what grouped parts of expressions represent.",
+      "observedAt": "2026-12-27"
+    },
     {
       "productId": "18984185",
       "title": "8th Grade Functions Bundle | Inputs, Outputs & Graphs | 8.F.A.1",
@@ -20527,16 +20549,5 @@
   ],
   "storefrontReportedCount": 1609,
   "previousSnapshot": "data/tpt-observed-store-20261226.json",
-  "pendingReview": [
-    {
-      "productId": "18984130",
-      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Functions-Teaching-Slides-Inputs-Outputs-Graphs-8FA1-18984130",
-      "reason": "The Functions title lists 8.F.A.1 and the description identifies the 8.EE.C.8 systems deck."
-    },
-    {
-      "productId": "18984198",
-      "url": "https://www.teacherspayteachers.com/Product/The-8FA1-Copilot-prompt-passed-independent-review-and-is-ready-to-paste-into-18984198",
-      "reason": "The title is Copilot prompt text for 8.F.A.1 and the description identifies a Grade 9 HSA-SSE.A.1 deck."
-    }
-  ]
+  "pendingReview": []
 }

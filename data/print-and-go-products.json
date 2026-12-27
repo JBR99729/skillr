@@ -63850,5 +63850,81 @@
     ],
     "listingConfirmedAt": "2026-12-27",
     "tptObservedAt": "2026-12-27"
+  },
+  {
+    "id": "tpt-18984130",
+    "title": "8th Grade Functions Teaching Slides | Inputs, Outputs & Graphs | 8.F.A.1",
+    "url": "/products/tpt-18984130/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Functions-Teaching-Slides-Inputs-Outputs-Graphs-8FA1-18984130",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Functions-Teaching-Slides-Inputs-Outputs-Graphs-8-F-A-1-18984130-1798333839/original-18984130-1.jpg",
+    "year": 8,
+    "yearLabel": "Grade 8",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "8",
+    "curriculumCodes": [
+      "8.F.A.1"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Use 98 teaching slides to check the one-output rule in ordered pairs, tables, mappings, rules and graphs.",
+    "seoTitle": "Grade 8 Functions Teaching Slides | SkillrHub",
+    "metaDescription": "Use 98 teaching slides to check the one-output rule in ordered pairs, tables, mappings, rules and graphs.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "functions",
+      "grade",
+      "slides",
+      "teaching"
+    ],
+    "verifiedListingFacts": {
+      "slides": 98
+    },
+    "listingConfirmedAt": "2026-12-27",
+    "tptObservedAt": "2026-12-27"
+  },
+  {
+    "id": "tpt-18984198",
+    "title": "9th Grade Interpreting Expressions Slides | Algebra 1 | HSA-SSE.A.1",
+    "url": "/products/tpt-18984198/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Interpreting-Expressions-Slides-Algebra-1-HSA-SSEA1-18984198",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/The-8-F-A-1-Copilot-prompt-passed-independent-review-and-is-ready-to-paste-into-18984198-1798333954/original-18984198-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSA.SSE.A.1",
+      "HSA.SSE.A.1a",
+      "HSA.SSE.A.1b"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Use 74 Algebra 1 slides to interpret terms, factors and coefficients and explain what grouped parts of expressions represent.",
+    "seoTitle": "Grade 9 Interpreting Expressions Slides | SkillrHub",
+    "metaDescription": "Use 74 Algebra 1 slides to interpret terms, factors and coefficients and explain what grouped parts of expressions represent.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "expressions",
+      "grade",
+      "interpreting",
+      "slides"
+    ],
+    "verifiedListingFacts": {
+      "slides": 74
+    },
+    "listingConfirmedAt": "2026-12-27",
+    "tptObservedAt": "2026-12-27"
   }
 ]
