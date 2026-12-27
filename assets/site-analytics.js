@@ -67,3 +67,13 @@
     } catch (_) { /* Malformed links must never interrupt navigation. */ }
   });
 })();
+
+// Shared discovery banner, independent of the existing navigation/analytics.
+(() => {
+  if (!document.head?.appendChild || !document.getElementById || document.getElementById('skillr-resource-banner-loader')) return;
+  const banner = document.createElement('script');
+  banner.id = 'skillr-resource-banner-loader';
+  banner.src = '/assets/skillr-resource-banner.js?v=20261227-1';
+  banner.defer = true;
+  document.head.appendChild(banner);
+})();
