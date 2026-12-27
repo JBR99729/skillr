@@ -1,5 +1,5 @@
 /* Scoped shared discovery component. No layout rules outside the banner. */
-#skillr-resource-banner{display:block;max-width:650px;width:100%;margin:20px auto 24px;border-radius:15px;overflow:hidden;box-shadow:0 9px 20px #182d5c17;border:1px solid #dce6f0;background:#fff;color:#162640;font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;isolation:isolate;box-sizing:border-box;container-type:inline-size;grid-column:1/-1}
+#skillr-resource-banner{display:block;max-width:100%;width:100%;margin:20px auto 24px;border-radius:15px;overflow:hidden;box-shadow:0 9px 20px #182d5c17;border:1px solid #dce6f0;background:#fff;color:#162640;font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;isolation:isolate;box-sizing:border-box;container-type:inline-size;grid-column:1/-1}
 #skillr-resource-banner[hidden]{display:none!important}
 #skillr-resource-banner *{box-sizing:border-box}
 #skillr-resource-banner .srb-panels{display:grid}
@@ -40,6 +40,7 @@
 #skillr-resource-banner .srb-dots button[aria-current=true]:before{width:20px;background:#2563eb}
 #skillr-resource-banner .srb-count{font-size:12px;color:#64748b;white-space:nowrap}
 #skillr-resource-banner a:focus-visible,#skillr-resource-banner button:focus-visible{outline:3px solid #f97316;outline-offset:2px}
+@container (min-width:760px){#skillr-resource-banner .srb-panel{padding:24px 30px;gap:20px}#skillr-resource-banner p{max-width:52ch}#skillr-resource-banner .srb-card{max-width:300px}#skillr-resource-banner .srb-card img{max-height:90px}}
 @container (max-width:450px){#skillr-resource-banner .srb-panel{grid-template-columns:minmax(0,1fr) 104px;padding:15px 13px;gap:8px;min-height:215px}#skillr-resource-banner h2{font-size:24px}#skillr-resource-banner p{font-size:13px}#skillr-resource-banner .srb-label{font-size:10px;padding:4px 6px}#skillr-resource-banner .srb-card{padding:6px}#skillr-resource-banner .srb-card span,#skillr-resource-banner .srb-card small{font-size:8px}#skillr-resource-banner .srb-practice strong{font-size:11px}#skillr-resource-banner .srb-answers b{font-size:10px;padding:3px}#skillr-resource-banner a.srb-cta{font-size:12px;padding:8px 10px}#skillr-resource-banner .srb-stack{height:80px}}
 @container (max-width:300px){#skillr-resource-banner .srb-panel{grid-template-columns:1fr;min-height:0}#skillr-resource-banner .srb-visual{display:none}#skillr-resource-banner .srb-toolbar{padding:0 3px;gap:2px}#skillr-resource-banner .srb-dots button{min-width:25px}}
 @media(prefers-reduced-motion:reduce){#skillr-resource-banner .srb-panel{animation:none!important}}

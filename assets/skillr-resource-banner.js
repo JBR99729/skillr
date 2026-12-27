@@ -32,7 +32,7 @@
     el.hidden=true;
     const styleId='skillr-resource-banner-styles';
     let styles=document.getElementById(styleId);
-    if(!styles){styles=document.createElement('link');styles.id=styleId;styles.rel='stylesheet';styles.href=new URL('skillr-resource-banner.css?v=20261227-1',assetRoot).href;styles.addEventListener('load',()=>{styles.dataset.ready='1';},{once:true});document.head.append(styles);}
+    if(!styles){styles=document.createElement('link');styles.id=styleId;styles.rel='stylesheet';styles.href=new URL('skillr-resource-banner.css?v=20261227-2',assetRoot).href;styles.addEventListener('load',()=>{styles.dataset.ready='1';},{once:true});document.head.append(styles);}
     if (inside) anchor.append(el); else anchor.after(el);
     if(styles.dataset.ready==='1'||styles.sheet){el.hidden=false;}else{styles.addEventListener('load',()=>{el.hidden=false;},{once:true});styles.addEventListener('error',()=>{if(root===el)dispose();},{once:true});}
     const panels=Array.from(el.querySelectorAll('.srb-panel')),dots=Array.from(el.querySelectorAll('[data-srb-index]')),pause=el.querySelector('[data-srb-action="pause"]');
