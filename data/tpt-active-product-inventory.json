@@ -1,12 +1,68 @@
 {
-  "auditedAt": "2026-12-26",
+  "auditedAt": "2026-12-27",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1601,
+  "activeProductCount": 1607,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907"
   ],
   "products": [
+    {
+      "productId": "18984185",
+      "title": "8th Grade Functions Bundle | Inputs, Outputs & Graphs | 8.F.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Functions-Bundle-Inputs-Outputs-Graphs-8FA1-18984185",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Functions-Bundle-Inputs-Outputs-Graphs-8-F-A-1-18984185-1798313218/original-18984185-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-27"
+    },
+    {
+      "productId": "18983582",
+      "title": "8th Grade Systems of Equations Bundle | Slides & Worksheets | 8.EE.C.8",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Systems-of-Equations-Bundle-Slides-Worksheets-8EEC8-18983582",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Systems-of-Equations-Bundle-Slides-Worksheets-8-EE-C-8-18983582-1798310220/original-18983582-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-27"
+    },
+    {
+      "productId": "18983545",
+      "title": "8th Grade Systems of Linear Equations Teaching Slides | 8.EE.C.8",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Systems-of-Linear-Equations-Teaching-Slides-8EEC8-18983545",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Systems-of-Linear-Equations-Teaching-Slides-8-EE-C-8-18983545-1798309790/original-18983545-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-27"
+    },
+    {
+      "productId": "18983440",
+      "title": "8th Grade Solving Linear Equations Bundle | Slides & Worksheets | 8.EE.C.7",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Solving-Linear-Equations-Bundle-Slides-Worksheets-8EEC7-18983440",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Solving-Linear-Equations-Bundle-Slides-Worksheets-8-EE-C-7-18983440-1798309349/original-18983440-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-27"
+    },
+    {
+      "productId": "18983337",
+      "title": "9th Grade Measurement Accuracy & Precision Bundle | Algebra 1 | HSN-Q.A.3",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Measurement-Accuracy-Precision-Bundle-Algebra-1-HSN-QA3-18983337",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Measurement-Accuracy-Precision-Bundle-Algebra-1-HSN-Q-A-3-18983337-1798308944/original-18983337-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-27"
+    },
+    {
+      "productId": "18983329",
+      "title": "8th Grade Solving Linear Equations Slides | One Variable | 8.EE.C.7",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Solving-Linear-Equations-Slides-One-Variable-8EEC7-18983329",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Solving-Linear-Equations-Slides-One-Variable-8-EE-C-7-18983329-1798308755/original-18983329-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-27"
+    },
+    {
+      "productId": "18983275",
+      "title": "9th Grade Measurement Accuracy & Precision Slides | Algebra 1 | HSN-Q.A.3",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Measurement-Accuracy-Precision-Slides-Algebra-1-HSN-QA3-18983275",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Measurement-Accuracy-Precision-Slides-Algebra-1-HSN-Q-A-3-18983275-1798308440/original-18983275-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-27"
+    },
     {
       "productId": "18974937",
       "title": "8th Grade Similar Triangles, Slope & Line Equations Bundle | 8.EE.B.6",
@@ -740,14 +796,6 @@
       "title": "Year 10 Measurement Errors Worksheets | Accuracy, Precision & Bounds | AC9M10M04",
       "url": "https://www.teacherspayteachers.com/Product/Year-10-Measurement-Errors-Worksheets-Accuracy-Precision-Bounds-AC9M10M04-18863300",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-10-Measurement-Errors-Worksheets-Accuracy-Precision-Bounds-AC9M10M04-18863300-1797738705/original-18863300-1.jpg",
-      "free": false,
-      "observedAt": "2026-12-20"
-    },
-    {
-      "productId": "18863083",
-      "title": "Year 10 Surface Area & Volume Worksheets | Composite 3D Solid Shapes | AC9M10M01",
-      "url": "https://www.teacherspayteachers.com/Product/Year-10-Surface-Area-Volume-Worksheets-Composite-3D-Solid-Shapes-AC9M10M01-18863083",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-10-Surface-Area-Volume-Worksheets-Composite-3D-Solid-Shapes-AC9M10M01-18863083-1797738165/original-18863083-1.jpg",
       "free": false,
       "observedAt": "2026-12-20"
     },
@@ -12337,11 +12385,11 @@
     },
     {
       "productId": "17910522",
-      "title": "Year 2 Doubling & Halving Worksheets | Multiply & Divide by 2 | AC9M2A03",
-      "url": "https://www.teacherspayteachers.com/Product/Year-2-Doubling-Halving-Worksheets-Multiply-Divide-by-2-AC9M2A03-17910522",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-2-Doubling-Halving-Worksheets-Multiply-Divide-by-2-AC9M2A03-17910522-1791661296/original-17910522-1.jpg",
+      "title": "Year 2 Doubling & Halving Worksheets | Twos Facts Practice | AC9M2A03",
+      "url": "https://www.teacherspayteachers.com/Product/Year-2-Doubling-Halving-Worksheets-Twos-Facts-Practice-AC9M2A03-17910522",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-2-Doubling-Halving-Worksheets-Multiply-Divide-by-2-AC9M2A03-17910522-1798276300/original-17910522-1.jpg",
       "free": false,
-      "observedAt": "2026-12-19"
+      "observedAt": "2026-12-27"
     },
     {
       "productId": "18187817",
