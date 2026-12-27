@@ -114,6 +114,9 @@ self.addEventListener("fetch", (event) => {
   if (
     url.origin === self.location.origin &&
     (
+      // Banner layout and loader must refresh together on returning devices.
+      url.pathname === "/assets/skillr-resource-banner.js" ||
+      url.pathname === "/assets/skillr-resource-banner.css" ||
       url.pathname === "/assets/unavailable-activity-paths.json" ||
       url.pathname.startsWith("/assets/companions/") ||
       request.destination === "script" &&
