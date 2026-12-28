@@ -70712,7 +70712,52 @@
     ],
     "listingConfirmedAt": "2026-12-27",
     "tptObservedAt": "2026-12-27",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "SkillrHub_8FA1_Functions_Inputs_Outputs_and_Graphs_Product_Preview.pdf",
+      "sha256": "0768069a51ea4152506c998e5671fd23d281d7c3e32b4ed9483049c06488c1e6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 98,
+      "reviewedAt": "2026-12-28"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18984130/preview-03.webp",
+        "alt": "Included resource: 8.F.A.1 teaching slides preview: Identify an input with two different outputs",
+        "caption": "Included resource: Identify an input with two different outputs",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18984130/preview-06.webp",
+        "alt": "Included resource: 8.F.A.1 teaching slides preview: Evaluate a two-step rule and form ordered pairs",
+        "caption": "Included resource: Evaluate a two-step rule and form ordered pairs",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18984130/preview-10.webp",
+        "alt": "Included resource: 8.F.A.1 teaching slides preview: Repair a missing output in a mapping",
+        "caption": "Included resource: Repair a missing output in a mapping",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 10
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18984185",
+      "productId": "18984130",
+      "title": "8th Grade Functions Teaching Slides | Inputs, Outputs & Graphs | 8.F.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Functions-Bundle-Inputs-Outputs-Graphs-8FA1-18984185",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Functions-Teaching-Slides-Inputs-Outputs-Graphs-8FA1-18984130",
+      "nativePreviewRoute": "/Preview/8th-Grade-Functions-Teaching-Slides-Inputs-Outputs-Graphs-8-F-A-1-18984130",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "0768069a51ea4152506c998e5671fd23d281d7c3e32b4ed9483049c06488c1e6",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18983582",
@@ -71057,7 +71102,41 @@
       "slides": 74
     },
     "listingConfirmedAt": "2026-12-27",
-    "tptObservedAt": "2026-12-27"
+    "tptObservedAt": "2026-12-27",
+    "previewSource": {
+      "fileName": "demoThe8FA1Copilotpromptpassedindependentreviewandisreadytopasteinto18984198.pdf",
+      "sha256": "1b1488a7be81501a10d239f8d10cfba931886a4c55221daeedb6654cfde973d4",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 74,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18984198/preview-02.webp",
+        "alt": "HSA.SSE.A.1 teaching slides preview: Vocabulary: terms, variables, coefficients and constants",
+        "caption": "Vocabulary: terms, variables, coefficients and constants",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18984198/preview-04.webp",
+        "alt": "HSA.SSE.A.1 teaching slides preview: Worked model: interpret the three factors in an area model",
+        "caption": "Worked model: interpret the three factors in an area model",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18984198/preview-05.webp",
+        "alt": "HSA.SSE.A.1 teaching slides preview: Visual model: subtract the whole group before dividing",
+        "caption": "Visual model: subtract the whole group before dividing",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-19007909",
@@ -71090,7 +71169,52 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo9thGradeBinomialTheoremPowerPointPascalsTriangleHSAAPRC519007846.pdf",
+      "sha256": "af48035d73f3c2564069b4da0f3369f1a77490c44eae1dbd30faf59afb76d832",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 91,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19007846/preview-02.webp",
+        "alt": "Included resource: HSA.APR.C.5 teaching slides preview: Build Pascal’s triangle",
+        "caption": "Included resource: Build Pascal’s triangle",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19007846/preview-03.webp",
+        "alt": "Included resource: HSA.APR.C.5 teaching slides preview: Where does the coefficient 6 come from?",
+        "caption": "Included resource: Where does the coefficient 6 come from?",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19007846/preview-05.webp",
+        "alt": "Included resource: HSA.APR.C.5 teaching slides preview: Expand a signed binomial",
+        "caption": "Included resource: Expand a signed binomial",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 5
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "19007909",
+      "productId": "19007846",
+      "title": "9th Grade Binomial Theorem PowerPoint | Pascal’s Triangle | HSA-APR.C.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Binomial-Theorem-Bundle-Slides-Worksheets-HSA-APRC5-19007909",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Binomial-Theorem-PowerPoint-Pascals-Triangle-HSA-APRC5-19007846",
+      "nativePreviewRoute": "/Preview/9th-Grade-Binomial-Theorem-PowerPoint-Pascal-s-Triangle-HSA-APR-C-5-19007846",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "af48035d73f3c2564069b4da0f3369f1a77490c44eae1dbd30faf59afb76d832",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-19007846",
@@ -71122,7 +71246,44 @@
       "theorem"
     ],
     "listingConfirmedAt": "2026-12-28",
-    "tptObservedAt": "2026-12-28"
+    "tptObservedAt": "2026-12-28",
+    "verifiedListingFacts": {
+      "slides": 91
+    },
+    "previewSource": {
+      "fileName": "demo9thGradeBinomialTheoremPowerPointPascalsTriangleHSAAPRC519007846.pdf",
+      "sha256": "af48035d73f3c2564069b4da0f3369f1a77490c44eae1dbd30faf59afb76d832",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 91,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19007846/preview-02.webp",
+        "alt": "HSA.APR.C.5 teaching slides preview: Build Pascal’s triangle",
+        "caption": "Build Pascal’s triangle",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19007846/preview-03.webp",
+        "alt": "HSA.APR.C.5 teaching slides preview: Where does the coefficient 6 come from?",
+        "caption": "Where does the coefficient 6 come from?",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19007846/preview-05.webp",
+        "alt": "HSA.APR.C.5 teaching slides preview: Expand a signed binomial",
+        "caption": "Expand a signed binomial",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-19007374",
@@ -71155,7 +71316,52 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo8thGradeTransformationsontheCoordinatePlaneSlides8GA319007324.pdf",
+      "sha256": "2355f36677368186cb4d1969b7c58173e4675acbf8589282f42587277b0b29f2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 111,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19007324/preview-02.webp",
+        "alt": "Included resource: 8.G.A.3 teaching slides preview: Reflect across a line away from zero",
+        "caption": "Included resource: Reflect across a line away from zero",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19007324/preview-03.webp",
+        "alt": "Included resource: 8.G.A.3 teaching slides preview: Turn around a marked center",
+        "caption": "Included resource: Turn around a marked center",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19007324/preview-04.webp",
+        "alt": "Included resource: 8.G.A.3 teaching slides preview: Scale from the marked center",
+        "caption": "Included resource: Scale from the marked center",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 4
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "19007374",
+      "productId": "19007324",
+      "title": "8th Grade Transformations on the Coordinate Plane Slides | 8.G.A.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Coordinate-Transformations-Bundle-Slides-Worksheets-8GA3-19007374",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Transformations-on-the-Coordinate-Plane-Slides-8GA3-19007324",
+      "nativePreviewRoute": "/Preview/8th-Grade-Transformations-on-the-Coordinate-Plane-Slides-8-G-A-3-19007324",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "2355f36677368186cb4d1969b7c58173e4675acbf8589282f42587277b0b29f2",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-19007324",
@@ -71187,7 +71393,44 @@
       "transformations"
     ],
     "listingConfirmedAt": "2026-12-28",
-    "tptObservedAt": "2026-12-28"
+    "tptObservedAt": "2026-12-28",
+    "verifiedListingFacts": {
+      "slides": 111
+    },
+    "previewSource": {
+      "fileName": "demo8thGradeTransformationsontheCoordinatePlaneSlides8GA319007324.pdf",
+      "sha256": "2355f36677368186cb4d1969b7c58173e4675acbf8589282f42587277b0b29f2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 111,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19007324/preview-02.webp",
+        "alt": "8.G.A.3 teaching slides preview: Reflect across a line away from zero",
+        "caption": "Reflect across a line away from zero",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19007324/preview-03.webp",
+        "alt": "8.G.A.3 teaching slides preview: Turn around a marked center",
+        "caption": "Turn around a marked center",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19007324/preview-04.webp",
+        "alt": "8.G.A.3 teaching slides preview: Scale from the marked center",
+        "caption": "Scale from the marked center",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-19006909",
@@ -71220,7 +71463,52 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo9thGradePolynomialIdentitiesSlidesProofsPatternsHSAAPRC419006855.pdf",
+      "sha256": "292bc75df5032c57834a969a05b5bbc2930bfb92f1f896e1e513fb4c1f75b41e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 94,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19006855/preview-02.webp",
+        "alt": "Included resource: HSA.APR.C.4 teaching slides preview: Prove a binomial square",
+        "caption": "Included resource: Prove a binomial square",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19006855/preview-03.webp",
+        "alt": "Included resource: HSA.APR.C.4 teaching slides preview: From identity to right triangle",
+        "caption": "Included resource: From identity to right triangle",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19006855/preview-05.webp",
+        "alt": "Included resource: HSA.APR.C.4 teaching slides preview: Find the midpoint and offsets",
+        "caption": "Included resource: Find the midpoint and offsets",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 5
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "19006909",
+      "productId": "19006855",
+      "title": "9th Grade Polynomial Identities Slides | Proofs & Patterns | HSA-APR.C.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Polynomial-Identities-Bundle-Slides-Worksheets-HSA-APRC4-19006909",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Polynomial-Identities-Slides-Proofs-Patterns-HSA-APRC4-19006855",
+      "nativePreviewRoute": "/Preview/9th-Grade-Polynomial-Identities-Slides-Proofs-Patterns-HSA-APR-C-4-19006855",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "292bc75df5032c57834a969a05b5bbc2930bfb92f1f896e1e513fb4c1f75b41e",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-19006855",
@@ -71252,7 +71540,44 @@
       "polynomial"
     ],
     "listingConfirmedAt": "2026-12-28",
-    "tptObservedAt": "2026-12-28"
+    "tptObservedAt": "2026-12-28",
+    "verifiedListingFacts": {
+      "slides": 94
+    },
+    "previewSource": {
+      "fileName": "demo9thGradePolynomialIdentitiesSlidesProofsPatternsHSAAPRC419006855.pdf",
+      "sha256": "292bc75df5032c57834a969a05b5bbc2930bfb92f1f896e1e513fb4c1f75b41e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 94,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19006855/preview-02.webp",
+        "alt": "HSA.APR.C.4 teaching slides preview: Prove a binomial square",
+        "caption": "Prove a binomial square",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19006855/preview-03.webp",
+        "alt": "HSA.APR.C.4 teaching slides preview: From identity to right triangle",
+        "caption": "From identity to right triangle",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19006855/preview-05.webp",
+        "alt": "HSA.APR.C.4 teaching slides preview: Find the midpoint and offsets",
+        "caption": "Find the midpoint and offsets",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-19006297",
@@ -71286,7 +71611,52 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo9thGradePolynomialZerosGraphingPowerPointSlidesHSAAPRB319006267.pdf",
+      "sha256": "ad4ee37f848a500cd46ce6e380eaf7a915617348213934f37e2559be4a45abe5",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 107,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19006267/preview-02.webp",
+        "alt": "Included resource: HSA.APR.B.3 teaching slides preview: Decide where the curve crosses",
+        "caption": "Included resource: Decide where the curve crosses",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19006267/preview-04.webp",
+        "alt": "Included resource: HSA.APR.B.3 teaching slides preview: Check a claimed zero",
+        "caption": "Included resource: Check a claimed zero",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/19006267/preview-05.webp",
+        "alt": "Included resource: HSA.APR.B.3 teaching slides preview: Build a sketch from factors",
+        "caption": "Included resource: Build a sketch from factors",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 5
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "19006297",
+      "productId": "19006267",
+      "title": "9th Grade Polynomial Zeros & Graphing PowerPoint Slides | HSA-APR.B.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Polynomial-Zeros-Graphing-Bundle-HSA-APRB3-19006297",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Polynomial-Zeros-Graphing-PowerPoint-Slides-HSA-APRB3-19006267",
+      "nativePreviewRoute": "/Preview/9th-Grade-Polynomial-Zeros-Graphing-PowerPoint-Slides-HSA-APR-B-3-19006267",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "ad4ee37f848a500cd46ce6e380eaf7a915617348213934f37e2559be4a45abe5",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-19006267",
@@ -71319,7 +71689,44 @@
       "zeros"
     ],
     "listingConfirmedAt": "2026-12-28",
-    "tptObservedAt": "2026-12-28"
+    "tptObservedAt": "2026-12-28",
+    "verifiedListingFacts": {
+      "slides": 107
+    },
+    "previewSource": {
+      "fileName": "demo9thGradePolynomialZerosGraphingPowerPointSlidesHSAAPRB319006267.pdf",
+      "sha256": "ad4ee37f848a500cd46ce6e380eaf7a915617348213934f37e2559be4a45abe5",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 107,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19006267/preview-02.webp",
+        "alt": "HSA.APR.B.3 teaching slides preview: Decide where the curve crosses",
+        "caption": "Decide where the curve crosses",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19006267/preview-04.webp",
+        "alt": "HSA.APR.B.3 teaching slides preview: Check a claimed zero",
+        "caption": "Check a claimed zero",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/19006267/preview-05.webp",
+        "alt": "HSA.APR.B.3 teaching slides preview: Build a sketch from factors",
+        "caption": "Build a sketch from factors",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-19006254",
@@ -71353,7 +71760,52 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo8thGradeCongruenceandRigidTransformationsSlides8GA219006220.pdf",
+      "sha256": "245244a411feebcff1b4faa75ac79bc02ee65d0208f0f107bf8dc1b261ec692c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 120,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19006220/preview-02.webp",
+        "alt": "Included resource: 8.G.A.2 teaching slides preview: Make a quarter turn about a pivot",
+        "caption": "Included resource: Make a quarter turn about a pivot",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19006220/preview-03.webp",
+        "alt": "Included resource: 8.G.A.2 teaching slides preview: Match the whole outline",
+        "caption": "Included resource: Match the whole outline",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19006220/preview-05.webp",
+        "alt": "Included resource: 8.G.A.2 teaching slides preview: Choose a pivot that stays fixed",
+        "caption": "Included resource: Choose a pivot that stays fixed",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 5
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "19006254",
+      "productId": "19006220",
+      "title": "8th Grade Congruence and Rigid Transformations Slides | 8.G.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Congruence-Rigid-Transformations-Bundle-8GA2-19006254",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Congruence-and-Rigid-Transformations-Slides-8GA2-19006220",
+      "nativePreviewRoute": "/Preview/8th-Grade-Congruence-and-Rigid-Transformations-Slides-8-G-A-2-19006220",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "245244a411feebcff1b4faa75ac79bc02ee65d0208f0f107bf8dc1b261ec692c",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-19006220",
@@ -71386,7 +71838,44 @@
       "transformations"
     ],
     "listingConfirmedAt": "2026-12-28",
-    "tptObservedAt": "2026-12-28"
+    "tptObservedAt": "2026-12-28",
+    "verifiedListingFacts": {
+      "slides": 120
+    },
+    "previewSource": {
+      "fileName": "demo8thGradeCongruenceandRigidTransformationsSlides8GA219006220.pdf",
+      "sha256": "245244a411feebcff1b4faa75ac79bc02ee65d0208f0f107bf8dc1b261ec692c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 120,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19006220/preview-02.webp",
+        "alt": "8.G.A.2 teaching slides preview: Make a quarter turn about a pivot",
+        "caption": "Make a quarter turn about a pivot",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19006220/preview-03.webp",
+        "alt": "8.G.A.2 teaching slides preview: Match the whole outline",
+        "caption": "Match the whole outline",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19006220/preview-05.webp",
+        "alt": "8.G.A.2 teaching slides preview: Choose a pivot that stays fixed",
+        "caption": "Choose a pivot that stays fixed",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-19002214",
@@ -71423,7 +71912,52 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo8thGradeRigidTransformationsSlidesVerifyProperties8GA119002169.pdf",
+      "sha256": "91fc3f8e95c7482e3dd3937f2440324a5c18b9ceb93c2da5ebf2a1260e479236",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 127,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19002169/preview-02.webp",
+        "alt": "Included resource: 8.G.A.1 teaching slides preview: Turn the two rays together",
+        "caption": "Included resource: Turn the two rays together",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19002169/preview-03.webp",
+        "alt": "Included resource: 8.G.A.1 teaching slides preview: Which zero starts the image scale?",
+        "caption": "Included resource: Which zero starts the image scale?",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19002169/preview-05.webp",
+        "alt": "Included resource: 8.G.A.1 teaching slides preview: Compare corresponding lengths",
+        "caption": "Included resource: Compare corresponding lengths",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 5
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "19002214",
+      "productId": "19002169",
+      "title": "8th Grade Rigid Transformations Slides | Verify Properties | 8.G.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Rigid-Transformations-Bundle-Slides-Worksheets-8GA1-19002214",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Rigid-Transformations-Slides-Verify-Properties-8GA1-19002169",
+      "nativePreviewRoute": "/Preview/8th-Grade-Rigid-Transformations-Slides-Verify-Properties-8-G-A-1-19002169",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "91fc3f8e95c7482e3dd3937f2440324a5c18b9ceb93c2da5ebf2a1260e479236",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-19002169",
@@ -71459,7 +71993,44 @@
       "transformations"
     ],
     "listingConfirmedAt": "2026-12-28",
-    "tptObservedAt": "2026-12-28"
+    "tptObservedAt": "2026-12-28",
+    "verifiedListingFacts": {
+      "slides": 127
+    },
+    "previewSource": {
+      "fileName": "demo8thGradeRigidTransformationsSlidesVerifyProperties8GA119002169.pdf",
+      "sha256": "91fc3f8e95c7482e3dd3937f2440324a5c18b9ceb93c2da5ebf2a1260e479236",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 127,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19002169/preview-02.webp",
+        "alt": "8.G.A.1 teaching slides preview: Turn the two rays together",
+        "caption": "Turn the two rays together",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19002169/preview-03.webp",
+        "alt": "8.G.A.1 teaching slides preview: Which zero starts the image scale?",
+        "caption": "Which zero starts the image scale?",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19002169/preview-05.webp",
+        "alt": "8.G.A.1 teaching slides preview: Compare corresponding lengths",
+        "caption": "Compare corresponding lengths",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-19002132",
@@ -71493,7 +72064,52 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo9thGradeRemainderTheoremFactorTheoremPowerPointSlidesHSAAPRB219002097.pdf",
+      "sha256": "2e43f50b8d7c8060627fbc62b008fab0bf4898064c0c6ad379ef078ef05b0baa",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 95,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19002097/preview-02.webp",
+        "alt": "Included resource: HSA.APR.B.2 teaching slides preview: Why the input gives the remainder",
+        "caption": "Included resource: Why the input gives the remainder",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19002097/preview-03.webp",
+        "alt": "Included resource: HSA.APR.B.2 teaching slides preview: Compare a factor and a non-factor",
+        "caption": "Included resource: Compare a factor and a non-factor",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19002097/preview-05.webp",
+        "alt": "Included resource: HSA.APR.B.2 teaching slides preview: Use a value table to test each divisor",
+        "caption": "Included resource: Use a value table to test each divisor",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 5
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "19002132",
+      "productId": "19002097",
+      "title": "9th Grade Remainder Theorem & Factor Theorem PowerPoint Slides | HSA-APR.B.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Algebra-1-Remainder-Factor-Theorems-Bundle-Slides-Worksheets-HSA-APRB2-19002132",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Remainder-Theorem-Factor-Theorem-PowerPoint-Slides-HSA-APRB2-19002097",
+      "nativePreviewRoute": "/Preview/9th-Grade-Remainder-Theorem-Factor-Theorem-PowerPoint-Slides-HSA-APR-B-2-19002097",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "2e43f50b8d7c8060627fbc62b008fab0bf4898064c0c6ad379ef078ef05b0baa",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-19002097",
@@ -71526,7 +72142,44 @@
       "theorems"
     ],
     "listingConfirmedAt": "2026-12-28",
-    "tptObservedAt": "2026-12-28"
+    "tptObservedAt": "2026-12-28",
+    "verifiedListingFacts": {
+      "slides": 95
+    },
+    "previewSource": {
+      "fileName": "demo9thGradeRemainderTheoremFactorTheoremPowerPointSlidesHSAAPRB219002097.pdf",
+      "sha256": "2e43f50b8d7c8060627fbc62b008fab0bf4898064c0c6ad379ef078ef05b0baa",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 95,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19002097/preview-02.webp",
+        "alt": "HSA.APR.B.2 teaching slides preview: Why the input gives the remainder",
+        "caption": "Why the input gives the remainder",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19002097/preview-03.webp",
+        "alt": "HSA.APR.B.2 teaching slides preview: Compare a factor and a non-factor",
+        "caption": "Compare a factor and a non-factor",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19002097/preview-05.webp",
+        "alt": "HSA.APR.B.2 teaching slides preview: Use a value table to test each divisor",
+        "caption": "Use a value table to test each divisor",
+        "width": 1200,
+        "height": 918,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-19001612",
@@ -71560,7 +72213,52 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo9thGradePolynomialOperationsClosurePowerPointSlidesHSAAPRA119001563.pdf",
+      "sha256": "fbf4dfff5ba0be17d0cbbed5bfe0bbfa91d0f528496eb41b1559161a267bf943",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 94,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19001563/preview-02.webp",
+        "alt": "Included resource: HSA.APR.A.1 teaching slides preview: Sort by variable exponent",
+        "caption": "Included resource: Sort by variable exponent",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19001563/preview-03.webp",
+        "alt": "Included resource: HSA.APR.A.1 teaching slides preview: Multiply using every pairing",
+        "caption": "Included resource: Multiply using every pairing",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19001563/preview-05.webp",
+        "alt": "Included resource: HSA.APR.A.1 teaching slides preview: Try a monomial product",
+        "caption": "Included resource: Try a monomial product",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 5
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "19001612",
+      "productId": "19001563",
+      "title": "9th Grade Polynomial Operations & Closure PowerPoint Slides | HSA-APR.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Algebra-1-Polynomial-Operations-Bundle-Slides-Worksheets-HSA-APRA1-19001612",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Polynomial-Operations-Closure-PowerPoint-Slides-HSA-APRA1-19001563",
+      "nativePreviewRoute": "/Preview/9th-Grade-Polynomial-Operations-Closure-PowerPoint-Slides-HSA-APR-A-1-19001563",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "fbf4dfff5ba0be17d0cbbed5bfe0bbfa91d0f528496eb41b1559161a267bf943",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-19001563",
@@ -71593,7 +72291,44 @@
       "polynomial"
     ],
     "listingConfirmedAt": "2026-12-28",
-    "tptObservedAt": "2026-12-28"
+    "tptObservedAt": "2026-12-28",
+    "verifiedListingFacts": {
+      "slides": 94
+    },
+    "previewSource": {
+      "fileName": "demo9thGradePolynomialOperationsClosurePowerPointSlidesHSAAPRA119001563.pdf",
+      "sha256": "fbf4dfff5ba0be17d0cbbed5bfe0bbfa91d0f528496eb41b1559161a267bf943",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 94,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19001563/preview-02.webp",
+        "alt": "HSA.APR.A.1 teaching slides preview: Sort by variable exponent",
+        "caption": "Sort by variable exponent",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19001563/preview-03.webp",
+        "alt": "HSA.APR.A.1 teaching slides preview: Multiply using every pairing",
+        "caption": "Multiply using every pairing",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19001563/preview-05.webp",
+        "alt": "HSA.APR.A.1 teaching slides preview: Try a monomial product",
+        "caption": "Try a monomial product",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-18996192",
@@ -71628,7 +72363,52 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo8thGradeDescribeSketchGraphsofFunctionsPowerPoint8FB518996119.pdf",
+      "sha256": "9d6177ce2b702fdf5d043c6b90133f9df9bd28ccc45f66e289f9723182a315f7",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 124,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18996119/preview-02.webp",
+        "alt": "Included resource: 8.F.B.5 teaching slides preview: Same endpoints, different paths",
+        "caption": "Included resource: Same endpoints, different paths",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18996119/preview-03.webp",
+        "alt": "Included resource: 8.F.B.5 teaching slides preview: Sketch the story in phases",
+        "caption": "Included resource: Sketch the story in phases",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18996119/preview-05.webp",
+        "alt": "Included resource: 8.F.B.5 teaching slides preview: Give students a fresh sketch",
+        "caption": "Included resource: Give students a fresh sketch",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 5
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18996192",
+      "productId": "18996119",
+      "title": "8th Grade Describe & Sketch Graphs of Functions PowerPoint | 8.F.B.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Function-Graphs-Bundle-Describe-Sketch-Graphs-8FB5-18996192",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Describe-Sketch-Graphs-of-Functions-PowerPoint-8FB5-18996119",
+      "nativePreviewRoute": "/Preview/8th-Grade-Describe-Sketch-Graphs-of-Functions-PowerPoint-8-F-B-5-18996119",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "9d6177ce2b702fdf5d043c6b90133f9df9bd28ccc45f66e289f9723182a315f7",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18996119",
@@ -71662,7 +72442,44 @@
       "sketch"
     ],
     "listingConfirmedAt": "2026-12-28",
-    "tptObservedAt": "2026-12-28"
+    "tptObservedAt": "2026-12-28",
+    "verifiedListingFacts": {
+      "slides": 124
+    },
+    "previewSource": {
+      "fileName": "demo8thGradeDescribeSketchGraphsofFunctionsPowerPoint8FB518996119.pdf",
+      "sha256": "9d6177ce2b702fdf5d043c6b90133f9df9bd28ccc45f66e289f9723182a315f7",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 124,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18996119/preview-02.webp",
+        "alt": "8.F.B.5 teaching slides preview: Same endpoints, different paths",
+        "caption": "Same endpoints, different paths",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18996119/preview-03.webp",
+        "alt": "8.F.B.5 teaching slides preview: Sketch the story in phases",
+        "caption": "Sketch the story in phases",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18996119/preview-05.webp",
+        "alt": "8.F.B.5 teaching slides preview: Give students a fresh sketch",
+        "caption": "Give students a fresh sketch",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-18995470",
@@ -71696,7 +72513,52 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demoHighSchoolAlgebra2FiniteGeometricSeriesSlidesHSASSEB418995396.pdf",
+      "sha256": "62c58749d1a000454e99e446c8ec64b4d686e2ab864eefa2dcf1e3771575f150",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 82,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18995396/preview-02.webp",
+        "alt": "Included resource: HSA.SSE.B.4 teaching slides preview: Derive the rule visually",
+        "caption": "Included resource: Derive the rule visually",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18995396/preview-03.webp",
+        "alt": "Included resource: HSA.SSE.B.4 teaching slides preview: Model deposits at period ends",
+        "caption": "Included resource: Model deposits at period ends",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18995396/preview-05.webp",
+        "alt": "Included resource: HSA.SSE.B.4 teaching slides preview: Let learners try the timeline",
+        "caption": "Included resource: Let learners try the timeline",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 5
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18995470",
+      "productId": "18995396",
+      "title": "High School Algebra 2 Finite Geometric Series Slides | HSA-SSE.B.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Algebra-2-Finite-Geometric-Series-Bundle-Slides-Worksheets-HSA-SSEB4-18995470",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/High-School-Algebra-2-Finite-Geometric-Series-Slides-HSA-SSEB4-18995396",
+      "nativePreviewRoute": "/Preview/High-School-Algebra-2-Finite-Geometric-Series-Slides-HSA-SSE-B-4-18995396",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "62c58749d1a000454e99e446c8ec64b4d686e2ab864eefa2dcf1e3771575f150",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18995396",
@@ -71729,7 +72591,44 @@
       "series"
     ],
     "listingConfirmedAt": "2026-12-28",
-    "tptObservedAt": "2026-12-28"
+    "tptObservedAt": "2026-12-28",
+    "verifiedListingFacts": {
+      "slides": 82
+    },
+    "previewSource": {
+      "fileName": "demoHighSchoolAlgebra2FiniteGeometricSeriesSlidesHSASSEB418995396.pdf",
+      "sha256": "62c58749d1a000454e99e446c8ec64b4d686e2ab864eefa2dcf1e3771575f150",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "resourceSlideCount": 82,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18995396/preview-02.webp",
+        "alt": "HSA.SSE.B.4 teaching slides preview: Derive the rule visually",
+        "caption": "Derive the rule visually",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18995396/preview-03.webp",
+        "alt": "HSA.SSE.B.4 teaching slides preview: Model deposits at period ends",
+        "caption": "Model deposits at period ends",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18995396/preview-05.webp",
+        "alt": "HSA.SSE.B.4 teaching slides preview: Let learners try the timeline",
+        "caption": "Let learners try the timeline",
+        "width": 1200,
+        "height": 894,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-18994949",
@@ -71762,7 +72661,52 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo8thGradeLinearModelsSlidesRateofChangeInitialValue8FB418994858.pdf",
+      "sha256": "c82e31a07fa3c5ad4de1026b0f085f49ff2161cfec60297464b16148dd773ccd",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 132,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18994858/preview-03.webp",
+        "alt": "Included resource: 8.F.B.4 teaching slides preview: Build a model from a description",
+        "caption": "Included resource: Build a model from a description",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18994858/preview-04.webp",
+        "alt": "Included resource: 8.F.B.4 teaching slides preview: Find the rate and starting value in a table",
+        "caption": "Included resource: Find the rate and starting value in a table",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18994858/preview-08.webp",
+        "alt": "Included resource: 8.F.B.4 teaching slides preview: Interpret the starting value",
+        "caption": "Included resource: Interpret the starting value",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 8
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18994949",
+      "productId": "18994858",
+      "title": "8th Grade Linear Models Slides | Rate of Change & Initial Value | 8.F.B.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Linear-Models-Bundle-Rate-of-Change-Initial-Value-8FB4-18994949",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Linear-Models-Slides-Rate-of-Change-Initial-Value-8FB4-18994858",
+      "nativePreviewRoute": "/Preview/8th-Grade-Linear-Models-Slides-Rate-of-Change-Initial-Value-8-F-B-4-18994858",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "c82e31a07fa3c5ad4de1026b0f085f49ff2161cfec60297464b16148dd773ccd",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18994858",
@@ -71794,7 +72738,44 @@
       "models"
     ],
     "listingConfirmedAt": "2026-12-28",
-    "tptObservedAt": "2026-12-28"
+    "tptObservedAt": "2026-12-28",
+    "verifiedListingFacts": {
+      "slides": 132
+    },
+    "previewSource": {
+      "fileName": "demo8thGradeLinearModelsSlidesRateofChangeInitialValue8FB418994858.pdf",
+      "sha256": "c82e31a07fa3c5ad4de1026b0f085f49ff2161cfec60297464b16148dd773ccd",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 132,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18994858/preview-03.webp",
+        "alt": "8.F.B.4 teaching slides preview: Build a model from a description",
+        "caption": "Build a model from a description",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18994858/preview-04.webp",
+        "alt": "8.F.B.4 teaching slides preview: Find the rate and starting value in a table",
+        "caption": "Find the rate and starting value in a table",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18994858/preview-08.webp",
+        "alt": "8.F.B.4 teaching slides preview: Interpret the starting value",
+        "caption": "Interpret the starting value",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-18990183",
@@ -71830,7 +72811,52 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo9thGradeAlgebra1SlidesQuadraticsExponentialFunctionsHSASSEB318990155.pdf",
+      "sha256": "c03343a2e8f77da257ae9d9bee3edac6ce3d587f2fa63d1d3bed4b42d8a0f2c2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 80,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18990155/preview-03.webp",
+        "alt": "Included resource: HSA.SSE.B.3 teaching slides preview: Find and verify zeros and intercepts",
+        "caption": "Included resource: Find and verify zeros and intercepts",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18990155/preview-04.webp",
+        "alt": "Included resource: HSA.SSE.B.3 teaching slides preview: Complete the square to find a minimum",
+        "caption": "Included resource: Complete the square to find a minimum",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18990155/preview-06.webp",
+        "alt": "Included resource: HSA.SSE.B.3 teaching slides preview: Find a quarterly factor with a positive root",
+        "caption": "Included resource: Find a quarterly factor with a positive root",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 6
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18990183",
+      "productId": "18990155",
+      "title": "9th Grade Algebra 1 Slides | Quadratics & Exponential Functions | HSA-SSE.B.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Algebra-1-Equivalent-Expressions-Bundle-Slides-Worksheets-HSA-SSEB3-18990183",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Algebra-1-Slides-Quadratics-Exponential-Functions-HSA-SSEB3-18990155",
+      "nativePreviewRoute": "/Preview/9th-Grade-Algebra-1-Slides-Quadratics-Exponential-Functions-HSA-SSE-B-3-18990155",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "c03343a2e8f77da257ae9d9bee3edac6ce3d587f2fa63d1d3bed4b42d8a0f2c2",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18990155",
@@ -71865,7 +72891,44 @@
       "expressions"
     ],
     "listingConfirmedAt": "2026-12-28",
-    "tptObservedAt": "2026-12-28"
+    "tptObservedAt": "2026-12-28",
+    "verifiedListingFacts": {
+      "slides": 80
+    },
+    "previewSource": {
+      "fileName": "demo9thGradeAlgebra1SlidesQuadraticsExponentialFunctionsHSASSEB318990155.pdf",
+      "sha256": "c03343a2e8f77da257ae9d9bee3edac6ce3d587f2fa63d1d3bed4b42d8a0f2c2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 80,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18990155/preview-03.webp",
+        "alt": "HSA.SSE.B.3 teaching slides preview: Find and verify zeros and intercepts",
+        "caption": "Find and verify zeros and intercepts",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18990155/preview-04.webp",
+        "alt": "HSA.SSE.B.3 teaching slides preview: Complete the square to find a minimum",
+        "caption": "Complete the square to find a minimum",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18990155/preview-06.webp",
+        "alt": "HSA.SSE.B.3 teaching slides preview: Find a quarterly factor with a positive root",
+        "caption": "Find a quarterly factor with a positive root",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-18990100",
@@ -71899,7 +72962,52 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo8thGradeLinearandNonlinearFunctionsPowerPointSlides8FA318990057.pdf",
+      "sha256": "4ce9398287c4cf239589ddcc9fedb79dd73d8d75e9c8ffd4f5658bf68a30be57",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 105,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18990057/preview-03.webp",
+        "alt": "Included resource: 8.F.A.3 teaching slides preview: Connect a linear equation to a straight line",
+        "caption": "Included resource: Connect a linear equation to a straight line",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18990057/preview-04.webp",
+        "alt": "Included resource: 8.F.A.3 teaching slides preview: Compare slopes across a graph",
+        "caption": "Included resource: Compare slopes across a graph",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18990057/preview-08.webp",
+        "alt": "Included resource: 8.F.A.3 teaching slides preview: Use square area to show nonlinearity",
+        "caption": "Included resource: Use square area to show nonlinearity",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 8
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18990100",
+      "productId": "18990057",
+      "title": "8th Grade Linear and Nonlinear Functions PowerPoint Slides | 8.F.A.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Linear-Nonlinear-Functions-Bundle-Slides-Worksheets-8FA3-18990100",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Linear-and-Nonlinear-Functions-PowerPoint-Slides-8FA3-18990057",
+      "nativePreviewRoute": "/Preview/8th-Grade-Linear-and-Nonlinear-Functions-PowerPoint-Slides-8-F-A-3-18990057",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "4ce9398287c4cf239589ddcc9fedb79dd73d8d75e9c8ffd4f5658bf68a30be57",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18990057",
@@ -71932,7 +73040,44 @@
       "nonlinear"
     ],
     "listingConfirmedAt": "2026-12-28",
-    "tptObservedAt": "2026-12-28"
+    "tptObservedAt": "2026-12-28",
+    "verifiedListingFacts": {
+      "slides": 105
+    },
+    "previewSource": {
+      "fileName": "demo8thGradeLinearandNonlinearFunctionsPowerPointSlides8FA318990057.pdf",
+      "sha256": "4ce9398287c4cf239589ddcc9fedb79dd73d8d75e9c8ffd4f5658bf68a30be57",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 105,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18990057/preview-03.webp",
+        "alt": "8.F.A.3 teaching slides preview: Connect a linear equation to a straight line",
+        "caption": "Connect a linear equation to a straight line",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18990057/preview-04.webp",
+        "alt": "8.F.A.3 teaching slides preview: Compare slopes across a graph",
+        "caption": "Compare slopes across a graph",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18990057/preview-08.webp",
+        "alt": "8.F.A.3 teaching slides preview: Use square area to show nonlinearity",
+        "caption": "Use square area to show nonlinearity",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-18988434",
@@ -71966,7 +73111,52 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo9thGradeRewritingExpressionsFactoringSlidesHSASSEA218988406.pdf",
+      "sha256": "cd21bef9e768574ead6f36e42a15c0c2a0d6125a5aaecf2955562e397d127e9b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 76,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18988406/preview-03.webp",
+        "alt": "Included resource: HSA.SSE.A.2 teaching slides preview: Visual model for canceling the middle terms",
+        "caption": "Included resource: Visual model for canceling the middle terms",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18988406/preview-05.webp",
+        "alt": "Included resource: HSA.SSE.A.2 teaching slides preview: Using a near-perfect square to find a minimum",
+        "caption": "Included resource: Using a near-perfect square to find a minimum",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18988406/preview-08.webp",
+        "alt": "Included resource: HSA.SSE.A.2 teaching slides preview: Guided practice with a repeated expression",
+        "caption": "Included resource: Guided practice with a repeated expression",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 8
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18988434",
+      "productId": "18988406",
+      "title": "9th Grade Rewriting Expressions & Factoring Slides | HSA-SSE.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Algebra-1-Rewriting-Expressions-Bundle-Slides-Worksheets-HSA-SSEA2-18988434",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Rewriting-Expressions-Factoring-Slides-HSA-SSEA2-18988406",
+      "nativePreviewRoute": "/Preview/9th-Grade-Rewriting-Expressions-Factoring-Slides-HSA-SSE-A-2-18988406",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "cd21bef9e768574ead6f36e42a15c0c2a0d6125a5aaecf2955562e397d127e9b",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18988406",
@@ -71999,7 +73189,44 @@
       "rewriting"
     ],
     "listingConfirmedAt": "2026-12-28",
-    "tptObservedAt": "2026-12-28"
+    "tptObservedAt": "2026-12-28",
+    "verifiedListingFacts": {
+      "slides": 76
+    },
+    "previewSource": {
+      "fileName": "demo9thGradeRewritingExpressionsFactoringSlidesHSASSEA218988406.pdf",
+      "sha256": "cd21bef9e768574ead6f36e42a15c0c2a0d6125a5aaecf2955562e397d127e9b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 76,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18988406/preview-03.webp",
+        "alt": "HSA.SSE.A.2 teaching slides preview: Visual model for canceling the middle terms",
+        "caption": "Visual model for canceling the middle terms",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18988406/preview-05.webp",
+        "alt": "HSA.SSE.A.2 teaching slides preview: Using a near-perfect square to find a minimum",
+        "caption": "Using a near-perfect square to find a minimum",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18988406/preview-08.webp",
+        "alt": "HSA.SSE.A.2 teaching slides preview: Guided practice with a repeated expression",
+        "caption": "Guided practice with a repeated expression",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-18988399",
@@ -72033,7 +73260,52 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo8thGradeComparingLinearFunctionsSlidesSlopeInitialValue8FA218988370.pdf",
+      "sha256": "9e3d773340677c84e6a59261dcd6675ca91ed2d36e85d01cad6db30557523983",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 96,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18988370/preview-03.webp",
+        "alt": "Included resource: 8.F.A.2 teaching slides preview: Compare an equation with a table",
+        "caption": "Included resource: Compare an equation with a table",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18988370/preview-04.webp",
+        "alt": "Included resource: 8.F.A.2 teaching slides preview: Compare an equation with a graph",
+        "caption": "Included resource: Compare an equation with a graph",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18988370/preview-09.webp",
+        "alt": "Included resource: 8.F.A.2 teaching slides preview: Correct a slope error on scaled axes",
+        "caption": "Included resource: Correct a slope error on scaled axes",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 9
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18988399",
+      "productId": "18988370",
+      "title": "8th Grade Comparing Linear Functions Slides | Slope & Initial Value | 8.F.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Comparing-Functions-Bundle-Slides-Worksheets-8FA2-18988399",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Comparing-Linear-Functions-Slides-Slope-Initial-Value-8FA2-18988370",
+      "nativePreviewRoute": "/Preview/8th-Grade-Comparing-Linear-Functions-Slides-Slope-Initial-Value-8-F-A-2-18988370",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "9e3d773340677c84e6a59261dcd6675ca91ed2d36e85d01cad6db30557523983",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18988370",
@@ -72066,7 +73338,44 @@
       "linear"
     ],
     "listingConfirmedAt": "2026-12-28",
-    "tptObservedAt": "2026-12-28"
+    "tptObservedAt": "2026-12-28",
+    "verifiedListingFacts": {
+      "slides": 96
+    },
+    "previewSource": {
+      "fileName": "demo8thGradeComparingLinearFunctionsSlidesSlopeInitialValue8FA218988370.pdf",
+      "sha256": "9e3d773340677c84e6a59261dcd6675ca91ed2d36e85d01cad6db30557523983",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 96,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18988370/preview-03.webp",
+        "alt": "8.F.A.2 teaching slides preview: Compare an equation with a table",
+        "caption": "Compare an equation with a table",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18988370/preview-04.webp",
+        "alt": "8.F.A.2 teaching slides preview: Compare an equation with a graph",
+        "caption": "Compare an equation with a graph",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18988370/preview-09.webp",
+        "alt": "8.F.A.2 teaching slides preview: Correct a slope error on scaled axes",
+        "caption": "Correct a slope error on scaled axes",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18984452",
