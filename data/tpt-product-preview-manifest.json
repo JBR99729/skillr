@@ -5751,6 +5751,1410 @@
       ],
       "detailUrl": "/products/tpt-18047023/",
       "topicPreviewUrl": null
+    },
+    {
+      "productId": "18447208",
+      "code": "AC9M6N07",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6N07.pdf",
+        "sha256": "1c17b75bf3e467a4e3c2cae453d544d5932ec072a64305cd692b3f6c0347826d",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 79,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18447068/preview-03.webp",
+          "alt": "Included resource: AC9M6N07 teaching slides preview: Find an improper fraction of a quantity",
+          "caption": "Included resource: Find an improper fraction of a quantity",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18447068/preview-05.webp",
+          "alt": "Included resource: AC9M6N07 teaching slides preview: Find fifteen per cent using ten and five per cent",
+          "caption": "Included resource: Find fifteen per cent using ten and five per cent",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18447068/preview-07.webp",
+          "alt": "Included resource: AC9M6N07 teaching slides preview: Compare route flags using exact fractions",
+          "caption": "Included resource: Compare route flags using exact fractions",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18447208/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18447208",
+        "productId": "18447068",
+        "title": "Year 6 Fractions, Decimals & Percentages Teaching Slides | AC9M6N07",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Fractions-Decimals-Percentages-Bundle-Slides-Worksheets-AC9M6N07-18447208",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "1c17b75bf3e467a4e3c2cae453d544d5932ec072a64305cd692b3f6c0347826d",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Fractions-Decimals-Percentages-Teaching-Slides-AC9M6N07-18447068",
+        "nativePreviewRoute": "/Preview/Fractions-Decimals-Percentages-Year-6-79-Teaching-Slides-AC9M6N07-18447068"
+      }
+    },
+    {
+      "productId": "18462259",
+      "code": "AC9M6N07",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6N07.pdf",
+        "sha256": "1c17b75bf3e467a4e3c2cae453d544d5932ec072a64305cd692b3f6c0347826d",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 79,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18447068/preview-03.webp",
+          "alt": "Included resource: AC9M6N07 teaching slides preview: Find an improper fraction of a quantity",
+          "caption": "Included resource: Find an improper fraction of a quantity",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18447068/preview-05.webp",
+          "alt": "Included resource: AC9M6N07 teaching slides preview: Find fifteen per cent using ten and five per cent",
+          "caption": "Included resource: Find fifteen per cent using ten and five per cent",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18447068/preview-07.webp",
+          "alt": "Included resource: AC9M6N07 teaching slides preview: Compare route flags using exact fractions",
+          "caption": "Included resource: Compare route flags using exact fractions",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18462259/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18462259",
+        "productId": "18447068",
+        "title": "Year 6 Fractions, Decimals & Percentages Teaching Slides | AC9M6N07",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Maths-Term-3-Bundle-Slides-Worksheets-Australian-Curriculum-v9-18462259",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "1c17b75bf3e467a4e3c2cae453d544d5932ec072a64305cd692b3f6c0347826d",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Fractions-Decimals-Percentages-Teaching-Slides-AC9M6N07-18447068",
+        "nativePreviewRoute": "/Preview/Fractions-Decimals-Percentages-Year-6-79-Teaching-Slides-AC9M6N07-18447068"
+      }
+    },
+    {
+      "productId": "18462221",
+      "code": "AC9M6N04",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6N04.pdf",
+        "sha256": "4d25bc573d7e75e01f8ee794a5c9160079fba662eca8d71ee3e10de87280dae7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 86,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18436512/preview-03.webp",
+          "alt": "Included resource: AC9M6N04 teaching slides preview: Add the same place values, then exchange",
+          "caption": "Included resource: Add the same place values, then exchange",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18436512/preview-05.webp",
+          "alt": "Included resource: AC9M6N04 teaching slides preview: Subtract 4.583 from nine",
+          "caption": "Included resource: Subtract 4.583 from nine",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18436512/preview-07.webp",
+          "alt": "Included resource: AC9M6N04 teaching slides preview: Estimate a difference between decimal measurements",
+          "caption": "Included resource: Estimate a difference between decimal measurements",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18462221/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18462221",
+        "productId": "18436512",
+        "title": "Year 6 Adding & Subtracting Decimals Teaching Slides | AC9M6N04",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Maths-Term-2-Bundle-Slides-Worksheets-Australian-Curriculum-v9-18462221",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "4d25bc573d7e75e01f8ee794a5c9160079fba662eca8d71ee3e10de87280dae7",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Adding-Subtracting-Decimals-Teaching-Slides-AC9M6N04-18436512",
+        "nativePreviewRoute": "/Preview/Adding-Subtracting-Decimals-Year-6-86-Teaching-Slides-AC9M6N04-18436512"
+      }
+    },
+    {
+      "productId": "18462183",
+      "code": "AC9M6N01",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "SkillrHub_AC9M6N01_Product_Preview.pdf",
+        "sha256": "d6897f12763cf565cadbc170e964e18ec9227f44f945d5f83aef66b00dc943ff",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 96,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18433717/preview-03.webp",
+          "alt": "Included resource: AC9M6N01 teaching slides preview: Interpret two signed scales for the same location",
+          "caption": "Included resource: Interpret two signed scales for the same location",
+          "width": 1200,
+          "height": 725,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18433717/preview-05.webp",
+          "alt": "Included resource: AC9M6N01 teaching slides preview: Move 12 units right on a number line",
+          "caption": "Included resource: Move 12 units right on a number line",
+          "width": 1200,
+          "height": 725,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18433717/preview-07.webp",
+          "alt": "Included resource: AC9M6N01 teaching slides preview: Read x first, then y",
+          "caption": "Included resource: Read x first, then y",
+          "width": 1200,
+          "height": 725,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18462183/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18462183",
+        "productId": "18433717",
+        "title": "Year 6 Integers & Coordinates Teaching Slides | AC9M6N01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Maths-Term-1-Bundle-Slides-Worksheets-Australian-Curriculum-v9-18462183",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "d6897f12763cf565cadbc170e964e18ec9227f44f945d5f83aef66b00dc943ff",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Integers-Coordinates-Teaching-Slides-AC9M6N01-18433717",
+        "nativePreviewRoute": "/Preview/Year-6-Integers-Coordinates-Teaching-Slides-AC9M6N01-96-Slides-18433717"
+      }
+    },
+    {
+      "productId": "18462567",
+      "code": "AC9M6ST02",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6ST02.pdf",
+        "sha256": "c73e4f084ab77c3144608c529c2cb6574227372cca973a2ebc61d0136a00436f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 95,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18462437/preview-03.webp",
+          "alt": "Included resource: AC9M6ST02 teaching slides preview: Check a caption against a headline",
+          "caption": "Included resource: Check a caption against a headline",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18462437/preview-05.webp",
+          "alt": "Included resource: AC9M6ST02 teaching slides preview: Compare totals and daily rates",
+          "caption": "Included resource: Compare totals and daily rates",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18462437/preview-07.webp",
+          "alt": "Included resource: AC9M6ST02 teaching slides preview: Redraw a chart with a consistent scale",
+          "caption": "Included resource: Redraw a chart with a consistent scale",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18462567/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18462567",
+        "productId": "18462437",
+        "title": "Year 6 Statistical Claims in the Media PowerPoint Slides | AC9M6ST02",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Statistical-Claims-Media-Bundle-Slides-Worksheets-AC9M6ST02-18462567",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "c73e4f084ab77c3144608c529c2cb6574227372cca973a2ebc61d0136a00436f",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Statistical-Claims-in-the-Media-PowerPoint-Slides-AC9M6ST02-18462437",
+        "nativePreviewRoute": "/Preview/Year-6-Statistical-Claims-in-the-Media-95-PowerPoint-Slides-AC9M6ST02-18462437"
+      }
+    },
+    {
+      "productId": "18462016",
+      "code": "AC9M6ST01",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6ST01.pdf",
+        "sha256": "7511b13987f343aea1be5896145bf5d78cef39c735d6c260178b418ba16e30a7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 114,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18461975/preview-03.webp",
+          "alt": "Included resource: AC9M6ST01 teaching slides preview: Classify a variable",
+          "caption": "Included resource: Classify a variable",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18461975/preview-05.webp",
+          "alt": "Included resource: AC9M6ST01 teaching slides preview: Read a grouped column chart",
+          "caption": "Included resource: Read a grouped column chart",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18461975/preview-07.webp",
+          "alt": "Included resource: AC9M6ST01 teaching slides preview: Measure how the range changes",
+          "caption": "Included resource: Measure how the range changes",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18462016/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18462016",
+        "productId": "18461975",
+        "title": "Year 6 Statistics & Data Distributions PowerPoint Slides | AC9M6ST01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Statistics-Data-Distributions-Bundle-Slides-Worksheets-AC9M6ST01-18462016",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "7511b13987f343aea1be5896145bf5d78cef39c735d6c260178b418ba16e30a7",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Statistics-Data-Distributions-PowerPoint-Slides-AC9M6ST01-18461975",
+        "nativePreviewRoute": "/Preview/Year-6-Statistics-Data-Distributions-114-PowerPoint-Slides-AC9M6ST01-18461975"
+      }
+    },
+    {
+      "productId": "18461245",
+      "code": "AC9M6SP03",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6SP03.pdf",
+        "sha256": "f8eb99662a6415d83363286162a56d0562973686e67aba04b57a7f0bff5cafde",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 86,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18461189/preview-03.webp",
+          "alt": "Included resource: AC9M6SP03 teaching slides preview: Compare slides, flips and turns",
+          "caption": "Included resource: Compare slides, flips and turns",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18461189/preview-05.webp",
+          "alt": "Included resource: AC9M6SP03 teaching slides preview: Compare two orders of transformations",
+          "caption": "Included resource: Compare two orders of transformations",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18461189/preview-07.webp",
+          "alt": "Included resource: AC9M6SP03 teaching slides preview: Find the missing angle in a tessellation",
+          "caption": "Included resource: Find the missing angle in a tessellation",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18461245/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18461245",
+        "productId": "18461189",
+        "title": "Year 6 Transformations & Tessellations PowerPoint Slides | AC9M6SP03",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Transformations-Tessellations-Bundle-Slides-Worksheets-AC9M6SP03-18461245",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "f8eb99662a6415d83363286162a56d0562973686e67aba04b57a7f0bff5cafde",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Transformations-Tessellations-PowerPoint-Slides-AC9M6SP03-18461189",
+        "nativePreviewRoute": "/Preview/Year-6-Transformations-Tessellations-86-PowerPoint-Slides-AC9M6SP03-18461189"
+      }
+    },
+    {
+      "productId": "18460779",
+      "code": "AC9M6SP02",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6SP02.pdf",
+        "sha256": "3d90d074756468a09cecb9cfb01806f7b149c13378f2a57e167ea69690362ea2",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 79,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18460739/preview-03.webp",
+          "alt": "Included resource: AC9M6SP02 teaching slides preview: Read points on axes and in quadrants",
+          "caption": "Included resource: Read points on axes and in quadrants",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18460739/preview-05.webp",
+          "alt": "Included resource: AC9M6SP02 teaching slides preview: Determine the coordinate-grid scale",
+          "caption": "Included resource: Determine the coordinate-grid scale",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18460739/preview-07.webp",
+          "alt": "Included resource: AC9M6SP02 teaching slides preview: Match coordinates to a map feature",
+          "caption": "Included resource: Match coordinates to a map feature",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18460779/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18460779",
+        "productId": "18460739",
+        "title": "Year 6 Four-Quadrant Cartesian Coordinates PowerPoint Slides | AC9M6SP02",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Cartesian-Coordinates-Bundle-Slides-Worksheets-AC9M6SP02-18460779",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "3d90d074756468a09cecb9cfb01806f7b149c13378f2a57e167ea69690362ea2",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Four-Quadrant-Cartesian-Coordinates-PowerPoint-Slides-AC9M6SP02-18460739",
+        "nativePreviewRoute": "/Preview/Year-6-Four-Quadrant-Cartesian-Coordinates-79-PowerPoint-Slides-AC9M6SP02-18460739"
+      }
+    },
+    {
+      "productId": "18460242",
+      "code": "AC9M6SP01",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6SP01.pdf",
+        "sha256": "1b96af232bbf45166806df741e8f592e0ffa28c7705bb2b8d32da1f91cea8657",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 79,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18460163/preview-03.webp",
+          "alt": "Included resource: AC9M6SP01 teaching slides preview: Trace a new flat surface",
+          "caption": "Included resource: Trace a new flat surface",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18460163/preview-05.webp",
+          "alt": "Included resource: AC9M6SP01 teaching slides preview: Draw the section of a right prism",
+          "caption": "Included resource: Draw the section of a right prism",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18460163/preview-07.webp",
+          "alt": "Included resource: AC9M6SP01 teaching slides preview: Compare two cut directions",
+          "caption": "Included resource: Compare two cut directions",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18460242/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18460242",
+        "productId": "18460163",
+        "title": "Year 6 Cross-Sections & Right Prisms PowerPoint Slides | AC9M6SP01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Cross-Sections-Right-Prisms-Bundle-Slides-Worksheets-AC9M6SP01-18460242",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "1b96af232bbf45166806df741e8f592e0ffa28c7705bb2b8d32da1f91cea8657",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Cross-Sections-Right-Prisms-PowerPoint-Slides-AC9M6SP01-18460163",
+        "nativePreviewRoute": "/Preview/Year-6-Cross-Sections-Right-Prisms-79-PowerPoint-Slides-AC9M6SP01-18460163"
+      }
+    },
+    {
+      "productId": "18459160",
+      "code": "AC9M6M04",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6M04.pdf",
+        "sha256": "0f479ee9d4dba79a100d77fe41c9bac3f40f9f52c0fc29827d83b2f9fd7d088f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 100,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18459056/preview-03.webp",
+          "alt": "Included resource: AC9M6M04 teaching slides preview: Split a rotated right angle",
+          "caption": "Included resource: Split a rotated right angle",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18459056/preview-05.webp",
+          "alt": "Included resource: AC9M6M04 teaching slides preview: Find a reflex angle",
+          "caption": "Included resource: Find a reflex angle",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18459056/preview-07.webp",
+          "alt": "Included resource: AC9M6M04 teaching slides preview: Use a vertically opposite sector",
+          "caption": "Included resource: Use a vertically opposite sector",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18459160/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18459160",
+        "productId": "18459056",
+        "title": "Year 6 Angle Relationships & Unknown Angles PowerPoint Slides | AC9M6M04",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Angle-Relationships-Bundle-Slides-Worksheets-AC9M6M04-18459160",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "0f479ee9d4dba79a100d77fe41c9bac3f40f9f52c0fc29827d83b2f9fd7d088f",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Angle-Relationships-Unknown-Angles-PowerPoint-Slides-AC9M6M04-18459056",
+        "nativePreviewRoute": "/Preview/Year-6-Angle-Relationships-Unknown-Angles-100-PowerPoint-Slides-AC9M6M04-18459056"
+      }
+    },
+    {
+      "productId": "18458650",
+      "code": "AC9M6M03",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6M03.pdf",
+        "sha256": "fb179fca5e4ae8a53ef0575d89a9170175bca75e7d5d985e0fdfb814c8141f0e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 100,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18458606/preview-03.webp",
+          "alt": "Included resource: AC9M6M03 teaching slides preview: Read an arrival and a departure",
+          "caption": "Included resource: Read an arrival and a departure",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18458606/preview-05.webp",
+          "alt": "Included resource: AC9M6M03 teaching slides preview: Find the time between two events",
+          "caption": "Included resource: Find the time between two events",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18458606/preview-07.webp",
+          "alt": "Included resource: AC9M6M03 teaching slides preview: Choose the first feasible connection",
+          "caption": "Included resource: Choose the first feasible connection",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18458650/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18458650",
+        "productId": "18458606",
+        "title": "Year 6 Timetables & Itineraries PowerPoint Slides | AC9M6M03",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Timetables-Itineraries-Bundle-Slides-Worksheets-AC9M6M03-18458650",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "fb179fca5e4ae8a53ef0575d89a9170175bca75e7d5d985e0fdfb814c8141f0e",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Timetables-Itineraries-PowerPoint-Slides-AC9M6M03-18458606",
+        "nativePreviewRoute": "/Preview/Year-6-Timetables-Itineraries-100-PowerPoint-Slides-AC9M6M03-18458606"
+      }
+    },
+    {
+      "productId": "18452294",
+      "code": "AC9M6M02",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6M02.pdf",
+        "sha256": "b2595c1805a0e524365896c530ab7fd8eebc32d067e1173a128ba523bb68df55",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 100,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18452215/preview-03.webp",
+          "alt": "Included resource: AC9M6M02 teaching slides preview: Establish the rectangle area formula",
+          "caption": "Included resource: Establish the rectangle area formula",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18452215/preview-05.webp",
+          "alt": "Included resource: AC9M6M02 teaching slides preview: Find a missing width",
+          "caption": "Included resource: Find a missing width",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18452215/preview-07.webp",
+          "alt": "Included resource: AC9M6M02 teaching slides preview: Spot a gap in a split rectangle",
+          "caption": "Included resource: Spot a gap in a split rectangle",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18452294/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18452294",
+        "productId": "18452215",
+        "title": "Year 6 Area of Rectangles PowerPoint Slides | AC9M6M02",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Area-of-Rectangles-Bundle-Slides-Worksheets-AC9M6M02-18452294",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "b2595c1805a0e524365896c530ab7fd8eebc32d067e1173a128ba523bb68df55",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Area-of-Rectangles-PowerPoint-Slides-AC9M6M02-18452215",
+        "nativePreviewRoute": "/Preview/Year-6-Area-of-Rectangles-100-PowerPoint-Teaching-Slides-AC9M6M02-18452215"
+      }
+    },
+    {
+      "productId": "18450939",
+      "code": "AC9M6M01",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6M01.pdf",
+        "sha256": "1ffd0ea160cdbf5d78b25032e567e2ecbc1b6ccfa4e6a5d1ef07ea5f7f740ae9",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 100,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18450825/preview-03.webp",
+          "alt": "Included resource: AC9M6M01 teaching slides preview: Read a short length two ways",
+          "caption": "Included resource: Read a short length two ways",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18450825/preview-05.webp",
+          "alt": "Included resource: AC9M6M01 teaching slides preview: Read a load in tonnes",
+          "caption": "Included resource: Read a load in tonnes",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18450825/preview-07.webp",
+          "alt": "Included resource: AC9M6M01 teaching slides preview: Convert part of a litre",
+          "caption": "Included resource: Convert part of a litre",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18450939/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18450939",
+        "productId": "18450825",
+        "title": "Year 6 Metric Measurement Conversions PowerPoint Slides | AC9M6M01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Metric-Conversions-Bundle-Slides-Worksheets-AC9M6M01-18450939",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "1ffd0ea160cdbf5d78b25032e567e2ecbc1b6ccfa4e6a5d1ef07ea5f7f740ae9",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Metric-Measurement-Conversions-PowerPoint-Slides-AC9M6M01-18450825",
+        "nativePreviewRoute": "/Preview/Year-6-Metric-Measurement-Conversions-100-PowerPoint-Slides-AC9M6M01-18450825"
+      }
+    },
+    {
+      "productId": "18450172",
+      "code": "AC9M6A03",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "SkillrHub_AC9M6A03_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "543fb5cc0608396a6ab76474295df51d13987cbe917928a7dc632563fd581dff",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 100,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18450105/preview-03.webp",
+          "alt": "Included resource: AC9M6A03 teaching slides preview: Compare two different orders of operations",
+          "caption": "Included resource: Compare two different orders of operations",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18450105/preview-05.webp",
+          "alt": "Included resource: AC9M6A03 teaching slides preview: Trace a decimal loop with a stopping rule",
+          "caption": "Included resource: Trace a decimal loop with a stopping rule",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18450105/preview-07.webp",
+          "alt": "Included resource: AC9M6A03 teaching slides preview: Filter a range of numbers for multiples",
+          "caption": "Included resource: Filter a range of numbers for multiples",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18450172/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18450172",
+        "productId": "18450105",
+        "title": "Year 6 Number Algorithms PowerPoint Slides | AC9M6A03",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Number-Algorithms-Bundle-Slides-Worksheets-AC9M6A03-18450172",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "543fb5cc0608396a6ab76474295df51d13987cbe917928a7dc632563fd581dff",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Number-Algorithms-PowerPoint-Slides-AC9M6A03-18450105",
+        "nativePreviewRoute": "/Preview/Year-6-Number-Algorithms-100-PowerPoint-Slides-AC9M6A03-18450105"
+      }
+    },
+    {
+      "productId": "18449172",
+      "code": "AC9M6A01",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "SkillrHub_AC9M6A01_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "313f20b1cf9d4b9bdce16edfa3bf44a723c8edcfb81bd564ac122141642d9ba0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 94,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18449115/preview-03.webp",
+          "alt": "Included resource: AC9M6A01 teaching slides preview: Count growing groups and the fixed part of a pattern",
+          "caption": "Included resource: Count growing groups and the fixed part of a pattern",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18449115/preview-05.webp",
+          "alt": "Included resource: AC9M6A01 teaching slides preview: Check how many columns were added",
+          "caption": "Included resource: Check how many columns were added",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18449115/preview-07.webp",
+          "alt": "Included resource: AC9M6A01 teaching slides preview: Continue a decimal pattern using a spreadsheet",
+          "caption": "Included resource: Continue a decimal pattern using a spreadsheet",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18449172/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18449172",
+        "productId": "18449115",
+        "title": "Year 6 Growing Visual & Number Patterns PowerPoint Slides | AC9M6A01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Growing-Patterns-Bundle-Slides-Worksheets-AC9M6A01-18449172",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "313f20b1cf9d4b9bdce16edfa3bf44a723c8edcfb81bd564ac122141642d9ba0",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Growing-Visual-Number-Patterns-PowerPoint-Slides-AC9M6A01-18449115",
+        "nativePreviewRoute": "/Preview/Year-6-Growing-Visual-Number-Patterns-94-PowerPoint-Slides-AC9M6A01-18449115"
+      }
+    },
+    {
+      "productId": "18448455",
+      "code": "AC9M6N09",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6N09.pdf",
+        "sha256": "6565aeef0eb486772184b4683aeaedf2824a235eb5bf6e3f445c39b82743806a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 96,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18448381/preview-03.webp",
+          "alt": "Included resource: AC9M6N09 teaching slides preview: Identify information needed for a mathematical model",
+          "caption": "Included resource: Identify information needed for a mathematical model",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18448381/preview-05.webp",
+          "alt": "Included resource: AC9M6N09 teaching slides preview: Compare costs and savings over the same time",
+          "caption": "Included resource: Compare costs and savings over the same time",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18448381/preview-07.webp",
+          "alt": "Included resource: AC9M6N09 teaching slides preview: Model a percentage discount",
+          "caption": "Included resource: Model a percentage discount",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18448455/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18448455",
+        "productId": "18448381",
+        "title": "Year 6 Mathematical Modelling PowerPoint Slides | AC9M6N09",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Mathematical-Modelling-Bundle-Slides-Worksheets-AC9M6N09-18448455",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "6565aeef0eb486772184b4683aeaedf2824a235eb5bf6e3f445c39b82743806a",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Mathematical-Modelling-PowerPoint-Slides-AC9M6N09-18448381",
+        "nativePreviewRoute": "/Preview/Year-6-Mathematical-Modelling-96-PowerPoint-Teaching-Slides-AC9M6N09-18448381"
+      }
+    },
+    {
+      "productId": "18448013",
+      "code": "AC9M6N08",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6N08.pdf",
+        "sha256": "318c5998f2a44760857d076d0493d822e00723fb1c9e81c8015c99711c8f5d1b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 88,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18447852/preview-03.webp",
+          "alt": "Included resource: AC9M6N08 teaching slides preview: Round using two number lines",
+          "caption": "Included resource: Round using two number lines",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18447852/preview-05.webp",
+          "alt": "Included resource: AC9M6N08 teaching slides preview: Compare fraction and percentage benchmarks",
+          "caption": "Included resource: Compare fraction and percentage benchmarks",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18447852/preview-07.webp",
+          "alt": "Included resource: AC9M6N08 teaching slides preview: Estimate a discount",
+          "caption": "Included resource: Estimate a discount",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18448013/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18448013",
+        "productId": "18447852",
+        "title": "Year 6 Estimation Slides | Fractions, Decimals & Percentages | AC9M6N08",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Estimation-Bundle-Slides-Worksheets-AC9M6N08-18448013",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "318c5998f2a44760857d076d0493d822e00723fb1c9e81c8015c99711c8f5d1b",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Estimation-Slides-Fractions-Decimals-Percentages-AC9M6N08-18447852",
+        "nativePreviewRoute": "/Preview/ear-6-Estimation-Fractions-Decimals-Percentages-88-Slides-AC9M6N08-18447852"
+      }
+    },
+    {
+      "productId": "18439221",
+      "code": "AC9M6N06",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6N06.pdf",
+        "sha256": "22438833a93f4b93988417ed033913bcb81201501fb30dddc305f743c7afc3cf",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 83,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18439151/preview-03.webp",
+          "alt": "Included resource: AC9M6N06 teaching slides preview: Multiply a decimal by 100",
+          "caption": "Included resource: Multiply a decimal by 100",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18439151/preview-05.webp",
+          "alt": "Included resource: AC9M6N06 teaching slides preview: Use a fact, then a tenfold step",
+          "caption": "Included resource: Use a fact, then a tenfold step",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18439151/preview-07.webp",
+          "alt": "Included resource: AC9M6N06 teaching slides preview: Estimate the total length",
+          "caption": "Included resource: Estimate the total length",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18439221/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18439221",
+        "productId": "18439151",
+        "title": "Year 6 Multiplying & Dividing Decimals Teaching Slides | AC9M6N06",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Multiply-Divide-Decimals-Bundle-Slides-Worksheets-AC9M6N06-18439221",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "22438833a93f4b93988417ed033913bcb81201501fb30dddc305f743c7afc3cf",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Multiplying-Dividing-Decimals-Teaching-Slides-AC9M6N06-18439151",
+        "nativePreviewRoute": "/Preview/Multiplying-Dividing-Decimals-Year-6-83-Teaching-Slides-AC9M6N06-18439151"
+      }
+    },
+    {
+      "productId": "18437764",
+      "code": "AC9M6N05",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6N05.pdf",
+        "sha256": "ab9a6f984c4569c6d01ed11dca771c3baaa48901bceb1a022fd23534c907945a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 86,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18437602/preview-03.webp",
+          "alt": "Included resource: AC9M6N05 teaching slides preview: Add fractions using an overlay",
+          "caption": "Included resource: Add fractions using an overlay",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18437602/preview-05.webp",
+          "alt": "Included resource: AC9M6N05 teaching slides preview: Find a least common denominator",
+          "caption": "Included resource: Find a least common denominator",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18437602/preview-07.webp",
+          "alt": "Included resource: AC9M6N05 teaching slides preview: Guided practice: will the jug spill?",
+          "caption": "Included resource: Guided practice: will the jug spill?",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18437764/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18437764",
+        "productId": "18437602",
+        "title": "Year 6 Adding & Subtracting Fractions Teaching Slides | AC9M6N05",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Adding-Subtracting-Fractions-Bundle-Slides-Worksheets-AC9M6N05-18437764",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "ab9a6f984c4569c6d01ed11dca771c3baaa48901bceb1a022fd23534c907945a",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Adding-Subtracting-Fractions-Teaching-Slides-AC9M6N05-18437602",
+        "nativePreviewRoute": "/Preview/Adding-Subtracting-Fractions-Year-6-86-Teaching-Slides-AC9M6N05-18437602"
+      }
+    },
+    {
+      "productId": "18437647",
+      "code": "AC9M6N04",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6N04.pdf",
+        "sha256": "4d25bc573d7e75e01f8ee794a5c9160079fba662eca8d71ee3e10de87280dae7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 86,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18436512/preview-03.webp",
+          "alt": "Included resource: AC9M6N04 teaching slides preview: Add the same place values, then exchange",
+          "caption": "Included resource: Add the same place values, then exchange",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18436512/preview-05.webp",
+          "alt": "Included resource: AC9M6N04 teaching slides preview: Subtract 4.583 from nine",
+          "caption": "Included resource: Subtract 4.583 from nine",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18436512/preview-07.webp",
+          "alt": "Included resource: AC9M6N04 teaching slides preview: Estimate a difference between decimal measurements",
+          "caption": "Included resource: Estimate a difference between decimal measurements",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18437647/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18437647",
+        "productId": "18436512",
+        "title": "Year 6 Adding & Subtracting Decimals Teaching Slides | AC9M6N04",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Adding-Subtracting-Decimals-Bundle-Slides-Worksheets-AC9M6N04-18437647",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "4d25bc573d7e75e01f8ee794a5c9160079fba662eca8d71ee3e10de87280dae7",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Adding-Subtracting-Decimals-Teaching-Slides-AC9M6N04-18436512",
+        "nativePreviewRoute": "/Preview/Adding-Subtracting-Decimals-Year-6-86-Teaching-Slides-AC9M6N04-18436512"
+      }
+    },
+    {
+      "productId": "18435984",
+      "code": "AC9M6N03",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "SkillrHub_AC9M6N03_Product_Preview.pdf",
+        "sha256": "41f69feb03fa5caa7d2061bf0dccba0adffedf0751a28bf5ba16e7c0a809a195",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 77,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18435934/preview-03.webp",
+          "alt": "Included resource: AC9M6N03 teaching slides preview: Split every unit to rename a fraction",
+          "caption": "Included resource: Split every unit to rename a fraction",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18435934/preview-05.webp",
+          "alt": "Included resource: AC9M6N03 teaching slides preview: Plot fractions beyond one",
+          "caption": "Included resource: Plot fractions beyond one",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18435934/preview-07.webp",
+          "alt": "Included resource: AC9M6N03 teaching slides preview: Order four fractions on one number line",
+          "caption": "Included resource: Order four fractions on one number line",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18435984/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18435984",
+        "productId": "18435934",
+        "title": "Year 6 Equivalent Fractions & Number Lines Teaching Slides | AC9M6N03",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Equivalent-Fractions-Bundle-Slides-Worksheets-AC9M6N03-18435984",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "41f69feb03fa5caa7d2061bf0dccba0adffedf0751a28bf5ba16e7c0a809a195",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Equivalent-Fractions-Number-Lines-Teaching-Slides-AC9M6N03-18435934",
+        "nativePreviewRoute": "/Preview/Year-6-Equivalent-Fractions-Number-Lines-AC9M6N03-77-Teaching-Slides-18435934"
+      }
+    },
+    {
+      "productId": "18435563",
+      "code": "AC9M6N02",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6N02.pdf",
+        "sha256": "3683cd8847f47da3c98bb53255c5b7ce6d47f3d5d08f1b2b34b8b9ccc7479713",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 117,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18435474/preview-03.webp",
+          "alt": "Included resource: AC9M6N02 teaching slides preview: Find all factor pairs of 100",
+          "caption": "Included resource: Find all factor pairs of 100",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18435474/preview-05.webp",
+          "alt": "Included resource: AC9M6N02 teaching slides preview: Compare a square array and two strips",
+          "caption": "Included resource: Compare a square array and two strips",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18435474/preview-07.webp",
+          "alt": "Included resource: AC9M6N02 teaching slides preview: Calculate the square of 17",
+          "caption": "Included resource: Calculate the square of 17",
+          "width": 1200,
+          "height": 742,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18435563/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18435563",
+        "productId": "18435474",
+        "title": "Year 6 Prime, Composite & Square Numbers Teaching Slides | AC9M6N02",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Prime-Composite-Square-Numbers-Bundle-Slides-Worksheets-AC9M6N02-18435563",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "3683cd8847f47da3c98bb53255c5b7ce6d47f3d5d08f1b2b34b8b9ccc7479713",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Prime-Composite-Square-Numbers-Teaching-Slides-AC9M6N02-18435474",
+        "nativePreviewRoute": "/Preview/Year-6-Prime-Composite-Square-Numbers-Teaching-Slides-AC9M6N02-117-Slides-18435474"
+      }
+    },
+    {
+      "productId": "18434416",
+      "code": "AC9M6N01",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "SkillrHub_AC9M6N01_Product_Preview.pdf",
+        "sha256": "d6897f12763cf565cadbc170e964e18ec9227f44f945d5f83aef66b00dc943ff",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 96,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18433717/preview-03.webp",
+          "alt": "Included resource: AC9M6N01 teaching slides preview: Interpret two signed scales for the same location",
+          "caption": "Included resource: Interpret two signed scales for the same location",
+          "width": 1200,
+          "height": 725,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18433717/preview-05.webp",
+          "alt": "Included resource: AC9M6N01 teaching slides preview: Move 12 units right on a number line",
+          "caption": "Included resource: Move 12 units right on a number line",
+          "width": 1200,
+          "height": 725,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18433717/preview-07.webp",
+          "alt": "Included resource: AC9M6N01 teaching slides preview: Read x first, then y",
+          "caption": "Included resource: Read x first, then y",
+          "width": 1200,
+          "height": 725,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18434416/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18434416",
+        "productId": "18433717",
+        "title": "Year 6 Integers & Coordinates Teaching Slides | AC9M6N01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Integers-Coordinates-Bundle-Slides-Worksheets-AC9M6N01-18434416",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "d6897f12763cf565cadbc170e964e18ec9227f44f945d5f83aef66b00dc943ff",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Integers-Coordinates-Teaching-Slides-AC9M6N01-18433717",
+        "nativePreviewRoute": "/Preview/Year-6-Integers-Coordinates-Teaching-Slides-AC9M6N01-96-Slides-18433717"
+      }
+    },
+    {
+      "productId": "18474939",
+      "code": "AC9M6M04",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "AC9M6M04.pdf",
+        "sha256": "0f479ee9d4dba79a100d77fe41c9bac3f40f9f52c0fc29827d83b2f9fd7d088f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 100,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18459056/preview-03.webp",
+          "alt": "Included resource: AC9M6M04 teaching slides preview: Split a rotated right angle",
+          "caption": "Included resource: Split a rotated right angle",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18459056/preview-05.webp",
+          "alt": "Included resource: AC9M6M04 teaching slides preview: Find a reflex angle",
+          "caption": "Included resource: Find a reflex angle",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18459056/preview-07.webp",
+          "alt": "Included resource: AC9M6M04 teaching slides preview: Use a vertically opposite sector",
+          "caption": "Included resource: Use a vertically opposite sector",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18474939/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18474939",
+        "productId": "18459056",
+        "title": "Year 6 Angle Relationships & Unknown Angles PowerPoint Slides | AC9M6M04",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Maths-Term-4-Bundle-Slides-Worksheets-Australian-Curriculum-v9-18474939",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "0f479ee9d4dba79a100d77fe41c9bac3f40f9f52c0fc29827d83b2f9fd7d088f",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Angle-Relationships-Unknown-Angles-PowerPoint-Slides-AC9M6M04-18459056",
+        "nativePreviewRoute": "/Preview/Year-6-Angle-Relationships-Unknown-Angles-100-PowerPoint-Slides-AC9M6M04-18459056"
+      }
+    },
+    {
+      "productId": "18474870",
+      "code": "AC9M6P02",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "SkillrHub_AC9M6P02_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "21b8b7c8906ef1648c5f556c8d4e1e87a95166b918666cc4e6a56aec94a11836",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 79,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18474833/preview-03.webp",
+          "alt": "Included resource: AC9M6P02 teaching slides preview: Keep each chance trial comparable",
+          "caption": "Included resource: Keep each chance trial comparable",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18474833/preview-05.webp",
+          "alt": "Included resource: AC9M6P02 teaching slides preview: Check a tally against trial outcomes",
+          "caption": "Included resource: Check a tally against trial outcomes",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18474833/preview-07.webp",
+          "alt": "Included resource: AC9M6P02 teaching slides preview: Compare expected and observed counts",
+          "caption": "Included resource: Compare expected and observed counts",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18474870/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18474870",
+        "productId": "18474833",
+        "title": "Year 6 Chance Experiments & Simulations PowerPoint Slides | AC9M6P02",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Chance-Experiments-Bundle-Slides-Worksheets-AC9M6P02-18474870",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "21b8b7c8906ef1648c5f556c8d4e1e87a95166b918666cc4e6a56aec94a11836",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Chance-Experiments-Simulations-PowerPoint-Slides-AC9M6P02-18474833",
+        "nativePreviewRoute": "/Preview/Year-6-Chance-Experiments-Simulations-79-PowerPoint-Slides-AC9M6P02-18474833"
+      }
+    },
+    {
+      "productId": "18474546",
+      "code": "AC9M6P01",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "SkillrHub_AC9M6P01_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "2a4b7dede149f0a3b90d7e4e4019ad783cba4b2a9b1a2e7025b0e3b7042c1f9b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 74,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18474513/preview-03.webp",
+          "alt": "Included resource: AC9M6P01 teaching slides preview: Read the probability scale",
+          "caption": "Included resource: Read the probability scale",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18474513/preview-05.webp",
+          "alt": "Included resource: AC9M6P01 teaching slides preview: Compare unequal spinner sectors",
+          "caption": "Included resource: Compare unequal spinner sectors",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18474513/preview-07.webp",
+          "alt": "Included resource: AC9M6P01 teaching slides preview: Compare a fraction and a decimal probability",
+          "caption": "Included resource: Compare a fraction and a decimal probability",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18474546/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18474546",
+        "productId": "18474513",
+        "title": "Year 6 Probability Scales & Estimates PowerPoint Slides | AC9M6P01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Probability-Scales-Estimates-Bundle-Slides-Worksheets-AC9M6P01-18474546",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "2a4b7dede149f0a3b90d7e4e4019ad783cba4b2a9b1a2e7025b0e3b7042c1f9b",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Probability-Scales-Estimates-PowerPoint-Slides-AC9M6P01-18474513",
+        "nativePreviewRoute": "/Preview/Year-6-Probability-Scales-Estimates-74-PowerPoint-Slides-AC9M6P01-18474513"
+      }
+    },
+    {
+      "productId": "18473112",
+      "code": "AC9M6ST03",
+      "format": "bundle-component",
+      "source": {
+        "fileName": "SkillrHub_AC9M6ST03_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "3b0b3a446e3bb384966a11d1a01ab3158b8ba1fa7ec05af1b4a46be9c7094716",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 103,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18473091/preview-03.webp",
+          "alt": "Included resource: AC9M6ST03 teaching slides preview: Refine a statistical question",
+          "caption": "Included resource: Refine a statistical question",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18473091/preview-05.webp",
+          "alt": "Included resource: AC9M6ST03 teaching slides preview: Measure in a consistent way",
+          "caption": "Included resource: Measure in a consistent way",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18473091/preview-07.webp",
+          "alt": "Included resource: AC9M6ST03 teaching slides preview: Choose a suitable data display",
+          "caption": "Included resource: Choose a suitable data display",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18473112/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18473112",
+        "productId": "18473091",
+        "title": "Year 6 Statistical Investigations PowerPoint Slides | AC9M6ST03",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Statistical-Investigations-Bundle-Slides-Worksheets-AC9M6ST03-18473112",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "3b0b3a446e3bb384966a11d1a01ab3158b8ba1fa7ec05af1b4a46be9c7094716",
+        "verifiedAt": "2026-12-28",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-6-Statistical-Investigations-PowerPoint-Slides-AC9M6ST03-18473091",
+        "nativePreviewRoute": "/Preview/Year-6-Statistical-Investigations-103-PowerPoint-Slides-AC9M6ST03-18473091"
+      }
     }
   ]
 }

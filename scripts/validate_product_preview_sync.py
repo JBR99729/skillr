@@ -34,6 +34,8 @@ def main():
     manifest = json.loads((ROOT / "data/tpt-product-preview-manifest.json").read_text())["products"]
     assert len(manifest) == len({p["productId"] for p in manifest})
     assets = set()
+    asset_sources = {}
+    by_manifest = {r['productId']: r for r in manifest}
     topics = set()
     for r in manifest:
         pid = r["productId"]
@@ -41,6 +43,29 @@ def main():
         assert pid in active_ids and p["available"], pid
         assert r["code"] in p["curriculumCodes"], pid
         assert r["source"]["sourceType"] == "seller-product-preview-pdf", pid
+        component = r.get("bundlePreviewComponent")
+        assert component == p.get("bundlePreviewComponent"), pid
+        owner = pid
+        reference_images = None
+        if component:
+            assert p.get("isBundle") and component["bundleProductId"] == pid, pid
+            owner = component["productId"]
+            assert owner != pid and owner in active_ids and owner in by_manifest, pid
+            original = by_manifest[owner]
+            cp = by_id[owner]
+            assert not cp.get("isBundle") and cp["available"] and not original.get("bundlePreviewComponent"), pid
+            assert original["code"] == r["code"] and r["code"] in cp["curriculumCodes"], pid
+            assert component["title"] == cp["title"] and component["listingUrl"] == p["tptUrl"], pid
+            assert component["componentListingUrl"] == cp["tptUrl"], pid
+            assert component["nativePreviewRoute"].startswith("/Preview/") and component["nativePreviewRoute"].endswith("-" + owner), pid
+            assert "?" not in component["nativePreviewRoute"] and "#" not in component["nativePreviewRoute"], pid
+            assert not r.get("topicPreviewUrl"), pid
+            assert component["membershipSource"] == "native-tpt-public-main-preview-product" and component["sourceSha256"] == original["source"]["sha256"], pid
+            assert r["source"] == original["source"], pid
+            reference_images = {a["src"]: a for a in original["images"]}
+            assert len(reference_images) == len(r["images"]), pid
+        else:
+            assert not p.get("isBundle"), pid
         assert re.fullmatch("[a-f0-9]{64}", r["source"]["sha256"]), pid
         assert p["previewSource"] == r["source"] and p["previewImages"] == r["images"], pid
         detail = r["detailUrl"]
@@ -53,10 +78,21 @@ def main():
         assert p["tptUrl"] in parsed.links, pid
         assert f'href="https://skillrhub.com{detail}"' in source, pid
         assert 3 <= len(r["images"]) <= 5, pid
+        assert len({a["src"] for a in r["images"]}) == len(r["images"]), pid
+        if component:
+            assert "Look inside one included resource" in source and "one included resource in this bundle" in source, pid
+            assert set(reference_images) == {a["src"] for a in r["images"]}, pid
         for a in r["images"]:
             src = a["src"]
-            assert src.startswith("/assets/product-previews/" + pid + "/"), pid
-            assert src not in assets, src
+            assert src.startswith("/assets/product-previews/" + owner + "/"), pid
+            if component:
+                original_image = reference_images[src]
+                assert all(a.get(k) == original_image.get(k) for k in ("src","sourcePage","width","height","sourcePanel","sourceCropRect")), src
+                assert a["caption"].startswith("Included resource: ") and a["alt"].startswith("Included resource: "), src
+                assert src not in asset_sources or asset_sources[src] == owner, src
+            else:
+                assert src not in asset_sources or asset_sources[src] == owner, src
+            asset_sources[src] = owner
             assets.add(src)
             assert 1 <= a["sourcePage"] <= r["source"]["sourcePageCount"], src
             assert a["width"] > 0 and a["height"] > 0 and a["alt"].strip() and a["caption"].strip(), src
