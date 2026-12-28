@@ -22,6 +22,12 @@ class PrioritySEOTests(unittest.TestCase):
         self.assertIn('href="/lesson/"', result)
         self.assertEqual(repair_actions(result, {}), result)
 
+    def test_verified_local_free_sample_label_is_preserved(self):
+        from normalize_resource_messaging import transform
+        source = '<a href="/products/tpt-17881860/">Try the free Year 1 addition and subtraction worksheet sample</a>'
+        self.assertEqual(transform(source, 'example.html'), source)
+        self.assertNotEqual(transform('<p>Free worksheets</p>', 'example.html'), '<p>Free worksheets</p>')
+
     def test_all_worksheet_rows_match_published_bank_availability(self):
         banks = {b['code']: b for b in json.loads((ROOT / 'data/app-question-banks.json').read_text())['codes']}
         rows = 0

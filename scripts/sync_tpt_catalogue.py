@@ -73,7 +73,7 @@ for row in rows:
         p = old[pid]
     p.update(title=title, tptUrl=row['url'], free=free, tptObservedAt='2026-10-08')
     if not p['url'].startswith('/'):
-        p['url'] = f"/products/{p['id']}/"
+        p['url'] = p.get('previewUrl') or f"/products/{p['id']}/"
     if price is None:
         p.pop('price', None)
     else:

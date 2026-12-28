@@ -52,7 +52,9 @@ def main():
     for name, market, kind in [('products/index.html', '', ''), ('us-resources/index.html', 'us', ''), ('teach-and-explain.html', '', 'slides')]:
         parser = Cards((ROOT / name).read_text())
         assert not [pid for pid, n in Counter(parser.ids).items() if n > 1], ('Duplicate visible product cards', name)
-        expected = {sync.pid(p) for p in products if p.get('available') and p.get('market') in ('au', 'us') and (not market or p.get('market') == market) and (not kind or sync.resource_format(p) == kind)}
+        # Match native_folders: explicitly mapped AU resources also belong in the US view.
+        # The exact-set assertion still rejects any missing or unrelated listing.
+        expected = {sync.pid(p) for p in products if p.get('available') and p.get('market') in ('au', 'us') and (not market or p.get('market') == market or (market == 'us' and p.get('usCurriculumCodes'))) and (not kind or sync.resource_format(p) == kind)}
         assert set(parser.ids) == expected, ('Static folder catalogue differs from live folder data', name)
     print(json.dumps({'store_listings_covered': len(observed['products']), 'new_products_checked': len(report['addedIds']),
                       'duplicate_listing_ids': 0, 'duplicate_visible_cards': 0, 'reciprocal_topic_links': 'passed',

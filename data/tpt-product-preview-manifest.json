@@ -1,0 +1,908 @@
+{
+  "version": 1,
+  "sourcePolicy": "Verified seller promotional previews only, not buyer files, test papers, or answer keys; exact SKU and curriculum.",
+  "products": [
+    {
+      "productId": "18972645",
+      "code": "8.EE.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_8EEA1_Properties_of_Integer_Exponents_Product_Preview.pdf",
+        "sha256": "e7a1615d703fd1fd5efa8034288ec6a24a4f4c29db77787409f05bdd5e92b79e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "resourceSlideCount": 94,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18972645/preview-02.webp",
+          "alt": "8.EE.A.1 teaching slides preview: Combine powers with the same base",
+          "caption": "Combine powers with the same base",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18972645/preview-04.webp",
+          "alt": "8.EE.A.1 teaching slides preview: Explain a reciprocal of a fractional base",
+          "caption": "Explain a reciprocal of a fractional base",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18972645/preview-06.webp",
+          "alt": "8.EE.A.1 teaching slides preview: Choose an exponent rule for a mixed expression",
+          "caption": "Choose an exponent rule for a mixed expression",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18972645/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18972910",
+      "code": "8.EE.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_8EEA2_Square_Roots_and_Cube_Roots_Product_Preview.pdf",
+        "sha256": "2f42c4ee1f7418a7adb9ffd109ed1149a6915b3aba062909345ef3866b902414",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "resourceSlideCount": 100,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18972910/preview-02.webp",
+          "alt": "8.EE.A.2 teaching slides preview: Take a principal square root, then the opposite",
+          "caption": "Take a principal square root, then the opposite",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18972910/preview-04.webp",
+          "alt": "8.EE.A.2 teaching slides preview: Both signs solve a square equation",
+          "caption": "Both signs solve a square equation",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18972910/preview-06.webp",
+          "alt": "8.EE.A.2 teaching slides preview: Model why odd times odd is odd",
+          "caption": "Model why odd times odd is odd",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18972910/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18973756",
+      "code": "8.EE.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_8EEA3_Estimate_and_Compare_with_Powers_of_Ten_Product_Preview.pdf",
+        "sha256": "a5ea637206e0160d11acd353c205e6901cccf1577a9e3724028b991bea873a31",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "resourceSlideCount": 84,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18973756/preview-02.webp",
+          "alt": "8.EE.A.3 teaching slides preview: Place powers of ten on a scale ladder",
+          "caption": "Place powers of ten on a scale ladder",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18973756/preview-04.webp",
+          "alt": "8.EE.A.3 teaching slides preview: Estimate a large count to one significant digit",
+          "caption": "Estimate a large count to one significant digit",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18973756/preview-06.webp",
+          "alt": "8.EE.A.3 teaching slides preview: Compare counts using a common power of ten",
+          "caption": "Compare counts using a common power of ten",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18973756/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18974152",
+      "code": "8.EE.A.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_8EEA4_Calculate_with_Scientific_Notation_Product_Preview.pdf",
+        "sha256": "4b7160a35253e177da7f0ca9f2c663d7853ffe8cd76e4bb6ac8052cd371b7a17",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "resourceSlideCount": 93,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18974152/preview-02.webp",
+          "alt": "8.EE.A.4 teaching slides preview: Add quantities written using a common power",
+          "caption": "Add quantities written using a common power",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18974152/preview-04.webp",
+          "alt": "8.EE.A.4 teaching slides preview: Multiply in scientific notation and normalize",
+          "caption": "Multiply in scientific notation and normalize",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18974152/preview-06.webp",
+          "alt": "8.EE.A.4 teaching slides preview: Add a decimal and scientific notation",
+          "caption": "Add a decimal and scientific notation",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18974152/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18984130",
+      "code": "8.F.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_8FA1_Functions_Inputs_Outputs_and_Graphs_Product_Preview.pdf",
+        "sha256": "0768069a51ea4152506c998e5671fd23d281d7c3e32b4ed9483049c06488c1e6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "resourceSlideCount": 98,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18984130/preview-03.webp",
+          "alt": "8.F.A.1 teaching slides preview: Identify an input with two different outputs",
+          "caption": "Identify an input with two different outputs",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18984130/preview-06.webp",
+          "alt": "8.F.A.1 teaching slides preview: Evaluate a two-step rule and form ordered pairs",
+          "caption": "Evaluate a two-step rule and form ordered pairs",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18984130/preview-10.webp",
+          "alt": "8.F.A.1 teaching slides preview: Repair a missing output in a mapping",
+          "caption": "Repair a missing output in a mapping",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18984130/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18974590",
+      "code": "HSN.Q.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_HSNQA1_Units_Formulas_and_Graph_Scales_Product_Preview.pdf",
+        "sha256": "891376632fcca69361af2ac1165d1e6639c0be046054466955210e637417c4ec",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "resourceSlideCount": 82,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18974590/preview-02.webp",
+          "alt": "HSN.Q.A.1 teaching slides preview: Convert kilograms to grams using units",
+          "caption": "Convert kilograms to grams using units",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18974590/preview-04.webp",
+          "alt": "HSN.Q.A.1 teaching slides preview: Explain the squared conversion factor for area",
+          "caption": "Explain the squared conversion factor for area",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18974590/preview-06.webp",
+          "alt": "HSN.Q.A.1 teaching slides preview: Interpret a graph using its scale and reference points",
+          "caption": "Interpret a graph using its scale and reference points",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18974590/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18974860",
+      "code": "HSN.Q.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_HSNQA2_Defining_Quantities_for_Descriptive_Modeling_Product_Preview.pdf",
+        "sha256": "afb509b948c7afd859ceb3640acac09c2b255668a791901a026ac3c377a7611e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "resourceSlideCount": 82,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18974860/preview-02.webp",
+          "alt": "HSN.Q.A.2 teaching slides preview: Define a counting rule for bee visits",
+          "caption": "Define a counting rule for bee visits",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18974860/preview-04.webp",
+          "alt": "HSN.Q.A.2 teaching slides preview: Compare coating volume per square metre",
+          "caption": "Compare coating volume per square metre",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18974860/preview-06.webp",
+          "alt": "HSN.Q.A.2 teaching slides preview: Model a walking route using distance and rates",
+          "caption": "Model a walking route using distance and rates",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18974860/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18983275",
+      "code": "HSN.Q.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_HSNQA3_Measurement_Accuracy_and_Precision_Product_Preview.pdf",
+        "sha256": "6ecbdd96cd3d394938c01d9c9c72b5ed092752657a409ee4f06baf54a1f49ba1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "resourceSlideCount": 73,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18983275/preview-02.webp",
+          "alt": "HSN.Q.A.3 teaching slides preview: Compare reporting steps on measuring instruments",
+          "caption": "Compare reporting steps on measuring instruments",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18983275/preview-04.webp",
+          "alt": "HSN.Q.A.3 teaching slides preview: Explain a rounding interval using halfway values",
+          "caption": "Explain a rounding interval using halfway values",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18983275/preview-06.webp",
+          "alt": "HSN.Q.A.3 teaching slides preview: Compare absolute and percent error",
+          "caption": "Compare absolute and percent error",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18983275/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18972809",
+      "code": "HSN.RN.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_HSNRNA1_Rational_Exponents_Product_Preview.pdf",
+        "sha256": "dd57f25738b0b0a4dce624c8354a5e7b53f3cfc4ef97a9f6649d589c71449683",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "resourceSlideCount": 73,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18972809/preview-02.webp",
+          "alt": "HSN.RN.A.1 teaching slides preview: Explain an nth root using exponent rules",
+          "caption": "Explain an nth root using exponent rules",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18972809/preview-04.webp",
+          "alt": "HSN.RN.A.1 teaching slides preview: Compare root-first and power-first approaches",
+          "caption": "Compare root-first and power-first approaches",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18972809/preview-06.webp",
+          "alt": "HSN.RN.A.1 teaching slides preview: Check the domain when the base is zero",
+          "caption": "Check the domain when the base is zero",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18972809/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18973233",
+      "code": "HSN.RN.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_HSNRNA2_Radicals_and_Rational_Exponents_Product_Preview.pdf",
+        "sha256": "e45df7196017d00a2e90fd401c834a8e89909a5ad1fd29bf8e8c61b4e3ea86eb",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "resourceSlideCount": 78,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18973233/preview-02.webp",
+          "alt": "HSN.RN.A.2 teaching slides preview: Connect radical and rational exponent notation",
+          "caption": "Connect radical and rational exponent notation",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18973233/preview-04.webp",
+          "alt": "HSN.RN.A.2 teaching slides preview: Subtract a negative exponent",
+          "caption": "Subtract a negative exponent",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18973233/preview-06.webp",
+          "alt": "HSN.RN.A.2 teaching slides preview: Extract a perfect square and retain absolute value",
+          "caption": "Extract a perfect square and retain absolute value",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18973233/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "17979605",
+      "code": "AC9M2A01",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_AC9M2A01_Teaching_Slides_TPT_Preview.pdf",
+        "sha256": "030f523a650933ea794bde0301e5e1655d7369431883b7206fc6d94a9bad40bc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "resourceSlideCount": 50,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17979605/preview-03.webp",
+          "alt": "AC9M2A01 teaching slides preview: Recognise pattern vocabulary and rules",
+          "caption": "Recognise pattern vocabulary and rules",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17979605/preview-05.webp",
+          "alt": "AC9M2A01 teaching slides preview: Count a growing visual pattern",
+          "caption": "Count a growing visual pattern",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17979605/preview-07.webp",
+          "alt": "AC9M2A01 teaching slides preview: Explain a shrinking pattern",
+          "caption": "Explain a shrinking pattern",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-17979605/",
+      "topicPreviewUrl": "/year2/maths/ac9m2a01-recognise-describe-and-create-additive-patterns-that-increase/"
+    },
+    {
+      "productId": "17980541",
+      "code": "AC9M2A02",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_AC9M2A02_Teaching_Slides_TPT_Preview.pdf",
+        "sha256": "a80747e16b5ea34be68ae85e81b94affaf45107fc6769616ca3b9e3afd4e6d3c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "resourceSlideCount": 80,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17980541/preview-03.webp",
+          "alt": "AC9M2A02 teaching slides preview: Model double seven with equal groups",
+          "caption": "Model double seven with equal groups",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17980541/preview-05.webp",
+          "alt": "AC9M2A02 teaching slides preview: Bridge through ten to add 8 and 5",
+          "caption": "Bridge through ten to add 8 and 5",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17980541/preview-07.webp",
+          "alt": "AC9M2A02 teaching slides preview: Use addition to explain subtraction",
+          "caption": "Use addition to explain subtraction",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-17980541/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "17989547",
+      "code": "AC9M2M02",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_AC9M2M02_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "ee6d843905ea36fad2ba502e2f22b03fcb92e15a8763419c922722034052ec48",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "resourceSlideCount": 76,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17989547/preview-03.webp",
+          "alt": "AC9M2M02 teaching slides preview: Recognise one half of a square",
+          "caption": "Recognise one half of a square",
+          "width": 1200,
+          "height": 750,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17989547/preview-05.webp",
+          "alt": "AC9M2M02 teaching slides preview: Check whether a fold makes equal parts",
+          "caption": "Check whether a fold makes equal parts",
+          "width": 1200,
+          "height": 750,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17989547/preview-07.webp",
+          "alt": "AC9M2M02 teaching slides preview: Explain whether two eighths can be called one half",
+          "caption": "Explain whether two eighths can be called one half",
+          "width": 1200,
+          "height": 750,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-17989547/",
+      "topicPreviewUrl": "/year2/maths/ac9m2m02-common-uses-and-represent-halves-quarters-and-eighths-in/"
+    },
+    {
+      "productId": "17990874",
+      "code": "AC9M2M04",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_AC9M2M04_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "e81f2c0db12a4ed5e483fa4fb9fc1e856e885152e4951853baafcac83f22f6aa",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "resourceSlideCount": 74,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17990874/preview-03.webp",
+          "alt": "AC9M2M04 teaching slides preview: Identify the goals of reading an analogue clock",
+          "caption": "Identify the goals of reading an analogue clock",
+          "width": 1200,
+          "height": 788,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17990874/preview-05.webp",
+          "alt": "AC9M2M04 teaching slides preview: Read twelve o’clock by checking both hands",
+          "caption": "Read twelve o’clock by checking both hands",
+          "width": 1200,
+          "height": 788,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17990874/preview-07.webp",
+          "alt": "AC9M2M04 teaching slides preview: Explain a quarter-turn as fifteen minutes",
+          "caption": "Explain a quarter-turn as fifteen minutes",
+          "width": 1200,
+          "height": 788,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-17990874/",
+      "topicPreviewUrl": "/year2/maths/ac9m2m04-and-read-the-time-represented-on-an-analog-clock-to/"
+    },
+    {
+      "productId": "17991721",
+      "code": "AC9M2M05",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_AC9M2M05_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "9f780e22ea2e76758b8f26fc556a781750f8d061dc50504c8108fb3a5e4db443",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 18,
+        "resourceSlideCount": 79,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17991721/preview-03.webp",
+          "alt": "AC9M2M05 teaching slides preview: Show a turn around a fixed pivot",
+          "caption": "Show a turn around a fixed pivot",
+          "width": 1200,
+          "height": 827,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17991721/preview-05.webp",
+          "alt": "AC9M2M05 teaching slides preview: Follow a clockwise quarter-turn from left to up",
+          "caption": "Follow a clockwise quarter-turn from left to up",
+          "width": 1200,
+          "height": 827,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17991721/preview-07.webp",
+          "alt": "AC9M2M05 teaching slides preview: Describe a three-quarter turn",
+          "caption": "Describe a three-quarter turn",
+          "width": 1200,
+          "height": 827,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-17991721/",
+      "topicPreviewUrl": "/year2/maths/ac9m2m05-identify-describe-and-demonstrate-quarter-half-three-quarter/"
+    },
+    {
+      "productId": "17969415",
+      "code": "AC9M2N05",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_AC9M2N05_Teaching_Slides_TPT_Preview.pdf",
+        "sha256": "55537b4baea3aa6cbeb631f2cdb22ac286890f50f954007a391773a6a9651b8a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 48,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17969415/preview-03.webp",
+          "alt": "AC9M2N05 teaching slides preview: Identify equal groups",
+          "caption": "Identify equal groups",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17969415/preview-05.webp",
+          "alt": "AC9M2N05 teaching slides preview: Use four groups of three to model multiplication",
+          "caption": "Use four groups of three to model multiplication",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17969415/preview-07.webp",
+          "alt": "AC9M2N05 teaching slides preview: Partition an array without changing its total",
+          "caption": "Partition an array without changing its total",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-17969415/",
+      "topicPreviewUrl": "/year2/maths/ac9m2n05-multiply-and-divide-by-one-digit-numbers-using-repeated/"
+    },
+    {
+      "productId": "17970718",
+      "code": "AC9M2N06",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_AC9M2N06_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "ba1caf688e77ca806ff2d7f6bce945645dec5977b1a2027f44a9ed933256c895",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "resourceSlideCount": 50,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17970718/preview-03.webp",
+          "alt": "AC9M2N06 teaching slides preview: Model subtraction with crayons",
+          "caption": "Model subtraction with crayons",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17970718/preview-05.webp",
+          "alt": "AC9M2N06 teaching slides preview: Model multiplication with tables and chairs",
+          "caption": "Model multiplication with tables and chairs",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17970718/preview-07.webp",
+          "alt": "AC9M2N06 teaching slides preview: Read prices and add a shop total",
+          "caption": "Read prices and add a shop total",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-17970718/",
+      "topicPreviewUrl": "/year2/maths/ac9m2n06-mathematical-modelling-to-solve-practical-problems-involving/"
+    },
+    {
+      "productId": "17992472",
+      "code": "AC9M2SP02",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_AC9M2SP02_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "1759f43efa3caf04827f8eb5e6a186df85d6ddb3866c149562ffb0fe32dc17de",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "resourceSlideCount": 93,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17992472/preview-03.webp",
+          "alt": "AC9M2SP02 teaching slides preview: Overview of four sample teaching models",
+          "caption": "Overview of four sample teaching models",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17992472/preview-05.webp",
+          "alt": "AC9M2SP02 teaching slides preview: Use a plan and its library key",
+          "caption": "Use a plan and its library key",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17992472/preview-07.webp",
+          "alt": "AC9M2SP02 teaching slides preview: Find a missing direction on a grid",
+          "caption": "Find a missing direction on a grid",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-17992472/",
+      "topicPreviewUrl": "/year2/maths/ac9m2sp02-locate-positions-in-two-dimensional-representations-of-a/"
+    },
+    {
+      "productId": "17993354",
+      "code": "AC9M2ST02",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_AC9M2ST02_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "f6024b328b919a15ac48ccc3817df75f950491c3c842d4e95814b566cca8bae3",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 68,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17993354/preview-03.webp",
+          "alt": "AC9M2ST02 teaching slides preview: Overview of sample data and graph models",
+          "caption": "Overview of sample data and graph models",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17993354/preview-05.webp",
+          "alt": "AC9M2ST02 teaching slides preview: Show a zero category on a bar graph",
+          "caption": "Show a zero category on a bar graph",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17993354/preview-07.webp",
+          "alt": "AC9M2ST02 teaching slides preview: Move a vote and preserve the total",
+          "caption": "Move a vote and preserve the total",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-17993354/",
+      "topicPreviewUrl": "/year2/maths/ac9m2st02-different-graphical-representations-of-data-using-software/"
+    },
+    {
+      "productId": "18449115",
+      "code": "AC9M6A01",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_AC9M6A01_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "313f20b1cf9d4b9bdce16edfa3bf44a723c8edcfb81bd564ac122141642d9ba0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 94,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18449115/preview-03.webp",
+          "alt": "AC9M6A01 teaching slides preview: Count growing groups and the fixed part of a pattern",
+          "caption": "Count growing groups and the fixed part of a pattern",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18449115/preview-05.webp",
+          "alt": "AC9M6A01 teaching slides preview: Check how many columns were added",
+          "caption": "Check how many columns were added",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18449115/preview-07.webp",
+          "alt": "AC9M6A01 teaching slides preview: Continue a decimal pattern using a spreadsheet",
+          "caption": "Continue a decimal pattern using a spreadsheet",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18449115/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18449738",
+      "code": "AC9M6A02",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_AC9M6A02_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "c1fb15108c1eee3b4c7bfd98212983f49a2e5cfa4e91e7e6d273c523c0d0158b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 100,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18449738/preview-03.webp",
+          "alt": "AC9M6A02 teaching slides preview: Compare calculations with and without brackets",
+          "caption": "Compare calculations with and without brackets",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18449738/preview-05.webp",
+          "alt": "AC9M6A02 teaching slides preview: Find a missing number using the reverse path",
+          "caption": "Find a missing number using the reverse path",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18449738/preview-07.webp",
+          "alt": "AC9M6A02 teaching slides preview: Write an equation from a two-stage situation",
+          "caption": "Write an equation from a two-stage situation",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18449738/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18450105",
+      "code": "AC9M6A03",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_AC9M6A03_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "543fb5cc0608396a6ab76474295df51d13987cbe917928a7dc632563fd581dff",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourceSlideCount": 100,
+        "reviewedAt": "2026-12-28"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18450105/preview-03.webp",
+          "alt": "AC9M6A03 teaching slides preview: Compare two different orders of operations",
+          "caption": "Compare two different orders of operations",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18450105/preview-05.webp",
+          "alt": "AC9M6A03 teaching slides preview: Trace a decimal loop with a stopping rule",
+          "caption": "Trace a decimal loop with a stopping rule",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18450105/preview-07.webp",
+          "alt": "AC9M6A03 teaching slides preview: Filter a range of numbers for multiples",
+          "caption": "Filter a range of numbers for multiples",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18450105/",
+      "topicPreviewUrl": null
+    }
+  ]
+}

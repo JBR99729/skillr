@@ -107,6 +107,10 @@
     const action = element('a', product.free ? 'Free sample on TpT ↗' : 'View price on TpT ↗', 'button');
     action.href = product.tptUrl; action.target = '_blank'; action.rel = 'noopener noreferrer';
     article.append(link, element('p', product.yearLabel + ' · ' + kind, 'small'), action);
+    const detailUrl = product.previewUrl || product.url;
+    if (product.previewImages?.length && detailUrl?.startsWith('/products/') && detailUrl.endsWith('/')) {
+      const preview = element('a', 'Look inside'); preview.href = detailUrl; article.append(preview);
+    }
     return article;
   }
 

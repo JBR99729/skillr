@@ -140,9 +140,10 @@
     if (product.description) body.append(make('p', product.description, 'shop-card-description'));
     const actions = make('div', '', 'shop-card-actions');
     actions.append(marketplaceLink(product.free ? 'Get free sample on TpT' : 'View price on TpT', 'shop-button'));
-    if (product.url?.startsWith('/products/') && product.url.endsWith('/')) {
-      const details = make('a', 'Resource details', 'shop-secondary');
-      details.href = product.url;
+    const detailUrl = product.previewUrl || product.url;
+    if (detailUrl?.startsWith('/products/') && detailUrl.endsWith('/')) {
+      const details = make('a', product.previewImages?.length ? 'Look inside' : 'Resource details', 'shop-secondary');
+      details.href = detailUrl;
       actions.append(details);
     }
     body.append(actions);

@@ -82,10 +82,10 @@ def product_block(p, source):
         body += '<ul>' + ''.join('<li>' + ESC(x) + '</li>' for x in includes) + '</ul>'
     previews = p.get('previewImages', [])
     if previews:
-        body += '<h3>Look inside</h3><p>Selected pages from this resource. The complete pack is sold separately.</p><div class="product-page-previews">'
+        body += '<h3>Look inside</h3><p>Selected promotional samples from this resource. The complete resource is available on TpT.</p><div class="product-page-previews">'
         for image in previews:
             assert (ROOT / image['src'].lstrip('/')).is_file(), image
-            body += '<figure><a href="' + ESC(image['src'], quote=True) + '"><img src="' + ESC(image['src'], quote=True) + '" alt="' + ESC(image['alt'], quote=True) + '" width="620" height="877" loading="lazy"></a><figcaption>' + ESC(image['alt']) + '</figcaption></figure>'
+            body += '<figure><a href="' + ESC(image['src'], quote=True) + '"><img src="' + ESC(image['src'], quote=True) + '" alt="' + ESC(image['alt'], quote=True) + '" width="' + str(int(image.get('width', 620))) + '" height="' + str(int(image.get('height', 877))) + '" loading="lazy" decoding="async"></a><figcaption>' + ESC(image.get('caption', image['alt'])) + '</figcaption></figure>'
         body += '</div>'
     body += '<p><a href="' + ESC(p['tptUrl'], quote=True) + '" target="_blank" rel="noopener noreferrer">View the full preview and current price on TpT →</a></p></section>'
     return '<!-- priority-product-details:start -->' + body + '<!-- priority-product-details:end -->'
@@ -105,7 +105,7 @@ def repair_products():
         if re.match(r'^0\s*[—–-]', old) and row:
             p['description'] = listing_description(row)
         p['verifiedListingFacts'] = product_facts(p, row)
-        target = ROOT / p['url'].lstrip('/') / 'index.html'
+        target = ROOT / (p.get('previewUrl') or p['url']).lstrip('/') / 'index.html'
         if not target.is_file():
             continue
         before = target.read_text(); source = before
