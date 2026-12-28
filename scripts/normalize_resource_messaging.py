@@ -24,6 +24,8 @@ PAID = [p for p in CATALOGUE if p.get('available') and p.get('hasPrintables')
         and p.get('tptUrl', '').startswith('https://www.teacherspayteachers.com/Product/')]
 SAMPLE_ROUTES = {p['url'].rstrip('/') + '/index.html' for p in CATALOGUE
                  if p.get('free') or str(p.get('price', '')) == '0'}
+FREE_SAMPLE_URLS = {urlparse(p.get('url', '')).path.rstrip('/') for p in CATALOGUE
+                    if p.get('available') and p.get('free') and p.get('url', '').startswith('/products/')}
 PRODUCT_COPY = {html.unescape(p.get(k, '')).strip() for p in CATALOGUE
                 for k in ('title', 'description') if p.get(k)}
 TOKEN = re.compile(r'<!--[\s\S]*?-->|<script\b[^>]*>[\s\S]*?</script>|<style\b[^>]*>[\s\S]*?</style>|<[^>]+>', re.I)
@@ -189,6 +191,17 @@ def transform(source, name):
     source = re.sub(r'<!-- free-tpt-samples:start -->[\s\S]*?<!-- free-tpt-samples:end -->', protect, source)
     source = re.sub(r'<article\b[^>]*class=["\'][^"\']*\bproduct-card\b[^"\']*["\'][^>]*>[\s\S]*?</article>', protect, source, flags=re.I)
     source = re.sub(r'<a\b[^>]*href=["\']https://www\.teacherspayteachers\.com/[^"\']+["\'][^>]*>[\s\S]*?</a>', protect, source, flags=re.I)
+    # A first-party detail link can identify an actual free marketplace sample.
+    # Keep that verified sample's label free, just as we do a direct TpT URL.
+    def preserve_local_sample(m):
+        a = ATTR.search(m[1])
+        if not a:
+            return m[0]
+        u = urlparse(html.unescape(a[3]))
+        if u.netloc in ('', 'skillrhub.com', 'www.skillrhub.com') and u.path.rstrip('/') in FREE_SAMPLE_URLS:
+            return protect(m)
+        return m[0]
+    source = ANCHOR.sub(preserve_local_sample, source)
     pieces = []; pos = 0
     for token in TOKEN.finditer(source):
         text = source[pos:token.start()]
