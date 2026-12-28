@@ -9943,6 +9943,2009 @@
         "sourceSha256": "0768069a51ea4152506c998e5671fd23d281d7c3e32b4ed9483049c06488c1e6",
         "verifiedAt": "2026-12-29"
       }
+    },
+    {
+      "productId": "17878639",
+      "code": "AC9S1U03",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1PushesandPullsWorksheetsandTestScienceAC9S1U0317878639.pdf",
+        "sha256": "6c17139be8d22cb3d6306ecd0d59fd0ef92d8ba8e9980672998c1aff45f838cc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "resourcePageCount": 49,
+        "reviewedAt": "2026-12-29"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17878639/preview-05.webp",
+          "alt": "AC9S1U03 resource preview: Force strength, direction, motion and shape",
+          "caption": "Force strength, direction, motion and shape",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17878639/preview-08.webp",
+          "alt": "AC9S1U03 resource preview: Use arrows to interpret force direction",
+          "caption": "Use arrows to interpret force direction",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/17878639/preview-09.webp",
+          "alt": "AC9S1U03 resource preview: Predict and draw changes in shape",
+          "caption": "Predict and draw changes in shape",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/year-1-pushes-pulls-worksheets/",
+      "topicPreviewUrl": "/year1/science/ac9s1u03-pushes-and-pulls/"
+    },
+    {
+      "productId": "17877705",
+      "code": "AC9S1U02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1WeatherSeasonsWorksheetsandTestScienceAC9S1U0217877705.pdf",
+        "sha256": "c9607b4dec71336aba9de17af6262e707e1eda0a4d70b57d125f9e3271f592b2",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "resourcePageCount": 50,
+        "reviewedAt": "2026-12-29"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17877705/preview-03.webp",
+          "alt": "AC9S1U02 resource preview: Illustrated weather vocabulary and concepts",
+          "caption": "Illustrated weather vocabulary and concepts",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17877705/preview-05.webp",
+          "alt": "AC9S1U02 resource preview: Weather tools and a three-day sky record",
+          "caption": "Weather tools and a three-day sky record",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17877705/preview-06.webp",
+          "alt": "AC9S1U02 resource preview: Seasonal effects on plants and clothing",
+          "caption": "Seasonal effects on plants and clothing",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/year-1-weather-seasons-worksheets/",
+      "topicPreviewUrl": "/year1/science/ac9s1u02-daily-and-seasonal-changes/"
+    },
+    {
+      "productId": "17869034",
+      "code": "AC9S1U01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1SciencePlantsAnimalsNeeds6DayWorksheetsTestAC9S1U0117869034.pdf",
+        "sha256": "fe949ec6888ad1fbf0b523f9e2c859b05978e30d1c8470d9dede171086fc2b66",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "resourcePageCount": 53,
+        "reviewedAt": "2026-12-29"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17869034/preview-03.webp",
+          "alt": "AC9S1U01 resource preview: Picture vocabulary for living things",
+          "caption": "Picture vocabulary for living things",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17869034/preview-04.webp",
+          "alt": "AC9S1U01 resource preview: Identify what animals need",
+          "caption": "Identify what animals need",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/17869034/preview-05.webp",
+          "alt": "AC9S1U01 resource preview: Identify what plants need",
+          "caption": "Identify what plants need",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/year-1-plants-animals-needs/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "17893030",
+      "code": "AC9E1LE01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1StoryElementsWorksheetsCharactersSettingsEventsAC9E1LE0117893030.pdf",
+        "sha256": "67c20c20aadaf70d40c96e1d0e46102f8915990a347142afd22db20aa586746e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 11,
+        "resourcePageCount": 71,
+        "reviewedAt": "2026-12-29"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17893030/preview-05.webp",
+          "alt": "AC9E1LE01 resource preview: Vocabulary and dictation about story elements",
+          "caption": "Vocabulary and dictation about story elements",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17893030/preview-06.webp",
+          "alt": "AC9E1LE01 resource preview: Use words and pictures as character clues",
+          "caption": "Use words and pictures as character clues",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/17893030/preview-07.webp",
+          "alt": "AC9E1LE01 resource preview: Compare and draw story settings",
+          "caption": "Compare and draw story settings",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-17893030/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18039263",
+      "code": "K.CC.B.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoKindergartenCountingCardinalityWorksheetsOneMoreKCCB418039263.pdf",
+        "sha256": "7de704fdb1dbea23b5e7e4353730af98e9c08dd400143886658e6086affa50ae",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 11,
+        "resourcePageCount": 49,
+        "reviewedAt": "2026-12-29"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18039263/preview-02.webp",
+          "alt": "K.CC.B.4 resource preview: Move objects and keep the same total",
+          "caption": "Move objects and keep the same total",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18039263/preview-06.webp",
+          "alt": "K.CC.B.4 resource preview: Count the same group from either end",
+          "caption": "Count the same group from either end",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18039263/preview-08.webp",
+          "alt": "K.CC.B.4 resource preview: Use a frame to show one more",
+          "caption": "Use a frame to show one more",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18039263/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18722823",
+      "code": "HSA.SSE.A.1a",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoAlgebra1InterpretingExpressionsWorksheetsTermsFactorsHSASSEA1ab18722823.pdf",
+        "sha256": "4172863778fa7f16e3503c2115aab8a1060d3d255973b95a26e992424971f125",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "resourcePageCount": 83,
+        "reviewedAt": "2026-12-29"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18722823/preview-06.webp",
+          "alt": "HSA.SSE.A.1a resource preview: Worked examples of terms, coefficients and constants",
+          "caption": "Worked examples of terms, coefficients and constants",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18722823/preview-08.webp",
+          "alt": "HSA.SSE.A.1a resource preview: Worked examples interpreting the factors of a product",
+          "caption": "Worked examples interpreting the factors of a product",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18722823/preview-11.webp",
+          "alt": "HSA.SSE.A.1a resource preview: Interpret components of real-world expressions",
+          "caption": "Interpret components of real-world expressions",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18722823/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18635370",
+      "code": "3.MD.B.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo3rdGradeScaledPictureGraphsandBarGraphsSlides3MDB318635370.pdf",
+        "sha256": "d3cc3eadfa62e2fd92e5cb0e634cf455bb26478712b34498f6e3a11b6e44cd32",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "resourceSlideCount": 96,
+        "reviewedAt": "2026-12-29"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18635370/preview-02.webp",
+          "alt": "3.MD.B.3 resource preview: Draw a scaled picture graph",
+          "caption": "Draw a scaled picture graph",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18635370/preview-03.webp",
+          "alt": "3.MD.B.3 resource preview: Draw a scaled bar graph",
+          "caption": "Draw a scaled bar graph",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18635370/preview-04.webp",
+          "alt": "3.MD.B.3 resource preview: Compare counts in two steps",
+          "caption": "Compare counts in two steps",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18635370/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "17881728",
+      "code": "AC9S1I01",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_Year1_Science_AC9S1I01_TpT_Product_Preview_Flattened.pdf",
+        "sha256": "ac910e12ff1fdb2fe946f749fb962bfba4a5c83ad6f51a9d51bc55d11ccb8156",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 49
+      },
+      "images": [
+        {
+          "sourcePage": 5,
+          "caption": "Included resource: Learn observation, comparison and questioning vocabulary",
+          "src": "/assets/product-previews/17879064/preview-05.webp",
+          "alt": "Included resource: AC9S1I01 worksheet preview: Learn observation, comparison and questioning vocabulary",
+          "width": 1200,
+          "height": 1698
+        },
+        {
+          "sourcePage": 7,
+          "caption": "Included resource: Choose an actual observation",
+          "src": "/assets/product-previews/17879064/preview-07.webp",
+          "alt": "Included resource: AC9S1I01 worksheet preview: Choose an actual observation",
+          "width": 1200,
+          "height": 1698
+        },
+        {
+          "sourcePage": 8,
+          "caption": "Included resource: Practise asking connected questions",
+          "src": "/assets/product-previews/17879064/preview-08.webp",
+          "alt": "Included resource: AC9S1I01 worksheet preview: Practise asking connected questions",
+          "width": 1200,
+          "height": 1698
+        }
+      ],
+      "detailUrl": "/products/tpt-17881728/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "17881728",
+        "productId": "17879064",
+        "title": "Year 1 Science Questions & Predictions Worksheets | AC9S1I01 | VIC VC2S2I01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Science-Inquiry-Bundle-AC9S1I01I06-VIC-VC2S2I01I06-17881728",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Science-Questions-Predictions-Worksheets-AC9S1I01-VIC-VC2S2I01-17879064",
+        "nativePreviewRoute": "/Preview/Year-1-Science-Questions-and-Predictions-Worksheets-and-Test-AC9S1I01-17879064",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "ac910e12ff1fdb2fe946f749fb962bfba4a5c83ad6f51a9d51bc55d11ccb8156",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "17881716",
+      "code": "AC9S1H01",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_Year1_Science_AC9S1H01_TpT_Product_Preview_Flattened.pdf",
+        "sha256": "b0ed54019616c701c0d9cfdc84cbf028bc155d76f5419a06835deb7dde4bc0fe",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 49
+      },
+      "images": [
+        {
+          "sourcePage": 5,
+          "caption": "Included resource: Learn illustrated observation and recording vocabulary",
+          "src": "/assets/product-previews/17878868/preview-05.webp",
+          "alt": "Included resource: AC9S1H01 worksheet preview: Learn illustrated observation and recording vocabulary",
+          "width": 1200,
+          "height": 1698
+        },
+        {
+          "sourcePage": 7,
+          "caption": "Included resource: Practise everyday science decisions",
+          "src": "/assets/product-previews/17878868/preview-07.webp",
+          "alt": "Included resource: AC9S1H01 worksheet preview: Practise everyday science decisions",
+          "width": 1200,
+          "height": 1698
+        },
+        {
+          "sourcePage": 8,
+          "caption": "Included resource: Read an observation record and identify a pattern",
+          "src": "/assets/product-previews/17878868/preview-08.webp",
+          "alt": "Included resource: AC9S1H01 worksheet preview: Read an observation record and identify a pattern",
+          "width": 1200,
+          "height": 1698
+        }
+      ],
+      "detailUrl": "/products/tpt-17881716/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "17881716",
+        "productId": "17878868",
+        "title": "Year 1 Everyday Science Worksheets | AC9S1H01 | VIC VC2S2H02",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Science-Term-4-Bundle-Everyday-Science-Inquiry-AC-v9-VIC-20-17881716",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Everyday-Science-Worksheets-AC9S1H01-VIC-VC2S2H02-17878868",
+        "nativePreviewRoute": "/Preview/Year-1-Science-in-Everyday-Life-Worksheets-and-Test-AC9S1H01-17878868",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "b0ed54019616c701c0d9cfdc84cbf028bc155d76f5419a06835deb7dde4bc0fe",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18697066",
+      "code": "4.NBT.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NBTA1_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "625cfc2d9109be0f9f74f913dc3dd97886d9c76461333af9e9b56fcab0e22d09",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18692366/preview-02.webp",
+          "alt": "Included resource: 4.NBT.A.1 teaching slides preview: Trade ten place-value units for one",
+          "caption": "Included resource: Trade ten place-value units for one",
+          "width": 1200,
+          "height": 750,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18692366/preview-04.webp",
+          "alt": "Included resource: 4.NBT.A.1 teaching slides preview: Compare digits two places apart",
+          "caption": "Included resource: Compare digits two places apart",
+          "width": 1200,
+          "height": 750,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18692366/preview-06.webp",
+          "alt": "Included resource: 4.NBT.A.1 teaching slides preview: Divide 506090 by ten",
+          "caption": "Included resource: Divide 506090 by ten",
+          "width": 1200,
+          "height": 750,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18697066/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18697066",
+        "productId": "18692366",
+        "title": "4th Grade Place Value Teaching Slides | Ten Times the Value | 4.NBT.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Math-Term-1-Bundle-Place-Value-Whole-Number-Operations-18697066",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Place-Value-Teaching-Slides-Ten-Times-the-Value-4NBTA1-18692366",
+        "nativePreviewRoute": "/Preview/4th-Grade-Place-Value-Teaching-Slides-Ten-Times-the-Value-4-NBT-A-1-18692366",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "625cfc2d9109be0f9f74f913dc3dd97886d9c76461333af9e9b56fcab0e22d09",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18697737",
+      "code": "4.NF.B.4",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NFB4_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "ff332a86195d1b8b7c7ba91552d94d5ec52c3df4f2bc8a1e50b6b41abd3714f0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18697719/preview-02.webp",
+          "alt": "Included resource: 4.NF.B.4 teaching slides preview: Build a fraction from copies of a unit fraction",
+          "caption": "Included resource: Build a fraction from copies of a unit fraction",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18697719/preview-04.webp",
+          "alt": "Included resource: 4.NF.B.4 teaching slides preview: Count unit parts in equal groups",
+          "caption": "Included resource: Count unit parts in equal groups",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18697719/preview-06.webp",
+          "alt": "Included resource: 4.NF.B.4 teaching slides preview: Multiply a fraction in a measurement story",
+          "caption": "Included resource: Multiply a fraction in a measurement story",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18697737/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18697737",
+        "productId": "18697719",
+        "title": "4th Grade Multiply Fractions by Whole Numbers Slides | Visual Models | 4.NF.B.4",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Multiply-Fractions-by-Whole-Numbers-Bundle-Models-4NFB4-18697737",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Multiply-Fractions-by-Whole-Numbers-Slides-Visual-Models-4NFB4-18697719",
+        "nativePreviewRoute": "/Preview/4th-Grade-Multiply-Fractions-by-Whole-Numbers-Slides-Visual-Models-4-NF-B-4-18697719",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "ff332a86195d1b8b7c7ba91552d94d5ec52c3df4f2bc8a1e50b6b41abd3714f0",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18705924",
+      "code": "4.NF.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NFA1_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "3ce509c6b3b52ab27f31198acf6911fd559d23b92077e06d6fa903fb21f204f1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 76
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18696851/preview-02.webp",
+          "alt": "Included resource: 4.NF.A.1 teaching slides preview: Split every part into smaller equal parts",
+          "caption": "Included resource: Split every part into smaller equal parts",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18696851/preview-04.webp",
+          "alt": "Included resource: 4.NF.A.1 teaching slides preview: Regroup eighths across two wholes",
+          "caption": "Included resource: Regroup eighths across two wholes",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18696851/preview-06.webp",
+          "alt": "Included resource: 4.NF.A.1 teaching slides preview: Try equivalent tenths and hundredths",
+          "caption": "Included resource: Try equivalent tenths and hundredths",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18705924/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18705924",
+        "productId": "18696851",
+        "title": "4th Grade Equivalent Fractions Slides | Visual Models & Number Lines | 4.NF.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Math-Term-2-Bundle-Fractions-Decimals-Slides-Worksheets-18705924",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Equivalent-Fractions-Slides-Visual-Models-Number-Lines-4NFA1-18696851",
+        "nativePreviewRoute": "/Preview/4th-Grade-Equivalent-Fractions-Slides-Visual-Models-Number-Lines-4-NF-A-1-18696851",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "3ce509c6b3b52ab27f31198acf6911fd559d23b92077e06d6fa903fb21f204f1",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18721318",
+      "code": "5.OA.B.3",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5OAB3_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "a6c5af5fc28775c302c56f1a6bedd0f2c56112038c01c547af2b6a7ce099c694",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 61
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18721263/preview-02.webp",
+          "alt": "Included resource: 5.OA.B.3 teaching slides preview: Model the first move in each pattern",
+          "caption": "Included resource: Model the first move in each pattern",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18721263/preview-04.webp",
+          "alt": "Included resource: 5.OA.B.3 teaching slides preview: Build two patterns together",
+          "caption": "Included resource: Build two patterns together",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18721263/preview-06.webp",
+          "alt": "Included resource: 5.OA.B.3 teaching slides preview: Read one matching position",
+          "caption": "Included resource: Read one matching position",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18721318/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18721318",
+        "productId": "18721263",
+        "title": "5th Grade Number Patterns Slides | Ordered Pairs & Graphs | 5.OA.B.3",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Number-Patterns-Bundle-Ordered-Pairs-Graphs-5OAB3-18721318",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Number-Patterns-Slides-Ordered-Pairs-Graphs-5OAB3-18721263",
+        "nativePreviewRoute": "/Preview/5th-Grade-Number-Patterns-Slides-Ordered-Pairs-Graphs-5-OA-B-3-18721263",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "a6c5af5fc28775c302c56f1a6bedd0f2c56112038c01c547af2b6a7ce099c694",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18712499",
+      "code": "5.OA.A.2",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5OAA2_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "efbfb0a998fdb4992439c85656e7dabaaf23f52b0b79ac095594d56a17000411",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 61
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18712450/preview-02.webp",
+          "alt": "Included resource: 5.OA.A.2 teaching slides preview: Name the four operations and their results",
+          "caption": "Included resource: Name the four operations and their results",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18712450/preview-04.webp",
+          "alt": "Included resource: 5.OA.A.2 teaching slides preview: Attach a next action to the whole group",
+          "caption": "Included resource: Attach a next action to the whole group",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18712450/preview-06.webp",
+          "alt": "Included resource: 5.OA.A.2 teaching slides preview: Interpret a division expression with a grouped divisor",
+          "caption": "Included resource: Interpret a division expression with a grouped divisor",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18712499/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18712499",
+        "productId": "18712450",
+        "title": "5th Grade Numerical Expressions Slides | Write & Interpret | 5.OA.A.2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Numerical-Expressions-Bundle-Write-Interpret-5OAA2-18712499",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Numerical-Expressions-Slides-Write-Interpret-5OAA2-18712450",
+        "nativePreviewRoute": "/Preview/5th-Grade-Numerical-Expressions-Slides-Write-Interpret-5-OA-A-2-18712450",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "efbfb0a998fdb4992439c85656e7dabaaf23f52b0b79ac095594d56a17000411",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18712161",
+      "code": "5.OA.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5OAA1_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "6435c87c03c7e12fa992d6a15e4992cb17f29a3a4419f3857fc9451197629d49",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 73
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18712118/preview-02.webp",
+          "alt": "Included resource: 5.OA.A.1 teaching slides preview: Recognize the three grouping symbols",
+          "caption": "Included resource: Recognize the three grouping symbols",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18712118/preview-04.webp",
+          "alt": "Included resource: 5.OA.A.1 teaching slides preview: Replace the group with its value",
+          "caption": "Included resource: Replace the group with its value",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18712118/preview-06.webp",
+          "alt": "Included resource: 5.OA.A.1 teaching slides preview: Write the next full line of a numerical expression",
+          "caption": "Included resource: Write the next full line of a numerical expression",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18712161/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18712161",
+        "productId": "18712118",
+        "title": "5th Grade Order of Operations Slides | Grouping Symbols | 5.OA.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Order-of-Operations-Bundle-Grouping-Symbols-5OAA1-18712161",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Order-of-Operations-Slides-Grouping-Symbols-5OAA1-18712118",
+        "nativePreviewRoute": "/Preview/5th-Grade-Order-of-Operations-Slides-Grouping-Symbols-5-OA-A-1-18712118",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "6435c87c03c7e12fa992d6a15e4992cb17f29a3a4419f3857fc9451197629d49",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18725989",
+      "code": "5.OA.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5OAA1_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "6435c87c03c7e12fa992d6a15e4992cb17f29a3a4419f3857fc9451197629d49",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 73
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18712118/preview-02.webp",
+          "alt": "Included resource: 5.OA.A.1 teaching slides preview: Recognize the three grouping symbols",
+          "caption": "Included resource: Recognize the three grouping symbols",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18712118/preview-04.webp",
+          "alt": "Included resource: 5.OA.A.1 teaching slides preview: Replace the group with its value",
+          "caption": "Included resource: Replace the group with its value",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18712118/preview-06.webp",
+          "alt": "Included resource: 5.OA.A.1 teaching slides preview: Write the next full line of a numerical expression",
+          "caption": "Included resource: Write the next full line of a numerical expression",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18725989/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18725989",
+        "productId": "18712118",
+        "title": "5th Grade Order of Operations Slides | Grouping Symbols | 5.OA.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Math-Term-1-Bundle-Place-Value-Decimals-Operations-18725989",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Order-of-Operations-Slides-Grouping-Symbols-5OAA1-18712118",
+        "nativePreviewRoute": "/Preview/5th-Grade-Order-of-Operations-Slides-Grouping-Symbols-5-OA-A-1-18712118",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "6435c87c03c7e12fa992d6a15e4992cb17f29a3a4419f3857fc9451197629d49",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18725573",
+      "code": "5.NF.A.2",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NFA2_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "ebb10db9451aa1c458a541cb3d5a4c66236e04f92e8f8f58679218fd4de65805",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 92
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18725557/preview-02.webp",
+          "alt": "Included resource: 5.NF.A.2 teaching slides preview: Use familiar numbers as benchmarks",
+          "caption": "Included resource: Use familiar numbers as benchmarks",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18725557/preview-04.webp",
+          "alt": "Included resource: 5.NF.A.2 teaching slides preview: Rename fourths and join twelfths",
+          "caption": "Included resource: Rename fourths and join twelfths",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18725557/preview-06.webp",
+          "alt": "Included resource: 5.NF.A.2 teaching slides preview: Find an unknown starting amount by joining the parts",
+          "caption": "Included resource: Find an unknown starting amount by joining the parts",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18725573/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18725573",
+        "productId": "18725557",
+        "title": "5th Grade Fraction Word Problems Teaching Slides | 5.NF.A.2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Fraction-Word-Problems-Bundle-Add-Subtract-5NFA2-18725573",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Fraction-Word-Problems-Teaching-Slides-5NFA2-18725557",
+        "nativePreviewRoute": "/Preview/5th-Grade-Fraction-Word-Problems-Teaching-Slides-5-NF-A-2-18725557",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "ebb10db9451aa1c458a541cb3d5a4c66236e04f92e8f8f58679218fd4de65805",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18725418",
+      "code": "5.NF.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NFA1_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "a8de3d1867989482bae890e5f0a52203638d031e26629e6221ec58444abc2ab5",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 91
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18725390/preview-02.webp",
+          "alt": "Included resource: 5.NF.A.1 teaching slides preview: Rename a fourth as twelfths",
+          "caption": "Included resource: Rename a fourth as twelfths",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18725390/preview-04.webp",
+          "alt": "Included resource: 5.NF.A.1 teaching slides preview: Rename both addends in twenty-fourths",
+          "caption": "Included resource: Rename both addends in twenty-fourths",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18725390/preview-06.webp",
+          "alt": "Included resource: 5.NF.A.1 teaching slides preview: Compose a whole from twenty twentieths",
+          "caption": "Included resource: Compose a whole from twenty twentieths",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18725418/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18725418",
+        "productId": "18725390",
+        "title": "5th Grade Add & Subtract Fractions Slides | Unlike Denominators | 5.NF.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Add-Subtract-Fractions-Bundle-Unlike-Denominators-5NFA1-18725418",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Add-Subtract-Fractions-Slides-Unlike-Denominators-5NFA1-18725390",
+        "nativePreviewRoute": "/Preview/5th-Grade-Add-Subtract-Fractions-Slides-Unlike-Denominators-5-NF-A-1-18725390",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "a8de3d1867989482bae890e5f0a52203638d031e26629e6221ec58444abc2ab5",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18724569",
+      "code": "5.NBT.B.7",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NBTB7_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "23aee47697407876f15bfea5ead57c61b60f83fcfb7a88fd86b16be610c9d885",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18724527/preview-02.webp",
+          "alt": "Included resource: 5.NBT.B.7 teaching slides preview: Regroup hundredths when adding",
+          "caption": "Included resource: Regroup hundredths when adding",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18724527/preview-04.webp",
+          "alt": "Included resource: 5.NBT.B.7 teaching slides preview: Multiply by splitting the number of groups",
+          "caption": "Included resource: Multiply by splitting the number of groups",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18724527/preview-06.webp",
+          "alt": "Included resource: 5.NBT.B.7 teaching slides preview: Find the smaller partial area",
+          "caption": "Included resource: Find the smaller partial area",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18724569/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18724569",
+        "productId": "18724527",
+        "title": "5th Grade Decimal Operations Teaching Slides | 5.NBT.B.7",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Decimal-Operations-Bundle-All-4-Operations-5NBTB7-18724569",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Decimal-Operations-Teaching-Slides-5NBTB7-18724527",
+        "nativePreviewRoute": "/Preview/5th-Grade-Decimal-Operations-Teaching-Slides-5-NBT-B-7-18724527",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "23aee47697407876f15bfea5ead57c61b60f83fcfb7a88fd86b16be610c9d885",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18723598",
+      "code": "5.NBT.B.5",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NBTB5_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "f608f3b1203145258702de0128605de6b0058440a48eac9dcf336f7cb4c62f23",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18723555/preview-02.webp",
+          "alt": "Included resource: 5.NBT.B.5 teaching slides preview: Build the tens row with an area model",
+          "caption": "Included resource: Build the tens row with an area model",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18723555/preview-04.webp",
+          "alt": "Included resource: 5.NBT.B.5 teaching slides preview: Regroup across place-value columns",
+          "caption": "Included resource: Regroup across place-value columns",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18723555/preview-06.webp",
+          "alt": "Included resource: 5.NBT.B.5 teaching slides preview: Work together to complete the next multiplication row",
+          "caption": "Included resource: Work together to complete the next multiplication row",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18723598/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18723598",
+        "productId": "18723555",
+        "title": "5th Grade Multi-Digit Multiplication Teaching Slides | 5.NBT.B.5",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Multi-Digit-Multiplication-Bundle-Standard-Algorithm-5NBTB5-18723598",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Multi-Digit-Multiplication-Teaching-Slides-5NBTB5-18723555",
+        "nativePreviewRoute": "/Preview/5th-Grade-Multi-Digit-Multiplication-Teaching-Slides-5-NBT-B-5-18723555",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "f608f3b1203145258702de0128605de6b0058440a48eac9dcf336f7cb4c62f23",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18723312",
+      "code": "5.NBT.A.4",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NBTA4_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "9690acf18bfce7302d0052e5d527c27b8455a9528c3cbf4e6fbd3df0e74fab6f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 73
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18723281/preview-02.webp",
+          "alt": "Included resource: 5.NBT.A.4 teaching slides preview: Mark benchmarks and the midpoint",
+          "caption": "Included resource: Mark benchmarks and the midpoint",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18723281/preview-04.webp",
+          "alt": "Included resource: 5.NBT.A.4 teaching slides preview: Apply the halfway rule",
+          "caption": "Included resource: Apply the halfway rule",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18723281/preview-06.webp",
+          "alt": "Included resource: 5.NBT.A.4 teaching slides preview: Choose the nearer tenth",
+          "caption": "Included resource: Choose the nearer tenth",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18723312/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18723312",
+        "productId": "18723281",
+        "title": "5th Grade Rounding Decimals Teaching Slides | Place Value | 5.NBT.A.4",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Rounding-Decimals-Bundle-Place-Value-Number-Lines-5NBTA4-18723312",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Rounding-Decimals-Teaching-Slides-Place-Value-5NBTA4-18723281",
+        "nativePreviewRoute": "/Preview/5th-Grade-Rounding-Decimals-Teaching-Slides-Place-Value-5-NBT-A-4-18723281",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "9690acf18bfce7302d0052e5d527c27b8455a9528c3cbf4e6fbd3df0e74fab6f",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18723093",
+      "code": "5.NBT.A.3",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NBTA3_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "e261cac1e34072e9ef2bb9ca2e4607f4c378035c16e1b24a0807039986cbb1b0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 71
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18723054/preview-02.webp",
+          "alt": "Included resource: 5.NBT.A.3 teaching slides preview: Build a decimal with tenths and hundredths",
+          "caption": "Included resource: Build a decimal with tenths and hundredths",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18723054/preview-04.webp",
+          "alt": "Included resource: 5.NBT.A.3 teaching slides preview: Name whole and fractional parts",
+          "caption": "Included resource: Name whole and fractional parts",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18723054/preview-06.webp",
+          "alt": "Included resource: 5.NBT.A.3 teaching slides preview: Check the expanded form",
+          "caption": "Included resource: Check the expanded form",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18723093/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18723093",
+        "productId": "18723054",
+        "title": "5th Grade Decimal Place Value Teaching Slides | Thousandths | 5.NBT.A.3",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Decimals-Bundle-Read-Write-Compare-5NBTA3-18723093",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Decimal-Place-Value-Teaching-Slides-Thousandths-5NBTA3-18723054",
+        "nativePreviewRoute": "/Preview/5th-Grade-Decimal-Place-Value-Teaching-Slides-Thousandths-5-NBT-A-3-18723054",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "e261cac1e34072e9ef2bb9ca2e4607f4c378035c16e1b24a0807039986cbb1b0",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18722789",
+      "code": "5.NBT.A.2",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NBTA2_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "b301142fbc07c84a668a5f510ca8a04bbe9300ea71e95b6d13bc0483ff1c5410",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 74
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18722745/preview-02.webp",
+          "alt": "Included resource: 5.NBT.A.2 teaching slides preview: Count four factors of ten",
+          "caption": "Included resource: Count four factors of ten",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18722745/preview-04.webp",
+          "alt": "Included resource: 5.NBT.A.2 teaching slides preview: Model the first place-value shift",
+          "caption": "Included resource: Model the first place-value shift",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18722745/preview-06.webp",
+          "alt": "Included resource: 5.NBT.A.2 teaching slides preview: Predict where a digit will move after multiplying by ten",
+          "caption": "Included resource: Predict where a digit will move after multiplying by ten",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18722789/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18722789",
+        "productId": "18722745",
+        "title": "5th Grade Powers of Ten Teaching Slides | Decimal Place Value | 5.NBT.A.2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Powers-of-10-Bundle-Decimals-Exponents-5NBTA2-18722789",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Powers-of-Ten-Teaching-Slides-Decimal-Place-Value-5NBTA2-18722745",
+        "nativePreviewRoute": "/Preview/5th-Grade-Powers-of-Ten-Teaching-Slides-Decimal-Place-Value-5-NBT-A-2-18722745",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "b301142fbc07c84a668a5f510ca8a04bbe9300ea71e95b6d13bc0483ff1c5410",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18721965",
+      "code": "5.NBT.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NBTA1_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "f600f0f943aae704f1b68546a21529d3da37793847f6d88e50290394395cce21",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 65
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18721911/preview-02.webp",
+          "alt": "Included resource: 5.NBT.A.1 teaching slides preview: Count ten tens",
+          "caption": "Included resource: Count ten tens",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18721911/preview-04.webp",
+          "alt": "Included resource: 5.NBT.A.1 teaching slides preview: Count hundredths in one row",
+          "caption": "Included resource: Count hundredths in one row",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18721911/preview-06.webp",
+          "alt": "Included resource: 5.NBT.A.1 teaching slides preview: Compare eight thousands and eight hundreds",
+          "caption": "Included resource: Compare eight thousands and eight hundreds",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18721965/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18721965",
+        "productId": "18721911",
+        "title": "5th Grade Place Value Slides | Ten Times & One Tenth | 5.NBT.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Place-Value-Bundle-10-Times-One-Tenth-5NBTA1-18721965",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Place-Value-Slides-Ten-Times-One-Tenth-5NBTA1-18721911",
+        "nativePreviewRoute": "/Preview/5th-Grade-Place-Value-Slides-Ten-Times-One-Tenth-5-NBT-A-1-18721911",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "f600f0f943aae704f1b68546a21529d3da37793847f6d88e50290394395cce21",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18865024",
+      "code": "1-LS3-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_1LS31_Young_Plants_and_Animals_Product_Preview.pdf",
+        "sha256": "b47dc802acc053db7539a393c4e06c6a670d063bc6e05c40dbb3331255b21525",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 44
+      },
+      "images": [
+        {
+          "sourcePage": 1,
+          "caption": "Included resource: Overview of young plants and animals",
+          "src": "/assets/product-previews/18864672/preview-01.webp",
+          "alt": "Included resource: 1-LS3-1 teaching slides preview: Overview of young plants and animals",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 2,
+          "caption": "Included resource: Model comparing animals and plant leaves",
+          "src": "/assets/product-previews/18864672/preview-02.webp",
+          "alt": "Included resource: 1-LS3-1 teaching slides preview: Model comparing animals and plant leaves",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 3,
+          "caption": "Included resource: Guided comparison of leaves and sheep",
+          "src": "/assets/product-previews/18864672/preview-03.webp",
+          "alt": "Included resource: 1-LS3-1 teaching slides preview: Guided comparison of leaves and sheep",
+          "width": 1200,
+          "height": 1553
+        }
+      ],
+      "detailUrl": "/products/tpt-18865024/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18865024",
+        "productId": "18864672",
+        "title": "1st Grade Parents & Offspring Teaching Slides | Animal & Plant Traits | 1-LS3-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Parents-Offspring-Bundle-Plant-Animal-Traits-NGSS-1-LS3-1-18865024",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Parents-Offspring-Teaching-Slides-Animal-Plant-Traits-1-LS3-1-18864672",
+        "nativePreviewRoute": "/Preview/1st-Grade-Parents-Offspring-Teaching-Slides-Animal-Plant-Traits-1-LS3-1-18864672",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "b47dc802acc053db7539a393c4e06c6a670d063bc6e05c40dbb3331255b21525",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18860537",
+      "code": "1-LS1-2",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_1LS12_Animal_Families_Product_Preview.pdf",
+        "sha256": "d88dc6d4a782df753771c9969cb031dbadb4acfe98f9f657c39847ae5e9a1916",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 37
+      },
+      "images": [
+        {
+          "sourcePage": 1,
+          "caption": "Included resource: Overview of animal families helping young",
+          "src": "/assets/product-previews/18860233/preview-01.webp",
+          "alt": "Included resource: 1-LS1-2 teaching slides preview: Overview of animal families helping young",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 2,
+          "caption": "Included resource: Model feeding and group protection",
+          "src": "/assets/product-previews/18860233/preview-02.webp",
+          "alt": "Included resource: 1-LS1-2 teaching slides preview: Model feeding and group protection",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 3,
+          "caption": "Included resource: Compare picture evidence of feeding",
+          "src": "/assets/product-previews/18860233/preview-03.webp",
+          "alt": "Included resource: 1-LS1-2 teaching slides preview: Compare picture evidence of feeding",
+          "width": 1200,
+          "height": 1553
+        }
+      ],
+      "detailUrl": "/products/tpt-18860537/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18860537",
+        "productId": "18860233",
+        "title": "1st Grade Animal Families Teaching Slides | How Young Survive | NGSS 1-LS1-2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Animal-Families-Bundle-Slides-Worksheets-NGSS-1-LS1-2-18860537",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Animal-Families-Teaching-Slides-How-Young-Survive-NGSS-1-LS1-2-18860233",
+        "nativePreviewRoute": "/Preview/1st-Grade-Animal-Families-Teaching-Slides-How-Young-Survive-NGSS-1-LS1-2-18860233",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "d88dc6d4a782df753771c9969cb031dbadb4acfe98f9f657c39847ae5e9a1916",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18858779",
+      "code": "1-LS1-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_1LS11_Nature_Inspired_Designs_Product_Preview.pdf",
+        "sha256": "095831951be2847c89c5607031ef6c0d342994ff071f392e8af741557949d850",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 46
+      },
+      "images": [
+        {
+          "sourcePage": 1,
+          "caption": "Included resource: Overview of nature-inspired design",
+          "src": "/assets/product-previews/18858326/preview-01.webp",
+          "alt": "Included resource: 1-LS1-1 teaching slides preview: Overview of nature-inspired design",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 2,
+          "caption": "Included resource: Model a turtle shell-inspired protective design",
+          "src": "/assets/product-previews/18858326/preview-02.webp",
+          "alt": "Included resource: 1-LS1-1 teaching slides preview: Model a turtle shell-inspired protective design",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 3,
+          "caption": "Included resource: Compare designs and conduct a fair test",
+          "src": "/assets/product-previews/18858326/preview-03.webp",
+          "alt": "Included resource: 1-LS1-1 teaching slides preview: Compare designs and conduct a fair test",
+          "width": 1200,
+          "height": 1553
+        }
+      ],
+      "detailUrl": "/products/tpt-18858779/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18858779",
+        "productId": "18858326",
+        "title": "1st Grade Structure and Function Slides | Nature-Inspired Designs | 1-LS1-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Structure-and-Function-Bundle-Nature-Inspired-Designs-1-LS1-1-18858779",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Structure-and-Function-Slides-Nature-Inspired-Designs-1-LS1-1-18858326",
+        "nativePreviewRoute": "/Preview/1st-Grade-Structure-and-Function-Slides-Nature-Inspired-Designs-1-LS1-1-18858326",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "095831951be2847c89c5607031ef6c0d342994ff071f392e8af741557949d850",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18855832",
+      "code": "1-PS4-4",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_1PS44_Send_a_Message_Product_Preview.pdf",
+        "sha256": "257ba0a6e5d74441cf8a8ab8936780e9e62a53bb77e98a588b93a64c4dfdee89",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 41
+      },
+      "images": [
+        {
+          "sourcePage": 1,
+          "caption": "Included resource: Overview of sending a message with light or sound",
+          "src": "/assets/product-previews/18854803/preview-01.webp",
+          "alt": "Included resource: 1-PS4-4 teaching slides preview: Overview of sending a message with light or sound",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 2,
+          "caption": "Included resource: Model assembling light and sound devices",
+          "src": "/assets/product-previews/18854803/preview-02.webp",
+          "alt": "Included resource: 1-PS4-4 teaching slides preview: Model assembling light and sound devices",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 3,
+          "caption": "Included resource: Read a signal and plan a fair retest",
+          "src": "/assets/product-previews/18854803/preview-03.webp",
+          "alt": "Included resource: 1-PS4-4 teaching slides preview: Read a signal and plan a fair retest",
+          "width": 1200,
+          "height": 1553
+        }
+      ],
+      "detailUrl": "/products/tpt-18855832/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18855832",
+        "productId": "18854803",
+        "title": "1st Grade Light & Sound Signals Teaching Slides | Engineering | NGSS 1-PS4-4",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Light-Sound-Signals-Bundle-Slides-Worksheets-NGSS-1-PS4-4-18855832",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Light-Sound-Signals-Teaching-Slides-Engineering-NGSS-1-PS4-4-18854803",
+        "nativePreviewRoute": "/Preview/1st-Grade-Light-Sound-Signals-Teaching-Slides-Engineering-NGSS-1-PS4-4-18854803",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "257ba0a6e5d74441cf8a8ab8936780e9e62a53bb77e98a588b93a64c4dfdee89",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18853395",
+      "code": "1-PS4-3",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_1PS43_Light_and_Materials_Worksheet_Product_Preview.pdf",
+        "sha256": "a7de072ef7f4b1d9ed2489b82992dfc04e492764e7e9c2afdab95b18abb51c40",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 32
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18853316/preview-02.webp",
+          "alt": "Included resource: 1-PS4-3 worksheet preview: Light materials teaching and investigation samples",
+          "caption": "Included resource: Light materials teaching and investigation samples",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18853316/preview-03.webp",
+          "alt": "Included resource: 1-PS4-3 worksheet preview: Trace a beam via a mirror",
+          "caption": "Included resource: Trace a beam via a mirror",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18853316/preview-04.webp",
+          "alt": "Included resource: 1-PS4-3 worksheet preview: Use observations to follow the reflected beam",
+          "caption": "Included resource: Use observations to follow the reflected beam",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18853395/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18853395",
+        "productId": "18853316",
+        "title": "1st Grade Light and Materials Worksheets | Shadows & Reflection | NGSS 1-PS4-3",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Light-and-Materials-Bundle-Slides-Worksheets-NGSS-1-PS4-3-18853395",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Light-and-Materials-Worksheets-Shadows-Reflection-NGSS-1-PS4-3-18853316",
+        "nativePreviewRoute": "/Preview/1st-Grade-Light-and-Materials-Worksheets-Shadows-Reflection-NGSS-1-PS4-3-18853316",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "a7de072ef7f4b1d9ed2489b82992dfc04e492764e7e9c2afdab95b18abb51c40",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18849719",
+      "code": "1-PS4-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_1PS41_Sound_and_Vibrations_Product_Preview.pdf",
+        "sha256": "a793ac01b7b89b1d4fa7de5a06a4dbd9e5b069d2921cd94c0ef4b66da1788956",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 44
+      },
+      "images": [
+        {
+          "sourcePage": 1,
+          "caption": "Included resource: Overview of sound and vibrations",
+          "src": "/assets/product-previews/18849487/preview-01.webp",
+          "alt": "Included resource: 1-PS4-1 teaching slides preview: Overview of sound and vibrations",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 2,
+          "caption": "Included resource: Model sound and movement in two investigations",
+          "src": "/assets/product-previews/18849487/preview-02.webp",
+          "alt": "Included resource: 1-PS4-1 teaching slides preview: Model sound and movement in two investigations",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 3,
+          "caption": "Included resource: Guided fair-test choices and evidence",
+          "src": "/assets/product-previews/18849487/preview-03.webp",
+          "alt": "Included resource: 1-PS4-1 teaching slides preview: Guided fair-test choices and evidence",
+          "width": 1200,
+          "height": 1553
+        }
+      ],
+      "detailUrl": "/products/tpt-18849719/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18849719",
+        "productId": "18849487",
+        "title": "1st Grade Sound and Vibrations Science Slides | NGSS 1-PS4-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Sound-and-Vibrations-Science-Bundle-NGSS-1-PS4-1-18849719",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Sound-and-Vibrations-Science-Slides-NGSS-1-PS4-1-18849487",
+        "nativePreviewRoute": "/Preview/1st-Grade-Sound-and-Vibrations-Science-Slides-NGSS-1-PS4-1-18849487",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "a793ac01b7b89b1d4fa7de5a06a4dbd9e5b069d2921cd94c0ef4b66da1788956",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18870018",
+      "code": "1-ESS1-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_1ESS11_Sun_Moon_and_Star_Patterns_Product_Preview.pdf",
+        "sha256": "62494e095e0ee76e5149eb9acda61e3693c6aaa2eef7655f95993ae0deebbfef",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 48
+      },
+      "images": [
+        {
+          "sourcePage": 1,
+          "caption": "Included resource: Overview of Sun, Moon and star patterns",
+          "src": "/assets/product-previews/18866557/preview-01.webp",
+          "alt": "Included resource: 1-ESS1-1 teaching slides preview: Overview of Sun, Moon and star patterns",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 2,
+          "caption": "Included resource: Model recording the Sun and Moon",
+          "src": "/assets/product-previews/18866557/preview-02.webp",
+          "alt": "Included resource: 1-ESS1-1 teaching slides preview: Model recording the Sun and Moon",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 3,
+          "caption": "Included resource: Guided sky-pattern predictions",
+          "src": "/assets/product-previews/18866557/preview-03.webp",
+          "alt": "Included resource: 1-ESS1-1 teaching slides preview: Guided sky-pattern predictions",
+          "width": 1200,
+          "height": 1553
+        }
+      ],
+      "detailUrl": "/products/tpt-18870018/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18870018",
+        "productId": "18866557",
+        "title": "1st Grade Sun, Moon & Star Patterns PowerPoint Slides | NGSS 1-ESS1-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Science-Term-4-Bundle-Sun-Moon-Stars-Seasonal-Daylight-18870018",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Sun-Moon-Star-Patterns-PowerPoint-Slides-NGSS-1-ESS1-1-18866557",
+        "nativePreviewRoute": "/Preview/1st-Grade-Sun-Moon-Star-Patterns-PowerPoint-Slides-NGSS-1-ESS1-1-18866557",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "62494e095e0ee76e5149eb9acda61e3693c6aaa2eef7655f95993ae0deebbfef",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "17881706",
+      "code": "AC9S1U03",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear1PushesandPullsWorksheetsandTestScienceAC9S1U0317878639.pdf",
+        "sha256": "6c17139be8d22cb3d6306ecd0d59fd0ef92d8ba8e9980672998c1aff45f838cc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "resourcePageCount": 49,
+        "reviewedAt": "2026-12-29"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17878639/preview-05.webp",
+          "alt": "Included resource: AC9S1U03 resource preview: Force strength, direction, motion and shape",
+          "caption": "Included resource: Force strength, direction, motion and shape",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17878639/preview-08.webp",
+          "alt": "Included resource: AC9S1U03 resource preview: Use arrows to interpret force direction",
+          "caption": "Included resource: Use arrows to interpret force direction",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/17878639/preview-09.webp",
+          "alt": "Included resource: AC9S1U03 resource preview: Predict and draw changes in shape",
+          "caption": "Included resource: Predict and draw changes in shape",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-17881706/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "17881706",
+        "productId": "17878639",
+        "title": "Year 1 Science Pushes & Pulls Worksheets | AC9S1U03 | VIC VC2S2U11",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Science-Term-3-Worksheets-Bundle-Pushes-Pulls-Data-AC-v9-VIC-20-17881706",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Science-Pushes-Pulls-Worksheets-AC9S1U03-VIC-VC2S2U11-17878639",
+        "nativePreviewRoute": "/Preview/Year-1-Pushes-and-Pulls-Worksheets-and-Test-Science-AC9S1U03-17878639",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "6c17139be8d22cb3d6306ecd0d59fd0ef92d8ba8e9980672998c1aff45f838cc",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "17881702",
+      "code": "AC9S1U02",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear1WeatherSeasonsWorksheetsandTestScienceAC9S1U0217877705.pdf",
+        "sha256": "c9607b4dec71336aba9de17af6262e707e1eda0a4d70b57d125f9e3271f592b2",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "resourcePageCount": 50,
+        "reviewedAt": "2026-12-29"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17877705/preview-03.webp",
+          "alt": "Included resource: AC9S1U02 resource preview: Illustrated weather vocabulary and concepts",
+          "caption": "Included resource: Illustrated weather vocabulary and concepts",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17877705/preview-05.webp",
+          "alt": "Included resource: AC9S1U02 resource preview: Weather tools and a three-day sky record",
+          "caption": "Included resource: Weather tools and a three-day sky record",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17877705/preview-06.webp",
+          "alt": "Included resource: AC9S1U02 resource preview: Seasonal effects on plants and clothing",
+          "caption": "Included resource: Seasonal effects on plants and clothing",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-17881702/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "17881702",
+        "productId": "17877705",
+        "title": "Year 1 Science Weather & Seasons Worksheets | AC9S1U02 | VIC VC2S2U07",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Science-Term-2-Bundle-Weather-Observations-AC-v9-VIC-20-17881702",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Science-Weather-Seasons-Worksheets-AC9S1U02-VIC-VC2S2U07-17877705",
+        "nativePreviewRoute": "/Preview/Year-1-Weather-Seasons-Worksheets-and-Test-Science-AC9S1U02-17877705",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "c9607b4dec71336aba9de17af6262e707e1eda0a4d70b57d125f9e3271f592b2",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "17881694",
+      "code": "AC9S1U01",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear1SciencePlantsAnimalsNeeds6DayWorksheetsTestAC9S1U0117869034.pdf",
+        "sha256": "fe949ec6888ad1fbf0b523f9e2c859b05978e30d1c8470d9dede171086fc2b66",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "resourcePageCount": 53,
+        "reviewedAt": "2026-12-29"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17869034/preview-03.webp",
+          "alt": "Included resource: AC9S1U01 resource preview: Picture vocabulary for living things",
+          "caption": "Included resource: Picture vocabulary for living things",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17869034/preview-04.webp",
+          "alt": "Included resource: AC9S1U01 resource preview: Identify what animals need",
+          "caption": "Included resource: Identify what animals need",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/17869034/preview-05.webp",
+          "alt": "Included resource: AC9S1U01 resource preview: Identify what plants need",
+          "caption": "Included resource: Identify what plants need",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-17881694/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "17881694",
+        "productId": "17869034",
+        "title": "Year 1 Science Plant & Animal Needs Worksheets | AC9S1U01 | VIC VC2S2U02",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Science-Term-1-Bundle-Living-Things-Inquiry-AC-v9-VIC-20-17881694",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Science-Plant-Animal-Needs-Worksheets-AC9S1U01-VIC-VC2S2U02-17869034",
+        "nativePreviewRoute": "/Preview/Year-1-Science-Plants-Animals-Needs-6-Day-Worksheets-Test-AC9S1U01-17869034",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "fe949ec6888ad1fbf0b523f9e2c859b05978e30d1c8470d9dede171086fc2b66",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "17881671",
+      "code": "AC9S1U01",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear1SciencePlantsAnimalsNeeds6DayWorksheetsTestAC9S1U0117869034.pdf",
+        "sha256": "fe949ec6888ad1fbf0b523f9e2c859b05978e30d1c8470d9dede171086fc2b66",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "resourcePageCount": 53,
+        "reviewedAt": "2026-12-29"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17869034/preview-03.webp",
+          "alt": "Included resource: AC9S1U01 resource preview: Picture vocabulary for living things",
+          "caption": "Included resource: Picture vocabulary for living things",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17869034/preview-04.webp",
+          "alt": "Included resource: AC9S1U01 resource preview: Identify what animals need",
+          "caption": "Included resource: Identify what animals need",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/17869034/preview-05.webp",
+          "alt": "Included resource: AC9S1U01 resource preview: Identify what plants need",
+          "caption": "Included resource: Identify what plants need",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-17881671/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "17881671",
+        "productId": "17869034",
+        "title": "Year 1 Science Plant & Animal Needs Worksheets | AC9S1U01 | VIC VC2S2U02",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Science-Full-Year-Worksheets-Tests-Bundle-AC-v9-VIC-20-17881671",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Science-Plant-Animal-Needs-Worksheets-AC9S1U01-VIC-VC2S2U02-17869034",
+        "nativePreviewRoute": "/Preview/Year-1-Science-Plants-Animals-Needs-6-Day-Worksheets-Test-AC9S1U01-17869034",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "fe949ec6888ad1fbf0b523f9e2c859b05978e30d1c8470d9dede171086fc2b66",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "17902041",
+      "code": "AC9E1LE01",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear1StoryElementsWorksheetsCharactersSettingsEventsAC9E1LE0117893030.pdf",
+        "sha256": "67c20c20aadaf70d40c96e1d0e46102f8915990a347142afd22db20aa586746e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 11,
+        "resourcePageCount": 71,
+        "reviewedAt": "2026-12-29"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17893030/preview-05.webp",
+          "alt": "Included resource: AC9E1LE01 resource preview: Vocabulary and dictation about story elements",
+          "caption": "Included resource: Vocabulary and dictation about story elements",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17893030/preview-06.webp",
+          "alt": "Included resource: AC9E1LE01 resource preview: Use words and pictures as character clues",
+          "caption": "Included resource: Use words and pictures as character clues",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/17893030/preview-07.webp",
+          "alt": "Included resource: AC9E1LE01 resource preview: Compare and draw story settings",
+          "caption": "Included resource: Compare and draw story settings",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-17902041/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "17902041",
+        "productId": "17893030",
+        "title": "Year 1 Story Elements Worksheets | Characters, Settings & Events | AC9E1LE01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-English-Literature-Worksheets-Tests-Bundle-VIC-AC9E1LE01LE05-17902041",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Story-Elements-Worksheets-Characters-Settings-Events-AC9E1LE01-17893030",
+        "nativePreviewRoute": "/Preview/Year-1-Story-Elements-Worksheets-Characters-Settings-Events-AC9E1LE01-17893030",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "67c20c20aadaf70d40c96e1d0e46102f8915990a347142afd22db20aa586746e",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18681180",
+      "code": "3.MD.B.3",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeScaledPictureGraphsandBarGraphsSlides3MDB318635370.pdf",
+        "sha256": "d3cc3eadfa62e2fd92e5cb0e634cf455bb26478712b34498f6e3a11b6e44cd32",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "resourceSlideCount": 96,
+        "reviewedAt": "2026-12-29"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18635370/preview-02.webp",
+          "alt": "Included resource: 3.MD.B.3 resource preview: Draw a scaled picture graph",
+          "caption": "Included resource: Draw a scaled picture graph",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18635370/preview-03.webp",
+          "alt": "Included resource: 3.MD.B.3 resource preview: Draw a scaled bar graph",
+          "caption": "Included resource: Draw a scaled bar graph",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18635370/preview-04.webp",
+          "alt": "Included resource: 3.MD.B.3 resource preview: Compare counts in two steps",
+          "caption": "Included resource: Compare counts in two steps",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18681180/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18681180",
+        "productId": "18635370",
+        "title": "3rd Grade Scaled Picture Graphs and Bar Graphs Slides | 3.MD.B.3",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Math-Term-4-Bundle-Data-Area-Perimeter-Shapes-18681180",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Scaled-Picture-Graphs-and-Bar-Graphs-Slides-3MDB3-18635370",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Scaled-Picture-Graphs-and-Bar-Graphs-Slides-3-MD-B-3-18635370",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "d3cc3eadfa62e2fd92e5cb0e634cf455bb26478712b34498f6e3a11b6e44cd32",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18869837",
+      "code": "1-PS4-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_1PS41_Sound_and_Vibrations_Product_Preview.pdf",
+        "sha256": "a793ac01b7b89b1d4fa7de5a06a4dbd9e5b069d2921cd94c0ef4b66da1788956",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 44
+      },
+      "images": [
+        {
+          "sourcePage": 1,
+          "caption": "Included resource: Overview of sound and vibrations",
+          "src": "/assets/product-previews/18849487/preview-01.webp",
+          "alt": "Included resource: 1-PS4-1 teaching slides preview: Overview of sound and vibrations",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 2,
+          "caption": "Included resource: Model sound and movement in two investigations",
+          "src": "/assets/product-previews/18849487/preview-02.webp",
+          "alt": "Included resource: 1-PS4-1 teaching slides preview: Model sound and movement in two investigations",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 3,
+          "caption": "Included resource: Guided fair-test choices and evidence",
+          "src": "/assets/product-previews/18849487/preview-03.webp",
+          "alt": "Included resource: 1-PS4-1 teaching slides preview: Guided fair-test choices and evidence",
+          "width": 1200,
+          "height": 1553
+        }
+      ],
+      "detailUrl": "/products/tpt-18869837/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18869837",
+        "productId": "18849487",
+        "title": "1st Grade Sound and Vibrations Science Slides | NGSS 1-PS4-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Science-Term-2-Bundle-Sound-Vibrations-Communication-18869837",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Sound-and-Vibrations-Science-Slides-NGSS-1-PS4-1-18849487",
+        "nativePreviewRoute": "/Preview/1st-Grade-Sound-and-Vibrations-Science-Slides-NGSS-1-PS4-1-18849487",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "a793ac01b7b89b1d4fa7de5a06a4dbd9e5b069d2921cd94c0ef4b66da1788956",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18869765",
+      "code": "1-LS3-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_1LS31_Young_Plants_and_Animals_Product_Preview.pdf",
+        "sha256": "b47dc802acc053db7539a393c4e06c6a670d063bc6e05c40dbb3331255b21525",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 44
+      },
+      "images": [
+        {
+          "sourcePage": 1,
+          "caption": "Included resource: Overview of young plants and animals",
+          "src": "/assets/product-previews/18864672/preview-01.webp",
+          "alt": "Included resource: 1-LS3-1 teaching slides preview: Overview of young plants and animals",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 2,
+          "caption": "Included resource: Model comparing animals and plant leaves",
+          "src": "/assets/product-previews/18864672/preview-02.webp",
+          "alt": "Included resource: 1-LS3-1 teaching slides preview: Model comparing animals and plant leaves",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 3,
+          "caption": "Included resource: Guided comparison of leaves and sheep",
+          "src": "/assets/product-previews/18864672/preview-03.webp",
+          "alt": "Included resource: 1-LS3-1 teaching slides preview: Guided comparison of leaves and sheep",
+          "width": 1200,
+          "height": 1553
+        }
+      ],
+      "detailUrl": "/products/tpt-18869765/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18869765",
+        "productId": "18864672",
+        "title": "1st Grade Parents & Offspring Teaching Slides | Animal & Plant Traits | 1-LS3-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Science-Term-1-Bundle-Living-Things-Animal-Families-Traits-18869765",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Parents-Offspring-Teaching-Slides-Animal-Plant-Traits-1-LS3-1-18864672",
+        "nativePreviewRoute": "/Preview/1st-Grade-Parents-Offspring-Teaching-Slides-Animal-Plant-Traits-1-LS3-1-18864672",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "b47dc802acc053db7539a393c4e06c6a670d063bc6e05c40dbb3331255b21525",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18068780",
+      "code": "K.CC.B.4",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoKindergartenCountingCardinalityWorksheetsOneMoreKCCB418039263.pdf",
+        "sha256": "7de704fdb1dbea23b5e7e4353730af98e9c08dd400143886658e6086affa50ae",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 11,
+        "resourcePageCount": 49,
+        "reviewedAt": "2026-12-29"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18039263/preview-02.webp",
+          "alt": "Included resource: K.CC.B.4 resource preview: Move objects and keep the same total",
+          "caption": "Included resource: Move objects and keep the same total",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18039263/preview-06.webp",
+          "alt": "Included resource: K.CC.B.4 resource preview: Count the same group from either end",
+          "caption": "Included resource: Count the same group from either end",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18039263/preview-08.webp",
+          "alt": "Included resource: K.CC.B.4 resource preview: Use a frame to show one more",
+          "caption": "Included resource: Use a frame to show one more",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18068780/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18068780",
+        "productId": "18039263",
+        "title": "Kindergarten Counting & Cardinality Worksheets | One More | K.CC.B.4",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Counting-Cardinality-Worksheets-Bundle-KCCB45-18068780",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Counting-Cardinality-Worksheets-One-More-KCCB4-18039263",
+        "nativePreviewRoute": "/Preview/Kindergarten-Counting-Cardinality-Worksheets-One-More-K-CC-B-4-18039263",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "7de704fdb1dbea23b5e7e4353730af98e9c08dd400143886658e6086affa50ae",
+        "verifiedAt": "2026-12-29"
+      }
     }
   ]
 }
