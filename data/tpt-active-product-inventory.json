@@ -1,12 +1,268 @@
 {
-  "auditedAt": "2026-12-27",
+  "auditedAt": "2026-12-28",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1609,
+  "activeProductCount": 1641,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907"
   ],
   "products": [
+    {
+      "productId": "19007909",
+      "title": "9th Grade Binomial Theorem Bundle | Slides & Worksheets | HSA-APR.C.5",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Binomial-Theorem-Bundle-Slides-Worksheets-HSA-APRC5-19007909",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Binomial-Theorem-Bundle-Slides-Worksheets-HSA-APR-C-5-19007909-1798440202/original-19007909-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "19007846",
+      "title": "9th Grade Binomial Theorem PowerPoint | Pascal’s Triangle | HSA-APR.C.5",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Binomial-Theorem-PowerPoint-Pascals-Triangle-HSA-APRC5-19007846",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Binomial-Theorem-PowerPoint-Pascal-s-Triangle-HSA-APR-C-5-19007846-1798439826/original-19007846-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "19007374",
+      "title": "8th Grade Coordinate Transformations Bundle | Slides & Worksheets | 8.G.A.3",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Coordinate-Transformations-Bundle-Slides-Worksheets-8GA3-19007374",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Coordinate-Transformations-Bundle-Slides-Worksheets-8-G-A-3-19007374-1798437437/original-19007374-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "19007324",
+      "title": "8th Grade Transformations on the Coordinate Plane Slides | 8.G.A.3",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Transformations-on-the-Coordinate-Plane-Slides-8GA3-19007324",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Transformations-on-the-Coordinate-Plane-Slides-8-G-A-3-19007324-1798437017/original-19007324-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "19006909",
+      "title": "9th Grade Polynomial Identities Bundle | Slides & Worksheets | HSA-APR.C.4",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Polynomial-Identities-Bundle-Slides-Worksheets-HSA-APRC4-19006909",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Polynomial-Identities-Bundle-Slides-Worksheets-HSA-APR-C-4-19006909-1798434897/original-19006909-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "19006855",
+      "title": "9th Grade Polynomial Identities Slides | Proofs & Patterns | HSA-APR.C.4",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Polynomial-Identities-Slides-Proofs-Patterns-HSA-APRC4-19006855",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Polynomial-Identities-Slides-Proofs-Patterns-HSA-APR-C-4-19006855-1798434553/original-19006855-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "19006297",
+      "title": "9th Grade Polynomial Zeros & Graphing Bundle | HSA-APR.B.3",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Polynomial-Zeros-Graphing-Bundle-HSA-APRB3-19006297",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Polynomial-Zeros-Graphing-Bundle-HSA-APR-B-3-19006297-1798431262/original-19006297-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "19006267",
+      "title": "9th Grade Polynomial Zeros & Graphing PowerPoint Slides | HSA-APR.B.3",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Polynomial-Zeros-Graphing-PowerPoint-Slides-HSA-APRB3-19006267",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Polynomial-Zeros-Graphing-PowerPoint-Slides-HSA-APR-B-3-19006267-1798430930/original-19006267-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "19006254",
+      "title": "8th Grade Congruence & Rigid Transformations Bundle | 8.G.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Congruence-Rigid-Transformations-Bundle-8GA2-19006254",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Congruence-Rigid-Transformations-Bundle-8-G-A-2-19006254-1798430987/original-19006254-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "19006220",
+      "title": "8th Grade Congruence and Rigid Transformations Slides | 8.G.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Congruence-and-Rigid-Transformations-Slides-8GA2-19006220",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Congruence-and-Rigid-Transformations-Slides-8-G-A-2-19006220-1798430533/original-19006220-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "19002214",
+      "title": "8th Grade Rigid Transformations Bundle | Slides & Worksheets | 8.G.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Rigid-Transformations-Bundle-Slides-Worksheets-8GA1-19002214",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Rigid-Transformations-Bundle-Slides-Worksheets-8-G-A-1-19002214-1798404346/original-19002214-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "19002169",
+      "title": "8th Grade Rigid Transformations Slides | Verify Properties | 8.G.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Rigid-Transformations-Slides-Verify-Properties-8GA1-19002169",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Rigid-Transformations-Slides-Verify-Properties-8-G-A-1-19002169-1798403980/original-19002169-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "19002132",
+      "title": "Algebra 1 Remainder & Factor Theorems Bundle | Slides & Worksheets | HSA-APR.B.2",
+      "url": "https://www.teacherspayteachers.com/Product/Algebra-1-Remainder-Factor-Theorems-Bundle-Slides-Worksheets-HSA-APRB2-19002132",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Algebra-1-Remainder-Factor-Theorems-Bundle-Slides-Worksheets-HSA-APR-B-2-19002132-1798403764/original-19002132-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "19002097",
+      "title": "9th Grade Remainder Theorem & Factor Theorem PowerPoint Slides | HSA-APR.B.2",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Remainder-Theorem-Factor-Theorem-PowerPoint-Slides-HSA-APRB2-19002097",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Remainder-Theorem-Factor-Theorem-PowerPoint-Slides-HSA-APR-B-2-19002097-1798403446/original-19002097-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "19001612",
+      "title": "Algebra 1 Polynomial Operations Bundle | Slides & Worksheets | HSA-APR.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/Algebra-1-Polynomial-Operations-Bundle-Slides-Worksheets-HSA-APRA1-19001612",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Algebra-1-Polynomial-Operations-Bundle-Slides-Worksheets-HSA-APR-A-1-19001612-1798400987/original-19001612-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "19001563",
+      "title": "9th Grade Polynomial Operations & Closure PowerPoint Slides | HSA-APR.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Polynomial-Operations-Closure-PowerPoint-Slides-HSA-APRA1-19001563",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Polynomial-Operations-Closure-PowerPoint-Slides-HSA-APR-A-1-19001563-1798400414/original-19001563-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18996192",
+      "title": "8th Grade Function Graphs Bundle | Describe & Sketch Graphs | 8.F.B.5",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Function-Graphs-Bundle-Describe-Sketch-Graphs-8FB5-18996192",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Function-Graphs-Bundle-Describe-Sketch-Graphs-8-F-B-5-18996192-1798378544/original-18996192-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18996119",
+      "title": "8th Grade Describe & Sketch Graphs of Functions PowerPoint | 8.F.B.5",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Describe-Sketch-Graphs-of-Functions-PowerPoint-8FB5-18996119",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Describe-Sketch-Graphs-of-Functions-PowerPoint-8-F-B-5-18996119-1798378222/original-18996119-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18995470",
+      "title": "Algebra 2 Finite Geometric Series Bundle | Slides & Worksheets | HSA-SSE.B.4",
+      "url": "https://www.teacherspayteachers.com/Product/Algebra-2-Finite-Geometric-Series-Bundle-Slides-Worksheets-HSA-SSEB4-18995470",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Algebra-2-Finite-Geometric-Series-Bundle-Slides-Worksheets-HSA-SSE-B-4-18995470-1798376148/original-18995470-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18995396",
+      "title": "High School Algebra 2 Finite Geometric Series Slides | HSA-SSE.B.4",
+      "url": "https://www.teacherspayteachers.com/Product/High-School-Algebra-2-Finite-Geometric-Series-Slides-HSA-SSEB4-18995396",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/High-School-Algebra-2-Finite-Geometric-Series-Slides-HSA-SSE-B-4-18995396-1798375782/original-18995396-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18994949",
+      "title": "8th Grade Linear Models Bundle | Rate of Change & Initial Value | 8.F.B.4",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Linear-Models-Bundle-Rate-of-Change-Initial-Value-8FB4-18994949",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Linear-Models-Bundle-Rate-of-Change-Initial-Value-8-F-B-4-18994949-1798374260/original-18994949-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18994858",
+      "title": "8th Grade Linear Models Slides | Rate of Change & Initial Value | 8.F.B.4",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Linear-Models-Slides-Rate-of-Change-Initial-Value-8FB4-18994858",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Linear-Models-Slides-Rate-of-Change-Initial-Value-8-F-B-4-18994858-1798373911/original-18994858-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18990183",
+      "title": "Algebra 1 Equivalent Expressions Bundle | Slides & Worksheets | HSA-SSE.B.3",
+      "url": "https://www.teacherspayteachers.com/Product/Algebra-1-Equivalent-Expressions-Bundle-Slides-Worksheets-HSA-SSEB3-18990183",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Algebra-1-Equivalent-Expressions-Bundle-Slides-Worksheets-HSA-SSE-B-3-18990183-1798353500/original-18990183-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18990155",
+      "title": "9th Grade Algebra 1 Slides | Quadratics & Exponential Functions | HSA-SSE.B.3",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Algebra-1-Slides-Quadratics-Exponential-Functions-HSA-SSEB3-18990155",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Algebra-1-Slides-Quadratics-Exponential-Functions-HSA-SSE-B-3-18990155-1798353090/original-18990155-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18990100",
+      "title": "8th Grade Linear & Nonlinear Functions Bundle | Slides & Worksheets | 8.F.A.3",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Linear-Nonlinear-Functions-Bundle-Slides-Worksheets-8FA3-18990100",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Linear-Nonlinear-Functions-Bundle-Slides-Worksheets-8-F-A-3-18990100-1798352723/original-18990100-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18990057",
+      "title": "8th Grade Linear and Nonlinear Functions PowerPoint Slides | 8.F.A.3",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Linear-and-Nonlinear-Functions-PowerPoint-Slides-8FA3-18990057",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Linear-and-Nonlinear-Functions-PowerPoint-Slides-8-F-A-3-18990057-1798352183/original-18990057-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18988434",
+      "title": "Algebra 1 Rewriting Expressions Bundle | Slides & Worksheets | HSA-SSE.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/Algebra-1-Rewriting-Expressions-Bundle-Slides-Worksheets-HSA-SSEA2-18988434",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Algebra-1-Rewriting-Expressions-Bundle-Slides-Worksheets-HSA-SSE-A-2-18988434-1798336689/original-18988434-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18988406",
+      "title": "9th Grade Rewriting Expressions & Factoring Slides | HSA-SSE.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Rewriting-Expressions-Factoring-Slides-HSA-SSEA2-18988406",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Rewriting-Expressions-Factoring-Slides-HSA-SSE-A-2-18988406-1798336366/original-18988406-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18988399",
+      "title": "8th Grade Comparing Functions Bundle | Slides & Worksheets | 8.F.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Comparing-Functions-Bundle-Slides-Worksheets-8FA2-18988399",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Comparing-Functions-Bundle-Slides-Worksheets-8-F-A-2-18988399-1798336428/original-18988399-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18988370",
+      "title": "8th Grade Comparing Linear Functions Slides | Slope & Initial Value | 8.F.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Comparing-Linear-Functions-Slides-Slope-Initial-Value-8FA2-18988370",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Comparing-Linear-Functions-Slides-Slope-Initial-Value-8-F-A-2-18988370-1798336089/original-18988370-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18984452",
+      "title": "Algebra 1 Interpreting Expressions Bundle | Slides & Worksheets | HSA-SSE.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/Algebra-1-Interpreting-Expressions-Bundle-Slides-Worksheets-HSA-SSEA1-18984452",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Algebra-1-Interpreting-Expressions-Bundle-Slides-Worksheets-HSA-SSE-A-1-18984452-1798314184/original-18984452-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
+    {
+      "productId": "18984422",
+      "title": "9th Grade Algebra 1 Slides | Interpreting Algebraic Expressions | HSA-SSE.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Algebra-1-Slides-Interpreting-Algebraic-Expressions-HSA-SSEA1-18984422",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Algebra-1-Slides-Interpreting-Algebraic-Expressions-HSA-SSE-A-1-18984422-1798314029/original-18984422-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-28"
+    },
     {
       "productId": "18984130",
       "title": "8th Grade Functions Teaching Slides | Inputs, Outputs & Graphs | 8.F.A.1",

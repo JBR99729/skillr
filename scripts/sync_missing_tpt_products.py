@@ -114,7 +114,7 @@ def product_page(p, units):
 def card(p):
     detail_url = p.get('previewUrl') or p['url']
     label = 'Look inside' if p.get('previewImages') else 'Resource details'
-    details = '<a class="rl-product-link" href="' + ESC(detail_url, quote=True) + '">' + label + '</a> · ' if detail_url.startswith('/products/') and detail_url.endswith('/') else ''
+    details = '<a class="rl-product-link" href="' + ESC(detail_url, quote=True) + '">' + label + '</a> · ' if detail_url.startswith(('/products/', '/teach-and-explain/')) and detail_url.endswith('/') else ''
     description = '<p class="rl-product-description">' + ESC(p['description']) + '</p>' if not details and p.get('description') else ''
     return f'''<article class="rl-product" data-product-id="{pid(p)}"><a class="rl-cover" href="{ESC(p['tptUrl'], quote=True)}" target="_blank" rel="noopener noreferrer"><img src="{ESC(p['image'], quote=True)}" alt="{ESC(p['title'], quote=True)} cover" width="525" height="525" loading="lazy"></a><div class="rl-product-copy"><p class="rl-product-meta">{ESC(p['yearLabel'] + ' · ' + p['subjectLabel'])}</p><h3><a href="{ESC(p['tptUrl'], quote=True)}" target="_blank" rel="noopener noreferrer">{ESC(p['title'])}</a></h3>{description}{details}<a class="rl-product-link" href="{ESC(p['tptUrl'], quote=True)}" target="_blank" rel="noopener noreferrer">{'Free sample on TpT' if p.get('free') else 'View price on TpT'} ↗</a></div></article>'''
 

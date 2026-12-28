@@ -87,8 +87,16 @@ def validate():
     for duplicate, canonical in aliases.items():
         if duplicate not in observed or canonical not in active_ids:
             errors.append(duplicate+': invalid duplicate listing reference')
-        elif any(observed[duplicate][key]!=observed[canonical][key] for key in ('title', 'description', 'free')):
-            errors.append(duplicate+': duplicate listing evidence does not match')
+        else:
+            alias_row, canonical_row = observed[duplicate], observed[canonical]
+            fingerprints = alias_row.get('duplicateMatch', {})
+            same_resource = fingerprints == canonical_row.get('duplicateMatch') and all(
+                re.fullmatch(r'[0-9a-f]{64}', fingerprints.get(key, ''))
+                for key in ('coverSha256', 'descriptionSha256')
+            )
+            same_copy = all(alias_row[key] == canonical_row[key] for key in ('description', 'free'))
+            if not same_copy or (alias_row['title'] != canonical_row['title'] and not same_resource):
+                errors.append(duplicate+': duplicate listing evidence does not match')
     if len(observed)!=inventory['activeProductCount'] or len(observed)!=snapshot['expectedCount']:errors.append('Inventory count mismatch')
     expected_topics = {}
     for product in active:
