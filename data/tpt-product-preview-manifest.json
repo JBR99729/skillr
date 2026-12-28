@@ -26928,6 +26928,1195 @@
       ],
       "detailUrl": "/products/tpt-18413633/",
       "topicPreviewUrl": null
+    },
+    {
+      "productId": "18817133",
+      "code": "AC9M7A06",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsAlgebraWorksheetsFormulasVariablesSpreadsheetsAC9M7A0618817133.pdf",
+        "sha256": "38902f46b5872e10218390eaa2157c6e032ae59e002ed22f1e4bfad8d8afa6e6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 52
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18817133/preview-06.webp",
+          "alt": "AC9M7A06 resource preview: Set up formulas and digital tables",
+          "caption": "Set up formulas and digital tables",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18817133/preview-09.webp",
+          "alt": "AC9M7A06 resource preview: Generate outputs while holding inputs fixed",
+          "caption": "Generate outputs while holding inputs fixed",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18817133/preview-12.webp",
+          "alt": "AC9M7A06 resource preview: Digital spreadsheet investigation",
+          "caption": "Digital spreadsheet investigation",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18817133/",
+      "topicPreviewUrl": "/year7/maths/ac9m7a06-manipulate-formulas-involving-several-variables-using-digital/"
+    },
+    {
+      "productId": "18817096",
+      "code": "AC9M7A05",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsGrowingPatternsWorksheetsTablesCartesianGraphsAC9M7A0518817096.pdf",
+        "sha256": "65a72ea4f14fc2bc11e72b2a54b734aa5dcc71ea049f528939d84d2de69d0467",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 64
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18817096/preview-06.webp",
+          "alt": "AC9M7A05 resource preview: Read and extend growing patterns",
+          "caption": "Read and extend growing patterns",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18817096/preview-08.webp",
+          "alt": "AC9M7A05 resource preview: Explore growing tile patterns",
+          "caption": "Explore growing tile patterns",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18817096/preview-10.webp",
+          "alt": "AC9M7A05 resource preview: Generate tables from function rules",
+          "caption": "Generate tables from function rules",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18817096/",
+      "topicPreviewUrl": "/year7/maths/ac9m7a05-generate-tables-of-values-from-visually-growing-patterns-or-the/"
+    },
+    {
+      "productId": "18817068",
+      "code": "AC9M7A04",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsInterpretingGraphsWorksheetsLineGraphsRealDataAC9M7A0418817068.pdf",
+        "sha256": "01dae9aa7a26348702ed9eed1238f3d53b966acc1e91456e90a701e6c2bd420f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 53
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18817068/preview-06.webp",
+          "alt": "AC9M7A04 resource preview: Read graph variables and values",
+          "caption": "Read graph variables and values",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18817068/preview-08.webp",
+          "alt": "AC9M7A04 resource preview: Interpret a reference line graph",
+          "caption": "Interpret a reference line graph",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18817068/preview-10.webp",
+          "alt": "AC9M7A04 resource preview: Describe rises, falls and intervals",
+          "caption": "Describe rises, falls and intervals",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18817068/",
+      "topicPreviewUrl": "/year7/maths/ac9m7a04-relationships-between-variables-represented-in-graphs-of/"
+    },
+    {
+      "productId": "18817030",
+      "code": "AC9M7A03",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsLinearEquationsWorksheetsOneTwoStepEquationsAC9M7A0318817030.pdf",
+        "sha256": "f2bb8f4e6b95cf5ebfe39a35d428717f58a80211de0437bf32c737fc08cf94b8",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 49
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18817030/preview-06.webp",
+          "alt": "AC9M7A03 resource preview: Recognise solutions and preserve equality",
+          "caption": "Recognise solutions and preserve equality",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18817030/preview-09.webp",
+          "alt": "AC9M7A03 resource preview: Solve and check one-step equations",
+          "caption": "Solve and check one-step equations",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18817030/preview-11.webp",
+          "alt": "AC9M7A03 resource preview: Model and verify everyday equations",
+          "caption": "Model and verify everyday equations",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18817030/",
+      "topicPreviewUrl": "/year7/maths/ac9m7a03-solve-one-variable-linear-equations-with-natural-number/"
+    },
+    {
+      "productId": "18816967",
+      "code": "AC9M7A02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsAlgebraicExpressionsWorksheetsVariablesBracketsAC9M7A0218816967.pdf",
+        "sha256": "ba97ca53bd75993226e0a323e2deb91ff91fec06f991d884024e3dd2286b6608",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 49
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18816967/preview-06.webp",
+          "alt": "AC9M7A02 resource preview: Translate one-operation expressions",
+          "caption": "Translate one-operation expressions",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18816967/preview-09.webp",
+          "alt": "AC9M7A02 resource preview: Use brackets to preserve order",
+          "caption": "Use brackets to preserve order",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18816967/preview-10.webp",
+          "alt": "AC9M7A02 resource preview: Form expressions for everyday quantities",
+          "caption": "Form expressions for everyday quantities",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18816967/",
+      "topicPreviewUrl": "/year7/maths/ac9m7a02-formulate-algebraic-expressions-using-constants-variables/"
+    },
+    {
+      "productId": "18816913",
+      "code": "AC9M7A01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsAlgebraWorksheetsVariablesFormulasSubstitutionAC9M7A0118816913.pdf",
+        "sha256": "0ca236998d4b2d157e46a64fb842862b70ed9c80e4f251752d84ced01cc50b35",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 48
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18816913/preview-06.webp",
+          "alt": "AC9M7A01 resource preview: Read variables and formulas",
+          "caption": "Read variables and formulas",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18816913/preview-09.webp",
+          "alt": "AC9M7A01 resource preview: Substitute one variable",
+          "caption": "Substitute one variable",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18816913/preview-11.webp",
+          "alt": "AC9M7A01 resource preview: Use everyday formulas",
+          "caption": "Use everyday formulas",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18816913/",
+      "topicPreviewUrl": "/year7/maths/ac9m7a01-and-use-variables-to-represent-everyday-formulas-algebraically/"
+    },
+    {
+      "productId": "18814586",
+      "code": "AC9M7N08",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsRatioWorksheetsSimplifyingScalingRatioProblemsAC9M7N0818814586.pdf",
+        "sha256": "d7d7811898ffe2414166acf681efd3e71afb04d744394c04fccb2095f7c627c2",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 48
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18814586/preview-06.webp",
+          "alt": "AC9M7N08 resource preview: Recognise and represent ratios",
+          "caption": "Recognise and represent ratios",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18814586/preview-09.webp",
+          "alt": "AC9M7N08 resource preview: Make and compare equivalent ratios",
+          "caption": "Make and compare equivalent ratios",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18814586/preview-10.webp",
+          "alt": "AC9M7N08 resource preview: Scale ratios using tables and unit values",
+          "caption": "Scale ratios using tables and unit values",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18814586/",
+      "topicPreviewUrl": "/year7/maths/ac9m7n08-recognise-represent-and-solve-problems-involving-ratios/"
+    },
+    {
+      "productId": "18814535",
+      "code": "AC9M7N07",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsIntegerAdditionSubtractionWorksheetsNumberLinesAC9M7N0718814535.pdf",
+        "sha256": "7e0ce97d31882eafd1fae944c897c3af8aa225a84df29ab29d7fdcd296e6fa67",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 48
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18814535/preview-06.webp",
+          "alt": "AC9M7N07 resource preview: Interpret, compare and order integers",
+          "caption": "Interpret, compare and order integers",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18814535/preview-09.webp",
+          "alt": "AC9M7N07 resource preview: Add integers with number lines",
+          "caption": "Add integers with number lines",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18814535/preview-10.webp",
+          "alt": "AC9M7N07 resource preview: Subtract integers and add the opposite",
+          "caption": "Subtract integers and add the opposite",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18814535/",
+      "topicPreviewUrl": "/year7/maths/ac9m7n07-compare-order-and-solve-problems-involving-addition-and/"
+    },
+    {
+      "productId": "18814506",
+      "code": "AC9M7N06",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsWorksheetsFractionsDecimalsPercentageOperationsAC9M7N0618814506.pdf",
+        "sha256": "9c247cbb97e5100dda9fd672b1b624c9d103a36ee12619e945513392910690dc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 48
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18814506/preview-06.webp",
+          "alt": "AC9M7N06 resource preview: Add and subtract fractions",
+          "caption": "Add and subtract fractions",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18814506/preview-09.webp",
+          "alt": "AC9M7N06 resource preview: Multiply and divide fractions",
+          "caption": "Multiply and divide fractions",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18814506/preview-11.webp",
+          "alt": "AC9M7N06 resource preview: Choose efficient forms for percentages and mixed numbers",
+          "caption": "Choose efficient forms for percentages and mixed numbers",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18814506/",
+      "topicPreviewUrl": "/year7/maths/ac9m7n06-the-4-operations-with-positive-rational-numbers-including/"
+    },
+    {
+      "productId": "18814450",
+      "code": "AC9M7N05",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsRoundingDecimalsWorksheetsEstimationReasoningAC9M7N0518814450.pdf",
+        "sha256": "2dc38804e3d510f3e8c9bce2c5f780a48333d8683a294701d0fd7c0e55d92fcf",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 48
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18814450/preview-06.webp",
+          "alt": "AC9M7N05 resource preview: Round to a stated accuracy",
+          "caption": "Round to a stated accuracy",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18814450/preview-10.webp",
+          "alt": "AC9M7N05 resource preview: Estimate using friendly numbers",
+          "caption": "Estimate using friendly numbers",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        },
+        {
+          "src": "/assets/product-previews/18814450/preview-11.webp",
+          "alt": "AC9M7N05 resource preview: Check whether answers are reasonable",
+          "caption": "Check whether answers are reasonable",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18814450/",
+      "topicPreviewUrl": "/year7/maths/ac9m7n05-round-decimals-to-a-given-accuracy-appropriate-to-the-context/"
+    },
+    {
+      "productId": "18814385",
+      "code": "AC9M7N04",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsRationalNumbersWorksheetsFractionsNumberLinesAC9M7N0418814385.pdf",
+        "sha256": "1cfdff5ed70228a4776debb6d71f6200bacafd7d9e3c492f8f5f7100ad0bf554",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 48
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18814385/preview-05.webp",
+          "alt": "AC9M7N04 resource preview: Use vocabulary and visual number lines",
+          "caption": "Use vocabulary and visual number lines",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18814385/preview-06.webp",
+          "alt": "AC9M7N04 resource preview: Model equivalent fractions",
+          "caption": "Model equivalent fractions",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18814385/preview-11.webp",
+          "alt": "AC9M7N04 resource preview: Practise rational numbers on number lines",
+          "caption": "Practise rational numbers on number lines",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18814385/",
+      "topicPreviewUrl": "/year7/maths/ac9m7n04-find-equivalent-representations-of-rational-numbers-and/"
+    },
+    {
+      "productId": "18814348",
+      "code": "AC9M7N03",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsPlaceValueWorksheetsPowersof10ExpandedNotationAC9M7N0318814348.pdf",
+        "sha256": "e2210b9819e298f4af63e154af0b13e6f0f2b02ed3cfabea5a29ca4dc174e7d9",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 49
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18814348/preview-05.webp",
+          "alt": "AC9M7N03 resource preview: Explore powers of ten with a place-value table",
+          "caption": "Explore powers of ten with a place-value table",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18814348/preview-06.webp",
+          "alt": "AC9M7N03 resource preview: Understand powers of ten",
+          "caption": "Understand powers of ten",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18814348/preview-10.webp",
+          "alt": "AC9M7N03 resource preview: Write expanded notation",
+          "caption": "Write expanded notation",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18814348/",
+      "topicPreviewUrl": "/year7/maths/ac9m7n03-represent-natural-numbers-in-expanded-notation-using-place/"
+    },
+    {
+      "productId": "18814270",
+      "code": "AC9M7N02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsPrimeFactorisationWorksheetsFactorTreesHCFLCMAC9M7N0218814270.pdf",
+        "sha256": "5bae202effe69765601bf5b36947578c8d5d9525a454e27a660f6bba9ecd7064",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 48
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18814270/preview-05.webp",
+          "alt": "AC9M7N02 resource preview: Connect prime factors and powers",
+          "caption": "Connect prime factors and powers",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18814270/preview-06.webp",
+          "alt": "AC9M7N02 resource preview: Model prime factorisation",
+          "caption": "Model prime factorisation",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18814270/preview-11.webp",
+          "alt": "AC9M7N02 resource preview: Practise highest common factors and lowest common multiples",
+          "caption": "Practise highest common factors and lowest common multiples",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18814270/",
+      "topicPreviewUrl": "/year7/maths/ac9m7n02-represent-natural-numbers-as-products-of-powers-of-prime-numbers/"
+    },
+    {
+      "productId": "18814142",
+      "code": "AC9M7N01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7PerfectSquaresSquareRootsWorksheetsAC9M7N0118814142.pdf",
+        "sha256": "b38c31d8a34351e70cbdb86e2c8cd4b3fc3b144b26df3a104ad241ab33cfa9bc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 48
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18814142/preview-05.webp",
+          "alt": "AC9M7N01 resource preview: Recognise square numbers with a grid",
+          "caption": "Recognise square numbers with a grid",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18814142/preview-06.webp",
+          "alt": "AC9M7N01 resource preview: Model square numbers and patterns",
+          "caption": "Model square numbers and patterns",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18814142/preview-09.webp",
+          "alt": "AC9M7N01 resource preview: Practise square roots and inverse relationships",
+          "caption": "Practise square roots and inverse relationships",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18814142/",
+      "topicPreviewUrl": "/year7/maths/ac9m7n01-the-relationship-between-perfect-square-numbers-and-square/"
+    },
+    {
+      "productId": "18830085",
+      "code": "AC9M7ST02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsStatisticsWorksheetsDotPlotsStemandLeafPlotsAC9M7ST0218830085.pdf",
+        "sha256": "0df52de5950f2246fb23f0eb68b4d18c5709d32f997b855cb08798f3443ebe85",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 101
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18830085/preview-07.webp",
+          "alt": "AC9M7ST02 resource preview: Read and create numerical dot plots",
+          "caption": "Read and create numerical dot plots",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18830085/preview-10.webp",
+          "alt": "AC9M7ST02 resource preview: Practise comparing dot plots",
+          "caption": "Practise comparing dot plots",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        },
+        {
+          "src": "/assets/product-previews/18830085/preview-11.webp",
+          "alt": "AC9M7ST02 resource preview: Create and interpret stem-and-leaf displays",
+          "caption": "Create and interpret stem-and-leaf displays",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18830085/",
+      "topicPreviewUrl": "/year7/maths/ac9m7st02-different-types-of-numerical-data-displays-including-stem-and/"
+    },
+    {
+      "productId": "18825295",
+      "code": "AC9M7M01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7AreaofTrianglesParallelogramsWorksheetsMathsPracticeAC9M7M0118825295.pdf",
+        "sha256": "6079dd455ce75e83e65f45d34258765b2824cdc12f88df99e299a6a6429deb40",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 50
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18825295/preview-06.webp",
+          "alt": "AC9M7M01 resource preview: Identify base, perpendicular height and area units",
+          "caption": "Identify base, perpendicular height and area units",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18825295/preview-08.webp",
+          "alt": "AC9M7M01 resource preview: Reference triangle and parallelogram figures",
+          "caption": "Reference triangle and parallelogram figures",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18825295/preview-11.webp",
+          "alt": "AC9M7M01 resource preview: Find the area of parallelograms",
+          "caption": "Find the area of parallelograms",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18825295/",
+      "topicPreviewUrl": "/year7/maths/ac9m7m01-solve-problems-involving-the-area-of-triangles-and/"
+    },
+    {
+      "productId": "18825697",
+      "code": "AC9M7M03",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7CirclesPiandCircumferenceWorksheetsRadiusandDiameterAC9M7M0318825697.pdf",
+        "sha256": "e250a27fa69bfce96f5429b36a45b433d1b49ec30a92881d88268418b50869d5",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 52
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18825697/preview-06.webp",
+          "alt": "AC9M7M03 resource preview: Recognise circle features",
+          "caption": "Recognise circle features",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18825697/preview-08.webp",
+          "alt": "AC9M7M03 resource preview: Identify radius and diameter in a diagram",
+          "caption": "Identify radius and diameter in a diagram",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18825697/preview-12.webp",
+          "alt": "AC9M7M03 resource preview: Use and check circumference",
+          "caption": "Use and check circumference",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18825697/",
+      "topicPreviewUrl": "/year7/maths/ac9m7m03-the-relationship-between-and-the-features-of-circles-including/"
+    },
+    {
+      "productId": "18825873",
+      "code": "AC9M7M04",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7ParallelLinesTransversalsWorksheetsAngleRelationshipsAC9M7M0418825873.pdf",
+        "sha256": "bc9d3bcffc7e5924b5020164a2c056f897e1e089fe77b0b88229150bbaf7efc6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 54
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18825873/preview-06.webp",
+          "alt": "AC9M7M04 resource preview: Identify angle relationships and parallel-line conditions",
+          "caption": "Identify angle relationships and parallel-line conditions",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18825873/preview-08.webp",
+          "alt": "AC9M7M04 resource preview: Read a reference transversal figure",
+          "caption": "Read a reference transversal figure",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18825873/preview-10.webp",
+          "alt": "AC9M7M04 resource preview: Find equal angles using corresponding and alternate relationships",
+          "caption": "Find equal angles using corresponding and alternate relationships",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18825873/",
+      "topicPreviewUrl": "/year7/maths/ac9m7m04-corresponding-alternate-and-co-interior-relationships-between/"
+    },
+    {
+      "productId": "18825911",
+      "code": "AC9M7M05",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7TrianglePolygonAngleSumsWorksheetsFindMissingAnglesAC9M7M0518825911.pdf",
+        "sha256": "c5d0f368cf754b197d2d548bcb04b5ea3e2be7c8c1ac81fefe305b3c27e6a739",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 54
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18825911/preview-06.webp",
+          "alt": "AC9M7M05 resource preview: Demonstrate the triangle angle sum",
+          "caption": "Demonstrate the triangle angle sum",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18825911/preview-08.webp",
+          "alt": "AC9M7M05 resource preview: Visual construction of the triangle angle sum",
+          "caption": "Visual construction of the triangle angle sum",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18825911/preview-11.webp",
+          "alt": "AC9M7M05 resource preview: Derive polygon sums by triangulation",
+          "caption": "Derive polygon sums by triangulation",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18825911/",
+      "topicPreviewUrl": "/year7/maths/ac9m7m05-demonstrate-that-the-interior-angle-sum-of-a-triangle-in/"
+    },
+    {
+      "productId": "18825358",
+      "code": "AC9M7M02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7VolumeofRightPrismsWorksheetsRectangularandTriangularAC9M7M0218825358.pdf",
+        "sha256": "238db931c5c8f15d2677d4358d96e5ca25426a5e24dd4661d1bdcba21a049a50",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 49
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18825358/preview-06.webp",
+          "alt": "AC9M7M02 resource preview: Explore cross-sections, layers and cubic units",
+          "caption": "Explore cross-sections, layers and cubic units",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18825358/preview-08.webp",
+          "alt": "AC9M7M02 resource preview: Reference figures of right prisms",
+          "caption": "Reference figures of right prisms",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18825358/preview-11.webp",
+          "alt": "AC9M7M02 resource preview: Calculate volume of triangular prisms",
+          "caption": "Calculate volume of triangular prisms",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18825358/",
+      "topicPreviewUrl": "/year7/maths/ac9m7m02-solve-problems-involving-the-volume-of-right-prisms-including/"
+    },
+    {
+      "productId": "18827302",
+      "code": "AC9M7M06",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7RatioMathematicalModellingWorksheetsRealLifeProblemsAC9M7M0618827302.pdf",
+        "sha256": "bf23c6004ca58ba4fdb883a39cb9e6f955854bf79e8bfc30f8056b7408c5d9c4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 52
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18827302/preview-06.webp",
+          "alt": "AC9M7M06 resource preview: Formulate a ratio model",
+          "caption": "Formulate a ratio model",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18827302/preview-09.webp",
+          "alt": "AC9M7M06 resource preview: Scale practical quantities",
+          "caption": "Scale practical quantities",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18827302/preview-12.webp",
+          "alt": "AC9M7M06 resource preview: Design and test a tile-mosaic ratio model",
+          "caption": "Design and test a tile-mosaic ratio model",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18827302/",
+      "topicPreviewUrl": "/year7/maths/ac9m7m06-mathematical-modelling-to-solve-practical-problems-involving/"
+    },
+    {
+      "productId": "18827746",
+      "code": "AC9M7SP01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7Maths3DShapes2DRepresentationsWorksheetsNetsViewsAC9M7SP0118827746.pdf",
+        "sha256": "8a4cf0f37e2f21a5842b50e849ecc7d602c10996727c6800a10e1a36ad2e2fcb",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 86
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18827746/preview-05.webp",
+          "alt": "AC9M7SP01 resource preview: Read cube views",
+          "caption": "Read cube views",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18827746/preview-06.webp",
+          "alt": "AC9M7SP01 resource preview: Read fixed-direction views",
+          "caption": "Read fixed-direction views",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18827746/preview-07.webp",
+          "alt": "AC9M7SP01 resource preview: Guided try: draw a fixed-direction view",
+          "caption": "Guided try: draw a fixed-direction view",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18827746/",
+      "topicPreviewUrl": "/year7/maths/ac9m7sp01-represent-objects-in-2-dimensions-discuss-and-reason-about-the/"
+    },
+    {
+      "productId": "18827817",
+      "code": "AC9M7SP02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsWorksheetsTrianglesQuadrilateralsPolygonShapesAC9M7SP0218827817.pdf",
+        "sha256": "64d24d8ef8b6a6f2f16b2a5bd090e1704232bbf412983327fb8a13742fd3d0f6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 78
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18827817/preview-05.webp",
+          "alt": "AC9M7SP02 resource preview: Reference: classify triangles",
+          "caption": "Reference: classify triangles",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18827817/preview-06.webp",
+          "alt": "AC9M7SP02 resource preview: Classify triangles by sides and angles",
+          "caption": "Classify triangles by sides and angles",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18827817/preview-10.webp",
+          "alt": "AC9M7SP02 resource preview: Use quadrilateral properties",
+          "caption": "Use quadrilateral properties",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18827817/",
+      "topicPreviewUrl": "/year7/maths/ac9m7sp02-classify-triangles-quadrilaterals-and-other-polygons-according/"
+    },
+    {
+      "productId": "18827861",
+      "code": "AC9M7SP03",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsTransformationsWorksheetsTranslateReflectRotateAC9M7SP0318827861.pdf",
+        "sha256": "ec0fa4bb8f8e1bf9561b23a691ac667a512169fb0be7a1c5f4a04b5b288c1edf",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 79
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18827861/preview-05.webp",
+          "alt": "AC9M7SP03 resource preview: Use the Cartesian grid to represent translations",
+          "caption": "Use the Cartesian grid to represent translations",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18827861/preview-06.webp",
+          "alt": "AC9M7SP03 resource preview: Translate points and shapes",
+          "caption": "Translate points and shapes",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18827861/preview-11.webp",
+          "alt": "AC9M7SP03 resource preview: Rotate about the origin",
+          "caption": "Rotate about the origin",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18827861/",
+      "topicPreviewUrl": "/year7/maths/ac9m7sp03-transformations-of-a-set-of-points-using-coordinates-in-the/"
+    },
+    {
+      "productId": "18827891",
+      "code": "AC9M7SP04",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsShapeClassificationAlgorithmsWorksheetsFlowchartsAC9M7SP0418827891.pdf",
+        "sha256": "47a559a231b2f5a177e5527cd3b1a508953d4fabf836e7777b14a51620b73466",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 70
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18827891/preview-05.webp",
+          "alt": "AC9M7SP04 resource preview: Model algorithms, decisions and outputs",
+          "caption": "Model algorithms, decisions and outputs",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18827891/preview-06.webp",
+          "alt": "AC9M7SP04 resource preview: Write precise geometric decisions",
+          "caption": "Write precise geometric decisions",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18827891/preview-12.webp",
+          "alt": "AC9M7SP04 resource preview: Design, test and explain algorithms",
+          "caption": "Design, test and explain algorithms",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18827891/",
+      "topicPreviewUrl": "/year7/maths/ac9m7sp04-design-and-create-algorithms-involving-a-sequence-of-steps-and/"
+    },
+    {
+      "productId": "18828160",
+      "code": "AC9M7ST01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsMeanMedianModeandRangeWorksheetsDataAnalysisAC9M7ST0118828160.pdf",
+        "sha256": "9bd3d7ebeb5338251e20ad8b32cdd791a2572ac366946e3d660d454e667ff19e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 60
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18828160/preview-06.webp",
+          "alt": "AC9M7ST01 resource preview: Compare four summary statistics",
+          "caption": "Compare four summary statistics",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18828160/preview-11.webp",
+          "alt": "AC9M7ST01 resource preview: Calculate and check means",
+          "caption": "Calculate and check means",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 11
+        },
+        {
+          "src": "/assets/product-previews/18828160/preview-12.webp",
+          "alt": "AC9M7ST01 resource preview: Find median, mode and range",
+          "caption": "Find median, mode and range",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18828160/",
+      "topicPreviewUrl": "/year7/maths/ac9m7st01-acquire-data-sets-for-discrete-and-continuous-numerical/"
+    },
+    {
+      "productId": "18830147",
+      "code": "AC9M7ST03",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsStatisticalInvestigationsWorksheetsDataReportingAC9M7ST0318830147.pdf",
+        "sha256": "e9ed08e0f6a833f3989465ea7c4b1b7e9944affbc691ec61f23beea0cb4716ef",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 69
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18830147/preview-06.webp",
+          "alt": "AC9M7ST03 resource preview: Explore the statistical investigation cycle",
+          "caption": "Explore the statistical investigation cycle",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18830147/preview-07.webp",
+          "alt": "AC9M7ST03 resource preview: Pose a statistical question and plan variables",
+          "caption": "Pose a statistical question and plan variables",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18830147/preview-11.webp",
+          "alt": "AC9M7ST03 resource preview: Practise collecting and cleaning data fairly",
+          "caption": "Practise collecting and cleaning data fairly",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18830147/",
+      "topicPreviewUrl": "/year7/maths/ac9m7st03-plan-and-conduct-statistical-investigations-involving-data-for/"
+    },
+    {
+      "productId": "18830321",
+      "code": "AC9M7P01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsProbabilityWorksheetsSampleSpacesChanceOutcomesAC9M7P0118830321.pdf",
+        "sha256": "a69c179fc3f6b5ba46f08d2729653ca0c0fcc9fd16a0ebd376dbc33795d7c1ee",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 66
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18830321/preview-05.webp",
+          "alt": "AC9M7P01 resource preview: Worked examples of sample spaces and outcomes",
+          "caption": "Worked examples of sample spaces and outcomes",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18830321/preview-07.webp",
+          "alt": "AC9M7P01 resource preview: Read a probability reference scale and spinner",
+          "caption": "Read a probability reference scale and spinner",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18830321/preview-12.webp",
+          "alt": "AC9M7P01 resource preview: Design a chance game",
+          "caption": "Design a chance game",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18830321/",
+      "topicPreviewUrl": "/year7/maths/ac9m7p01-the-sample-space-for-single-stage-events-assign-probabilities/"
+    },
+    {
+      "productId": "18830375",
+      "code": "AC9M7P02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsExperimentalProbabilityWorksheetsDigitalSimulationAC9M7P0218830375.pdf",
+        "sha256": "767b1f7604489b73ff45e6c97f7eebc17b4d7e606a7e59c78dabced60ab297d5",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 66
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18830375/preview-05.webp",
+          "alt": "AC9M7P02 resource preview: Worked examples of repeated chance experiments",
+          "caption": "Worked examples of repeated chance experiments",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18830375/preview-07.webp",
+          "alt": "AC9M7P02 resource preview: Read a cumulative relative frequency table",
+          "caption": "Read a cumulative relative frequency table",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18830375/preview-12.webp",
+          "alt": "AC9M7P02 resource preview: Investigate whether more tossing helps",
+          "caption": "Investigate whether more tossing helps",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18830375/",
+      "topicPreviewUrl": "/year7/maths/ac9m7p02-conduct-repeated-chance-experiments-and-run-simulations-with-a/"
     }
   ]
 }
