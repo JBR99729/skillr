@@ -3363,6 +3363,2394 @@
       ],
       "detailUrl": "/products/tpt-18473091/",
       "topicPreviewUrl": null
+    },
+    {
+      "productId": "17982339",
+      "code": "AC9M2M01",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_AC9M2M01_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "91d2839adb7b7bb44772454f6935b551040df9135ac107def978374bb37c8467",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 50,
+        "sellerProductId": "17982339"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17982339/preview-03.webp",
+          "alt": "AC9M2M01 teaching slides preview: Measure a pencil with equal blocks",
+          "caption": "Measure a pencil with equal blocks",
+          "width": 1200,
+          "height": 750,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17982339/preview-04.webp",
+          "alt": "AC9M2M01 teaching slides preview: Compare capacity using the same cup",
+          "caption": "Compare capacity using the same cup",
+          "width": 1200,
+          "height": 750,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/17982339/preview-05.webp",
+          "alt": "AC9M2M01 teaching slides preview: Compare mass using equal counters",
+          "caption": "Compare mass using equal counters",
+          "width": 1200,
+          "height": 750,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-17982339/",
+      "topicPreviewUrl": "/year2/maths/ac9m2m01-measure-and-compare-objects-based-on-length-capacity-and-mass/"
+    },
+    {
+      "productId": "17913187",
+      "code": "AC9M2N01",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear2Numbersto1000PowerPointPlaceValueNumberLinesAC9M2N0117913187.pdf",
+        "sha256": "13d700bf627a21acbd59dc868953b2a1748f5b15e54f7c90b62cf932eed0dbba",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 40,
+        "sellerProductId": "17913187"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17913187/preview-03.webp",
+          "alt": "AC9M2N01 teaching slides preview: Build the number 374 using base-ten models",
+          "caption": "Build the number 374 using base-ten models",
+          "width": 1200,
+          "height": 891,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17913187/preview-05.webp",
+          "alt": "AC9M2N01 teaching slides preview: Read 370 on a number line with equal jumps",
+          "caption": "Read 370 on a number line with equal jumps",
+          "width": 1200,
+          "height": 891,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17913187/preview-08.webp",
+          "alt": "AC9M2N01 teaching slides preview: Compare numbers using their hundreds digits",
+          "caption": "Compare numbers using their hundreds digits",
+          "width": 1200,
+          "height": 891,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-17913187/",
+      "topicPreviewUrl": "/year2/maths/ac9m2n01-recognise-represent-and-order-numbers-to-at-least-1000-using/"
+    },
+    {
+      "productId": "18869297",
+      "code": "1-ESS1-2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "SkillrHub_1ESS12_Daylight_Through_the_Year_Worksheet_Product_Preview.pdf",
+        "sha256": "3bb5ae31dee539d2ac574e5c56e4240b7295019aaf7dd4ab9406d08357f8ad3b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 7,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 33
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18869297/preview-03.webp",
+          "alt": "1-ESS1-2 worksheet preview: Daylight vocabulary and dictation",
+          "caption": "Daylight vocabulary and dictation",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18869297/preview-04.webp",
+          "alt": "1-ESS1-2 worksheet preview: Compare daylight from picture clues",
+          "caption": "Compare daylight from picture clues",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18869297/preview-07.webp",
+          "alt": "1-ESS1-2 worksheet preview: Predict and check daylight",
+          "caption": "Predict and check daylight",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18869297/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18858656",
+      "code": "1-LS1-1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "SkillrHub_1LS11_Nature_Inspired_Designs_Worksheet_Product_Preview.pdf",
+        "sha256": "d318f647700e91a76680459c3815312f76f4995fc8fc50d980cc55436df7c961",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 32
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18858656/preview-02.webp",
+          "alt": "1-LS1-1 worksheet preview: See picture vocabulary, worked model and practice samples",
+          "caption": "See picture vocabulary, worked model and practice samples",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18858656/preview-03.webp",
+          "alt": "1-LS1-1 worksheet preview: Compare a raised cover with a flat cover",
+          "caption": "Compare a raised cover with a flat cover",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18858656/preview-04.webp",
+          "alt": "1-LS1-1 worksheet preview: Borrow a feature to design a paper shelter",
+          "caption": "Borrow a feature to design a paper shelter",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18858656/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18860415",
+      "code": "1-LS1-2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "SkillrHub_1LS12_Animal_Families_Worksheet_Product_Preview.pdf",
+        "sha256": "5fb97d7a46011570d1a41e3bfec7ab572d2546f4177aef36f6e8aaf1f08583d1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 24
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18860415/preview-02.webp",
+          "alt": "1-LS1-2 worksheet preview: Animal family vocabulary and practice samples",
+          "caption": "Animal family vocabulary and practice samples",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18860415/preview-03.webp",
+          "alt": "1-LS1-2 worksheet preview: Distinguish one feeding visit from two",
+          "caption": "Distinguish one feeding visit from two",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18860415/preview-04.webp",
+          "alt": "1-LS1-2 worksheet preview: Make a picture story",
+          "caption": "Make a picture story",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18860415/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18864900",
+      "code": "1-LS3-1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "SkillrHub_1LS31_Young_Plants_and_Animals_Worksheet_Product_Preview.pdf",
+        "sha256": "2d468d49c0a815c6dae350ea9d47a7f69ef6d409a19cee668c79651ff9d85f39",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 26
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18864900/preview-02.webp",
+          "alt": "1-LS3-1 worksheet preview: Plant and animal trait lesson samples",
+          "caption": "Plant and animal trait lesson samples",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18864900/preview-03.webp",
+          "alt": "1-LS3-1 worksheet preview: Look closely at sunflowers",
+          "caption": "Look closely at sunflowers",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18864900/preview-04.webp",
+          "alt": "1-LS3-1 worksheet preview: Observe and describe plants",
+          "caption": "Observe and describe plants",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18864900/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18849671",
+      "code": "1-PS4-1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "SkillrHub_1PS41_Sound_and_Vibrations_Worksheet_Product_Preview.pdf",
+        "sha256": "3690f43f0529cf1dec1395a78480a9c2ae876fbb9a56d8e7cd71f091e1232445",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 35
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18849671/preview-02.webp",
+          "alt": "1-PS4-1 worksheet preview: Sound lesson, investigation and evidence practice samples",
+          "caption": "Sound lesson, investigation and evidence practice samples",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18849671/preview-03.webp",
+          "alt": "1-PS4-1 worksheet preview: Compare a paper flag before and during vibration",
+          "caption": "Compare a paper flag before and during vibration",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18849671/preview-04.webp",
+          "alt": "1-PS4-1 worksheet preview: Follow movement of a vibrating fringe",
+          "caption": "Follow movement of a vibrating fringe",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18849671/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18851005",
+      "code": "1-PS4-2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "SkillrHub_1PS42_Light_Helps_Us_See_Worksheet_Product_Preview.pdf",
+        "sha256": "d0a58b8f650e625cd5a2630190848de71a1730fb11999382dce6f180f9cc3717",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 32
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18851005/preview-02.webp",
+          "alt": "1-PS4-2 worksheet preview: Light vocabulary, model, investigation and practice samples",
+          "caption": "Light vocabulary, model, investigation and practice samples",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18851005/preview-03.webp",
+          "alt": "1-PS4-2 worksheet preview: Compare two ways to see an object",
+          "caption": "Compare two ways to see an object",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18851005/preview-04.webp",
+          "alt": "1-PS4-2 worksheet preview: Use evidence to compare a book light and zipper",
+          "caption": "Use evidence to compare a book light and zipper",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18851005/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18853316",
+      "code": "1-PS4-3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "SkillrHub_1PS43_Light_and_Materials_Worksheet_Product_Preview.pdf",
+        "sha256": "a7de072ef7f4b1d9ed2489b82992dfc04e492764e7e9c2afdab95b18abb51c40",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 32
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18853316/preview-02.webp",
+          "alt": "1-PS4-3 worksheet preview: Light materials teaching and investigation samples",
+          "caption": "Light materials teaching and investigation samples",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18853316/preview-03.webp",
+          "alt": "1-PS4-3 worksheet preview: Trace a beam via a mirror",
+          "caption": "Trace a beam via a mirror",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18853316/preview-04.webp",
+          "alt": "1-PS4-3 worksheet preview: Use observations to follow the reflected beam",
+          "caption": "Use observations to follow the reflected beam",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18853316/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18855752",
+      "code": "1-PS4-4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "SkillrHub_1PS44_Send_a_Message_Worksheet_Product_Preview.pdf",
+        "sha256": "97bc23fd8e52683cb99be4f5e2e82dc28ff6833286fa91b8aa9942328e8938d8",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 29
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18855752/preview-02.webp",
+          "alt": "1-PS4-4 worksheet preview: Sound-message design and practice samples",
+          "caption": "Sound-message design and practice samples",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18855752/preview-03.webp",
+          "alt": "1-PS4-4 worksheet preview: Choose and build a device",
+          "caption": "Choose and build a device",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18855752/preview-04.webp",
+          "alt": "1-PS4-4 worksheet preview: Choose a fair retest",
+          "caption": "Choose a fair retest",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18855752/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18683893",
+      "code": "3.G.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade3_3G_A1_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "04ee3710d5f430321a3375c295e091cb9264161c120fef210f91071642123954",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 76
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18683893/preview-03.webp",
+          "alt": "3.G.A.1 teaching slides preview: Identify sides, vertices and boundaries",
+          "caption": "Identify sides, vertices and boundaries",
+          "width": 1200,
+          "height": 803,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18683893/preview-05.webp",
+          "alt": "3.G.A.1 teaching slides preview: Compare sides and square corners",
+          "caption": "Compare sides and square corners",
+          "width": 1200,
+          "height": 803,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18683893/preview-07.webp",
+          "alt": "3.G.A.1 teaching slides preview: Choose a fourth corner",
+          "caption": "Choose a fourth corner",
+          "width": 1200,
+          "height": 803,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18683893/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18683103",
+      "code": "3.NF.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade3_3NF_A1_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "dcf038c63d45dc3657a47f39982ac0dd9eac8a0ba46a9b2a2ba9dfe868c368bc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 76
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18683103/preview-03.webp",
+          "alt": "3.NF.A.1 teaching slides preview: Identify a whole, equal parts and unit fraction",
+          "caption": "Identify a whole, equal parts and unit fraction",
+          "width": 1200,
+          "height": 803,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18683103/preview-05.webp",
+          "alt": "3.NF.A.1 teaching slides preview: Build a whole from unit fraction tiles",
+          "caption": "Build a whole from unit fraction tiles",
+          "width": 1200,
+          "height": 803,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18683103/preview-08.webp",
+          "alt": "3.NF.A.1 teaching slides preview: Count fractional parts past one whole",
+          "caption": "Count fractional parts past one whole",
+          "width": 1200,
+          "height": 803,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18683103/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18683405",
+      "code": "3.NF.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade3_3NF_A2_Teaching_Slides_Product_Preview (1).pdf",
+        "sha256": "643b676da78772f592de74bfa4bc730cc3d82396d0de5007296dbf33431065a6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 81
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18683405/preview-03.webp",
+          "alt": "3.NF.A.2 teaching slides preview: Make equal spaces from zero to one",
+          "caption": "Make equal spaces from zero to one",
+          "width": 1200,
+          "height": 803,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18683405/preview-07.webp",
+          "alt": "3.NF.A.2 teaching slides preview: Plot five sixths using five jumps",
+          "caption": "Plot five sixths using five jumps",
+          "width": 1200,
+          "height": 803,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18683405/preview-08.webp",
+          "alt": "3.NF.A.2 teaching slides preview: Plot eleven eighths beyond one",
+          "caption": "Plot eleven eighths beyond one",
+          "width": 1200,
+          "height": 803,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18683405/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18683628",
+      "code": "3.NF.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade3_3NF_A3_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "fdf5c30a73d01e0504c72841f872adc02abc0eb9c2d049185b332ab03f61661e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 77
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18683628/preview-02.webp",
+          "alt": "3.NF.A.3 teaching slides preview: Connect equivalent fractions, whole numbers and comparisons",
+          "caption": "Connect equivalent fractions, whole numbers and comparisons",
+          "width": 1200,
+          "height": 803,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18683628/preview-04.webp",
+          "alt": "3.NF.A.3 teaching slides preview: Cut thirds into equal smaller parts",
+          "caption": "Cut thirds into equal smaller parts",
+          "width": 1200,
+          "height": 803,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18683628/preview-06.webp",
+          "alt": "3.NF.A.3 teaching slides preview: Show three wholes as three over one",
+          "caption": "Show three wholes as three over one",
+          "width": 1200,
+          "height": 803,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18683628/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18710238",
+      "code": "4.G.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4GA1_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "3962153601ee8b4320e819c816b6b9929be58415d569e21292e596b49881da8f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 125
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18710238/preview-02.webp",
+          "alt": "4.G.A.1 teaching slides preview: Name an angle and its vertex",
+          "caption": "Name an angle and its vertex",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18710238/preview-04.webp",
+          "alt": "4.G.A.1 teaching slides preview: Compare angles close to a right angle",
+          "caption": "Compare angles close to a right angle",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18710238/preview-06.webp",
+          "alt": "4.G.A.1 teaching slides preview: Draw a right angle with a square corner",
+          "caption": "Draw a right angle with a square corner",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18710238/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18710767",
+      "code": "4.G.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4GA2_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "96ad0c28f2d90becd80ef656b31e92e9c209a97c84c596d1fa505f07ea12492d",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 131
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18710767/preview-02.webp",
+          "alt": "4.G.A.2 teaching slides preview: Recognize parallel, equal and perpendicular sides",
+          "caption": "Recognize parallel, equal and perpendicular sides",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18710767/preview-04.webp",
+          "alt": "4.G.A.2 teaching slides preview: See how quadrilateral names overlap",
+          "caption": "See how quadrilateral names overlap",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18710767/preview-06.webp",
+          "alt": "4.G.A.2 teaching slides preview: Sort shapes by two conditions",
+          "caption": "Sort shapes by two conditions",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18710767/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18711706",
+      "code": "4.G.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4GA3_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "b63e3dff8ccc134754c07aa7af3ccb5330f756b7932c4847ef46d90393d2f9df",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 138
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18711706/preview-02.webp",
+          "alt": "4.G.A.3 teaching slides preview: Check symmetry using a fold",
+          "caption": "Check symmetry using a fold",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18711706/preview-04.webp",
+          "alt": "4.G.A.3 teaching slides preview: Check where the marked dot lands",
+          "caption": "Check where the marked dot lands",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18711706/preview-06.webp",
+          "alt": "4.G.A.3 teaching slides preview: Find lines of symmetry through a circle center",
+          "caption": "Find lines of symmetry through a circle center",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18711706/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18705995",
+      "code": "4.MD.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4MDA1_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "497be11194cc0d88e8747383bd92e4af875b18043a14e1539852742ed8749fe9",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 85
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18705995/preview-02.webp",
+          "alt": "4.MD.A.1 teaching slides preview: Convert meters to centimeters",
+          "caption": "Convert meters to centimeters",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18705995/preview-04.webp",
+          "alt": "4.MD.A.1 teaching slides preview: Split a mass to convert kilograms to grams",
+          "caption": "Split a mass to convert kilograms to grams",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18705995/preview-06.webp",
+          "alt": "4.MD.A.1 teaching slides preview: Convert pounds to ounces",
+          "caption": "Convert pounds to ounces",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18705995/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18706351",
+      "code": "4.MD.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4MDA2_Teaching_Slides_Product_Preview (1).pdf",
+        "sha256": "0792b316b920857de0a17d9058b02524cb998e27b3eb3dfd447776243bca0e7c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18706351/preview-02.webp",
+          "alt": "4.MD.A.2 teaching slides preview: Convert units before adding distances",
+          "caption": "Convert units before adding distances",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18706351/preview-04.webp",
+          "alt": "4.MD.A.2 teaching slides preview: Find elapsed time across noon",
+          "caption": "Find elapsed time across noon",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18706351/preview-06.webp",
+          "alt": "4.MD.A.2 teaching slides preview: Find how much more liquid fits",
+          "caption": "Find how much more liquid fits",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18706351/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18707772",
+      "code": "4.MD.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4MDA3_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "2ad5105f7f2a2fec03914d680b6858ce586acb32b9a92c28d7a57e85414e27fe",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18707772/preview-02.webp",
+          "alt": "4.MD.A.3 teaching slides preview: Compare area with perimeter",
+          "caption": "Compare area with perimeter",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18707772/preview-04.webp",
+          "alt": "4.MD.A.3 teaching slides preview: Find perimeter by doubling adjacent sides",
+          "caption": "Find perimeter by doubling adjacent sides",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18707772/preview-06.webp",
+          "alt": "4.MD.A.3 teaching slides preview: Use perimeter to find a missing length",
+          "caption": "Use perimeter to find a missing length",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18707772/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18708345",
+      "code": "4.MD.B.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4MDB4_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "9248ad8ba1e8a7ca7288cda8b0b98c07c7f26e7ce3617e13e1024da66b02edaf",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 102
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18708345/preview-02.webp",
+          "alt": "4.MD.B.4 teaching slides preview: Read the measurement and count the Xs",
+          "caption": "Read the measurement and count the Xs",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18708345/preview-04.webp",
+          "alt": "4.MD.B.4 teaching slides preview: Plot fractional measurements",
+          "caption": "Plot fractional measurements",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18708345/preview-06.webp",
+          "alt": "4.MD.B.4 teaching slides preview: Combine equivalent values from a frequency table",
+          "caption": "Combine equivalent values from a frequency table",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18708345/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18708760",
+      "code": "4.MD.C.5",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4MDC5_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "1a88e5df025db96acb1539fa146c259ca21f7cc111bb659f0351d9bb91918673",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18708760/preview-02.webp",
+          "alt": "4.MD.C.5 teaching slides preview: Identify rays and the vertex",
+          "caption": "Identify rays and the vertex",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18708760/preview-04.webp",
+          "alt": "4.MD.C.5 teaching slides preview: Distinguish no turn from a full turn",
+          "caption": "Distinguish no turn from a full turn",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18708760/preview-06.webp",
+          "alt": "4.MD.C.5 teaching slides preview: Compare a half turn with a full turn",
+          "caption": "Compare a half turn with a full turn",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18708760/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18709446",
+      "code": "4.MD.C.6",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4MDC6_Teaching_Slides_Product_Preview (1).pdf",
+        "sha256": "3f5d4633a3a0d249f71a1123a43ae76f6af3716367b6651f52157fd12ba8a9d0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 128
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18709446/preview-02.webp",
+          "alt": "4.MD.C.6 teaching slides preview: Identify the parts of a protractor",
+          "caption": "Identify the parts of a protractor",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18709446/preview-04.webp",
+          "alt": "4.MD.C.6 teaching slides preview: Count one-degree spaces between labels",
+          "caption": "Count one-degree spaces between labels",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18709446/preview-06.webp",
+          "alt": "4.MD.C.6 teaching slides preview: Measure an angle from the left-hand zero",
+          "caption": "Measure an angle from the left-hand zero",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18709446/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18709796",
+      "code": "4.MD.C.7",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4MDC7_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "c67be25b946879757ae9ebd451ecabefa978dde03515b1a147a946c8aed7045c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 112
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18709796/preview-02.webp",
+          "alt": "4.MD.C.7 teaching slides preview: Name the parts of an angle",
+          "caption": "Name the parts of an angle",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18709796/preview-04.webp",
+          "alt": "4.MD.C.7 teaching slides preview: Recognize the opening counted twice",
+          "caption": "Recognize the opening counted twice",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18709796/preview-06.webp",
+          "alt": "4.MD.C.7 teaching slides preview: Find the missing part of a right angle",
+          "caption": "Find the missing part of a right angle",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18709796/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18692366",
+      "code": "4.NBT.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NBTA1_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "625cfc2d9109be0f9f74f913dc3dd97886d9c76461333af9e9b56fcab0e22d09",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18692366/preview-02.webp",
+          "alt": "4.NBT.A.1 teaching slides preview: Trade ten place-value units for one",
+          "caption": "Trade ten place-value units for one",
+          "width": 1200,
+          "height": 750,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18692366/preview-04.webp",
+          "alt": "4.NBT.A.1 teaching slides preview: Compare digits two places apart",
+          "caption": "Compare digits two places apart",
+          "width": 1200,
+          "height": 750,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18692366/preview-06.webp",
+          "alt": "4.NBT.A.1 teaching slides preview: Divide 506090 by ten",
+          "caption": "Divide 506090 by ten",
+          "width": 1200,
+          "height": 750,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18692366/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18692979",
+      "code": "4.NBT.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NBTA2_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "b4cfb8f25ee92fd208ecefcf5abec4bd5c505e8afd4dc1163ecf252c4856ab05",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 87
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18692979/preview-02.webp",
+          "alt": "4.NBT.A.2 teaching slides preview: Connect numeral, number name and expanded form",
+          "caption": "Connect numeral, number name and expanded form",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18692979/preview-04.webp",
+          "alt": "4.NBT.A.2 teaching slides preview: Build a numeral from its name",
+          "caption": "Build a numeral from its name",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18692979/preview-06.webp",
+          "alt": "4.NBT.A.2 teaching slides preview: Compose a numeral from expanded form",
+          "caption": "Compose a numeral from expanded form",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18692979/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18693986",
+      "code": "4.NBT.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NBTA3_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "5d8bf775c83b39e73683b2b43a09698a7d04748a579a1dd6ab18ae9b03438d9c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 94
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18693986/preview-02.webp",
+          "alt": "4.NBT.A.3 teaching slides preview: Use words for rounding and nearest multiples",
+          "caption": "Use words for rounding and nearest multiples",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18693986/preview-04.webp",
+          "alt": "4.NBT.A.3 teaching slides preview: Compare distances to neighboring multiples",
+          "caption": "Compare distances to neighboring multiples",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18693986/preview-06.webp",
+          "alt": "4.NBT.A.3 teaching slides preview: Round 479972 to the nearest hundred",
+          "caption": "Round 479972 to the nearest hundred",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18693986/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18694920",
+      "code": "4.NBT.B.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NBTB4_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "4613327d12164a39c70d9f7e7e4776371e9c41bc39e99585bd27c3c4fda89ed0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 121
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18694920/preview-02.webp",
+          "alt": "4.NBT.B.4 teaching slides preview: Regroup ones as a ten",
+          "caption": "Regroup ones as a ten",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18694920/preview-04.webp",
+          "alt": "4.NBT.B.4 teaching slides preview: Exchange before subtracting",
+          "caption": "Exchange before subtracting",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18694920/preview-06.webp",
+          "alt": "4.NBT.B.4 teaching slides preview: Subtract through zeros using place-value columns",
+          "caption": "Subtract through zeros using place-value columns",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18694920/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18695225",
+      "code": "4.NBT.B.5",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NBTB5_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "459e9b392193f13ec14d272ca285c1566fb7d0d5cc343f172f27f25027d9cd44",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18695225/preview-02.webp",
+          "alt": "4.NBT.B.5 teaching slides preview: Split an array into tens and ones",
+          "caption": "Split an array into tens and ones",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18695225/preview-04.webp",
+          "alt": "4.NBT.B.5 teaching slides preview: Multiply with an internal zero",
+          "caption": "Multiply with an internal zero",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18695225/preview-06.webp",
+          "alt": "4.NBT.B.5 teaching slides preview: Compare the two cross-products",
+          "caption": "Compare the two cross-products",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18695225/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18695877",
+      "code": "4.NBT.B.6",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NBTB6_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "0333d4d3969d7346534cca56c887315400cba4fbd558937bd0137c5dc76f204c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18695877/preview-02.webp",
+          "alt": "4.NBT.B.6 teaching slides preview: Rename one hundred as ten tens",
+          "caption": "Rename one hundred as ten tens",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18695877/preview-04.webp",
+          "alt": "4.NBT.B.6 teaching slides preview: Split an array to find the quotient",
+          "caption": "Split an array to find the quotient",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18695877/preview-06.webp",
+          "alt": "4.NBT.B.6 teaching slides preview: Compare two partial-quotient paths",
+          "caption": "Compare two partial-quotient paths",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18695877/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18696851",
+      "code": "4.NF.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NFA1_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "3ce509c6b3b52ab27f31198acf6911fd559d23b92077e06d6fa903fb21f204f1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 76
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18696851/preview-02.webp",
+          "alt": "4.NF.A.1 teaching slides preview: Split every part into smaller equal parts",
+          "caption": "Split every part into smaller equal parts",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18696851/preview-04.webp",
+          "alt": "4.NF.A.1 teaching slides preview: Regroup eighths across two wholes",
+          "caption": "Regroup eighths across two wholes",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18696851/preview-06.webp",
+          "alt": "4.NF.A.1 teaching slides preview: Try equivalent tenths and hundredths",
+          "caption": "Try equivalent tenths and hundredths",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18696851/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18697179",
+      "code": "4.NF.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NFA2_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "e2a15e5c09aa834cd13a2d8eddcb5403d96e494688f094410ceb46f7e9e6ea19",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 73
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18697179/preview-02.webp",
+          "alt": "4.NF.A.2 teaching slides preview: Compare fractions with a common denominator",
+          "caption": "Compare fractions with a common denominator",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18697179/preview-04.webp",
+          "alt": "4.NF.A.2 teaching slides preview: Compare fractions with a common numerator",
+          "caption": "Compare fractions with a common numerator",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18697179/preview-06.webp",
+          "alt": "4.NF.A.2 teaching slides preview: Justify a comparison on a number line",
+          "caption": "Justify a comparison on a number line",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18697179/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18697389",
+      "code": "4.NF.B.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NFB3_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "b9f4f78bdcdac832cd3e97e7271df4d0c3935fc28555b3dcb67e093927a2d39b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 103
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18697389/preview-02.webp",
+          "alt": "4.NF.B.3 teaching slides preview: Decompose a fraction greater than one",
+          "caption": "Decompose a fraction greater than one",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18697389/preview-04.webp",
+          "alt": "4.NF.B.3 teaching slides preview: Group seven tenths in two ways",
+          "caption": "Group seven tenths in two ways",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18697389/preview-06.webp",
+          "alt": "4.NF.B.3 teaching slides preview: Add mixed numbers and exchange",
+          "caption": "Add mixed numbers and exchange",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18697389/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18697719",
+      "code": "4.NF.B.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NFB4_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "ff332a86195d1b8b7c7ba91552d94d5ec52c3df4f2bc8a1e50b6b41abd3714f0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18697719/preview-02.webp",
+          "alt": "4.NF.B.4 teaching slides preview: Build a fraction from copies of a unit fraction",
+          "caption": "Build a fraction from copies of a unit fraction",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18697719/preview-04.webp",
+          "alt": "4.NF.B.4 teaching slides preview: Count unit parts in equal groups",
+          "caption": "Count unit parts in equal groups",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18697719/preview-06.webp",
+          "alt": "4.NF.B.4 teaching slides preview: Multiply a fraction in a measurement story",
+          "caption": "Multiply a fraction in a measurement story",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18697719/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18697940",
+      "code": "4.NF.C.5",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NFC5_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "dec9821a592422c9045e73fbfd597647e2daced9d6237846e44baf60576c3e22",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18697940/preview-02.webp",
+          "alt": "4.NF.C.5 teaching slides preview: See how a tenth becomes ten hundredths",
+          "caption": "See how a tenth becomes ten hundredths",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18697940/preview-04.webp",
+          "alt": "4.NF.C.5 teaching slides preview: Match an equivalent fraction model",
+          "caption": "Match an equivalent fraction model",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18697940/preview-06.webp",
+          "alt": "4.NF.C.5 teaching slides preview: Rename and add on a number line",
+          "caption": "Rename and add on a number line",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18697940/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18698530",
+      "code": "4.NF.C.6",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NFC6_Teaching_Slides_Product_Preview (1).pdf",
+        "sha256": "f00619c5ef8980b17292bba493095ba4fe25133c2d15f699d211dd71e1784acf",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18698530/preview-02.webp",
+          "alt": "4.NF.C.6 teaching slides preview: Distinguish tenths from hundredths",
+          "caption": "Distinguish tenths from hundredths",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18698530/preview-04.webp",
+          "alt": "4.NF.C.6 teaching slides preview: Explain what zeros mean in decimals",
+          "caption": "Explain what zeros mean in decimals",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18698530/preview-06.webp",
+          "alt": "4.NF.C.6 teaching slides preview: Locate hundredths across a whole-number boundary",
+          "caption": "Locate hundredths across a whole-number boundary",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18698530/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18705699",
+      "code": "4.NF.C.7",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4NFC7_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "e96fd44d01549cf3ddfc541388836ab86fb3f699b7519c32121c942184f47c10",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 82
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18705699/preview-02.webp",
+          "alt": "4.NF.C.7 teaching slides preview: Use the first decimal place that differs",
+          "caption": "Use the first decimal place that differs",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18705699/preview-04.webp",
+          "alt": "4.NF.C.7 teaching slides preview: Rename both numbers in hundredths",
+          "caption": "Rename both numbers in hundredths",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18705699/preview-06.webp",
+          "alt": "4.NF.C.7 teaching slides preview: Justify a comparison on a number line",
+          "caption": "Justify a comparison on a number line",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18705699/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18681691",
+      "code": "4.OA.B.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4OA_B4_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "f6206db5b126d99a8a14332f7cf2e780fadab57d708d3d06ea5fdfec72699790",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 120
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18681691/preview-02.webp",
+          "alt": "4.OA.B.4 teaching slides preview: Identify factor pairs, multiples and prime numbers",
+          "caption": "Identify factor pairs, multiples and prime numbers",
+          "width": 1200,
+          "height": 803,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18681691/preview-04.webp",
+          "alt": "4.OA.B.4 teaching slides preview: Find every factor pair of forty",
+          "caption": "Find every factor pair of forty",
+          "width": 1200,
+          "height": 803,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18681691/preview-06.webp",
+          "alt": "4.OA.B.4 teaching slides preview: Use neighboring multiples",
+          "caption": "Use neighboring multiples",
+          "width": 1200,
+          "height": 803,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18681691/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18691211",
+      "code": "4.OA.C.5",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4OA_C5_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "cebefff54832cd6be672be6a513537c636c55015fd545e7e74638aa096433441",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 94
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18691211/preview-02.webp",
+          "alt": "4.OA.C.5 teaching slides preview: Connect number rules and shape patterns",
+          "caption": "Connect number rules and shape patterns",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18691211/preview-04.webp",
+          "alt": "4.OA.C.5 teaching slides preview: Follow a turn pattern",
+          "caption": "Follow a turn pattern",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18691211/preview-06.webp",
+          "alt": "4.OA.C.5 teaching slides preview: Try a subtract-nine pattern",
+          "caption": "Try a subtract-nine pattern",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18691211/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18721911",
+      "code": "5.NBT.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NBTA1_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "f600f0f943aae704f1b68546a21529d3da37793847f6d88e50290394395cce21",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 65
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18721911/preview-02.webp",
+          "alt": "5.NBT.A.1 teaching slides preview: Count ten tens",
+          "caption": "Count ten tens",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18721911/preview-04.webp",
+          "alt": "5.NBT.A.1 teaching slides preview: Count hundredths in one row",
+          "caption": "Count hundredths in one row",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18721911/preview-06.webp",
+          "alt": "5.NBT.A.1 teaching slides preview: Compare eight thousands and eight hundreds",
+          "caption": "Compare eight thousands and eight hundreds",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18721911/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18722745",
+      "code": "5.NBT.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NBTA2_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "b301142fbc07c84a668a5f510ca8a04bbe9300ea71e95b6d13bc0483ff1c5410",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 74
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18722745/preview-02.webp",
+          "alt": "5.NBT.A.2 teaching slides preview: Count four factors of ten",
+          "caption": "Count four factors of ten",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18722745/preview-04.webp",
+          "alt": "5.NBT.A.2 teaching slides preview: Model the first place-value shift",
+          "caption": "Model the first place-value shift",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18722745/preview-06.webp",
+          "alt": "5.NBT.A.2 teaching slides preview: Predict where a digit will move after multiplying by ten",
+          "caption": "Predict where a digit will move after multiplying by ten",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18722745/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18723054",
+      "code": "5.NBT.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NBTA3_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "e261cac1e34072e9ef2bb9ca2e4607f4c378035c16e1b24a0807039986cbb1b0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 71
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18723054/preview-02.webp",
+          "alt": "5.NBT.A.3 teaching slides preview: Build a decimal with tenths and hundredths",
+          "caption": "Build a decimal with tenths and hundredths",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18723054/preview-04.webp",
+          "alt": "5.NBT.A.3 teaching slides preview: Name whole and fractional parts",
+          "caption": "Name whole and fractional parts",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18723054/preview-06.webp",
+          "alt": "5.NBT.A.3 teaching slides preview: Check the expanded form",
+          "caption": "Check the expanded form",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18723054/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18723281",
+      "code": "5.NBT.A.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NBTA4_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "9690acf18bfce7302d0052e5d527c27b8455a9528c3cbf4e6fbd3df0e74fab6f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 73
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18723281/preview-02.webp",
+          "alt": "5.NBT.A.4 teaching slides preview: Mark benchmarks and the midpoint",
+          "caption": "Mark benchmarks and the midpoint",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18723281/preview-04.webp",
+          "alt": "5.NBT.A.4 teaching slides preview: Apply the halfway rule",
+          "caption": "Apply the halfway rule",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18723281/preview-06.webp",
+          "alt": "5.NBT.A.4 teaching slides preview: Choose the nearer tenth",
+          "caption": "Choose the nearer tenth",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18723281/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18723555",
+      "code": "5.NBT.B.5",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NBTB5_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "f608f3b1203145258702de0128605de6b0058440a48eac9dcf336f7cb4c62f23",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18723555/preview-02.webp",
+          "alt": "5.NBT.B.5 teaching slides preview: Build the tens row with an area model",
+          "caption": "Build the tens row with an area model",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18723555/preview-04.webp",
+          "alt": "5.NBT.B.5 teaching slides preview: Regroup across place-value columns",
+          "caption": "Regroup across place-value columns",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18723555/preview-06.webp",
+          "alt": "5.NBT.B.5 teaching slides preview: Work together to complete the next multiplication row",
+          "caption": "Work together to complete the next multiplication row",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18723555/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18724527",
+      "code": "5.NBT.B.7",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NBTB7_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "23aee47697407876f15bfea5ead57c61b60f83fcfb7a88fd86b16be610c9d885",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18724527/preview-02.webp",
+          "alt": "5.NBT.B.7 teaching slides preview: Regroup hundredths when adding",
+          "caption": "Regroup hundredths when adding",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18724527/preview-04.webp",
+          "alt": "5.NBT.B.7 teaching slides preview: Multiply by splitting the number of groups",
+          "caption": "Multiply by splitting the number of groups",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18724527/preview-06.webp",
+          "alt": "5.NBT.B.7 teaching slides preview: Find the smaller partial area",
+          "caption": "Find the smaller partial area",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18724527/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18725390",
+      "code": "5.NF.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NFA1_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "a8de3d1867989482bae890e5f0a52203638d031e26629e6221ec58444abc2ab5",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 91
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18725390/preview-02.webp",
+          "alt": "5.NF.A.1 teaching slides preview: Rename a fourth as twelfths",
+          "caption": "Rename a fourth as twelfths",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18725390/preview-04.webp",
+          "alt": "5.NF.A.1 teaching slides preview: Rename both addends in twenty-fourths",
+          "caption": "Rename both addends in twenty-fourths",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18725390/preview-06.webp",
+          "alt": "5.NF.A.1 teaching slides preview: Compose a whole from twenty twentieths",
+          "caption": "Compose a whole from twenty twentieths",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18725390/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18725557",
+      "code": "5.NF.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5NFA2_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "ebb10db9451aa1c458a541cb3d5a4c66236e04f92e8f8f58679218fd4de65805",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 92
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18725557/preview-02.webp",
+          "alt": "5.NF.A.2 teaching slides preview: Use familiar numbers as benchmarks",
+          "caption": "Use familiar numbers as benchmarks",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18725557/preview-04.webp",
+          "alt": "5.NF.A.2 teaching slides preview: Rename fourths and join twelfths",
+          "caption": "Rename fourths and join twelfths",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18725557/preview-06.webp",
+          "alt": "5.NF.A.2 teaching slides preview: Find an unknown starting amount by joining the parts",
+          "caption": "Find an unknown starting amount by joining the parts",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18725557/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18712118",
+      "code": "5.OA.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5OAA1_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "6435c87c03c7e12fa992d6a15e4992cb17f29a3a4419f3857fc9451197629d49",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 73
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18712118/preview-02.webp",
+          "alt": "5.OA.A.1 teaching slides preview: Recognize the three grouping symbols",
+          "caption": "Recognize the three grouping symbols",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18712118/preview-04.webp",
+          "alt": "5.OA.A.1 teaching slides preview: Replace the group with its value",
+          "caption": "Replace the group with its value",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18712118/preview-06.webp",
+          "alt": "5.OA.A.1 teaching slides preview: Write the next full line of a numerical expression",
+          "caption": "Write the next full line of a numerical expression",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18712118/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18712450",
+      "code": "5.OA.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5OAA2_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "efbfb0a998fdb4992439c85656e7dabaaf23f52b0b79ac095594d56a17000411",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 61
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18712450/preview-02.webp",
+          "alt": "5.OA.A.2 teaching slides preview: Name the four operations and their results",
+          "caption": "Name the four operations and their results",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18712450/preview-04.webp",
+          "alt": "5.OA.A.2 teaching slides preview: Attach a next action to the whole group",
+          "caption": "Attach a next action to the whole group",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18712450/preview-06.webp",
+          "alt": "5.OA.A.2 teaching slides preview: Interpret a division expression with a grouped divisor",
+          "caption": "Interpret a division expression with a grouped divisor",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18712450/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18721263",
+      "code": "5.OA.B.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_5OAB3_Teaching_Slides_Product_Preview.pdf",
+        "sha256": "a6c5af5fc28775c302c56f1a6bedd0f2c56112038c01c547af2b6a7ce099c694",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 61
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18721263/preview-02.webp",
+          "alt": "5.OA.B.3 teaching slides preview: Model the first move in each pattern",
+          "caption": "Model the first move in each pattern",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18721263/preview-04.webp",
+          "alt": "5.OA.B.3 teaching slides preview: Build two patterns together",
+          "caption": "Build two patterns together",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18721263/preview-06.webp",
+          "alt": "5.OA.B.3 teaching slides preview: Read one matching position",
+          "caption": "Read one matching position",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18721263/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18839990",
+      "code": "K-2-ETS1-1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoKindergartenEngineeringDesignWorksheetsFindtheProblemK2ETS1118839990.pdf",
+        "sha256": "d3757d4637fddd25d3b4b483881a2ca7fae149860d03486a8759970c73c5a114",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 3,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 17,
+        "sellerProductId": "18839990"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18839990/preview-01.webp",
+          "alt": "K-2-ETS1-1 worksheet preview: Vocabulary and worked example: a block will not fit",
+          "caption": "Vocabulary and worked example: a block will not fit",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 1
+        },
+        {
+          "src": "/assets/product-previews/18839990/preview-02-left.webp",
+          "alt": "K-2-ETS1-1 worksheet preview: See it or guess it?",
+          "caption": "See it or guess it? (sample panel from preview page 2)",
+          "width": 771,
+          "height": 993,
+          "sourcePage": 2,
+          "sourcePanel": "left",
+          "sourceCropRect": [
+            39.29999923706055,
+            229.30001831054688,
+            295.6999816894531,
+            559.7000122070312
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18839990/preview-02-right.webp",
+          "alt": "K-2-ETS1-1 worksheet preview: Find out more",
+          "caption": "Find out more (sample panel from preview page 2)",
+          "width": 771,
+          "height": 993,
+          "sourcePage": 2,
+          "sourcePanel": "right",
+          "sourceCropRect": [
+            316.29998779296875,
+            229.30001831054688,
+            572.699951171875,
+            559.7000122070312
+          ]
+        }
+      ],
+      "detailUrl": "/products/tpt-18839990/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18840788",
+      "code": "K-2-ETS1-2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoKindergartenEngineeringDesignWorksheetsShapeHelpsItWorkK2ETS1218840788.pdf",
+        "sha256": "dd11eb2d1187f2b02eda9bbf74219755b8ab761704018c0dbbea425c15fa83ba",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 3,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 17,
+        "sellerProductId": "18840788"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18840788/preview-01.webp",
+          "alt": "K-2-ETS1-2 worksheet preview: Vocabulary and worked example: one wide stripe",
+          "caption": "Vocabulary and worked example: one wide stripe",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 1
+        },
+        {
+          "src": "/assets/product-previews/18840788/preview-02-left.webp",
+          "alt": "K-2-ETS1-2 worksheet preview: Find the helpful part",
+          "caption": "Find the helpful part (sample panel from preview page 2)",
+          "width": 771,
+          "height": 993,
+          "sourcePage": 2,
+          "sourcePanel": "left",
+          "sourceCropRect": [
+            39.29999923706055,
+            229.30001831054688,
+            295.6999816894531,
+            559.7000122070312
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18840788/preview-02-right.webp",
+          "alt": "K-2-ETS1-2 worksheet preview: Will it fit?",
+          "caption": "Will it fit? (sample panel from preview page 2)",
+          "width": 771,
+          "height": 993,
+          "sourcePage": 2,
+          "sourcePanel": "right",
+          "sourceCropRect": [
+            316.29998779296875,
+            229.30001831054688,
+            572.699951171875,
+            559.7000122070312
+          ]
+        }
+      ],
+      "detailUrl": "/products/tpt-18840788/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18841459",
+      "code": "K-2-ETS1-3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoKindergartenEngineeringDesignWorksheetsTestandCompareK2ETS1318841459.pdf",
+        "sha256": "98e7c50456f79a28fcb9f5c0a349c29e5dc59492d26e754488320d6ca3e607ff",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 3,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 17,
+        "sellerProductId": "18841459"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18841459/preview-01.webp",
+          "alt": "K-2-ETS1-3 worksheet preview: Vocabulary and worked model: read the tray test",
+          "caption": "Vocabulary and worked model: read the tray test",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 1
+        },
+        {
+          "src": "/assets/product-previews/18841459/preview-02-left.webp",
+          "alt": "K-2-ETS1-3 worksheet preview: Read a chart to choose which clip held",
+          "caption": "Read a chart to choose which clip held (sample panel from preview page 2)",
+          "width": 771,
+          "height": 993,
+          "sourcePage": 2,
+          "sourcePanel": "left",
+          "sourceCropRect": [
+            33.29999923706055,
+            229.30001831054688,
+            289.6999816894531,
+            559.7000122070312
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18841459/preview-02-right.webp",
+          "alt": "K-2-ETS1-3 worksheet preview: Compare two scoops across two jobs",
+          "caption": "Compare two scoops across two jobs (sample panel from preview page 2)",
+          "width": 771,
+          "height": 993,
+          "sourcePage": 2,
+          "sourcePanel": "right",
+          "sourceCropRect": [
+            302.29998779296875,
+            229.30001831054688,
+            558.699951171875,
+            559.7000122070312
+          ]
+        }
+      ],
+      "detailUrl": "/products/tpt-18841459/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18039580",
+      "code": "K.CC.B.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "Current TpT preview for 18039580.pdf",
+        "sha256": "f1d93eea2b35f9ee8e5bf82bafc0dcb3d3cf7831a5bf44a88bc3e8f92208fd64",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 7,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 54,
+        "sellerProductId": "18039580"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18039580/preview-02.webp",
+          "alt": "K.CC.B.4 teaching slides preview: Count thirteen objects and tell the whole-group total",
+          "caption": "Count thirteen objects and tell the whole-group total",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18039580/preview-03.webp",
+          "alt": "K.CC.B.4 teaching slides preview: Try counting the same five apples arranged differently",
+          "caption": "Try counting the same five apples arranged differently",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18039580/preview-05.webp",
+          "alt": "K.CC.B.4 teaching slides preview: Fill a ten-frame with one more dot",
+          "caption": "Fill a ten-frame with one more dot",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18039580/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18046394",
+      "code": "K.CC.B.5",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoKindergartenCountingto20TeachingSlidesCountObjectsMakeGroupsKCCB518046394.pdf",
+        "sha256": "7029b9921c762cb67b4e75b69b93fab6246fdbbc334d3880a6c77cfba40ec5fd",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 54,
+        "sellerProductId": "18046394"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18046394/preview-02.webp",
+          "alt": "K.CC.B.5 teaching slides preview: Count a line of twenty from the other end",
+          "caption": "Count a line of twenty from the other end",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18046394/preview-05.webp",
+          "alt": "K.CC.B.5 teaching slides preview: Count a circle of twenty buttons",
+          "caption": "Count a circle of twenty buttons",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18046394/preview-06.webp",
+          "alt": "K.CC.B.5 teaching slides preview: Make fourteen dots across two frames",
+          "caption": "Make fourteen dots across two frames",
+          "width": 1200,
+          "height": 900,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18046394/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18046725",
+      "code": "K.CC.C.6",
+      "format": "worksheet",
+      "source": {
+        "fileName": "Current TpT preview for 18046725.pdf",
+        "sha256": "00a788982a1b21137a124bd8ea36adbd33be3bdab8fa4b19227b3bde0e707780",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 53,
+        "sellerProductId": "18046725"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18046725/preview-02.webp",
+          "alt": "K.CC.C.6 worksheet preview: Compare groups by matching one-to-one",
+          "caption": "Compare groups by matching one-to-one",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18046725/preview-03.webp",
+          "alt": "K.CC.C.6 worksheet preview: Practice matching and comparing groups",
+          "caption": "Practice matching and comparing groups",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18046725/preview-10.webp",
+          "alt": "K.CC.C.6 worksheet preview: Practice comparing groups by counting",
+          "caption": "Practice comparing groups by counting",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18046725/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18047023",
+      "code": "K.CC.C.7",
+      "format": "worksheet",
+      "source": {
+        "fileName": "Current TpT preview for 18047023.pdf",
+        "sha256": "09cde438312491bebdc8b072dd30d6ac6c3913d10ecac33090ab42721bebfad8",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 46,
+        "sellerProductId": "18047023"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18047023/preview-02.webp",
+          "alt": "K.CC.C.7 worksheet preview: Learn to identify the greater number on a number line",
+          "caption": "Learn to identify the greater number on a number line",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18047023/preview-03.webp",
+          "alt": "K.CC.C.7 worksheet preview: Practice finding the greater number",
+          "caption": "Practice finding the greater number",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18047023/preview-11.webp",
+          "alt": "K.CC.C.7 worksheet preview: Practice comparing both numbers",
+          "caption": "Practice comparing both numbers",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18047023/",
+      "topicPreviewUrl": null
     }
   ]
 }
