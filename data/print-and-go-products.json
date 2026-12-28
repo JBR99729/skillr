@@ -16868,11 +16868,76 @@
     "hasPrintables": true,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "curriculumCodes": [],
+    "curriculumCodes": [
+      "AC9M2N01",
+      "AC9M2N02",
+      "AC9M2N03",
+      "AC9M2N04",
+      "AC9M2N05",
+      "AC9M2N06",
+      "AC9M2A01",
+      "AC9M2A02",
+      "AC9M2A03",
+      "AC9M2M01",
+      "AC9M2M02",
+      "AC9M2M03",
+      "AC9M2M04",
+      "AC9M2M05",
+      "AC9M2SP01",
+      "AC9M2SP02",
+      "AC9M2ST01",
+      "AC9M2ST02"
+    ],
     "verifiedListingFacts": {},
     "format": "Printable worksheets",
     "seoTitle": "Year 2 Maths Full Year Bundle | SkillrHub",
-    "metaDescription": "Bundle. Help children build connected mathematical understanding across Number, Algebra, Measurement, Space and Statistics throughout Year 2."
+    "metaDescription": "Bundle. Help children build connected mathematical understanding across Number, Algebra, Measurement, Space and Statistics throughout Year 2.",
+    "previewUrl": "/products/tpt-17992997/",
+    "previewSource": {
+      "fileName": "demoYear2Numbersto1000WorksheetsPlaceValueAC9M2N0117912990.pdf",
+      "sha256": "8e2dda5f4bcac4eb004b72b856fee52676ab4cff2957e891b1f39c6367e3eb1f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "resourcePageCount": 37,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17912990/preview-05.webp",
+        "alt": "Included resource: AC9M2N01 resource preview: Represent numbers with hundreds, tens and ones",
+        "caption": "Included resource: Represent numbers with hundreds, tens and ones",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17912990/preview-07.webp",
+        "alt": "Included resource: AC9M2N01 resource preview: Read and build number models",
+        "caption": "Included resource: Read and build number models",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17912990/preview-09.webp",
+        "alt": "Included resource: AC9M2N01 resource preview: Place and read numbers on number lines",
+        "caption": "Included resource: Place and read numbers on number lines",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "17992997",
+      "productId": "17912990",
+      "title": "Year 2 Numbers to 1000 Worksheets | Place Value | AC9M2N01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Full-Year-Worksheets-Bundle-All-18-Australian-Curriculum-v9-Codes-17992997",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Numbers-to-1000-Worksheets-Place-Value-AC9M2N01-17912990",
+      "nativePreviewRoute": "/Preview/Year-2-Numbers-to-1000-Worksheets-Place-Value-AC9M2N01-17912990",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "8e2dda5f4bcac4eb004b72b856fee52676ab4cff2957e891b1f39c6367e3eb1f",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-17893520",
@@ -16980,11 +17045,64 @@
     "hasPrintables": true,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "curriculumCodes": [],
+    "curriculumCodes": [
+      "AC9M2N01",
+      "AC9M2N02",
+      "AC9M2N03",
+      "AC9M2N04",
+      "AC9M2N05",
+      "AC9M2N06"
+    ],
     "verifiedListingFacts": {},
     "format": "Printable worksheets",
     "seoTitle": "Year 2 Number Bundle | SkillrHub",
-    "metaDescription": "Help children build confidence with place value, fractions and operations through six connected SkillrHub Year 2 worksheet packs."
+    "metaDescription": "Help children build confidence with place value, fractions and operations through six connected SkillrHub Year 2 worksheet packs.",
+    "previewUrl": "/products/tpt-17990435/",
+    "previewSource": {
+      "fileName": "demoYear2Numbersto1000WorksheetsPlaceValueAC9M2N0117912990.pdf",
+      "sha256": "8e2dda5f4bcac4eb004b72b856fee52676ab4cff2957e891b1f39c6367e3eb1f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "resourcePageCount": 37,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17912990/preview-05.webp",
+        "alt": "Included resource: AC9M2N01 resource preview: Represent numbers with hundreds, tens and ones",
+        "caption": "Included resource: Represent numbers with hundreds, tens and ones",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17912990/preview-07.webp",
+        "alt": "Included resource: AC9M2N01 resource preview: Read and build number models",
+        "caption": "Included resource: Read and build number models",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17912990/preview-09.webp",
+        "alt": "Included resource: AC9M2N01 resource preview: Place and read numbers on number lines",
+        "caption": "Included resource: Place and read numbers on number lines",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "17990435",
+      "productId": "17912990",
+      "title": "Year 2 Numbers to 1000 Worksheets | Place Value | AC9M2N01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Number-Worksheets-Bundle-Place-Value-Fractions-Operations-17990435",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Numbers-to-1000-Worksheets-Place-Value-AC9M2N01-17912990",
+      "nativePreviewRoute": "/Preview/Year-2-Numbers-to-1000-Worksheets-Place-Value-AC9M2N01-17912990",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "8e2dda5f4bcac4eb004b72b856fee52676ab4cff2957e891b1f39c6367e3eb1f",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18068821",
@@ -17097,11 +17215,63 @@
     "hasPrintables": true,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "curriculumCodes": [],
+    "curriculumCodes": [
+      "AC9M2N03",
+      "AC9M2M02",
+      "AC9M2M05",
+      "AC9M2ST01",
+      "AC9M2ST02"
+    ],
     "verifiedListingFacts": {},
     "format": "Printable worksheets",
     "seoTitle": "Year 2 Maths Term 4 Bundle | SkillrHub",
-    "metaDescription": "Help children explore equal parts and fractional turns, collect categorical data and make clear graphs with this SkillrHub Year 2 worksheet bundle."
+    "metaDescription": "Help children explore equal parts and fractional turns, collect categorical data and make clear graphs with this SkillrHub Year 2 worksheet bundle.",
+    "previewUrl": "/products/tpt-17992996/",
+    "previewSource": {
+      "fileName": "demoYear2FractionsHalvesQuartersEighthsAC9M2N0317967143.pdf",
+      "sha256": "5e8ab38c18879a0a7b7f32a960bfd0bbdc75f5c66bd655cd589e2c84de428145",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "resourcePageCount": 39,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17967143/preview-05.webp",
+        "alt": "Included resource: AC9M2N03 resource preview: Compare halves, quarters and eighths of the same whole",
+        "caption": "Included resource: Compare halves, quarters and eighths of the same whole",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17967143/preview-07.webp",
+        "alt": "Included resource: AC9M2N03 resource preview: Identify and create equal halves",
+        "caption": "Included resource: Identify and create equal halves",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17967143/preview-09.webp",
+        "alt": "Included resource: AC9M2N03 resource preview: Practise eighths using shapes",
+        "caption": "Included resource: Practise eighths using shapes",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "17992996",
+      "productId": "17967143",
+      "title": "Year 2 Fractions | Halves, Quarters & Eighths | AC9M2N03",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Term-4-Worksheets-Bundle-Fractions-Turns-Data-Graphs-17992996",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Fractions-Halves-Quarters-Eighths-AC9M2N03-17967143",
+      "nativePreviewRoute": "/Preview/Year-2-Fractions-Halves-Quarters-Eighths-AC9M2N03-17967143",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "5e8ab38c18879a0a7b7f32a960bfd0bbdc75f5c66bd655cd589e2c84de428145",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-17992995",
@@ -17171,11 +17341,63 @@
     "hasPrintables": true,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "curriculumCodes": [],
+    "curriculumCodes": [
+      "AC9M2M01",
+      "AC9M2M02",
+      "AC9M2M03",
+      "AC9M2M04",
+      "AC9M2M05"
+    ],
     "verifiedListingFacts": {},
     "format": "Printable worksheets",
     "seoTitle": "Year 2 Measurement Bundle | SkillrHub",
-    "metaDescription": "Year 2 Measurement Worksheet Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 2 Measurement Worksheet Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-17990443/",
+    "previewSource": {
+      "fileName": "demoYear2MeasurementWorksheetsLengthCapacityMassAC9M2M0117982037.pdf",
+      "sha256": "7bc388b9a46532b8db70ee21cdcb7a254cecea020ed6f95fc39f0b7668511d73",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourcePageCount": 66,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17982037/preview-05.webp",
+        "alt": "Included resource: AC9M2M01 resource preview: Distinguish length, capacity and mass",
+        "caption": "Included resource: Distinguish length, capacity and mass",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17982037/preview-07.webp",
+        "alt": "Included resource: AC9M2M01 resource preview: Measure length and height using equal units",
+        "caption": "Included resource: Measure length and height using equal units",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17982037/preview-09.webp",
+        "alt": "Included resource: AC9M2M01 resource preview: Compare masses with balances",
+        "caption": "Included resource: Compare masses with balances",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "17990443",
+      "productId": "17982037",
+      "title": "Year 2 Measurement Worksheets | Length, Capacity & Mass | AC9M2M01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Measurement-Worksheet-Bundle-Length-Fractions-Calendars-Time-Turns-17990443",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Measurement-Worksheets-Length-Capacity-Mass-AC9M2M01-17982037",
+      "nativePreviewRoute": "/Preview/Year-2-Measurement-Worksheets-Length-Capacity-Mass-AC9M2M01-17982037",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "7bc388b9a46532b8db70ee21cdcb7a254cecea020ed6f95fc39f0b7668511d73",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18068818",
@@ -17248,11 +17470,62 @@
     "hasPrintables": true,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "curriculumCodes": [],
+    "curriculumCodes": [
+      "AC9M2N04",
+      "AC9M2A02",
+      "AC9M2M03",
+      "AC9M2M04"
+    ],
     "verifiedListingFacts": {},
     "format": "Printable worksheets",
     "seoTitle": "Year 2 Maths Term 2 Bundle | SkillrHub",
-    "metaDescription": "Year 2 bundle. Help children strengthen addition and subtraction, build facts to 20, read calendars and work with analogue and digital time."
+    "metaDescription": "Year 2 bundle. Help children strengthen addition and subtraction, build facts to 20, read calendars and work with analogue and digital time.",
+    "previewUrl": "/products/tpt-17991528/",
+    "previewSource": {
+      "fileName": "demoYear2AdditionSubtractionAC9M2N0430Practice15Test17968258.pdf",
+      "sha256": "ea677100a1843936091de7e5864181438be7e126516ff87ee1835bd4e141df41",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "resourcePageCount": 48,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17968258/preview-07.webp",
+        "alt": "Included resource: AC9M2N04 resource preview: Represent addition and subtraction problems",
+        "caption": "Included resource: Represent addition and subtraction problems",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17968258/preview-08.webp",
+        "alt": "Included resource: AC9M2N04 resource preview: Practise addition with visual models",
+        "caption": "Included resource: Practise addition with visual models",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17968258/preview-09.webp",
+        "alt": "Included resource: AC9M2N04 resource preview: Practise subtraction and missing numbers",
+        "caption": "Included resource: Practise subtraction and missing numbers",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "17991528",
+      "productId": "17968258",
+      "title": "Year 2 Addition & Subtraction | AC9M2N04",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Term-2-Worksheets-Bundle-Addition-Subtraction-Calendars-Time-17991528",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Addition-Subtraction-AC9M2N04-17968258",
+      "nativePreviewRoute": "/Preview/Year-2-Addition-Subtraction-AC9M2N04-30-Practice-15-Test-17968258",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "ea677100a1843936091de7e5864181438be7e126516ff87ee1835bd4e141df41",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18068836",
@@ -17325,11 +17598,62 @@
     "hasPrintables": true,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "curriculumCodes": [],
+    "curriculumCodes": [
+      "AC9M2N01",
+      "AC9M2N02",
+      "AC9M2A01",
+      "AC9M2M01"
+    ],
     "verifiedListingFacts": {},
     "format": "Printable worksheets",
     "seoTitle": "Year 2 Maths Term 1 Bundle | SkillrHub",
-    "metaDescription": "Year 2 bundle. Help children build number foundations through numbers to 1000, flexible place value, additive patterns and informal measurement."
+    "metaDescription": "Year 2 bundle. Help children build number foundations through numbers to 1000, flexible place value, additive patterns and informal measurement.",
+    "previewUrl": "/products/tpt-17991527/",
+    "previewSource": {
+      "fileName": "demoYear2Numbersto1000WorksheetsPlaceValueAC9M2N0117912990.pdf",
+      "sha256": "8e2dda5f4bcac4eb004b72b856fee52676ab4cff2957e891b1f39c6367e3eb1f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "resourcePageCount": 37,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17912990/preview-05.webp",
+        "alt": "Included resource: AC9M2N01 resource preview: Represent numbers with hundreds, tens and ones",
+        "caption": "Included resource: Represent numbers with hundreds, tens and ones",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17912990/preview-07.webp",
+        "alt": "Included resource: AC9M2N01 resource preview: Read and build number models",
+        "caption": "Included resource: Read and build number models",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17912990/preview-09.webp",
+        "alt": "Included resource: AC9M2N01 resource preview: Place and read numbers on number lines",
+        "caption": "Included resource: Place and read numbers on number lines",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "17991527",
+      "productId": "17912990",
+      "title": "Year 2 Numbers to 1000 Worksheets | Place Value | AC9M2N01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Term-1-Worksheets-Bundle-Place-Value-Patterns-Measurement-17991527",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Numbers-to-1000-Worksheets-Place-Value-AC9M2N01-17912990",
+      "nativePreviewRoute": "/Preview/Year-2-Numbers-to-1000-Worksheets-Place-Value-AC9M2N01-17912990",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "8e2dda5f4bcac4eb004b72b856fee52676ab4cff2957e891b1f39c6367e3eb1f",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-17991424",
@@ -17519,11 +17843,61 @@
     "hasPrintables": true,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "curriculumCodes": [],
+    "curriculumCodes": [
+      "AC9M2N04",
+      "AC9M2A02",
+      "AC9M2N06"
+    ],
     "verifiedListingFacts": {},
     "format": "Printable worksheets",
     "seoTitle": "Year 2 Addition & Subtraction Unit Bundle | SkillrHub",
-    "metaDescription": "Year 2 Addition & Subtraction Worksheets Unit Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 2 Addition & Subtraction Worksheets Unit Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-17991421/",
+    "previewSource": {
+      "fileName": "demoYear2AdditionSubtractionAC9M2N0430Practice15Test17968258.pdf",
+      "sha256": "ea677100a1843936091de7e5864181438be7e126516ff87ee1835bd4e141df41",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "resourcePageCount": 48,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17968258/preview-07.webp",
+        "alt": "Included resource: AC9M2N04 resource preview: Represent addition and subtraction problems",
+        "caption": "Included resource: Represent addition and subtraction problems",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17968258/preview-08.webp",
+        "alt": "Included resource: AC9M2N04 resource preview: Practise addition with visual models",
+        "caption": "Included resource: Practise addition with visual models",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17968258/preview-09.webp",
+        "alt": "Included resource: AC9M2N04 resource preview: Practise subtraction and missing numbers",
+        "caption": "Included resource: Practise subtraction and missing numbers",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "17991421",
+      "productId": "17968258",
+      "title": "Year 2 Addition & Subtraction | AC9M2N04",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Addition-Subtraction-Worksheets-Unit-Bundle-Facts-to-20-Money-17991421",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Addition-Subtraction-AC9M2N04-17968258",
+      "nativePreviewRoute": "/Preview/Year-2-Addition-Subtraction-AC9M2N04-30-Practice-15-Test-17968258",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "ea677100a1843936091de7e5864181438be7e126516ff87ee1835bd4e141df41",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-17957626",
@@ -17669,11 +18043,60 @@
     "hasPrintables": true,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "curriculumCodes": [],
+    "curriculumCodes": [
+      "AC9M2ST01",
+      "AC9M2ST02"
+    ],
     "verifiedListingFacts": {},
     "format": "Printable worksheets",
     "seoTitle": "Year 2 Statistics Bundle | SkillrHub",
-    "metaDescription": "Help children move from asking a useful question and collecting accurate records to creating and comparing graphs with this SkillrHub Year 2 worksheet bundle."
+    "metaDescription": "Help children move from asking a useful question and collecting accurate records to creating and comparing graphs with this SkillrHub Year 2 worksheet bundle.",
+    "previewUrl": "/products/tpt-17992994/",
+    "previewSource": {
+      "fileName": "demoYear2DataCollectionWorksheetsSurveysTalliesTablesAC9M2ST0117992656.pdf",
+      "sha256": "8a84ef161c420932dd640ded88759adbb784984a16586f30cb87ce76ff4284ca",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourcePageCount": 69,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17992656/preview-05.webp",
+        "alt": "Included resource: AC9M2ST01 resource preview: Compare survey, observation and experiment",
+        "caption": "Included resource: Compare survey, observation and experiment",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17992656/preview-08.webp",
+        "alt": "Included resource: AC9M2ST01 resource preview: Record survey answers in a table",
+        "caption": "Included resource: Record survey answers in a table",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17992656/preview-11.webp",
+        "alt": "Included resource: AC9M2ST01 resource preview: Connect lists, tallies and tables",
+        "caption": "Included resource: Connect lists, tallies and tables",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 11
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "17992994",
+      "productId": "17992656",
+      "title": "Year 2 Data Collection Worksheets | Surveys, Tallies & Tables | AC9M2ST01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Statistics-Worksheets-Bundle-Data-Collection-Surveys-Graphs-17992994",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Data-Collection-Worksheets-Surveys-Tallies-Tables-AC9M2ST01-17992656",
+      "nativePreviewRoute": "/Preview/Year-2-Data-Collection-Worksheets-Surveys-Tallies-Tables-AC9M2ST01-17992656",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "8a84ef161c420932dd640ded88759adbb784984a16586f30cb87ce76ff4284ca",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-17992992",
@@ -17704,11 +18127,60 @@
     "hasPrintables": true,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "curriculumCodes": [],
+    "curriculumCodes": [
+      "AC9M2SP01",
+      "AC9M2SP02"
+    ],
     "verifiedListingFacts": {},
     "format": "Printable worksheets",
     "seoTitle": "Year 2 Space Bundle | SkillrHub",
-    "metaDescription": "Help children recognise and classify 2D shapes, read familiar plans and follow clear directions with this SkillrHub Year 2 worksheet bundle."
+    "metaDescription": "Help children recognise and classify 2D shapes, read familiar plans and follow clear directions with this SkillrHub Year 2 worksheet bundle.",
+    "previewUrl": "/products/tpt-17992992/",
+    "previewSource": {
+      "fileName": "demoYear22DShapesWorksheetsPropertiesClassificationAC9M2SP0117991816.pdf",
+      "sha256": "2e7cb2da0208c26a8a3533191d011256d6017019a3f18013ac95c2fd687b7d13",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "resourcePageCount": 48,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17991816/preview-05.webp",
+        "alt": "Included resource: AC9M2SP01 resource preview: Explain boundaries, sides and corners",
+        "caption": "Included resource: Explain boundaries, sides and corners",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17991816/preview-07.webp",
+        "alt": "Included resource: AC9M2SP01 resource preview: Practise recognising straight and curved boundaries",
+        "caption": "Included resource: Practise recognising straight and curved boundaries",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17991816/preview-08.webp",
+        "alt": "Included resource: AC9M2SP01 resource preview: Compare equal and opposite sides",
+        "caption": "Included resource: Compare equal and opposite sides",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "17992992",
+      "productId": "17991816",
+      "title": "Year 2 2D Shapes Worksheets | Properties & Classification | AC9M2SP01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Space-Worksheets-Bundle-2D-Shapes-Maps-Directions-17992992",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-2-2D-Shapes-Worksheets-Properties-Classification-AC9M2SP01-17991816",
+      "nativePreviewRoute": "/Preview/Year-2-2D-Shapes-Worksheets-Properties-Classification-AC9M2SP01-17991816",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "2e7cb2da0208c26a8a3533191d011256d6017019a3f18013ac95c2fd687b7d13",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-17991422",
@@ -18159,11 +18631,60 @@
     "hasPrintables": true,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "curriculumCodes": [],
+    "curriculumCodes": [
+      "AC9M2N01",
+      "AC9M2N02"
+    ],
     "verifiedListingFacts": {},
     "format": "Printable worksheets",
     "seoTitle": "Year 2 Place Value Unit Bundle | SkillrHub",
-    "metaDescription": "Help children connect numbers to 1000 with place value, then partition, regroup and rename numbers with this focused SkillrHub Year 2 worksheet unit bundle."
+    "metaDescription": "Help children connect numbers to 1000 with place value, then partition, regroup and rename numbers with this focused SkillrHub Year 2 worksheet unit bundle.",
+    "previewUrl": "/products/tpt-17991414/",
+    "previewSource": {
+      "fileName": "demoYear2Numbersto1000WorksheetsPlaceValueAC9M2N0117912990.pdf",
+      "sha256": "8e2dda5f4bcac4eb004b72b856fee52676ab4cff2957e891b1f39c6367e3eb1f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "resourcePageCount": 37,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17912990/preview-05.webp",
+        "alt": "Included resource: AC9M2N01 resource preview: Represent numbers with hundreds, tens and ones",
+        "caption": "Included resource: Represent numbers with hundreds, tens and ones",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17912990/preview-07.webp",
+        "alt": "Included resource: AC9M2N01 resource preview: Read and build number models",
+        "caption": "Included resource: Read and build number models",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17912990/preview-09.webp",
+        "alt": "Included resource: AC9M2N01 resource preview: Place and read numbers on number lines",
+        "caption": "Included resource: Place and read numbers on number lines",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "17991414",
+      "productId": "17912990",
+      "title": "Year 2 Numbers to 1000 Worksheets | Place Value | AC9M2N01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Place-Value-Worksheets-Unit-Bundle-Numbers-to-1000-Partitioning-17991414",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Numbers-to-1000-Worksheets-Place-Value-AC9M2N01-17912990",
+      "nativePreviewRoute": "/Preview/Year-2-Numbers-to-1000-Worksheets-Place-Value-AC9M2N01-17912990",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "8e2dda5f4bcac4eb004b72b856fee52676ab4cff2957e891b1f39c6367e3eb1f",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18069970",
