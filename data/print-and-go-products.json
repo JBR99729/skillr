@@ -406,7 +406,43 @@
       "pages": 60
     },
     "seoTitle": "Year 2 Multiplication & Division Worksheets | AC9M2N05 | SkillrHub",
-    "metaDescription": "Year 2 Multiplication & Division Worksheets (AC9M2N05). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 2 Multiplication & Division Worksheets (AC9M2N05). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "AC9M2N05_Watermarked_Preview.pdf",
+      "sha256": "98dcc0593159bb1f8719a4ce1757c59c5b4fd0961ce650f55da2a9a4ed71a25e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "resourcePageCount": 60,
+      "reviewedAt": "2026-12-29",
+      "sourceOrigin": "seller-owned OneDrive promotional PDF",
+      "nativePreviewCoverSha256": "b5125b2f02d306a86b58668fa06c572f1ec5a4bf75218ba68157c16dfb843987"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17968975/preview-06.webp",
+        "alt": "AC9M2N05 resource preview: Represent equal groups and quantities",
+        "caption": "Represent equal groups and quantities",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17968975/preview-08.webp",
+        "alt": "AC9M2N05 resource preview: Explore arrays, rows and columns",
+        "caption": "Explore arrays, rows and columns",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17968975/preview-10.webp",
+        "alt": "AC9M2N05 resource preview: Practise division by equal sharing",
+        "caption": "Practise division by equal sharing",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 10
+      }
+    ]
   },
   {
     "id": "tpt-17970513",
@@ -4615,7 +4651,41 @@
       "fileFormat": "PDF"
     },
     "seoTitle": "Year 3 Telling Time Slides | SkillrHub",
-    "metaDescription": "Year 3 Telling Time Slides (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Telling Time Slides (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear3TimeTeachingSlidesAnalogueClocksDuration60SlidePack17593166.pdf",
+      "sha256": "3443d343e9980debbcbb157b821c55ba6e35faf739d526bd2b20787c24228644",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "resourceSlideCount": 60,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17593166/preview-09.webp",
+        "alt": "Year 3 time slides resource preview: Choose seconds, minutes, hours and days for familiar activities",
+        "caption": "Choose seconds, minutes, hours and days for familiar activities",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/17593166/preview-10.webp",
+        "alt": "Year 3 time slides resource preview: Connect units of time",
+        "caption": "Connect units of time",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 10
+      },
+      {
+        "src": "/assets/product-previews/17593166/preview-11.webp",
+        "alt": "Year 3 time slides resource preview: Compare 90 minutes with two hours",
+        "caption": "Compare 90 minutes with two hours",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 11
+      }
+    ]
   },
   {
     "id": "year-3-time-slides",
@@ -12722,7 +12792,42 @@
       "practiceQuestions": 60
     },
     "seoTitle": "Year 3 Place Value Worksheets | AC9M3N01 | SkillrHub",
-    "metaDescription": "Help children read, write, represent and order numbers beyond 10 000 with this 56-page Year 3 Mathematics workbook (AC9M3N01)."
+    "metaDescription": "Help children read, write, represent and order numbers beyond 10 000 with this 56-page Year 3 Mathematics workbook (AC9M3N01).",
+    "previewUrl": "/products/tpt-17992853/",
+    "previewSource": {
+      "fileName": "demoYear3PlaceValueAC9M3N01LargeNumbers60Practice15Test17992853.pdf",
+      "sha256": "98307663e6f3f523b0169d9dccd71e73d8fc699f23f5c090fda035c0cd52b9af",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 56,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17992853/preview-07.webp",
+        "alt": "AC9M3N01 resource preview: Identify digits, values and empty places",
+        "caption": "Identify digits, values and empty places",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17992853/preview-08.webp",
+        "alt": "AC9M3N01 resource preview: Rename the same number",
+        "caption": "Rename the same number",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17992853/preview-11.webp",
+        "alt": "AC9M3N01 resource preview: Read and use number lines",
+        "caption": "Read and use number lines",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 11
+      }
+    ]
   },
   {
     "id": "tpt-17992921",
@@ -12839,7 +12944,42 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 3 Fractions Worksheets | AC9M3N02 | SkillrHub",
-    "metaDescription": "Year 3 worksheets (AC9M3N02). Help students understand fractions through equal parts, clear diagrams, number lines and collections."
+    "metaDescription": "Year 3 worksheets (AC9M3N02). Help students understand fractions through equal parts, clear diagrams, number lines and collections.",
+    "previewUrl": "/products/tpt-17993326/",
+    "previewSource": {
+      "fileName": "demoYear3FractionsWorksheetsAC9M3N0260Practice15Test17993326.pdf",
+      "sha256": "6d58b31834958d5dcded1888a60f78d9f8a457712c99fec246a19fbbe8d4ee99",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "resourcePageCount": 51,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17993326/preview-05.webp",
+        "alt": "AC9M3N02 resource preview: Model fractions along a length",
+        "caption": "Model fractions along a length",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17993326/preview-07.webp",
+        "alt": "AC9M3N02 resource preview: Identify equal parts and unit fractions",
+        "caption": "Identify equal parts and unit fractions",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17993326/preview-08.webp",
+        "alt": "AC9M3N02 resource preview: Practise unit fractions of collections",
+        "caption": "Practise unit fractions of collections",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-17982339",
@@ -13403,7 +13543,42 @@
       "pages": 65
     },
     "seoTitle": "Year 3 Addition & Subtraction Worksheets | AC9M3N03 | SkillrHub",
-    "metaDescription": "Year 3 Addition & Subtraction Worksheets (AC9M3N03). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Addition & Subtraction Worksheets (AC9M3N03). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-17993507/",
+    "previewSource": {
+      "fileName": "demoYear3AdditionSubtractionWorksheetsAC9M3N0360Practice15Test17993507.pdf",
+      "sha256": "7391734b7ae4630cdadf849b46cc6db809ccd87a6a72ff5a3ffc0e2404487c2a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourcePageCount": 65,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17993507/preview-05.webp",
+        "alt": "AC9M3N03 resource preview: Exchange ones for a ten",
+        "caption": "Exchange ones for a ten",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17993507/preview-09.webp",
+        "alt": "AC9M3N03 resource preview: Regroup to add",
+        "caption": "Regroup to add",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/17993507/preview-10.webp",
+        "alt": "AC9M3N03 resource preview: Regroup to subtract, including zeros",
+        "caption": "Regroup to subtract, including zeros",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 10
+      }
+    ]
   },
   {
     "id": "tpt-18003412",
@@ -13446,7 +13621,42 @@
       "answers": "Answer keys included"
     },
     "seoTitle": "Year 3 Estimation & Reasonableness Worksheets | AC9M3N05 | SkillrHub",
-    "metaDescription": "Year 3 Estimation & Reasonableness Worksheets (AC9M3N05). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Estimation & Reasonableness Worksheets (AC9M3N05). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18003412/",
+    "previewSource": {
+      "fileName": "demoYear3EstimationReasonablenessWorksheetsAC9M3N0518003412.pdf",
+      "sha256": "9d16da4f40d70131a106fcb0abf5ef57cdf862316c0ebe2db27bb238de22366f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 17,
+      "resourcePageCount": 68,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18003412/preview-05.webp",
+        "alt": "AC9M3N05 resource preview: Use a benchmark to estimate collections",
+        "caption": "Use a benchmark to estimate collections",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18003412/preview-06.webp",
+        "alt": "AC9M3N05 resource preview: Choose useful nearby numbers",
+        "caption": "Choose useful nearby numbers",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18003412/preview-10.webp",
+        "alt": "AC9M3N05 resource preview: Estimate by scaling a known group",
+        "caption": "Estimate by scaling a known group",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 10
+      }
+    ]
   },
   {
     "id": "tpt-18004077",
@@ -13489,7 +13699,42 @@
       "pages": 68
     },
     "seoTitle": "Year 3 Maths Word Problems Worksheets | AC9M3N06 | SkillrHub",
-    "metaDescription": "Year 3 Maths Word Problems Worksheets (AC9M3N06). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Maths Word Problems Worksheets (AC9M3N06). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18004077/",
+    "previewSource": {
+      "fileName": "demoYear3MathsWordProblemsAC9M3N0660Practice15Test18004077.pdf",
+      "sha256": "e4c271450fee3544e714d36118022e6dc8c734fd3009bedeb034fc158d7050c5",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 11,
+      "resourcePageCount": 68,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18004077/preview-05.webp",
+        "alt": "AC9M3N06 resource preview: Represent totals, differences and arrays",
+        "caption": "Represent totals, differences and arrays",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18004077/preview-08.webp",
+        "alt": "AC9M3N06 resource preview: Solve equal-group and array problems",
+        "caption": "Solve equal-group and array problems",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18004077/preview-09.webp",
+        "alt": "AC9M3N06 resource preview: Make money decisions",
+        "caption": "Make money decisions",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18004349",
@@ -13533,7 +13778,44 @@
       "pages": 63
     },
     "seoTitle": "Year 3 Maths Algorithms & Patterns Worksheets | AC9M3N07 | SkillrHub",
-    "metaDescription": "Year 3 Maths Algorithms & Patterns Worksheets (AC9M3N07). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Maths Algorithms & Patterns Worksheets (AC9M3N07). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18004349/",
+    "previewSource": {
+      "fileName": "SkillrHub_AC9M3N07_Worksheet_Product_Preview.pdf",
+      "sha256": "0c9030dee6d1dbb6f16d0083e2d293cced683904db9985b3e19badf069a71b7f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourcePageCount": 63,
+      "reviewedAt": "2026-12-29",
+      "sourceOrigin": "seller-owned OneDrive promotional PDF",
+      "nativePreviewArchiveSha256": "f1830beed43fade8bd43f4aa975942db69a6463e9fb7a9ded29e4ac658a2aecb"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18004349/preview-06.webp",
+        "alt": "AC9M3N07 resource preview: Follow a decision path in an algorithm",
+        "caption": "Follow a decision path in an algorithm",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18004349/preview-10.webp",
+        "alt": "AC9M3N07 resource preview: Follow number decisions",
+        "caption": "Follow number decisions",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 10
+      },
+      {
+        "src": "/assets/product-previews/18004349/preview-11.webp",
+        "alt": "AC9M3N07 resource preview: Create and test algorithms",
+        "caption": "Create and test algorithms",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 11
+      }
+    ]
   },
   {
     "id": "tpt-17993615",
@@ -13575,7 +13857,42 @@
       "slides": 77
     },
     "seoTitle": "Year 3 Fractions Slides | AC9M3N02 | SkillrHub",
-    "metaDescription": "Year 3 Fractions PowerPoint (AC9M3N02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Fractions PowerPoint (AC9M3N02). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-17993615/",
+    "previewSource": {
+      "fileName": "demoYear3FractionsPowerPoint77LearningSlidesAC9M3N0217993615.pdf",
+      "sha256": "0b2b6a4a9fa204cb74b421f1a322c0beb8a7c067e97a6f9c7c0ea951b497e65b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "resourceSlideCount": 77,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17993615/preview-04.webp",
+        "alt": "AC9M3N02 resource preview: Model one third of a circle",
+        "caption": "Model one third of a circle",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17993615/preview-06.webp",
+        "alt": "AC9M3N02 resource preview: Use the whole unit to choose a denominator",
+        "caption": "Use the whole unit to choose a denominator",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17993615/preview-08.webp",
+        "alt": "AC9M3N02 resource preview: Find two thirds of eighteen",
+        "caption": "Find two thirds of eighteen",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-17993791",
@@ -13617,7 +13934,42 @@
       "slides": 94
     },
     "seoTitle": "Year 3 Addition & Subtraction Learning Slides | AC9M3N03 | SkillrHub",
-    "metaDescription": "Year 3 Addition & Subtraction Learning Slides (AC9M3N03). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Addition & Subtraction Learning Slides (AC9M3N03). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-17993791/",
+    "previewSource": {
+      "fileName": "demoYear3AdditionSubtractionLearningSlides94SlidesAC9M3N0317993791.pdf",
+      "sha256": "44400c1d070ec889476f738fa9949d7cf93ee29a6d60914674056e16793f0311",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 17,
+      "resourceSlideCount": 94,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17993791/preview-05.webp",
+        "alt": "AC9M3N03 resource preview: Split a number to add on a number line",
+        "caption": "Split a number to add on a number line",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17993791/preview-07.webp",
+        "alt": "AC9M3N03 resource preview: Regroup ones to add",
+        "caption": "Regroup ones to add",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17993791/preview-11.webp",
+        "alt": "AC9M3N03 resource preview: Adjust numbers for efficient subtraction",
+        "caption": "Adjust numbers for efficient subtraction",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 11
+      }
+    ]
   },
   {
     "id": "tpt-18004014",
@@ -13659,7 +14011,42 @@
       "slides": 57
     },
     "seoTitle": "Year 3 Multiplication & Division Slides | AC9M3N04 | SkillrHub",
-    "metaDescription": "Year 3 Multiplication & Division Teaching Slides (AC9M3N04). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Multiplication & Division Teaching Slides (AC9M3N04). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18004014/",
+    "previewSource": {
+      "fileName": "demoYear3MultiplicationDivisionTeachingSlidesAC9M3N0457Slides18004014.pdf",
+      "sha256": "8d6c26c557ed129dcc4d640745ea445eb9f933130c30771362b5e63b113198d3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourceSlideCount": 57,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18004014/preview-03.webp",
+        "alt": "AC9M3N04 resource preview: Turn equal groups into number sentences",
+        "caption": "Turn equal groups into number sentences",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18004014/preview-04.webp",
+        "alt": "AC9M3N04 resource preview: Split an array to multiply",
+        "caption": "Split an array to multiply",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18004014/preview-10.webp",
+        "alt": "AC9M3N04 resource preview: Partition 64 to divide by four",
+        "caption": "Partition 64 to divide by four",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 10
+      }
+    ]
   },
   {
     "id": "tpt-18004987",
@@ -13699,9 +14086,46 @@
     "hasPrintables": false,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 108
+    },
     "seoTitle": "Year 3 Maths Word Problems & Money Slides | AC9M3N06 | SkillrHub",
-    "metaDescription": "Year 3 Maths Word Problems & Money Teaching Slides (AC9M3N06). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Maths Word Problems & Money Teaching Slides (AC9M3N06). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18004987/",
+    "previewSource": {
+      "fileName": "demoYear3MathsWordProblemsMoneyTeachingSlidesAC9M3N0618004987.pdf",
+      "sha256": "fa60550d14ac280ee80f1bc9fe6e81b5ec23a883afed010afd45225491819a80",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourceSlideCount": 108,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18004987/preview-04.webp",
+        "alt": "AC9M3N06 resource preview: Join known parts using a model",
+        "caption": "Join known parts using a model",
+        "width": 1200,
+        "height": 764,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18004987/preview-06.webp",
+        "alt": "AC9M3N06 resource preview: Model six packs of twelve cards",
+        "caption": "Model six packs of twelve cards",
+        "width": 1200,
+        "height": 764,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18004987/preview-10.webp",
+        "alt": "AC9M3N06 resource preview: Calculate change on a number line",
+        "caption": "Calculate change on a number line",
+        "width": 1200,
+        "height": 764,
+        "sourcePage": 10
+      }
+    ]
   },
   {
     "id": "tpt-18005473",
@@ -13744,7 +14168,42 @@
       "slides": 95
     },
     "seoTitle": "Year 3 Number Algorithms & Patterns Slides | AC9M3N07 | SkillrHub",
-    "metaDescription": "Year 3 Number Algorithms & Patterns Teaching Slides (AC9M3N07). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Number Algorithms & Patterns Teaching Slides (AC9M3N07). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18005473/",
+    "previewSource": {
+      "fileName": "demoNumberAlgorithmsPatternsYear3MathsSlidesAC9M3N0718005473.pdf",
+      "sha256": "2268a2a99ee6ea0c60a3617a853cf8856526902dcb6903f26297fd1f34e062f1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourceSlideCount": 95,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18005473/preview-03.webp",
+        "alt": "AC9M3N07 resource preview: Track how each step changes the current number",
+        "caption": "Track how each step changes the current number",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18005473/preview-06.webp",
+        "alt": "AC9M3N07 resource preview: Follow a repeating loop and stop condition",
+        "caption": "Follow a repeating loop and stop condition",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18005473/preview-07.webp",
+        "alt": "AC9M3N07 resource preview: Choose one route in a decision flowchart",
+        "caption": "Choose one route in a decision flowchart",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-18015139",
@@ -13785,7 +14244,42 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 3 Inverse Operations Worksheets | AC9M3A01 | SkillrHub",
-    "metaDescription": "Year 3 Inverse Operations Worksheets (AC9M3A01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Inverse Operations Worksheets (AC9M3A01). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18015139/",
+    "previewSource": {
+      "fileName": "demoYear3InverseOperationsWorksheetsAC9M3A0160Practice15Test18015139.pdf",
+      "sha256": "7afba8ff591e22da561b06ce5fa059bf774852930a0cf982a29d25610315f0b3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 60,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18015139/preview-05.webp",
+        "alt": "AC9M3A01 resource preview: Connect whole, part and partition",
+        "caption": "Connect whole, part and partition",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18015139/preview-07.webp",
+        "alt": "AC9M3A01 resource preview: Count a gap and track changes",
+        "caption": "Count a gap and track changes",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18015139/preview-09.webp",
+        "alt": "AC9M3A01 resource preview: Practise related facts and undoing operations",
+        "caption": "Practise related facts and undoing operations",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18015286",
@@ -13826,7 +14320,42 @@
       "fileFormat": "PDF"
     },
     "seoTitle": "Year 3 Mental Addition & Subtraction Worksheets | SkillrHub",
-    "metaDescription": "Year 3 worksheets (AC9M3A02). Help students turn familiar number facts into efficient mental strategies for larger numbers."
+    "metaDescription": "Year 3 worksheets (AC9M3A02). Help students turn familiar number facts into efficient mental strategies for larger numbers.",
+    "previewUrl": "/products/tpt-18015286/",
+    "previewSource": {
+      "fileName": "demoYear3MentalAdditionSubtractionWorksheetsAC9M3A0218015286.pdf",
+      "sha256": "1fe7193273ebdc25559bdce8a2e41f99d6bf7665ef376385544c40db0516fcdd",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourcePageCount": 72,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18015286/preview-05.webp",
+        "alt": "AC9M3A02 resource preview: Use friendly steps and compensation",
+        "caption": "Use friendly steps and compensation",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18015286/preview-09.webp",
+        "alt": "AC9M3A02 resource preview: Bridge through a friendly number",
+        "caption": "Bridge through a friendly number",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18015286/preview-10.webp",
+        "alt": "AC9M3A02 resource preview: Practise doubles and near doubles",
+        "caption": "Practise doubles and near doubles",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 10
+      }
+    ]
   },
   {
     "id": "tpt-18016203",
@@ -13869,7 +14398,42 @@
       "fileFormat": "PDF"
     },
     "seoTitle": "Year 3 Multiplication & Division Worksheets | AC9M3A03 | SkillrHub",
-    "metaDescription": "Year 3 worksheets (AC9M3A03). Help students understand multiplication facts, build useful strategies and connect multiplication with division."
+    "metaDescription": "Year 3 worksheets (AC9M3A03). Help students understand multiplication facts, build useful strategies and connect multiplication with division.",
+    "previewUrl": "/products/tpt-18016203/",
+    "previewSource": {
+      "fileName": "demoYear3MultiplicationDivisionWorksheetsAC9M3A0360Practice15Test18016203.pdf",
+      "sha256": "e5e7a5fe118859843a3b232646e160f38858550955d640951c56a757ecad787f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 69,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18016203/preview-05.webp",
+        "alt": "AC9M3A03 resource preview: Connect equal groups, arrays and multiplication",
+        "caption": "Connect equal groups, arrays and multiplication",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18016203/preview-07.webp",
+        "alt": "AC9M3A03 resource preview: Read and build equal groups",
+        "caption": "Read and build equal groups",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18016203/preview-09.webp",
+        "alt": "AC9M3A03 resource preview: Use a fact to calculate related products",
+        "caption": "Use a fact to calculate related products",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18016244",
@@ -13912,7 +14476,42 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 3 Metric Units & Estimation Worksheets | AC9M3M01 | SkillrHub",
-    "metaDescription": "Year 3 worksheets (AC9M3M01). Help students choose sensible metric units and make estimates they can explain."
+    "metaDescription": "Year 3 worksheets (AC9M3M01). Help students choose sensible metric units and make estimates they can explain.",
+    "previewUrl": "/products/tpt-18016244/",
+    "previewSource": {
+      "fileName": "demoYear3MetricUnitsEstimationWorksheetsAC9M3M0160Practice15Test18016244.pdf",
+      "sha256": "cbc253939ec7ad8c8d73e59bf5eeb65a0e45aea4b3ecab94abbd4fc85d60df6a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourcePageCount": 61,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18016244/preview-05.webp",
+        "alt": "AC9M3M01 resource preview: Choose metric units for length, mass and capacity",
+        "caption": "Choose metric units for length, mass and capacity",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18016244/preview-08.webp",
+        "alt": "AC9M3M01 resource preview: Estimate length using familiar references",
+        "caption": "Estimate length using familiar references",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18016244/preview-10.webp",
+        "alt": "AC9M3M01 resource preview: Estimate capacity using known amounts",
+        "caption": "Estimate capacity using known amounts",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 10
+      }
+    ]
   },
   {
     "id": "tpt-18016287",
@@ -13953,7 +14552,42 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 3 Measurement Worksheets | AC9M3M02 | SkillrHub",
-    "metaDescription": "Help students read measuring instruments carefully, compare measurements and explain their thinking with this 76-page Year 3 measurement worksheet pack."
+    "metaDescription": "Help students read measuring instruments carefully, compare measurements and explain their thinking with this 76-page Year 3 measurement worksheet pack.",
+    "previewUrl": "/products/tpt-18016287/",
+    "previewSource": {
+      "fileName": "demoYear3MeasurementWorksheetsAC9M3M0260Practice15Test18016287.pdf",
+      "sha256": "2d72c82c54cb04b15b3dd8ace6ba03637664b53c78071e61d1d1e87e0515236b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourcePageCount": 76,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18016287/preview-05.webp",
+        "alt": "AC9M3M02 resource preview: Read length and mass measurements",
+        "caption": "Read length and mass measurements",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18016287/preview-09.webp",
+        "alt": "AC9M3M02 resource preview: Measure and record length",
+        "caption": "Measure and record length",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18016287/preview-11.webp",
+        "alt": "AC9M3M02 resource preview: Read and record capacity",
+        "caption": "Read and record capacity",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 11
+      }
+    ]
   },
   {
     "id": "tpt-18016405",
@@ -13994,7 +14628,42 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 3 Time & Duration Worksheets | AC9M3M03 | SkillrHub",
-    "metaDescription": "Year 3 (AC9M3M03). Teach time units and duration with a complete 48-page, print-and-go worksheet pack."
+    "metaDescription": "Year 3 (AC9M3M03). Teach time units and duration with a complete 48-page, print-and-go worksheet pack.",
+    "previewUrl": "/products/tpt-18016405/",
+    "previewSource": {
+      "fileName": "demoYear3TimeDurationWorksheetsAC9M3M0360Practice15Test18016405.pdf",
+      "sha256": "0e5232218d156bacc08e583aada4c27b3e33de02eed1a6b59632fc36b4aa6069",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourcePageCount": 48,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18016405/preview-02.webp",
+        "alt": "AC9M3M03 resource preview: Learn time units and groupings",
+        "caption": "Learn time units and groupings",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18016405/preview-07.webp",
+        "alt": "AC9M3M03 resource preview: Practise equivalent durations",
+        "caption": "Practise equivalent durations",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18016405/preview-09.webp",
+        "alt": "AC9M3M03 resource preview: Use a timer and check estimates",
+        "caption": "Use a timer and check estimates",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18016704",
@@ -14035,7 +14704,42 @@
       "practiceQuestions": 60
     },
     "seoTitle": "Year 3 Telling Time Worksheets | AC9M3M04 | SkillrHub",
-    "metaDescription": "Year 3 worksheets (AC9M3M04). Help students understand how clock hands work, connect analogue and digital displays, and tell time to the nearest minute."
+    "metaDescription": "Year 3 worksheets (AC9M3M04). Help students understand how clock hands work, connect analogue and digital displays, and tell time to the nearest minute.",
+    "previewUrl": "/products/tpt-18016704/",
+    "previewSource": {
+      "fileName": "demoYear3TellingTimeWorksheetsAC9M3M0460Practice15Test18016704.pdf",
+      "sha256": "21dee2ca77365dd233f94d65037a09ea3754815a3f1de6cd21117e9f4ef643fa",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourcePageCount": 60,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18016704/preview-05.webp",
+        "alt": "AC9M3M04 resource preview: Count extra minute intervals on a clock",
+        "caption": "Count extra minute intervals on a clock",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18016704/preview-08.webp",
+        "alt": "AC9M3M04 resource preview: Use five-minute benchmarks",
+        "caption": "Use five-minute benchmarks",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18016704/preview-10.webp",
+        "alt": "AC9M3M04 resource preview: Match analogue and digital times",
+        "caption": "Match analogue and digital times",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 10
+      }
+    ]
   },
   {
     "id": "tpt-18017031",
@@ -14076,7 +14780,42 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 3 3D Objects Worksheets | AC9M3SP01 | SkillrHub",
-    "metaDescription": "Worksheets (AC9M3SP01). This 67-page Year 3 Mathematics pack includes 60 Practice questions and a separate 15-question Test."
+    "metaDescription": "Worksheets (AC9M3SP01). This 67-page Year 3 Mathematics pack includes 60 Practice questions and a separate 15-question Test.",
+    "previewUrl": "/products/tpt-18017031/",
+    "previewSource": {
+      "fileName": "demoYear33DObjectsWorksheetsAC9M3SP0160Practice15Test18017031.pdf",
+      "sha256": "6e15ba43d229a1d15b80128c51dda3e2b853375854eb2b5d2f0b5e8baf73d28c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourcePageCount": 67,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18017031/preview-05.webp",
+        "alt": "AC9M3SP01 resource preview: Describe features of three-dimensional objects",
+        "caption": "Describe features of three-dimensional objects",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18017031/preview-08.webp",
+        "alt": "AC9M3SP01 resource preview: Compare and classify objects",
+        "caption": "Compare and classify objects",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18017031/preview-09.webp",
+        "alt": "AC9M3SP01 resource preview: Build and describe cube models",
+        "caption": "Build and describe cube models",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18024378",
@@ -14117,7 +14856,42 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 3 Maps & Plans Worksheets | AC9M3SP02 | SkillrHub",
-    "metaDescription": "Worksheets (AC9M3SP02). Help Year 3 students interpret familiar places, describe locations and create clear overhead plans."
+    "metaDescription": "Worksheets (AC9M3SP02). Help Year 3 students interpret familiar places, describe locations and create clear overhead plans.",
+    "previewUrl": "/products/tpt-18024378/",
+    "previewSource": {
+      "fileName": "demoYear3MapsPlansWorksheetsAC9M3SP0260Practice15Test18024378.pdf",
+      "sha256": "9546896c9ee54563245418b097ab8d0ce6ab6d3ef993461fde1456cfe41d6922",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourcePageCount": 76,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18024378/preview-05.webp",
+        "alt": "AC9M3SP02 resource preview: Use views, landmarks, symbols and keys",
+        "caption": "Use views, landmarks, symbols and keys",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18024378/preview-07.webp",
+        "alt": "AC9M3SP02 resource preview: Follow a pathway and directions",
+        "caption": "Follow a pathway and directions",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18024378/preview-08.webp",
+        "alt": "AC9M3SP02 resource preview: Compare views and representations",
+        "caption": "Compare views and representations",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-18024689",
@@ -14159,7 +14933,44 @@
       "fileFormat": "PDF"
     },
     "seoTitle": "Year 3 Data Collection Worksheets | AC9M3ST01 | SkillrHub",
-    "metaDescription": "Year 3 Data Collection Worksheets (AC9M3ST01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Data Collection Worksheets (AC9M3ST01). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18024689/",
+    "previewSource": {
+      "fileName": "SkillrHub_AC9M3ST01_Product_Preview.pdf",
+      "sha256": "1848460688e2ed814efcde508d53b78a289aa00d8b908dd4cfe848c616442894",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourcePageCount": 88,
+      "reviewedAt": "2026-12-29",
+      "sourceOrigin": "seller-owned OneDrive promotional PDF",
+      "nativeListingCoverSha256": "66095af150204f661222ae03c6517b73861805fe922610aac5e16912ccef8150"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18024689/preview-05.webp",
+        "alt": "AC9M3ST01 resource preview: Record one tally for each observation",
+        "caption": "Record one tally for each observation",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18024689/preview-09.webp",
+        "alt": "AC9M3ST01 resource preview: Organise data using tally and frequency tables",
+        "caption": "Organise data using tally and frequency tables",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18024689/preview-12.webp",
+        "alt": "AC9M3ST01 resource preview: Record discrete numerical data in a spreadsheet",
+        "caption": "Record discrete numerical data in a spreadsheet",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18026386",
@@ -14202,7 +15013,42 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 3 Picture & Bar Graphs Worksheets | AC9M3ST02 | SkillrHub",
-    "metaDescription": "Year 3 worksheets (AC9M3ST02). Help students create accurate graphs, read keys and scales, compare displays and explain what data shows."
+    "metaDescription": "Year 3 worksheets (AC9M3ST02). Help students create accurate graphs, read keys and scales, compare displays and explain what data shows.",
+    "previewUrl": "/products/tpt-18026386/",
+    "previewSource": {
+      "fileName": "demoYear3PictureBarGraphsWorksheetsAC9M3ST0260Practice15Test18026386.pdf",
+      "sha256": "8d39738b234f07a0ea2616a8322a96a275d6dd1a0860d40ba24e12ed9f7d41f9",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourcePageCount": 113,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18026386/preview-07.webp",
+        "alt": "AC9M3ST02 resource preview: Interpret a symbol that represents more than one item",
+        "caption": "Interpret a symbol that represents more than one item",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18026386/preview-09.webp",
+        "alt": "AC9M3ST02 resource preview: Build column and bar graphs",
+        "caption": "Build column and bar graphs",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18026386/preview-12.webp",
+        "alt": "AC9M3ST02 resource preview: Compare different graphical displays",
+        "caption": "Compare different graphical displays",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18026511",
@@ -14244,7 +15090,42 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 3 Angles & Turns Worksheets | AC9M3M05 | SkillrHub",
-    "metaDescription": "Year 3 worksheets (AC9M3M05). Help students understand angles as amounts of turn and confidently compare openings with a right angle."
+    "metaDescription": "Year 3 worksheets (AC9M3M05). Help students understand angles as amounts of turn and confidently compare openings with a right angle.",
+    "previewUrl": "/products/tpt-18026511/",
+    "previewSource": {
+      "fileName": "demoYear3AnglesTurnsWorksheetsAC9M3M0560Practice15Test18026511.pdf",
+      "sha256": "aea88ca2114e57ef9c489df8a56db27491d04c1aecd0ecfe456a963e9a5b3dd4",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourcePageCount": 53,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18026511/preview-05.webp",
+        "alt": "AC9M3M05 resource preview: Use a square corner to compare angles",
+        "caption": "Use a square corner to compare angles",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18026511/preview-08.webp",
+        "alt": "AC9M3M05 resource preview: Find right angles",
+        "caption": "Find right angles",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18026511/preview-09.webp",
+        "alt": "AC9M3M05 resource preview: Compare angles with a right angle",
+        "caption": "Compare angles with a right angle",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18026670",
@@ -14286,7 +15167,42 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 3 Australian Money Worksheets | AC9M3M06 | SkillrHub",
-    "metaDescription": "Year 3 worksheets (AC9M3M06). Help students connect dollars and cents, count Australian money and represent the same amount in different ways."
+    "metaDescription": "Year 3 worksheets (AC9M3M06). Help students connect dollars and cents, count Australian money and represent the same amount in different ways.",
+    "previewUrl": "/products/tpt-18026670/",
+    "previewSource": {
+      "fileName": "demoYear3AustralianMoneyWorksheetsAC9M3M0660Practice15Test18026670.pdf",
+      "sha256": "d8b3836aed64ed970c8a78aaee0b8cf2f822d8fb612fcaae479535331ef8f919",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourcePageCount": 51,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18026670/preview-05.webp",
+        "alt": "AC9M3M06 resource preview: Exchange coins of equal value",
+        "caption": "Exchange coins of equal value",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18026670/preview-07.webp",
+        "alt": "AC9M3M06 resource preview: Count and compare Australian money",
+        "caption": "Count and compare Australian money",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18026670/preview-08.webp",
+        "alt": "AC9M3M06 resource preview: Make the same amount in different ways",
+        "caption": "Make the same amount in different ways",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-18027141",
@@ -14327,7 +15243,42 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 3 Statistical Investigations Worksheets | AC9M3ST03 | SkillrHub",
-    "metaDescription": "Year 3 worksheets (AC9M3ST03). Help students move from asking a useful question to explaining what their data shows."
+    "metaDescription": "Year 3 worksheets (AC9M3ST03). Help students move from asking a useful question to explaining what their data shows.",
+    "previewUrl": "/products/tpt-18027141/",
+    "previewSource": {
+      "fileName": "demoYear3StatisticalInvestigationsWorksheetsAC9M3ST0360Practice15Test18027141.pdf",
+      "sha256": "752c3f2e1697ecba2fbd6fe98181aa2444d3d6004eb741cb2916b5a80f676b66",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourcePageCount": 100,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18027141/preview-05.webp",
+        "alt": "AC9M3ST03 resource preview: Model a complete category investigation",
+        "caption": "Model a complete category investigation",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18027141/preview-09.webp",
+        "alt": "AC9M3ST03 resource preview: Collect and record data",
+        "caption": "Collect and record data",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18027141/preview-10.webp",
+        "alt": "AC9M3ST03 resource preview: Create a faithful scaled graph",
+        "caption": "Create a faithful scaled graph",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 10
+      }
+    ]
   },
   {
     "id": "tpt-18027637",
@@ -14369,7 +15320,42 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 3 Chance & Probability Worksheets | AC9M3P01 | SkillrHub",
-    "metaDescription": "Help students explain what could happen—and why with this complete Year 3 chance and likelihood worksheet pack (AC9M3P01)."
+    "metaDescription": "Help students explain what could happen—and why with this complete Year 3 chance and likelihood worksheet pack (AC9M3P01).",
+    "previewUrl": "/products/tpt-18027637/",
+    "previewSource": {
+      "fileName": "demoYear3ChanceProbabilityWorksheetsAC9M3P0160Practice15Test18027637.pdf",
+      "sha256": "af3c4347de13dd68e6f1f3348aac38d2339ec62030d4d5b51de7396f61c3d689",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourcePageCount": 109,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18027637/preview-05.webp",
+        "alt": "AC9M3P01 resource preview: Explain likely and unlikely outcomes",
+        "caption": "Explain likely and unlikely outcomes",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18027637/preview-09.webp",
+        "alt": "AC9M3P01 resource preview: Distinguish certain and impossible events",
+        "caption": "Distinguish certain and impossible events",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18027637/preview-10.webp",
+        "alt": "AC9M3P01 resource preview: Judge likelihood using a spinner",
+        "caption": "Judge likelihood using a spinner",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 10
+      }
+    ]
   },
   {
     "id": "tpt-18027830",
@@ -14409,7 +15395,42 @@
       "pages": 92
     },
     "seoTitle": "Year 3 Probability Worksheets | AC9M3P02 | SkillrHub",
-    "metaDescription": "Year 3 worksheets (AC9M3P02). Help students move from guessing what might happen to recording and explaining what actually happened."
+    "metaDescription": "Year 3 worksheets (AC9M3P02). Help students move from guessing what might happen to recording and explaining what actually happened.",
+    "previewUrl": "/products/tpt-18027830/",
+    "previewSource": {
+      "fileName": "demoYear3ProbabilityWorksheetsAC9M3P02ChanceExperiments60Practice15T18027830.pdf",
+      "sha256": "3f2d7495fa8edbd32701ab57850943342b55fee9287386cd0288359d060e9964",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 92,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18027830/preview-05.webp",
+        "alt": "AC9M3P02 resource preview: Read and draw tally bundles",
+        "caption": "Read and draw tally bundles",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18027830/preview-08.webp",
+        "alt": "AC9M3P02 resource preview: Run consistent repeated trials",
+        "caption": "Run consistent repeated trials",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18027830/preview-10.webp",
+        "alt": "AC9M3P02 resource preview: Compare variation between trial results",
+        "caption": "Compare variation between trial results",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 10
+      }
+    ]
   },
   {
     "id": "tpt-18028311",
@@ -14499,7 +15520,42 @@
       "slides": 79
     },
     "seoTitle": "Year 3 Inverse Operations Slides | AC9M3A01 | SkillrHub",
-    "metaDescription": "Year 3 teaching slides (AC9M3A01). Help students understand how addition and subtraction connect, identify missing quantities and explain their thinking."
+    "metaDescription": "Year 3 teaching slides (AC9M3A01). Help students understand how addition and subtraction connect, identify missing quantities and explain their thinking.",
+    "previewUrl": "/products/tpt-18015380/",
+    "previewSource": {
+      "fileName": "demoYear3InverseOperationsPowerPointAC9M3A0179LearningSlides18015380.pdf",
+      "sha256": "6063eb80d766582404dd757573ccaab01f16f67d983f75132144a93b6858618a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 11,
+      "resourceSlideCount": 79,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18015380/preview-04.webp",
+        "alt": "AC9M3A01 resource preview: Connect addition and subtraction in a fact family",
+        "caption": "Connect addition and subtraction in a fact family",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18015380/preview-05.webp",
+        "alt": "AC9M3A01 resource preview: Count up to find the missing amount",
+        "caption": "Count up to find the missing amount",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18015380/preview-06.webp",
+        "alt": "AC9M3A01 resource preview: Rebuild an unknown whole",
+        "caption": "Rebuild an unknown whole",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-18016841",
@@ -14535,9 +15591,46 @@
     "hasPrintables": false,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 69
+    },
     "seoTitle": "Year 3 Multiplication & Division Slides | AC9M3A03 | SkillrHub",
-    "metaDescription": "Build understanding of multiplication facts and related division with 69 colourful Year 3 Maths learning slides (AC9M3A03)."
+    "metaDescription": "Build understanding of multiplication facts and related division with 69 colourful Year 3 Maths learning slides (AC9M3A03).",
+    "previewUrl": "/products/tpt-18016841/",
+    "previewSource": {
+      "fileName": "demoYear3MultiplicationDivisionPowerPointAC9M3A0369LearningSlides18016841.pdf",
+      "sha256": "7bc30beca97abd7d0513abbbd20d5974f97bbd9c38674ed427c5f0312a7b9778",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourceSlideCount": 69,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18016841/preview-05.webp",
+        "alt": "AC9M3A03 resource preview: Build threes from two groups and one group",
+        "caption": "Build threes from two groups and one group",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18016841/preview-06.webp",
+        "alt": "AC9M3A03 resource preview: Build fours by doubling a two-group part",
+        "caption": "Build fours by doubling a two-group part",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18016841/preview-12.webp",
+        "alt": "AC9M3A03 resource preview: Connect multiplication and division facts",
+        "caption": "Connect multiplication and division facts",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18025616",
@@ -14577,7 +15670,42 @@
       "slides": 64
     },
     "seoTitle": "Year 3 Metric Measurement & Estimation Slides | AC9M3M01 | SkillrHub",
-    "metaDescription": "Year 3 teaching slides (AC9M3M01). Help students choose sensible metric units and make estimates they can explain."
+    "metaDescription": "Year 3 teaching slides (AC9M3M01). Help students choose sensible metric units and make estimates they can explain.",
+    "previewUrl": "/products/tpt-18025616/",
+    "previewSource": {
+      "fileName": "demoYear3MetricMeasurementEstimationPowerPointAC9M3M0164Slides18025616.pdf",
+      "sha256": "7676dd315e8f403dfb40a1a5d8fdc0794134fe8c6d0ff0897b198c1b57bd7542",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourceSlideCount": 64,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18025616/preview-07.webp",
+        "alt": "AC9M3M01 resource preview: Repeat a measured reference to estimate length",
+        "caption": "Repeat a measured reference to estimate length",
+        "width": 1200,
+        "height": 883,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18025616/preview-09.webp",
+        "alt": "AC9M3M01 resource preview: Estimate mass between 500 grams and one kilogram",
+        "caption": "Estimate mass between 500 grams and one kilogram",
+        "width": 1200,
+        "height": 883,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18025616/preview-11.webp",
+        "alt": "AC9M3M01 resource preview: Combine three full pours and a half pour",
+        "caption": "Combine three full pours and a half pour",
+        "width": 1200,
+        "height": 883,
+        "sourcePage": 11
+      }
+    ]
   },
   {
     "id": "tpt-18026634",
@@ -14618,7 +15746,42 @@
       "slides": 61
     },
     "seoTitle": "Year 3 Metric Measurement Slides | AC9M3M02 | SkillrHub",
-    "metaDescription": "Help students choose suitable measuring tools, read labelled scales and explain their measurements with this 61-slide Year 3 Mathematics PowerPoint."
+    "metaDescription": "Help students choose suitable measuring tools, read labelled scales and explain their measurements with this 61-slide Year 3 Mathematics PowerPoint.",
+    "previewUrl": "/products/tpt-18026634/",
+    "previewSource": {
+      "fileName": "demoYear3MetricMeasurementPowerPointLengthMassCapacityAC9M3M0218026634.pdf",
+      "sha256": "8457f21a5ce53c98bfe6893b19c9a33e84ab1093123a0bc24b152eed88fec3c2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 61,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18026634/preview-04.webp",
+        "alt": "AC9M3M02 resource preview: Measure length using the endpoint difference",
+        "caption": "Measure length using the endpoint difference",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18026634/preview-06.webp",
+        "alt": "AC9M3M02 resource preview: Add known weights on a level balance",
+        "caption": "Add known weights on a level balance",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18026634/preview-07.webp",
+        "alt": "AC9M3M02 resource preview: Read different capacity scale intervals",
+        "caption": "Read different capacity scale intervals",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-18005922",
@@ -14628,7 +15791,13 @@
     "subject": "maths",
     "subjectLabel": "Maths",
     "curriculumCodes": [
-      "AC9M3N01"
+      "AC9M3N01",
+      "AC9M3N02",
+      "AC9M3N03",
+      "AC9M3N04",
+      "AC9M3N05",
+      "AC9M3N06",
+      "AC9M3N07"
     ],
     "topics": [
       "bundle",
@@ -14666,7 +15835,53 @@
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {},
     "seoTitle": "Year 3 Number & Tests Bundle | AC9M3N01 | SkillrHub",
-    "metaDescription": "Year 3 Number Worksheets & Tests Bundle (AC9M3N01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Number Worksheets & Tests Bundle (AC9M3N01). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18005922/",
+    "previewSource": {
+      "fileName": "demoYear3PlaceValueAC9M3N01LargeNumbers60Practice15Test17992853.pdf",
+      "sha256": "98307663e6f3f523b0169d9dccd71e73d8fc699f23f5c090fda035c0cd52b9af",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 56,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17992853/preview-07.webp",
+        "alt": "Included resource: AC9M3N01 resource preview: Identify digits, values and empty places",
+        "caption": "Included resource: Identify digits, values and empty places",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17992853/preview-08.webp",
+        "alt": "Included resource: AC9M3N01 resource preview: Rename the same number",
+        "caption": "Included resource: Rename the same number",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17992853/preview-11.webp",
+        "alt": "Included resource: AC9M3N01 resource preview: Read and use number lines",
+        "caption": "Included resource: Read and use number lines",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 11
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18005922",
+      "productId": "17992853",
+      "title": "Year 3 Place Value | Large Numbers | AC9M3N01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Number-Worksheets-Tests-Bundle-AC9M3N01-N07-18005922",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Place-Value-Large-Numbers-AC9M3N01-17992853",
+      "nativePreviewRoute": "/Preview/Year-3-Place-Value-AC9M3N01-Large-Numbers-60-Practice-15-Test-17992853",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "98307663e6f3f523b0169d9dccd71e73d8fc699f23f5c090fda035c0cd52b9af",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18028481",
@@ -14676,7 +15891,9 @@
     "subject": "maths",
     "subjectLabel": "Maths",
     "curriculumCodes": [
-      "AC9M3A01"
+      "AC9M3A01",
+      "AC9M3A02",
+      "AC9M3A03"
     ],
     "topics": [
       "algebra",
@@ -14710,7 +15927,53 @@
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {},
     "seoTitle": "Year 3 Algebra & Tests Bundle | AC9M3A01 | SkillrHub",
-    "metaDescription": "Year 3 Algebra Worksheets & Tests Bundle (AC9M3A01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Algebra Worksheets & Tests Bundle (AC9M3A01). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18028481/",
+    "previewSource": {
+      "fileName": "demoYear3InverseOperationsWorksheetsAC9M3A0160Practice15Test18015139.pdf",
+      "sha256": "7afba8ff591e22da561b06ce5fa059bf774852930a0cf982a29d25610315f0b3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 60,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18015139/preview-05.webp",
+        "alt": "Included resource: AC9M3A01 resource preview: Connect whole, part and partition",
+        "caption": "Included resource: Connect whole, part and partition",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18015139/preview-07.webp",
+        "alt": "Included resource: AC9M3A01 resource preview: Count a gap and track changes",
+        "caption": "Included resource: Count a gap and track changes",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18015139/preview-09.webp",
+        "alt": "Included resource: AC9M3A01 resource preview: Practise related facts and undoing operations",
+        "caption": "Included resource: Practise related facts and undoing operations",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18028481",
+      "productId": "18015139",
+      "title": "Year 3 Inverse Operations Worksheets | AC9M3A01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Algebra-Worksheets-Tests-Bundle-AC9M3A01-A03-18028481",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Inverse-Operations-Worksheets-AC9M3A01-18015139",
+      "nativePreviewRoute": "/Preview/Year-3-Inverse-Operations-Worksheets-AC9M3A01-60-Practice-15-Test-18015139",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "7afba8ff591e22da561b06ce5fa059bf774852930a0cf982a29d25610315f0b3",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18028503",
@@ -14720,7 +15983,12 @@
     "subject": "maths",
     "subjectLabel": "Maths",
     "curriculumCodes": [
-      "AC9M3M01"
+      "AC9M3M01",
+      "AC9M3M02",
+      "AC9M3M03",
+      "AC9M3M04",
+      "AC9M3M05",
+      "AC9M3M06"
     ],
     "topics": [
       "bundle",
@@ -14757,7 +16025,53 @@
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {},
     "seoTitle": "Year 3 Measurement & Tests Bundle | AC9M3M01 | SkillrHub",
-    "metaDescription": "Year 3 Measurement Worksheets & Tests Bundle (AC9M3M01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Measurement Worksheets & Tests Bundle (AC9M3M01). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18028503/",
+    "previewSource": {
+      "fileName": "demoYear3MetricUnitsEstimationWorksheetsAC9M3M0160Practice15Test18016244.pdf",
+      "sha256": "cbc253939ec7ad8c8d73e59bf5eeb65a0e45aea4b3ecab94abbd4fc85d60df6a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourcePageCount": 61,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18016244/preview-05.webp",
+        "alt": "Included resource: AC9M3M01 resource preview: Choose metric units for length, mass and capacity",
+        "caption": "Included resource: Choose metric units for length, mass and capacity",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18016244/preview-08.webp",
+        "alt": "Included resource: AC9M3M01 resource preview: Estimate length using familiar references",
+        "caption": "Included resource: Estimate length using familiar references",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18016244/preview-10.webp",
+        "alt": "Included resource: AC9M3M01 resource preview: Estimate capacity using known amounts",
+        "caption": "Included resource: Estimate capacity using known amounts",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 10
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18028503",
+      "productId": "18016244",
+      "title": "Year 3 Metric Units & Estimation Worksheets | AC9M3M01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Measurement-Worksheets-Tests-Bundle-AC9M3M01-M06-18028503",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Metric-Units-Estimation-Worksheets-AC9M3M01-18016244",
+      "nativePreviewRoute": "/Preview/Year-3-Metric-Units-Estimation-Worksheets-AC9M3M01-60-Practice-15-Test-18016244",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "cbc253939ec7ad8c8d73e59bf5eeb65a0e45aea4b3ecab94abbd4fc85d60df6a",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18028516",
@@ -14805,7 +16119,53 @@
       "fileFormat": "PDF"
     },
     "seoTitle": "Year 3 Space & Tests Bundle | SkillrHub",
-    "metaDescription": "Year 3 Space Worksheets & Tests Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Space Worksheets & Tests Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18028516/",
+    "previewSource": {
+      "fileName": "demoYear33DObjectsWorksheetsAC9M3SP0160Practice15Test18017031.pdf",
+      "sha256": "6e15ba43d229a1d15b80128c51dda3e2b853375854eb2b5d2f0b5e8baf73d28c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourcePageCount": 67,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18017031/preview-05.webp",
+        "alt": "Included resource: AC9M3SP01 resource preview: Describe features of three-dimensional objects",
+        "caption": "Included resource: Describe features of three-dimensional objects",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18017031/preview-08.webp",
+        "alt": "Included resource: AC9M3SP01 resource preview: Compare and classify objects",
+        "caption": "Included resource: Compare and classify objects",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18017031/preview-09.webp",
+        "alt": "Included resource: AC9M3SP01 resource preview: Build and describe cube models",
+        "caption": "Included resource: Build and describe cube models",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18028516",
+      "productId": "18017031",
+      "title": "Year 3 3D Objects Worksheets | AC9M3SP01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Space-Worksheets-Tests-Bundle-3D-Objects-Maps-Plans-18028516",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-3D-Objects-Worksheets-AC9M3SP01-18017031",
+      "nativePreviewRoute": "/Preview/Year-3-3D-Objects-Worksheets-AC9M3SP01-60-Practice-15-Test-18017031",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "6e15ba43d229a1d15b80128c51dda3e2b853375854eb2b5d2f0b5e8baf73d28c",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18028523",
@@ -14815,7 +16175,9 @@
     "subject": "maths",
     "subjectLabel": "Maths",
     "curriculumCodes": [
-      "AC9M3ST01"
+      "AC9M3ST01",
+      "AC9M3ST02",
+      "AC9M3ST03"
     ],
     "topics": [
       "bundle",
@@ -14848,7 +16210,53 @@
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {},
     "seoTitle": "Year 3 Statistics & Tests Bundle | AC9M3ST01 | SkillrHub",
-    "metaDescription": "Year 3 Statistics Worksheets & Tests Bundle (AC9M3ST01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Statistics Worksheets & Tests Bundle (AC9M3ST01). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18028523/",
+    "previewSource": {
+      "fileName": "demoYear3PictureBarGraphsWorksheetsAC9M3ST0260Practice15Test18026386.pdf",
+      "sha256": "8d39738b234f07a0ea2616a8322a96a275d6dd1a0860d40ba24e12ed9f7d41f9",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourcePageCount": 113,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18026386/preview-07.webp",
+        "alt": "Included resource: AC9M3ST02 resource preview: Interpret a symbol that represents more than one item",
+        "caption": "Included resource: Interpret a symbol that represents more than one item",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18026386/preview-09.webp",
+        "alt": "Included resource: AC9M3ST02 resource preview: Build column and bar graphs",
+        "caption": "Included resource: Build column and bar graphs",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18026386/preview-12.webp",
+        "alt": "Included resource: AC9M3ST02 resource preview: Compare different graphical displays",
+        "caption": "Included resource: Compare different graphical displays",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 12
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18028523",
+      "productId": "18026386",
+      "title": "Year 3 Picture & Bar Graphs Worksheets | AC9M3ST02",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Statistics-Worksheets-Tests-Bundle-AC9M3ST01-ST03-18028523",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Picture-Bar-Graphs-Worksheets-AC9M3ST02-18026386",
+      "nativePreviewRoute": "/Preview/Year-3-Picture-Bar-Graphs-Worksheets-AC9M3ST02-60-Practice-15-Test-18026386",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "8d39738b234f07a0ea2616a8322a96a275d6dd1a0860d40ba24e12ed9f7d41f9",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18028530",
@@ -14858,7 +16266,8 @@
     "subject": "maths",
     "subjectLabel": "Maths",
     "curriculumCodes": [
-      "AC9M3P01"
+      "AC9M3P01",
+      "AC9M3P02"
     ],
     "topics": [
       "bundle",
@@ -14892,7 +16301,53 @@
       "fileFormat": "PDF"
     },
     "seoTitle": "Year 3 Probability & Tests Bundle | AC9M3P01 | SkillrHub",
-    "metaDescription": "Year 3 Probability Worksheets & Tests Bundle (AC9M3P01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Probability Worksheets & Tests Bundle (AC9M3P01). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18028530/",
+    "previewSource": {
+      "fileName": "demoYear3ChanceProbabilityWorksheetsAC9M3P0160Practice15Test18027637.pdf",
+      "sha256": "af3c4347de13dd68e6f1f3348aac38d2339ec62030d4d5b51de7396f61c3d689",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourcePageCount": 109,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18027637/preview-05.webp",
+        "alt": "Included resource: AC9M3P01 resource preview: Explain likely and unlikely outcomes",
+        "caption": "Included resource: Explain likely and unlikely outcomes",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18027637/preview-09.webp",
+        "alt": "Included resource: AC9M3P01 resource preview: Distinguish certain and impossible events",
+        "caption": "Included resource: Distinguish certain and impossible events",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18027637/preview-10.webp",
+        "alt": "Included resource: AC9M3P01 resource preview: Judge likelihood using a spinner",
+        "caption": "Included resource: Judge likelihood using a spinner",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 10
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18028530",
+      "productId": "18027637",
+      "title": "Year 3 Chance & Probability Worksheets | AC9M3P01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Probability-Worksheets-Tests-Bundle-AC9M3P01-P02-18028530",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Chance-Probability-Worksheets-AC9M3P01-18027637",
+      "nativePreviewRoute": "/Preview/Year-3-Chance-Probability-Worksheets-AC9M3P01-60-Practice-15-Test-18027637",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "af3c4347de13dd68e6f1f3348aac38d2339ec62030d4d5b51de7396f61c3d689",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18028537",
@@ -14946,7 +16401,53 @@
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {},
     "seoTitle": "Year 3 Maths Term 1 & Tests Bundle | SkillrHub",
-    "metaDescription": "Year 3 Maths Term 1 Worksheets & Tests Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Maths Term 1 Worksheets & Tests Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18028537/",
+    "previewSource": {
+      "fileName": "demoYear3PlaceValueAC9M3N01LargeNumbers60Practice15Test17992853.pdf",
+      "sha256": "98307663e6f3f523b0169d9dccd71e73d8fc699f23f5c090fda035c0cd52b9af",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 56,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17992853/preview-07.webp",
+        "alt": "Included resource: AC9M3N01 resource preview: Identify digits, values and empty places",
+        "caption": "Included resource: Identify digits, values and empty places",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17992853/preview-08.webp",
+        "alt": "Included resource: AC9M3N01 resource preview: Rename the same number",
+        "caption": "Included resource: Rename the same number",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17992853/preview-11.webp",
+        "alt": "Included resource: AC9M3N01 resource preview: Read and use number lines",
+        "caption": "Included resource: Read and use number lines",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 11
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18028537",
+      "productId": "17992853",
+      "title": "Year 3 Place Value | Large Numbers | AC9M3N01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Term-1-Worksheets-Tests-Bundle-Number-Strategies-3D-18028537",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Place-Value-Large-Numbers-AC9M3N01-17992853",
+      "nativePreviewRoute": "/Preview/Year-3-Place-Value-AC9M3N01-Large-Numbers-60-Practice-15-Test-17992853",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "98307663e6f3f523b0169d9dccd71e73d8fc699f23f5c090fda035c0cd52b9af",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18028549",
@@ -15001,7 +16502,53 @@
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {},
     "seoTitle": "Year 3 Maths Term 2 & Tests Bundle | SkillrHub",
-    "metaDescription": "Year 3 Maths Term 2 Worksheets & Tests Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Maths Term 2 Worksheets & Tests Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18028549/",
+    "previewSource": {
+      "fileName": "demoYear3FractionsWorksheetsAC9M3N0260Practice15Test17993326.pdf",
+      "sha256": "6d58b31834958d5dcded1888a60f78d9f8a457712c99fec246a19fbbe8d4ee99",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "resourcePageCount": 51,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17993326/preview-05.webp",
+        "alt": "Included resource: AC9M3N02 resource preview: Model fractions along a length",
+        "caption": "Included resource: Model fractions along a length",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17993326/preview-07.webp",
+        "alt": "Included resource: AC9M3N02 resource preview: Identify equal parts and unit fractions",
+        "caption": "Included resource: Identify equal parts and unit fractions",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17993326/preview-08.webp",
+        "alt": "Included resource: AC9M3N02 resource preview: Practise unit fractions of collections",
+        "caption": "Included resource: Practise unit fractions of collections",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18028549",
+      "productId": "17993326",
+      "title": "Year 3 Fractions Worksheets | AC9M3N02",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Term-2-Worksheets-Tests-Bundle-Fractions-Facts-Measurement-18028549",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Fractions-Worksheets-AC9M3N02-17993326",
+      "nativePreviewRoute": "/Preview/Year-3-Fractions-Worksheets-AC9M3N02-60-Practice-15-Test-17993326",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "6d58b31834958d5dcded1888a60f78d9f8a457712c99fec246a19fbbe8d4ee99",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18028572",
@@ -15054,7 +16601,53 @@
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {},
     "seoTitle": "Year 3 Maths Term 3 & Tests Bundle | SkillrHub",
-    "metaDescription": "Year 3 Maths Term 3 Worksheets & Tests Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Maths Term 3 Worksheets & Tests Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18028572/",
+    "previewSource": {
+      "fileName": "demoYear3EstimationReasonablenessWorksheetsAC9M3N0518003412.pdf",
+      "sha256": "9d16da4f40d70131a106fcb0abf5ef57cdf862316c0ebe2db27bb238de22366f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 17,
+      "resourcePageCount": 68,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18003412/preview-05.webp",
+        "alt": "Included resource: AC9M3N05 resource preview: Use a benchmark to estimate collections",
+        "caption": "Included resource: Use a benchmark to estimate collections",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18003412/preview-06.webp",
+        "alt": "Included resource: AC9M3N05 resource preview: Choose useful nearby numbers",
+        "caption": "Included resource: Choose useful nearby numbers",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18003412/preview-10.webp",
+        "alt": "Included resource: AC9M3N05 resource preview: Estimate by scaling a known group",
+        "caption": "Included resource: Estimate by scaling a known group",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 10
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18028572",
+      "productId": "18003412",
+      "title": "Year 3 Estimation & Reasonableness Worksheets | AC9M3N05",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Term-3-Worksheets-Tests-Bundle-Estimation-Time-Money-18028572",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Estimation-Reasonableness-Worksheets-AC9M3N05-18003412",
+      "nativePreviewRoute": "/Preview/Year-3-Estimation-Reasonableness-Worksheets-AC9M3N05-18003412",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "9d16da4f40d70131a106fcb0abf5ef57cdf862316c0ebe2db27bb238de22366f",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18028589",
@@ -15197,7 +16790,53 @@
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {},
     "seoTitle": "Year 3 Maths Full Year & Tests Bundle | SkillrHub",
-    "metaDescription": "Year 3 Maths Full Year Worksheets & Tests Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Maths Full Year Worksheets & Tests Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18028603/",
+    "previewSource": {
+      "fileName": "demoYear3PlaceValueAC9M3N01LargeNumbers60Practice15Test17992853.pdf",
+      "sha256": "98307663e6f3f523b0169d9dccd71e73d8fc699f23f5c090fda035c0cd52b9af",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 56,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17992853/preview-07.webp",
+        "alt": "Included resource: AC9M3N01 resource preview: Identify digits, values and empty places",
+        "caption": "Included resource: Identify digits, values and empty places",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17992853/preview-08.webp",
+        "alt": "Included resource: AC9M3N01 resource preview: Rename the same number",
+        "caption": "Included resource: Rename the same number",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17992853/preview-11.webp",
+        "alt": "Included resource: AC9M3N01 resource preview: Read and use number lines",
+        "caption": "Included resource: Read and use number lines",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 11
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18028603",
+      "productId": "17992853",
+      "title": "Year 3 Place Value | Large Numbers | AC9M3N01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Full-Year-Worksheets-Tests-Bundle-All-23-AC-v9-Codes-18028603",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Place-Value-Large-Numbers-AC9M3N01-17992853",
+      "nativePreviewRoute": "/Preview/Year-3-Place-Value-AC9M3N01-Large-Numbers-60-Practice-15-Test-17992853",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "98307663e6f3f523b0169d9dccd71e73d8fc699f23f5c090fda035c0cd52b9af",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-17993675",
@@ -15237,7 +16876,42 @@
       "practiceQuestions": 60
     },
     "seoTitle": "Year 3 Multiplication & Division Worksheets | AC9M3N04 | SkillrHub",
-    "metaDescription": "Year 3 Multiplication & Division Worksheets (AC9M3N04). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Multiplication & Division Worksheets (AC9M3N04). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-17993675/",
+    "previewSource": {
+      "fileName": "demoYear3MultiplicationDivisionWorksheetsAC9M3N0460Practice15Test17993675.pdf",
+      "sha256": "4527a08c4372d34daf2079632af2d06536f6fe8a8fd6c14801d5e93272c5a052",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 17,
+      "resourcePageCount": 52,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17993675/preview-07.webp",
+        "alt": "AC9M3N04 resource preview: Turn and split arrays",
+        "caption": "Turn and split arrays",
+        "width": 1200,
+        "height": 1757,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17993675/preview-10.webp",
+        "alt": "AC9M3N04 resource preview: Practise sharing and grouping",
+        "caption": "Practise sharing and grouping",
+        "width": 1200,
+        "height": 1757,
+        "sourcePage": 10
+      },
+      {
+        "src": "/assets/product-previews/17993675/preview-11.webp",
+        "alt": "AC9M3N04 resource preview: Use two-digit partitioning strategies",
+        "caption": "Use two-digit partitioning strategies",
+        "width": 1200,
+        "height": 1757,
+        "sourcePage": 11
+      }
+    ]
   },
   {
     "id": "tpt-18040049",
@@ -15569,7 +17243,44 @@
       "slides": 74
     },
     "seoTitle": "Year 3 Telling Time to the Minute Slides | AC9M3M04 | SkillrHub",
-    "metaDescription": "Year 3 teaching slides (AC9M3M04). Help students read the minute hand accurately, choose the correct hour and explain how both hands work together."
+    "metaDescription": "Year 3 teaching slides (AC9M3M04). Help students read the minute hand accurately, choose the correct hour and explain how both hands work together.",
+    "previewUrl": "/products/tpt-18037606/",
+    "previewSource": {
+      "fileName": "SkillrHub_AC9M3M04_Product_Preview_Final.pdf",
+      "sha256": "c3cb97351d278ad46097f906922b456e710faf3e27d01f5b9cb491b2f46ec7cf",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 74,
+      "reviewedAt": "2026-12-29",
+      "sourceOrigin": "seller-owned OneDrive promotional PDF",
+      "nativeListingCoverSha256": "0b64dc3b6b157100eb3508995dffe3bc53fdf97c57fdcfda241f0c6211f3516e"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18037606/preview-03.webp",
+        "alt": "AC9M3M04 resource preview: Explain how the hour hand advances in one hour",
+        "caption": "Explain how the hour hand advances in one hour",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18037606/preview-05.webp",
+        "alt": "AC9M3M04 resource preview: Read three minutes past with a leading zero",
+        "caption": "Read three minutes past with a leading zero",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18037606/preview-08.webp",
+        "alt": "AC9M3M04 resource preview: Construct an analogue clock showing 3:08",
+        "caption": "Construct an analogue clock showing 3:08",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-18038613",
@@ -15611,7 +17322,42 @@
       "slides": 64
     },
     "seoTitle": "Year 3 Angles & Right-Angle Turns Slides | AC9M3M05 | SkillrHub",
-    "metaDescription": "Year 3 teaching slides (AC9M3M05). Help students see an angle as a turn, recognise right angles in different positions and explain how angles compare."
+    "metaDescription": "Year 3 teaching slides (AC9M3M05). Help students see an angle as a turn, recognise right angles in different positions and explain how angles compare.",
+    "previewUrl": "/products/tpt-18038613/",
+    "previewSource": {
+      "fileName": "demoAnglesRightAngleTurnsPowerPointYear3MathsAC9M3M0564Slides18038613.pdf",
+      "sha256": "753e9f25bcd7581185a9c246751a9dc674db0696c05929275d3b8c42064cd105",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 64,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18038613/preview-02.webp",
+        "alt": "AC9M3M05 resource preview: Explain an angle as the amount of turn",
+        "caption": "Explain an angle as the amount of turn",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18038613/preview-04.webp",
+        "alt": "AC9M3M05 resource preview: Recognise a right angle with a square corner",
+        "caption": "Recognise a right angle with a square corner",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18038613/preview-08.webp",
+        "alt": "AC9M3M05 resource preview: Construct a right angle from a tilted arm",
+        "caption": "Construct a right angle from a tilted arm",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-18040088",
@@ -15691,7 +17437,42 @@
       "slides": 73
     },
     "seoTitle": "Year 3 3D Objects & Models Slides | AC9M3SP01 | SkillrHub",
-    "metaDescription": "Year 3 teaching slides (AC9M3SP01). Help students describe 3D objects, compare their features and explain why different shapes suit different jobs."
+    "metaDescription": "Year 3 teaching slides (AC9M3SP01). Help students describe 3D objects, compare their features and explain why different shapes suit different jobs.",
+    "previewUrl": "/products/tpt-18046488/",
+    "previewSource": {
+      "fileName": "demo3DObjectsModelsPowerPointYear3MathsAC9M3SP0173Slides18046488.pdf",
+      "sha256": "7cbba9909952b87d2d9a1b664aaf0a8120b22b9fd6209ddc3c09b2bdebcb6439",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 73,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18046488/preview-02.webp",
+        "alt": "AC9M3SP01 resource preview: Identify corners, straight edges and flat faces",
+        "caption": "Identify corners, straight edges and flat faces",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18046488/preview-06.webp",
+        "alt": "AC9M3SP01 resource preview: Count cubes in two complete layers",
+        "caption": "Count cubes in two complete layers",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18046488/preview-08.webp",
+        "alt": "AC9M3SP01 resource preview: Recognise the five panels of a triangular-prism net",
+        "caption": "Recognise the five panels of a triangular-prism net",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-18047249",
@@ -15731,7 +17512,42 @@
       "slides": 93
     },
     "seoTitle": "Year 3 Maps & Plans Slides | AC9M3SP02 | SkillrHub",
-    "metaDescription": "Year 3 teaching slides (AC9M3SP02). Help students read maps, locate landmarks and explain how to get from one place to another."
+    "metaDescription": "Year 3 teaching slides (AC9M3SP02). Help students read maps, locate landmarks and explain how to get from one place to another.",
+    "previewUrl": "/products/tpt-18047249/",
+    "previewSource": {
+      "fileName": "demoMapsPlansPowerPointYear3MathsAC9M3SP0293Slides18047249.pdf",
+      "sha256": "7596c0d3c9825be93227364379b67546fc14cb63bc0234e0d9f3629e07990681",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 93,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18047249/preview-02.webp",
+        "alt": "AC9M3SP02 resource preview: Recognise a place from different views",
+        "caption": "Recognise a place from different views",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18047249/preview-03.webp",
+        "alt": "AC9M3SP02 resource preview: Read a symbol, key and street label",
+        "caption": "Read a symbol, key and street label",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18047249/preview-04.webp",
+        "alt": "AC9M3SP02 resource preview: Move across and then up on a grid",
+        "caption": "Move across and then up on a grid",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18048377",
@@ -15771,7 +17587,42 @@
       "slides": 75
     },
     "seoTitle": "Year 3 Collecting Data Slides | AC9M3ST01 | SkillrHub",
-    "metaDescription": "Year 3 teaching slides (AC9M3ST01). Help students collect useful data, record every observation accurately and build frequency tables they can explain."
+    "metaDescription": "Year 3 teaching slides (AC9M3ST01). Help students collect useful data, record every observation accurately and build frequency tables they can explain.",
+    "previewUrl": "/products/tpt-18048377/",
+    "previewSource": {
+      "fileName": "demoCollectingDataPowerPointYear3MathsAC9M3ST0175Slides18048377.pdf",
+      "sha256": "4bf5694110031a8a50f600d75047939bf791e57e234aad383e71f4c4a5e3f647",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 75,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18048377/preview-02.webp",
+        "alt": "AC9M3ST01 resource preview: Distinguish a group question and an individual question",
+        "caption": "Distinguish a group question and an individual question",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18048377/preview-04.webp",
+        "alt": "AC9M3ST01 resource preview: Count a raw list into tallies",
+        "caption": "Count a raw list into tallies",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18048377/preview-05.webp",
+        "alt": "AC9M3ST01 resource preview: Include a category with zero frequency",
+        "caption": "Include a category with zero frequency",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-18049217",
@@ -15810,7 +17661,42 @@
       "slides": 79
     },
     "seoTitle": "Year 3 Graphs Slides | AC9M3ST02 | SkillrHub",
-    "metaDescription": "Year 3 teaching slides (AC9M3ST02). Help students create accurate graphs, compare different displays and explain what the data shows."
+    "metaDescription": "Year 3 teaching slides (AC9M3ST02). Help students create accurate graphs, compare different displays and explain what the data shows.",
+    "previewUrl": "/products/tpt-18049217/",
+    "previewSource": {
+      "fileName": "demoYear3GraphsPowerPointAC9M3ST0279TeachingSlides18049217.pdf",
+      "sha256": "f62d021dc7c0f8b9c4d9485d291bfb6a5617f562bb207c0016aa56a09a531277",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 79,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18049217/preview-02.webp",
+        "alt": "AC9M3ST02 resource preview: Interpret half a symbol on a picture graph",
+        "caption": "Interpret half a symbol on a picture graph",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18049217/preview-03.webp",
+        "alt": "AC9M3ST02 resource preview: Read a horizontal bar graph scale",
+        "caption": "Read a horizontal bar graph scale",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18049217/preview-07.webp",
+        "alt": "AC9M3ST02 resource preview: Compare displays where orientation and order differ",
+        "caption": "Compare displays where orientation and order differ",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-18048259",
@@ -16092,7 +17978,50 @@
       "pages": 261
     },
     "seoTitle": "Year 3 Maths Yearly Worksheets | SkillrHub",
-    "metaDescription": "Worksheets. Make Year 3 maths clearer with Maths Made Clear — Year 3."
+    "metaDescription": "Worksheets. Make Year 3 maths clearer with Maths Made Clear — Year 3.",
+    "previewUrl": "/products/tpt-18035869/",
+    "previewSource": {
+      "fileName": "demoYear3MathsYearlyWorkbookAustralianCurriculumv9261Pages18035869.pdf",
+      "sha256": "4a832e20a19b27ee90b411452ce260b42c68215f39191564a292e47e8601fb28",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 261,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18035869/preview-05.webp",
+        "alt": "Year 3 Maths year book resource preview: Year book: work with numbers beyond ten thousand",
+        "caption": "Year book: work with numbers beyond ten thousand",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18035869/preview-07.webp",
+        "alt": "Year 3 Maths year book resource preview: Year book: explore fraction representations",
+        "caption": "Year book: explore fraction representations",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18035869/preview-08.webp",
+        "alt": "Year 3 Maths year book resource preview: Year book: read time to the minute",
+        "caption": "Year book: read time to the minute",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18035869/preview-09.webp",
+        "alt": "Year 3 Maths year book resource preview: Year book: notice features of solid objects",
+        "caption": "Year book: notice features of solid objects",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18058457",
@@ -16678,7 +18607,41 @@
       "slides": 89
     },
     "seoTitle": "Year 3 Data Investigations Slides | AC9M3ST03 | SkillrHub",
-    "metaDescription": "Year 3 (AC9M3ST03). This organised 89-slide teaching resource brings the complete guided statistical investigation process together."
+    "metaDescription": "Year 3 (AC9M3ST03). This organised 89-slide teaching resource brings the complete guided statistical investigation process together.",
+    "previewSource": {
+      "fileName": "demoYear3DataInvestigationsTeachingSlidesStatisticsAC9M3ST0318060036.pdf",
+      "sha256": "45fdbdf0e7a95ed281cb4d130e532213196662114a5482b29faf03835f6a8caf",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 89,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18060036/preview-02.webp",
+        "alt": "AC9M3ST03 resource preview: Identify the four parts of a clear statistical question",
+        "caption": "Identify the four parts of a clear statistical question",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18060036/preview-05.webp",
+        "alt": "AC9M3ST03 resource preview: Create a tray frequency table",
+        "caption": "Create a tray frequency table",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18060036/preview-07.webp",
+        "alt": "AC9M3ST03 resource preview: Draw a conclusion supported by the data",
+        "caption": "Draw a conclusion supported by the data",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-18060345",
@@ -16715,9 +18678,45 @@
     "hasPrintables": false,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 83
+    },
     "seoTitle": "Year 3 Chance & Probability Slides | AC9M3P01 | SkillrHub",
-    "metaDescription": "Year 3 (AC9M3P01). Help students explain what could happen and why with 83 clear, visual teaching slides."
+    "metaDescription": "Year 3 (AC9M3P01). Help students explain what could happen and why with 83 clear, visual teaching slides.",
+    "previewSource": {
+      "fileName": "demoYear3ChanceProbabilityTeachingSlidesAC9M3P01PowerPointPDF18060345.pdf",
+      "sha256": "d22745126c757bee0010ef553398a01f730308b5fd4d658a3219ef7a856f21aa",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 11,
+      "resourceSlideCount": 83,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18060345/preview-03.webp",
+        "alt": "AC9M3P01 resource preview: Recognise three possible symbol outcomes on six die faces",
+        "caption": "Recognise three possible symbol outcomes on six die faces",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18060345/preview-05.webp",
+        "alt": "AC9M3P01 resource preview: Compare the most likely colour with the remaining colours",
+        "caption": "Compare the most likely colour with the remaining colours",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18060345/preview-06.webp",
+        "alt": "AC9M3P01 resource preview: Compare unequal spinner regions",
+        "caption": "Compare unequal spinner regions",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-18060614",
@@ -16754,9 +18753,47 @@
     "hasPrintables": false,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 83
+    },
     "seoTitle": "Year 3 Chance Experiments Slides | AC9M3P02 | SkillrHub",
-    "metaDescription": "Year 3 teaching slides (AC9M3P02). Help students conduct chance experiments, record results accurately and explain why repeated runs can differ."
+    "metaDescription": "Year 3 teaching slides (AC9M3P02). Help students conduct chance experiments, record results accurately and explain why repeated runs can differ.",
+    "previewSource": {
+      "fileName": "SkillrHub_AC9M3P02_Product_Preview_.pdf",
+      "sha256": "f0ee6e0b7192f163a9aab9e34647e87f1e1961f5a5810fb5b879e1835aaf832d",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 11,
+      "resourceSlideCount": 83,
+      "reviewedAt": "2026-12-29",
+      "sourceOrigin": "seller-owned OneDrive promotional PDF",
+      "nativeListingCoverSha256": "15e4b9e31d0df1d2cb36aadb85657b3a0bbd48d952e96072a2fff7f8d7519bd2"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18060614/preview-02.webp",
+        "alt": "AC9M3P02 resource preview: Recognise three possible outcomes among six tokens",
+        "caption": "Recognise three possible outcomes among six tokens",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18060614/preview-03.webp",
+        "alt": "AC9M3P02 resource preview: Distinguish a valid spinner result and a boundary stop",
+        "caption": "Distinguish a valid spinner result and a boundary stop",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18060614/preview-07.webp",
+        "alt": "AC9M3P02 resource preview: Combine the class results from repeated tosses",
+        "caption": "Combine the class results from repeated tosses",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-18061697",
@@ -19336,7 +21373,44 @@
     },
     "format": "Teaching slides",
     "seoTitle": "Year 3 Time Units & Duration Slides | AC9M3M03 | SkillrHub",
-    "metaDescription": "Teaching slides (AC9M3M03). Help Year 3 students choose useful time units, estimate how long events last and explain their answers."
+    "metaDescription": "Teaching slides (AC9M3M03). Help Year 3 students choose useful time units, estimate how long events last and explain their answers.",
+    "previewUrl": "/products/tpt-18035810/",
+    "previewSource": {
+      "fileName": "SkillrHub_AC9M3M03_Product_Preview_.pdf",
+      "sha256": "f29ee186f5ceccb214baee732db4b666ba0e5a27be319c55d707ed291fcd572c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 50,
+      "reviewedAt": "2026-12-29",
+      "sourceOrigin": "seller-owned OneDrive promotional PDF",
+      "nativeListingCoverSha256": "0e74945c328aff42d7683276f42bee6565862ac3929fc620db76edeb2cc857a4"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18035810/preview-02.webp",
+        "alt": "AC9M3M03 resource preview: Choose a unit that fits the likely duration",
+        "caption": "Choose a unit that fits the likely duration",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18035810/preview-04.webp",
+        "alt": "AC9M3M03 resource preview: Convert 172 seconds to minutes and seconds",
+        "caption": "Convert 172 seconds to minutes and seconds",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18035810/preview-09.webp",
+        "alt": "AC9M3M03 resource preview: Calculate used time and remaining time",
+        "caption": "Calculate used time and remaining time",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18004570",
@@ -19373,7 +21447,42 @@
     },
     "format": "Teaching slides",
     "seoTitle": "Year 3 Estimation & Reasonableness Slides | AC9M3N05 | SkillrHub",
-    "metaDescription": "Year 3 teaching slides (AC9M3N05). Help children make sensible estimates, choose useful rounding strategies and explain whether an answer makes sense."
+    "metaDescription": "Year 3 teaching slides (AC9M3N05). Help children make sensible estimates, choose useful rounding strategies and explain whether an answer makes sense.",
+    "previewUrl": "/products/tpt-18004570/",
+    "previewSource": {
+      "fileName": "demoYear3EstimationReasonableness77MathsSlidesAC9M3N0518004570.pdf",
+      "sha256": "aa6178cd849f9ed4800ac84dd3757445cfce96276c230106592a2e43b8c25bcf",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 11,
+      "resourceSlideCount": 77,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18004570/preview-03.webp",
+        "alt": "AC9M3N05 resource preview: Estimate a collection using a known group",
+        "caption": "Estimate a collection using a known group",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18004570/preview-06.webp",
+        "alt": "AC9M3N05 resource preview: Use hundreds and halfway cases",
+        "caption": "Use hundreds and halfway cases",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18004570/preview-08.webp",
+        "alt": "AC9M3N05 resource preview: Explain how rounding can change a difference",
+        "caption": "Explain how rounding can change a difference",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-17969415",
@@ -27337,7 +29446,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Unit Fractions Bundle | AC9M3N02 | SkillrHub",
-    "metaDescription": "Year 3 Unit Fractions Bundle — Slides & Worksheets (AC9M3N02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Unit Fractions Bundle — Slides & Worksheets (AC9M3N02). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18179241/",
+    "previewSource": {
+      "fileName": "demoYear3FractionsPowerPoint77LearningSlidesAC9M3N0217993615.pdf",
+      "sha256": "0b2b6a4a9fa204cb74b421f1a322c0beb8a7c067e97a6f9c7c0ea951b497e65b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "resourceSlideCount": 77,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17993615/preview-04.webp",
+        "alt": "Included resource: AC9M3N02 resource preview: Model one third of a circle",
+        "caption": "Included resource: Model one third of a circle",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17993615/preview-06.webp",
+        "alt": "Included resource: AC9M3N02 resource preview: Use the whole unit to choose a denominator",
+        "caption": "Included resource: Use the whole unit to choose a denominator",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17993615/preview-08.webp",
+        "alt": "Included resource: AC9M3N02 resource preview: Find two thirds of eighteen",
+        "caption": "Included resource: Find two thirds of eighteen",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 8
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18179241",
+      "productId": "17993615",
+      "title": "Year 3 Fractions PowerPoint | 77 Learning Slides | AC9M3N02",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Unit-Fractions-Bundle-Slides-Worksheets-AC9M3N02-18179241",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Fractions-PowerPoint-77-Learning-Slides-AC9M3N02-17993615",
+      "nativePreviewRoute": "/Preview/Year-3-Fractions-PowerPoint-77-Learning-Slides-AC9M3N02-17993615",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "0b2b6a4a9fa204cb74b421f1a322c0beb8a7c067e97a6f9c7c0ea951b497e65b",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18179219",
@@ -27375,7 +29530,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Addition & Subtraction Bundle | AC9M3N03 | SkillrHub",
-    "metaDescription": "Year 3 Addition & Subtraction Bundle — Slides & Worksheets (AC9M3N03). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Addition & Subtraction Bundle — Slides & Worksheets (AC9M3N03). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18179219/",
+    "previewSource": {
+      "fileName": "demoYear3AdditionSubtractionLearningSlides94SlidesAC9M3N0317993791.pdf",
+      "sha256": "44400c1d070ec889476f738fa9949d7cf93ee29a6d60914674056e16793f0311",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 17,
+      "resourceSlideCount": 94,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17993791/preview-05.webp",
+        "alt": "Included resource: AC9M3N03 resource preview: Split a number to add on a number line",
+        "caption": "Included resource: Split a number to add on a number line",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17993791/preview-07.webp",
+        "alt": "Included resource: AC9M3N03 resource preview: Regroup ones to add",
+        "caption": "Included resource: Regroup ones to add",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17993791/preview-11.webp",
+        "alt": "Included resource: AC9M3N03 resource preview: Adjust numbers for efficient subtraction",
+        "caption": "Included resource: Adjust numbers for efficient subtraction",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 11
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18179219",
+      "productId": "17993791",
+      "title": "Year 3 Addition & Subtraction Learning Slides | AC9M3N03",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Addition-Subtraction-Bundle-Slides-Worksheets-AC9M3N03-18179219",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Addition-Subtraction-Learning-Slides-AC9M3N03-17993791",
+      "nativePreviewRoute": "/Preview/Year-3-Addition-Subtraction-Learning-Slides-94-Slides-AC9M3N03-17993791",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "44400c1d070ec889476f738fa9949d7cf93ee29a6d60914674056e16793f0311",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18179166",
@@ -27413,7 +29614,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Multiplication & Division Bundle | AC9M3N04 | SkillrHub",
-    "metaDescription": "Year 3 Multiplication & Division Bundle — Slides & Worksheets (AC9M3N04). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Multiplication & Division Bundle — Slides & Worksheets (AC9M3N04). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18179166/",
+    "previewSource": {
+      "fileName": "demoYear3MultiplicationDivisionTeachingSlidesAC9M3N0457Slides18004014.pdf",
+      "sha256": "8d6c26c557ed129dcc4d640745ea445eb9f933130c30771362b5e63b113198d3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourceSlideCount": 57,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18004014/preview-03.webp",
+        "alt": "Included resource: AC9M3N04 resource preview: Turn equal groups into number sentences",
+        "caption": "Included resource: Turn equal groups into number sentences",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18004014/preview-04.webp",
+        "alt": "Included resource: AC9M3N04 resource preview: Split an array to multiply",
+        "caption": "Included resource: Split an array to multiply",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18004014/preview-10.webp",
+        "alt": "Included resource: AC9M3N04 resource preview: Partition 64 to divide by four",
+        "caption": "Included resource: Partition 64 to divide by four",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 10
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18179166",
+      "productId": "18004014",
+      "title": "Year 3 Multiplication & Division Teaching Slides | AC9M3N04",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Multiplication-Division-Bundle-Slides-Worksheets-AC9M3N04-18179166",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Multiplication-Division-Teaching-Slides-AC9M3N04-18004014",
+      "nativePreviewRoute": "/Preview/Year-3-Multiplication-Division-Teaching-Slides-AC9M3N04-57-Slides-18004014",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "8d6c26c557ed129dcc4d640745ea445eb9f933130c30771362b5e63b113198d3",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18179128",
@@ -27451,7 +29698,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Estimation & Reasonableness Bundle | AC9M3N05 | SkillrHub",
-    "metaDescription": "Year 3 Estimation & Reasonableness Bundle — Slides & Worksheets (AC9M3N05). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Estimation & Reasonableness Bundle — Slides & Worksheets (AC9M3N05). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18179128/",
+    "previewSource": {
+      "fileName": "demoYear3EstimationReasonableness77MathsSlidesAC9M3N0518004570.pdf",
+      "sha256": "aa6178cd849f9ed4800ac84dd3757445cfce96276c230106592a2e43b8c25bcf",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 11,
+      "resourceSlideCount": 77,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18004570/preview-03.webp",
+        "alt": "Included resource: AC9M3N05 resource preview: Estimate a collection using a known group",
+        "caption": "Included resource: Estimate a collection using a known group",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18004570/preview-06.webp",
+        "alt": "Included resource: AC9M3N05 resource preview: Use hundreds and halfway cases",
+        "caption": "Included resource: Use hundreds and halfway cases",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18004570/preview-08.webp",
+        "alt": "Included resource: AC9M3N05 resource preview: Explain how rounding can change a difference",
+        "caption": "Included resource: Explain how rounding can change a difference",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 8
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18179128",
+      "productId": "18004570",
+      "title": "Year 3 Estimation & Reasonableness | 77 Maths Slides | AC9M3N05",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Estimation-Reasonableness-Bundle-Slides-Worksheets-AC9M3N05-18179128",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Estimation-Reasonableness-77-Maths-Slides-AC9M3N05-18004570",
+      "nativePreviewRoute": "/Preview/Year-3-Estimation-Reasonableness-77-Maths-Slides-AC9M3N05-18004570",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "aa6178cd849f9ed4800ac84dd3757445cfce96276c230106592a2e43b8c25bcf",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18179109",
@@ -27490,7 +29783,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Word Problems & Money Bundle | AC9M3N06 | SkillrHub",
-    "metaDescription": "Year 3 Word Problems & Money Bundle — Slides & Worksheets (AC9M3N06). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Word Problems & Money Bundle — Slides & Worksheets (AC9M3N06). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18179109/",
+    "previewSource": {
+      "fileName": "demoYear3MathsWordProblemsMoneyTeachingSlidesAC9M3N0618004987.pdf",
+      "sha256": "fa60550d14ac280ee80f1bc9fe6e81b5ec23a883afed010afd45225491819a80",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourceSlideCount": 108,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18004987/preview-04.webp",
+        "alt": "Included resource: AC9M3N06 resource preview: Join known parts using a model",
+        "caption": "Included resource: Join known parts using a model",
+        "width": 1200,
+        "height": 764,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18004987/preview-06.webp",
+        "alt": "Included resource: AC9M3N06 resource preview: Model six packs of twelve cards",
+        "caption": "Included resource: Model six packs of twelve cards",
+        "width": 1200,
+        "height": 764,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18004987/preview-10.webp",
+        "alt": "Included resource: AC9M3N06 resource preview: Calculate change on a number line",
+        "caption": "Included resource: Calculate change on a number line",
+        "width": 1200,
+        "height": 764,
+        "sourcePage": 10
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18179109",
+      "productId": "18004987",
+      "title": "Year 3 Maths Word Problems & Money Teaching Slides | AC9M3N06",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Word-Problems-Money-Bundle-Slides-Worksheets-AC9M3N06-18179109",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Word-Problems-Money-Teaching-Slides-AC9M3N06-18004987",
+      "nativePreviewRoute": "/Preview/Year-3-Maths-Word-Problems-Money-Teaching-Slides-AC9M3N06-18004987",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "fa60550d14ac280ee80f1bc9fe6e81b5ec23a883afed010afd45225491819a80",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18179085",
@@ -27528,7 +29867,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Algorithms & Patterns Bundle | AC9M3N07 | SkillrHub",
-    "metaDescription": "Year 3 Algorithms & Patterns Bundle — Slides & Worksheets (AC9M3N07). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Algorithms & Patterns Bundle — Slides & Worksheets (AC9M3N07). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18179085/",
+    "previewSource": {
+      "fileName": "demoNumberAlgorithmsPatternsYear3MathsSlidesAC9M3N0718005473.pdf",
+      "sha256": "2268a2a99ee6ea0c60a3617a853cf8856526902dcb6903f26297fd1f34e062f1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourceSlideCount": 95,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18005473/preview-03.webp",
+        "alt": "Included resource: AC9M3N07 resource preview: Track how each step changes the current number",
+        "caption": "Included resource: Track how each step changes the current number",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18005473/preview-06.webp",
+        "alt": "Included resource: AC9M3N07 resource preview: Follow a repeating loop and stop condition",
+        "caption": "Included resource: Follow a repeating loop and stop condition",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18005473/preview-07.webp",
+        "alt": "Included resource: AC9M3N07 resource preview: Choose one route in a decision flowchart",
+        "caption": "Included resource: Choose one route in a decision flowchart",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 7
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18179085",
+      "productId": "18005473",
+      "title": "Year 3 Number Algorithms & Patterns Teaching Slides | AC9M3N07",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Algorithms-Patterns-Bundle-Slides-Worksheets-AC9M3N07-18179085",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Number-Algorithms-Patterns-Teaching-Slides-AC9M3N07-18005473",
+      "nativePreviewRoute": "/Preview/Number-Algorithms-Patterns-Year-3-Maths-Slides-AC9M3N07-18005473",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "2268a2a99ee6ea0c60a3617a853cf8856526902dcb6903f26297fd1f34e062f1",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18179051",
@@ -27566,7 +29951,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Inverse Operations Bundle | AC9M3A01 | SkillrHub",
-    "metaDescription": "Year 3 Inverse Operations Bundle — Slides & Worksheets (AC9M3A01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Inverse Operations Bundle — Slides & Worksheets (AC9M3A01). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18179051/",
+    "previewSource": {
+      "fileName": "demoYear3InverseOperationsPowerPointAC9M3A0179LearningSlides18015380.pdf",
+      "sha256": "6063eb80d766582404dd757573ccaab01f16f67d983f75132144a93b6858618a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 11,
+      "resourceSlideCount": 79,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18015380/preview-04.webp",
+        "alt": "Included resource: AC9M3A01 resource preview: Connect addition and subtraction in a fact family",
+        "caption": "Included resource: Connect addition and subtraction in a fact family",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18015380/preview-05.webp",
+        "alt": "Included resource: AC9M3A01 resource preview: Count up to find the missing amount",
+        "caption": "Included resource: Count up to find the missing amount",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18015380/preview-06.webp",
+        "alt": "Included resource: AC9M3A01 resource preview: Rebuild an unknown whole",
+        "caption": "Included resource: Rebuild an unknown whole",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 6
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18179051",
+      "productId": "18015380",
+      "title": "Year 3 Inverse Operations PowerPoint | 79 Learning Slides | AC9M3A01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Inverse-Operations-Bundle-Slides-Worksheets-AC9M3A01-18179051",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Inverse-Operations-PowerPoint-79-Learning-Slides-AC9M3A01-18015380",
+      "nativePreviewRoute": "/Preview/Year-3-Inverse-Operations-PowerPoint-AC9M3A01-79-Learning-Slides-18015380",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "6063eb80d766582404dd757573ccaab01f16f67d983f75132144a93b6858618a",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18178978",
@@ -27605,7 +30036,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Multiplication & Division Facts Bundle | AC9M3A03 | SkillrHub",
-    "metaDescription": "Year 3 Multiplication & Division Facts Bundle — Slides & Worksheets (AC9M3A03). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Multiplication & Division Facts Bundle — Slides & Worksheets (AC9M3A03). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18178978/",
+    "previewSource": {
+      "fileName": "demoYear3MultiplicationDivisionPowerPointAC9M3A0369LearningSlides18016841.pdf",
+      "sha256": "7bc30beca97abd7d0513abbbd20d5974f97bbd9c38674ed427c5f0312a7b9778",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourceSlideCount": 69,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18016841/preview-05.webp",
+        "alt": "Included resource: AC9M3A03 resource preview: Build threes from two groups and one group",
+        "caption": "Included resource: Build threes from two groups and one group",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18016841/preview-06.webp",
+        "alt": "Included resource: AC9M3A03 resource preview: Build fours by doubling a two-group part",
+        "caption": "Included resource: Build fours by doubling a two-group part",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18016841/preview-12.webp",
+        "alt": "Included resource: AC9M3A03 resource preview: Connect multiplication and division facts",
+        "caption": "Included resource: Connect multiplication and division facts",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 12
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18178978",
+      "productId": "18016841",
+      "title": "Year 3 Multiplication & Division PowerPoint | 69 Learning Slides | AC9M3A03",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Multiplication-Division-Facts-Bundle-Slides-Worksheets-AC9M3A03-18178978",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Multiplication-Division-PowerPoint-69-Learning-Slides-AC9M3A03-18016841",
+      "nativePreviewRoute": "/Preview/Year-3-Multiplication-Division-PowerPoint-AC9M3A03-69-Learning-Slides-18016841",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "7bc30beca97abd7d0513abbbd20d5974f97bbd9c38674ed427c5f0312a7b9778",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18178910",
@@ -27644,7 +30121,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Metric Units & Estimation Bundle | AC9M3M01 | SkillrHub",
-    "metaDescription": "Year 3 Metric Units & Estimation Bundle — Slides & Worksheets (AC9M3M01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Metric Units & Estimation Bundle — Slides & Worksheets (AC9M3M01). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18178910/",
+    "previewSource": {
+      "fileName": "demoYear3MetricMeasurementEstimationPowerPointAC9M3M0164Slides18025616.pdf",
+      "sha256": "7676dd315e8f403dfb40a1a5d8fdc0794134fe8c6d0ff0897b198c1b57bd7542",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourceSlideCount": 64,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18025616/preview-07.webp",
+        "alt": "Included resource: AC9M3M01 resource preview: Repeat a measured reference to estimate length",
+        "caption": "Included resource: Repeat a measured reference to estimate length",
+        "width": 1200,
+        "height": 883,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18025616/preview-09.webp",
+        "alt": "Included resource: AC9M3M01 resource preview: Estimate mass between 500 grams and one kilogram",
+        "caption": "Included resource: Estimate mass between 500 grams and one kilogram",
+        "width": 1200,
+        "height": 883,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18025616/preview-11.webp",
+        "alt": "Included resource: AC9M3M01 resource preview: Combine three full pours and a half pour",
+        "caption": "Included resource: Combine three full pours and a half pour",
+        "width": 1200,
+        "height": 883,
+        "sourcePage": 11
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18178910",
+      "productId": "18025616",
+      "title": "Year 3 Metric Measurement & Estimation PowerPoint | AC9M3M01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Metric-Units-Estimation-Bundle-Slides-Worksheets-AC9M3M01-18178910",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Metric-Measurement-Estimation-PowerPoint-AC9M3M01-18025616",
+      "nativePreviewRoute": "/Preview/Year-3-Metric-Measurement-Estimation-PowerPoint-AC9M3M01-64-Slides-18025616",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "7676dd315e8f403dfb40a1a5d8fdc0794134fe8c6d0ff0897b198c1b57bd7542",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18178867",
@@ -27682,7 +30205,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Metric Measurement Bundle | AC9M3M02 | SkillrHub",
-    "metaDescription": "Year 3 Metric Measurement Bundle — Slides & Worksheets (AC9M3M02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Metric Measurement Bundle — Slides & Worksheets (AC9M3M02). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18178867/",
+    "previewSource": {
+      "fileName": "demoYear3MetricMeasurementPowerPointLengthMassCapacityAC9M3M0218026634.pdf",
+      "sha256": "8457f21a5ce53c98bfe6893b19c9a33e84ab1093123a0bc24b152eed88fec3c2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 61,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18026634/preview-04.webp",
+        "alt": "Included resource: AC9M3M02 resource preview: Measure length using the endpoint difference",
+        "caption": "Included resource: Measure length using the endpoint difference",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18026634/preview-06.webp",
+        "alt": "Included resource: AC9M3M02 resource preview: Add known weights on a level balance",
+        "caption": "Included resource: Add known weights on a level balance",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18026634/preview-07.webp",
+        "alt": "Included resource: AC9M3M02 resource preview: Read different capacity scale intervals",
+        "caption": "Included resource: Read different capacity scale intervals",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 7
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18178867",
+      "productId": "18026634",
+      "title": "Year 3 Metric Measurement PowerPoint | Length, Mass & Capacity | AC9M3M02",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Metric-Measurement-Bundle-Slides-Worksheets-AC9M3M02-18178867",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Metric-Measurement-PowerPoint-Length-Mass-Capacity-AC9M3M02-18026634",
+      "nativePreviewRoute": "/Preview/Year-3-Metric-Measurement-PowerPoint-Length-Mass-Capacity-AC9M3M02-18026634",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "8457f21a5ce53c98bfe6893b19c9a33e84ab1093123a0bc24b152eed88fec3c2",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18178858",
@@ -27761,7 +30330,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Telling Time to the Minute Bundle | AC9M3M04 | SkillrHub",
-    "metaDescription": "Year 3 Telling Time to the Minute Bundle — Slides & Worksheets (AC9M3M04). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Telling Time to the Minute Bundle — Slides & Worksheets (AC9M3M04). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18178850/",
+    "previewSource": {
+      "fileName": "demoYear3TellingTimeWorksheetsAC9M3M0460Practice15Test18016704.pdf",
+      "sha256": "21dee2ca77365dd233f94d65037a09ea3754815a3f1de6cd21117e9f4ef643fa",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourcePageCount": 60,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18016704/preview-05.webp",
+        "alt": "Included resource: AC9M3M04 resource preview: Count extra minute intervals on a clock",
+        "caption": "Included resource: Count extra minute intervals on a clock",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18016704/preview-08.webp",
+        "alt": "Included resource: AC9M3M04 resource preview: Use five-minute benchmarks",
+        "caption": "Included resource: Use five-minute benchmarks",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18016704/preview-10.webp",
+        "alt": "Included resource: AC9M3M04 resource preview: Match analogue and digital times",
+        "caption": "Included resource: Match analogue and digital times",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 10
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18178850",
+      "productId": "18016704",
+      "title": "Year 3 Telling Time Worksheets | AC9M3M04",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Telling-Time-to-the-Minute-Bundle-Slides-Worksheets-AC9M3M04-18178850",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Telling-Time-Worksheets-AC9M3M04-18016704",
+      "nativePreviewRoute": "/Preview/Year-3-Telling-Time-Worksheets-AC9M3M04-60-Practice-15-Test-18016704",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "21dee2ca77365dd233f94d65037a09ea3754815a3f1de6cd21117e9f4ef643fa",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18178843",
@@ -27801,7 +30416,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Angles & Right-Angle Turns Bundle | AC9M3M05 | SkillrHub",
-    "metaDescription": "Year 3 Angles & Right-Angle Turns Bundle — Slides & Worksheets (AC9M3M05). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Angles & Right-Angle Turns Bundle — Slides & Worksheets (AC9M3M05). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18178843/",
+    "previewSource": {
+      "fileName": "demoAnglesRightAngleTurnsPowerPointYear3MathsAC9M3M0564Slides18038613.pdf",
+      "sha256": "753e9f25bcd7581185a9c246751a9dc674db0696c05929275d3b8c42064cd105",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 64,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18038613/preview-02.webp",
+        "alt": "Included resource: AC9M3M05 resource preview: Explain an angle as the amount of turn",
+        "caption": "Included resource: Explain an angle as the amount of turn",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18038613/preview-04.webp",
+        "alt": "Included resource: AC9M3M05 resource preview: Recognise a right angle with a square corner",
+        "caption": "Included resource: Recognise a right angle with a square corner",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18038613/preview-08.webp",
+        "alt": "Included resource: AC9M3M05 resource preview: Construct a right angle from a tilted arm",
+        "caption": "Included resource: Construct a right angle from a tilted arm",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 8
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18178843",
+      "productId": "18038613",
+      "title": "Year 3 Angles & Right-Angle Turns PowerPoint | AC9M3M05",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Angles-Right-Angle-Turns-Bundle-Slides-Worksheets-AC9M3M05-18178843",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Angles-Right-Angle-Turns-PowerPoint-AC9M3M05-18038613",
+      "nativePreviewRoute": "/Preview/Angles-Right-Angle-Turns-PowerPoint-Year-3-Maths-AC9M3M05-64-Slides-18038613",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "753e9f25bcd7581185a9c246751a9dc674db0696c05929275d3b8c42064cd105",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18178827",
@@ -27877,7 +30538,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 3D Objects & Models Bundle | AC9M3SP01 | SkillrHub",
-    "metaDescription": "Year 3 3D Objects & Models Bundle — Slides & Worksheets (AC9M3SP01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 3D Objects & Models Bundle — Slides & Worksheets (AC9M3SP01). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18178787/",
+    "previewSource": {
+      "fileName": "demo3DObjectsModelsPowerPointYear3MathsAC9M3SP0173Slides18046488.pdf",
+      "sha256": "7cbba9909952b87d2d9a1b664aaf0a8120b22b9fd6209ddc3c09b2bdebcb6439",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 73,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18046488/preview-02.webp",
+        "alt": "Included resource: AC9M3SP01 resource preview: Identify corners, straight edges and flat faces",
+        "caption": "Included resource: Identify corners, straight edges and flat faces",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18046488/preview-06.webp",
+        "alt": "Included resource: AC9M3SP01 resource preview: Count cubes in two complete layers",
+        "caption": "Included resource: Count cubes in two complete layers",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18046488/preview-08.webp",
+        "alt": "Included resource: AC9M3SP01 resource preview: Recognise the five panels of a triangular-prism net",
+        "caption": "Included resource: Recognise the five panels of a triangular-prism net",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 8
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18178787",
+      "productId": "18046488",
+      "title": "Year 3 3D Objects & Models PowerPoint | AC9M3SP01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-3D-Objects-Models-Bundle-Slides-Worksheets-AC9M3SP01-18178787",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-3D-Objects-Models-PowerPoint-AC9M3SP01-18046488",
+      "nativePreviewRoute": "/Preview/3D-Objects-Models-PowerPoint-Year-3-Maths-AC9M3SP01-73-Slides-18046488",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "7cbba9909952b87d2d9a1b664aaf0a8120b22b9fd6209ddc3c09b2bdebcb6439",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18178742",
@@ -27915,7 +30622,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Maps & Plans Bundle | AC9M3SP02 | SkillrHub",
-    "metaDescription": "Year 3 Maps & Plans Bundle — Slides & Worksheets (AC9M3SP02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Maps & Plans Bundle — Slides & Worksheets (AC9M3SP02). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18178742/",
+    "previewSource": {
+      "fileName": "demoMapsPlansPowerPointYear3MathsAC9M3SP0293Slides18047249.pdf",
+      "sha256": "7596c0d3c9825be93227364379b67546fc14cb63bc0234e0d9f3629e07990681",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 93,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18047249/preview-02.webp",
+        "alt": "Included resource: AC9M3SP02 resource preview: Recognise a place from different views",
+        "caption": "Included resource: Recognise a place from different views",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18047249/preview-03.webp",
+        "alt": "Included resource: AC9M3SP02 resource preview: Read a symbol, key and street label",
+        "caption": "Included resource: Read a symbol, key and street label",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18047249/preview-04.webp",
+        "alt": "Included resource: AC9M3SP02 resource preview: Move across and then up on a grid",
+        "caption": "Included resource: Move across and then up on a grid",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 4
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18178742",
+      "productId": "18047249",
+      "title": "Year 3 Maps & Plans PowerPoint | AC9M3SP02",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Maps-Plans-Bundle-Slides-Worksheets-AC9M3SP02-18178742",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Maps-Plans-PowerPoint-AC9M3SP02-18047249",
+      "nativePreviewRoute": "/Preview/Maps-Plans-PowerPoint-Year-3-Maths-AC9M3SP02-93-Slides-18047249",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "7596c0d3c9825be93227364379b67546fc14cb63bc0234e0d9f3629e07990681",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18178587",
@@ -27953,7 +30706,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Collecting Data Bundle | AC9M3ST01 | SkillrHub",
-    "metaDescription": "Year 3 Collecting Data Bundle — Slides & Worksheets (AC9M3ST01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Collecting Data Bundle — Slides & Worksheets (AC9M3ST01). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18178587/",
+    "previewSource": {
+      "fileName": "demoCollectingDataPowerPointYear3MathsAC9M3ST0175Slides18048377.pdf",
+      "sha256": "4bf5694110031a8a50f600d75047939bf791e57e234aad383e71f4c4a5e3f647",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 75,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18048377/preview-02.webp",
+        "alt": "Included resource: AC9M3ST01 resource preview: Distinguish a group question and an individual question",
+        "caption": "Included resource: Distinguish a group question and an individual question",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18048377/preview-04.webp",
+        "alt": "Included resource: AC9M3ST01 resource preview: Count a raw list into tallies",
+        "caption": "Included resource: Count a raw list into tallies",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18048377/preview-05.webp",
+        "alt": "Included resource: AC9M3ST01 resource preview: Include a category with zero frequency",
+        "caption": "Included resource: Include a category with zero frequency",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 5
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18178587",
+      "productId": "18048377",
+      "title": "Year 3 Collecting Data PowerPoint | AC9M3ST01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Collecting-Data-Bundle-Slides-Worksheets-AC9M3ST01-18178587",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Collecting-Data-PowerPoint-AC9M3ST01-18048377",
+      "nativePreviewRoute": "/Preview/Collecting-Data-PowerPoint-Year-3-Maths-AC9M3ST01-75-Slides-18048377",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "4bf5694110031a8a50f600d75047939bf791e57e234aad383e71f4c4a5e3f647",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18178579",
@@ -27992,7 +30791,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Picture & Bar Graphs Bundle | AC9M3ST02 | SkillrHub",
-    "metaDescription": "Year 3 Picture & Bar Graphs Bundle — Slides & Worksheets (AC9M3ST02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Picture & Bar Graphs Bundle — Slides & Worksheets (AC9M3ST02). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18178579/",
+    "previewSource": {
+      "fileName": "demoYear3GraphsPowerPointAC9M3ST0279TeachingSlides18049217.pdf",
+      "sha256": "f62d021dc7c0f8b9c4d9485d291bfb6a5617f562bb207c0016aa56a09a531277",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 79,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18049217/preview-02.webp",
+        "alt": "Included resource: AC9M3ST02 resource preview: Interpret half a symbol on a picture graph",
+        "caption": "Included resource: Interpret half a symbol on a picture graph",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18049217/preview-03.webp",
+        "alt": "Included resource: AC9M3ST02 resource preview: Read a horizontal bar graph scale",
+        "caption": "Included resource: Read a horizontal bar graph scale",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18049217/preview-07.webp",
+        "alt": "Included resource: AC9M3ST02 resource preview: Compare displays where orientation and order differ",
+        "caption": "Included resource: Compare displays where orientation and order differ",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 7
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18178579",
+      "productId": "18049217",
+      "title": "Year 3 Graphs PowerPoint | AC9M3ST02",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Picture-Bar-Graphs-Bundle-Slides-Worksheets-AC9M3ST02-18178579",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Graphs-PowerPoint-AC9M3ST02-18049217",
+      "nativePreviewRoute": "/Preview/Year-3-Graphs-PowerPoint-AC9M3ST02-79-Teaching-Slides-18049217",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "f62d021dc7c0f8b9c4d9485d291bfb6a5617f562bb207c0016aa56a09a531277",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18178575",
@@ -28030,7 +30875,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Data Investigations Bundle | AC9M3ST03 | SkillrHub",
-    "metaDescription": "Year 3 Data Investigations Bundle — Slides & Worksheets (AC9M3ST03). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Data Investigations Bundle — Slides & Worksheets (AC9M3ST03). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18178575/",
+    "previewSource": {
+      "fileName": "demoYear3DataInvestigationsTeachingSlidesStatisticsAC9M3ST0318060036.pdf",
+      "sha256": "45fdbdf0e7a95ed281cb4d130e532213196662114a5482b29faf03835f6a8caf",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 89,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18060036/preview-02.webp",
+        "alt": "Included resource: AC9M3ST03 resource preview: Identify the four parts of a clear statistical question",
+        "caption": "Included resource: Identify the four parts of a clear statistical question",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18060036/preview-05.webp",
+        "alt": "Included resource: AC9M3ST03 resource preview: Create a tray frequency table",
+        "caption": "Included resource: Create a tray frequency table",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18060036/preview-07.webp",
+        "alt": "Included resource: AC9M3ST03 resource preview: Draw a conclusion supported by the data",
+        "caption": "Included resource: Draw a conclusion supported by the data",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 7
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18178575",
+      "productId": "18060036",
+      "title": "Year 3 Data Investigations Teaching Slides | Statistics AC9M3ST03",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Data-Investigations-Bundle-Slides-Worksheets-AC9M3ST03-18178575",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Data-Investigations-Teaching-Slides-Statistics-AC9M3ST03-18060036",
+      "nativePreviewRoute": "/Preview/Year-3-Data-Investigations-Teaching-Slides-Statistics-AC9M3ST03-18060036",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "45fdbdf0e7a95ed281cb4d130e532213196662114a5482b29faf03835f6a8caf",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18178543",
@@ -28068,7 +30959,53 @@
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Chance & Probability Bundle | AC9M3P01 | SkillrHub",
-    "metaDescription": "Year 3 Chance & Probability Bundle — Slides & Worksheets (AC9M3P01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Chance & Probability Bundle — Slides & Worksheets (AC9M3P01). Preview contents and view the current price on TpT.",
+    "previewUrl": "/products/tpt-18178543/",
+    "previewSource": {
+      "fileName": "demoYear3ChanceProbabilityTeachingSlidesAC9M3P01PowerPointPDF18060345.pdf",
+      "sha256": "d22745126c757bee0010ef553398a01f730308b5fd4d658a3219ef7a856f21aa",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 11,
+      "resourceSlideCount": 83,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18060345/preview-03.webp",
+        "alt": "Included resource: AC9M3P01 resource preview: Recognise three possible symbol outcomes on six die faces",
+        "caption": "Included resource: Recognise three possible symbol outcomes on six die faces",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18060345/preview-05.webp",
+        "alt": "Included resource: AC9M3P01 resource preview: Compare the most likely colour with the remaining colours",
+        "caption": "Included resource: Compare the most likely colour with the remaining colours",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18060345/preview-06.webp",
+        "alt": "Included resource: AC9M3P01 resource preview: Compare unequal spinner regions",
+        "caption": "Included resource: Compare unequal spinner regions",
+        "width": 1200,
+        "height": 808,
+        "sourcePage": 6
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18178543",
+      "productId": "18060345",
+      "title": "Year 3 Chance & Probability Teaching Slides | PowerPoint & PDF | AC9M3P01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Chance-Probability-Bundle-Slides-Worksheets-AC9M3P01-18178543",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Chance-Probability-Teaching-Slides-PowerPoint-PDF-AC9M3P01-18060345",
+      "nativePreviewRoute": "/Preview/Year-3-Chance-Probability-Teaching-Slides-AC9M3P01-PowerPoint-PDF-18060345",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "d22745126c757bee0010ef553398a01f730308b5fd4d658a3219ef7a856f21aa",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18178467",
