@@ -6,7 +6,8 @@
   fetch('/data/print-and-go-products.json?v=20260907-bundle', { cache: 'no-cache' }).then(response => { if (!response.ok) throw new Error(); return response.json(); }).then(products => {
     const product = products.find(item => item.available && item.id === id);
     if (!product) throw new Error();
-    if (product.url && product.url.startsWith('/products/')) { location.replace(product.url); return; }
+    const detailUrl = product.previewUrl || product.url;
+    if (detailUrl && detailUrl.startsWith('/products/')) { location.replace(detailUrl); return; }
     document.title = product.title + ' | SkillrHub';
     document.querySelector('[data-crumb]').textContent = product.title;
     const detail = el('div', '', 'product-detail');
