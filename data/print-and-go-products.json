@@ -1261,11 +1261,11 @@
     "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-1-Oral-Presentations-AC9E1LY07-50-Practice-15-Test-Tasks-17915056-1796150184/original-17915056-1.jpg",
     "currency": "USD",
     "available": true,
-    "resourceType": "teaching-slides",
+    "resourceType": "worksheet",
     "tptUrl": "https://www.teacherspayteachers.com/Product/Year-1-Oral-Presentations-AC9E1LY07-17915056",
     "free": false,
     "isBundle": false,
-    "format": "Teaching slides",
+    "format": "Printable worksheets",
     "tptResourceType": "PDF",
     "practiceQuestions": 50,
     "testQuestions": 15,
@@ -1282,8 +1282,8 @@
       "72-page flattened A4 PDF; 14-page preview on TpT"
     ],
     "listingConfirmedAt": "2026-10-12",
-    "hasSlides": true,
-    "hasPrintables": false,
+    "hasSlides": false,
+    "hasPrintables": true,
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
@@ -1291,8 +1291,42 @@
       "practiceQuestions": 50,
       "testQuestions": 15
     },
-    "seoTitle": "Year 1 Oral Presentations Slides | AC9E1LY07 | SkillrHub",
-    "metaDescription": "Year 1 Oral Presentations (AC9E1LY07). Preview contents and view the current price on TpT."
+    "seoTitle": "Year 1 Oral Presentations Worksheets | AC9E1LY07 | SkillrHub",
+    "metaDescription": "Year 1 Oral Presentations (AC9E1LY07). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1OralPresentationsAC9E1LY0750Practice15TestTasks17915056.pdf",
+      "sha256": "5586410af1d02f30d0576f6b0bee240ae68b99105362193a4982b3f42bca5b66",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 72,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17915056/preview-05.webp",
+        "alt": "AC9E1LY07 resource preview: Choose useful details and gestures for a talk",
+        "caption": "Choose useful details and gestures for a talk",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17915056/preview-07.webp",
+        "alt": "AC9E1LY07 resource preview: Sequence events and pictures to plan a talk",
+        "caption": "Sequence events and pictures to plan a talk",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17915056/preview-10.webp",
+        "alt": "AC9E1LY07 resource preview: Choose helpful pictures and gestures",
+        "caption": "Choose helpful pictures and gestures",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 10
+      }
+    ]
   },
   {
     "id": "tpt-17915083",
@@ -1348,7 +1382,41 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 1 Handwriting Worksheets | AC9E1LY08 | SkillrHub",
-    "metaDescription": "Year 1 Handwriting Worksheets (AC9E1LY08). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Handwriting Worksheets (AC9E1LY08). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1HandwritingWorksheetsAC9E1LY0820Practice15TestTasks17915083.pdf",
+      "sha256": "53d3b87ce61a8e68b08d2e7ce0c5a2601001d94a1bf839861aa175d50182ca64",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 11,
+      "resourcePageCount": 26,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17915083/preview-05.webp",
+        "alt": "AC9E1LY08 resource preview: Letters, words and writing lines",
+        "caption": "Letters, words and writing lines",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17915083/preview-07.webp",
+        "alt": "AC9E1LY08 resource preview: Trace then copy lower-case words",
+        "caption": "Trace then copy lower-case words",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17915083/preview-08.webp",
+        "alt": "AC9E1LY08 resource preview: Practise capital letters in names",
+        "caption": "Practise capital letters in names",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-17912990",
@@ -1538,7 +1606,41 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 1 Reading Comprehension Strategies Worksheets | SkillrHub",
-    "metaDescription": "Year 1 Reading Comprehension Strategies Worksheets (AC9E1LY05). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Reading Comprehension Strategies Worksheets (AC9E1LY05). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1ReadingComprehensionStrategiesAC9E1LY0550Practice15TestTask17911863.pdf",
+      "sha256": "4d08f1e4e99024adee35941be54e6d1cf9e6ba044aac0664c121aebbbe387bf0",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourcePageCount": 71,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17911863/preview-05.webp",
+        "alt": "AC9E1LY05 resource preview: Learn: visualising",
+        "caption": "Learn: visualising",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17911863/preview-06.webp",
+        "alt": "AC9E1LY05 resource preview: Learn: predicting",
+        "caption": "Learn: predicting",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17911863/preview-12.webp",
+        "alt": "AC9E1LY05 resource preview: Tell the main idea",
+        "caption": "Tell the main idea",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-17910617",
@@ -1598,7 +1700,41 @@
       "answers": "Answer keys included"
     },
     "seoTitle": "Year 1 Reading Fluency & Phonics Worksheets | AC9E1LY04 | SkillrHub",
-    "metaDescription": "Year 1 Reading Fluency & Phonics Worksheets (AC9E1LY04). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Reading Fluency & Phonics Worksheets (AC9E1LY04). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1ReadingFluencyPhonicsWorksheetsAC9E1LY0475Tasks17910617.pdf",
+      "sha256": "06ef4d79cfdae4ee17b99441ccd61735f6f995c319cd7b6bd634a3d663deff0d",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourcePageCount": 75,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17910617/preview-05.webp",
+        "alt": "AC9E1LY04 resource preview: Blend sounds to read a word",
+        "caption": "Blend sounds to read a word",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17910617/preview-06.webp",
+        "alt": "AC9E1LY04 resource preview: Read phrases smoothly",
+        "caption": "Read phrases smoothly",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17910617/preview-12.webp",
+        "alt": "AC9E1LY04 resource preview: Check grammar and meaning",
+        "caption": "Check grammar and meaning",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "year-1-english-likes-dislikes-preferences-worksheets",
@@ -5731,9 +5867,45 @@
     "hasSlides": true,
     "hasPrintables": false,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 151
+    },
     "seoTitle": "Year 1 Handwriting Slides | AC9E1LY08 | SkillrHub",
-    "metaDescription": "Year 1 Handwriting Slides (AC9E1LY08). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Handwriting Slides (AC9E1LY08). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1HandwritingSlidesAC9E1LY08AustralianCurriculumv917792767.pdf",
+      "sha256": "b2352cf59943fac69ddbbe9a435b97a44f556431118c99987b9e27183279eef6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 151,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17792767/preview-02.webp",
+        "alt": "AC9E1LY08 resource preview: Teacher model: posture, paper and hand",
+        "caption": "Teacher model: posture, paper and hand",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17792767/preview-05.webp",
+        "alt": "AC9E1LY08 resource preview: Trace, copy, then write independently",
+        "caption": "Trace, copy, then write independently",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17792767/preview-07.webp",
+        "alt": "AC9E1LY08 resource preview: Compare writing with and without finger spaces",
+        "caption": "Compare writing with and without finger spaces",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-17856838",
@@ -6280,7 +6452,41 @@
       "slides": 136
     },
     "seoTitle": "Year 1 Phoneme Segmentation Slides | AC9E1LY09 | SkillrHub",
-    "metaDescription": "Year 1 Phoneme Segmentation Slides (AC9E1LY09). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Phoneme Segmentation Slides (AC9E1LY09). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1PhonemeSegmentationSlidesAC9E1LY09AustralianCurriculumv917793696.pdf",
+      "sha256": "dfc57cb51020c50fda2dfde7ded624f3a390c8273dbedc0adab6ea8abc979502",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 136,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17793696/preview-02.webp",
+        "alt": "AC9E1LY09 resource preview: A routine for hearing every sound",
+        "caption": "A routine for hearing every sound",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17793696/preview-03.webp",
+        "alt": "AC9E1LY09 resource preview: Teacher model: segment sun",
+        "caption": "Teacher model: segment sun",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17793696/preview-06.webp",
+        "alt": "AC9E1LY09 resource preview: Four sounds, four boxes: stop",
+        "caption": "Four sounds, four boxes: stop",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-17803594",
@@ -6368,7 +6574,41 @@
       "slides": 102
     },
     "seoTitle": "Year 1 Phoneme Manipulation Slides | AC9E1LY10 | SkillrHub",
-    "metaDescription": "Year 1 Phoneme Manipulation Slides (AC9E1LY10). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Phoneme Manipulation Slides (AC9E1LY10). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1PhonemeManipulationSlidesAC9E1LY10AustralianCurriculumv917793855.pdf",
+      "sha256": "d3db329a66225355c11a6426538f29471fe7dc247950ab766e5bb35755a50e0d",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 102,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17793855/preview-02.webp",
+        "alt": "AC9E1LY10 resource preview: Say each sound and identify its position",
+        "caption": "Say each sound and identify its position",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17793855/preview-05.webp",
+        "alt": "AC9E1LY10 resource preview: Add one sound at a time",
+        "caption": "Add one sound at a time",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17793855/preview-07.webp",
+        "alt": "AC9E1LY10 resource preview: Swap one sound to make another word",
+        "caption": "Swap one sound to make another word",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-17792524",
@@ -7126,7 +7366,41 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 1 High-Frequency Word Slides | AC9E1LY14 | SkillrHub",
-    "metaDescription": "Year 1 High-Frequency Word Slides (AC9E1LY14). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 High-Frequency Word Slides (AC9E1LY14). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1HighFrequencyWordSlidesAC9E1LY14AustralianCurriculumv917795150.pdf",
+      "sha256": "ea1f37ba61a10436711f134f93be680fc39a2f6f764b4097df0732c267c13fc4",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 88,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17795150/preview-02.webp",
+        "alt": "AC9E1LY14 resource preview: Sound out regular words or identify tricky parts",
+        "caption": "Sound out regular words or identify tricky parts",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17795150/preview-04.webp",
+        "alt": "AC9E1LY14 resource preview: Use phonics for the regular parts",
+        "caption": "Use phonics for the regular parts",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17795150/preview-06.webp",
+        "alt": "AC9E1LY14 resource preview: Read all the way through",
+        "caption": "Read all the way through",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-17730055",
@@ -7338,7 +7612,41 @@
       "slides": 82
     },
     "seoTitle": "Year 1 Word Families Slides | AC9E1LY15 | SkillrHub",
-    "metaDescription": "Year 1 Word Families Slides (AC9E1LY15). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Word Families Slides (AC9E1LY15). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1WordFamiliesSlidesAC9E1LY15AustralianCurriculumv917795280.pdf",
+      "sha256": "9bb427540d6e1434bc14441e1d1db48be6479d189274e4f3c9f248739a0cb74c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 82,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17795280/preview-02.webp",
+        "alt": "AC9E1LY15 resource preview: A morpheme is a meaningful word part",
+        "caption": "A morpheme is a meaningful word part",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17795280/preview-03.webp",
+        "alt": "AC9E1LY15 resource preview: Compare a word family with a rhyming group",
+        "caption": "Compare a word family with a rhyming group",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17795280/preview-07.webp",
+        "alt": "AC9E1LY15 resource preview: Word family grid",
+        "caption": "Word family grid",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-17794756",
@@ -7382,7 +7690,41 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 1 Spelling Slides | AC9E1LY13 | SkillrHub",
-    "metaDescription": "Year 1 Spelling Slides (AC9E1LY13). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Spelling Slides (AC9E1LY13). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1SpellingSlidesAC9E1LY13AustralianCurriculumv917794756.pdf",
+      "sha256": "74a1fb71c04a5bfab54f2a4cdc8f3298509cbefae4205afd96ecaa26f41a1955",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 82,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17794756/preview-03.webp",
+        "alt": "AC9E1LY13 resource preview: Stretch, segment and write short-vowel words",
+        "caption": "Stretch, segment and write short-vowel words",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17794756/preview-06.webp",
+        "alt": "AC9E1LY13 resource preview: Digraphs and common doubled endings",
+        "caption": "Digraphs and common doubled endings",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17794756/preview-07.webp",
+        "alt": "AC9E1LY13 resource preview: Clap and spell two-syllable words",
+        "caption": "Clap and spell two-syllable words",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-17794632",
@@ -7427,7 +7769,41 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 1 Letters, Sounds & Syllables Slides | AC9E1LY12 | SkillrHub",
-    "metaDescription": "Year 1 Letters, Sounds & Syllables Teaching Slides (AC9E1LY12). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Letters, Sounds & Syllables Teaching Slides (AC9E1LY12). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1LettersSoundsSyllablesAC9E1LY12AustralianCurriculumv917794632.pdf",
+      "sha256": "13d112c9ee65d4bc092e13eee2dc542fa13dcda1e14f885170f1beaae4a8b6a8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 76,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17794632/preview-03.webp",
+        "alt": "AC9E1LY12 resource preview: The letter c can make two sounds",
+        "caption": "The letter c can make two sounds",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17794632/preview-05.webp",
+        "alt": "AC9E1LY12 resource preview: The sound /s/ can have two spellings",
+        "caption": "The sound /s/ can have two spellings",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17794632/preview-07.webp",
+        "alt": "AC9E1LY12 resource preview: Clap syllable beats",
+        "caption": "Clap syllable beats",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-17794524",
@@ -7472,7 +7848,41 @@
       "slides": 78
     },
     "seoTitle": "Year 1 Phonics Word Building Slides | AC9E1LY11 | SkillrHub",
-    "metaDescription": "Year 1 Phonics Word Building Slides (AC9E1LY11). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Phonics Word Building Slides (AC9E1LY11). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1PhonicsWordBuildingSlidesAC9E1LY11AustralianCurriculumv917794524.pdf",
+      "sha256": "9e9495ccb1149fbf44fe2888a74d2a4b575b882c5f7c1f212b3500df1bd11d11",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 78,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17794524/preview-02.webp",
+        "alt": "AC9E1LY11 resource preview: The six-step word-building routine",
+        "caption": "The six-step word-building routine",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17794524/preview-05.webp",
+        "alt": "AC9E1LY11 resource preview: Identify sounds in a consonant blend",
+        "caption": "Identify sounds in a consonant blend",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17794524/preview-08.webp",
+        "alt": "AC9E1LY11 resource preview: Read and write longer words",
+        "caption": "Read and write longer words",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-17791625",
@@ -7513,9 +7923,45 @@
     "hasSlides": true,
     "hasPrintables": false,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 63
+    },
     "seoTitle": "Year 1 Writing and Editing Slides | AC9E1LY06 | SkillrHub",
-    "metaDescription": "Year 1 Writing and Editing Slides (AC9E1LY06). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Writing and Editing Slides (AC9E1LY06). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1WritingandEditingSlidesAC9E1LY06AustralianCurriculumv917791625.pdf",
+      "sha256": "f53758f174af049aa05e7314d9dc9c79ba5eb54deacba53fd0ee9a8516f079a8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 63,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17791625/preview-03.webp",
+        "alt": "AC9E1LY06 resource preview: Model a report about frogs",
+        "caption": "Model a report about frogs",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17791625/preview-05.webp",
+        "alt": "AC9E1LY06 resource preview: Build a simple sentence",
+        "caption": "Build a simple sentence",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17791625/preview-06.webp",
+        "alt": "AC9E1LY06 resource preview: Add and delete words when editing",
+        "caption": "Add and delete words when editing",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-17745803",
@@ -7676,9 +8122,45 @@
     "hasSlides": true,
     "hasPrintables": false,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 66
+    },
     "seoTitle": "Year 1 Reading Comprehension Strategies Slides | SkillrHub",
-    "metaDescription": "Year 1 Reading Comprehension Strategies Slides (AC9E1LY05). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Reading Comprehension Strategies Slides (AC9E1LY05). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1ReadingComprehensionStrategiesSlidesAC9E1LY0517746391.pdf",
+      "sha256": "52ff57fc29ff602d83a794df08d68f81217a8fe05d0c5927f29a76d8ba94531d",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 66,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17746391/preview-02.webp",
+        "alt": "AC9E1LY05 resource preview: Five comprehension strategies",
+        "caption": "Five comprehension strategies",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17746391/preview-04.webp",
+        "alt": "AC9E1LY05 resource preview: Make a mind picture from words",
+        "caption": "Make a mind picture from words",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17746391/preview-07.webp",
+        "alt": "AC9E1LY05 resource preview: Literal and inferred meaning",
+        "caption": "Literal and inferred meaning",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-17746230",
@@ -7721,7 +8203,41 @@
       "slides": 66
     },
     "seoTitle": "Year 1 Phonics & Fluent Reading Slides | AC9E1LY04 | SkillrHub",
-    "metaDescription": "Year 1 Phonics & Fluent Reading Slides (AC9E1LY04). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Phonics & Fluent Reading Slides (AC9E1LY04). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1PhonicsFluentReadingSlidesAC9E1LY0417746230.pdf",
+      "sha256": "ac93ee2eef6a797d438a404f9cae521ac2baf17c1bac317e23527f4bc802383c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 66,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17746230/preview-02.webp",
+        "alt": "AC9E1LY04 resource preview: Blend three sounds into one word",
+        "caption": "Blend three sounds into one word",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17746230/preview-03.webp",
+        "alt": "AC9E1LY04 resource preview: Check the letters before picture clues",
+        "caption": "Check the letters before picture clues",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17746230/preview-06.webp",
+        "alt": "AC9E1LY04 resource preview: What fluent reading sounds like",
+        "caption": "What fluent reading sounds like",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-17746080",
@@ -7766,7 +8282,41 @@
       "slides": 56
     },
     "seoTitle": "Year 1 Compare Text Types Slides | AC9E1LY03 | SkillrHub",
-    "metaDescription": "Year 1 Compare Text Types Slides (AC9E1LY03). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Compare Text Types Slides (AC9E1LY03). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1CompareTextTypesSlidesAC9E1LY03AustralianCurriculumv917746080.pdf",
+      "sha256": "4e3e7de40d8f276ee043abd4d180b8ef43e65010da221efc94b5d36d935f2a79",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 56,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17746080/preview-04.webp",
+        "alt": "AC9E1LY03 resource preview: Venn diagram comparing imaginative and informative texts",
+        "caption": "Venn diagram comparing imaginative and informative texts",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17746080/preview-06.webp",
+        "alt": "AC9E1LY03 resource preview: One picture with three kinds of captions",
+        "caption": "One picture with three kinds of captions",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17746080/preview-09.webp",
+        "alt": "AC9E1LY03 resource preview: Identify the main purpose of a mixed text",
+        "caption": "Identify the main purpose of a mixed text",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-17745451",
@@ -7809,7 +8359,41 @@
       "slides": 66
     },
     "seoTitle": "Year 1 Story Retelling & Adaptation Slides | AC9E1LE05 | SkillrHub",
-    "metaDescription": "Year 1 Story Retelling & Adaptation Slides (AC9E1LE05). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Story Retelling & Adaptation Slides (AC9E1LE05). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1StoryRetellingAdaptationSlidesAC9E1LE0517745451.pdf",
+      "sha256": "04d8e7d09030f00b0ce19a6889ea09f51b15e9adcebbd26fa1d4a50ba96f609a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 66,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17745451/preview-03.webp",
+        "alt": "AC9E1LE05 resource preview: Example retell of Lina and the Lost Hat",
+        "caption": "Example retell of Lina and the Lost Hat",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17745451/preview-06.webp",
+        "alt": "AC9E1LE05 resource preview: Adapt Ruby’s story to a beach setting",
+        "caption": "Adapt Ruby’s story to a beach setting",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17745451/preview-08.webp",
+        "alt": "AC9E1LE05 resource preview: Plan a storyboard",
+        "caption": "Plan a storyboard",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-17745214",
@@ -7848,10 +8432,46 @@
     "hasSlides": true,
     "hasPrintables": false,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 66
+    },
     "seoTitle": "Year 1 Rhyme, Rhythm & Alliteration 66 Slides | AC9E1LE04 | SkillrHub",
     "metaDescription": "Year 1 Rhyme, Rhythm & Alliteration 66 Slides (AC9E1LE04). Preview contents and view the current price on TpT.",
-    "seoVariant": "66"
+    "seoVariant": "66",
+    "previewSource": {
+      "fileName": "demoYear1RhymeRhythmAlliterationSlidesAC9E1LE0417745214.pdf",
+      "sha256": "0684c49c7867d3b8e23eec860dfa10f1e34de0b6b77464685d860f6801759c2e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 66,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17745214/preview-03.webp",
+        "alt": "AC9E1LE04 resource preview: What is rhyme?",
+        "caption": "What is rhyme?",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17745214/preview-04.webp",
+        "alt": "AC9E1LE04 resource preview: What is alliteration?",
+        "caption": "What is alliteration?",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17745214/preview-07.webp",
+        "alt": "AC9E1LE04 resource preview: Imitate a sound pattern",
+        "caption": "Imitate a sound pattern",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-17744877",
@@ -7896,7 +8516,41 @@
     },
     "seoTitle": "Year 1 Rhyme, Rhythm & Alliteration 62 Slides | AC9E1LE04 | SkillrHub",
     "metaDescription": "Year 1 Rhyme, Rhythm & Alliteration 62 Slides (AC9E1LE04). Preview contents and view the current price on TpT.",
-    "seoVariant": "62"
+    "seoVariant": "62",
+    "previewSource": {
+      "fileName": "demoYear1RhymeRhythmAlliterationSlidesAC9E1LE04Curriculumv917744877.pdf",
+      "sha256": "8df81044069d42b700ad0cb9a498dfb1db6da6dcf475fb438439c4bf83080652",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 62,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17744877/preview-03.webp",
+        "alt": "AC9E1LE04 resource preview: Match rhyming words",
+        "caption": "Match rhyming words",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17744877/preview-04.webp",
+        "alt": "AC9E1LE04 resource preview: Identify rhyming words in a playground rhyme",
+        "caption": "Identify rhyming words in a playground rhyme",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17744877/preview-06.webp",
+        "alt": "AC9E1LE04 resource preview: Alliteration: words beginning with the same sound",
+        "caption": "Alliteration: words beginning with the same sound",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-17744721",
@@ -7940,7 +8594,41 @@
       "slides": 62
     },
     "seoTitle": "Year 1 Characters, Settings & Plot Slides | AC9E1LE03 | SkillrHub",
-    "metaDescription": "Year 1 Characters, Settings & Plot Slides (AC9E1LE03). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Characters, Settings & Plot Slides (AC9E1LE03). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1CharactersSettingsPlotSlidesAC9E1LE03Curriculumv917744721.pdf",
+      "sha256": "c6a0eac958bb86cd41157ef82dce27d9ae82fedd93e9355d71e817cccae46fb1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 62,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17744721/preview-03.webp",
+        "alt": "AC9E1LE03 resource preview: Use action, dialogue and images as character evidence",
+        "caption": "Use action, dialogue and images as character evidence",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17744721/preview-04.webp",
+        "alt": "AC9E1LE03 resource preview: Compare two different settings",
+        "caption": "Compare two different settings",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17744721/preview-06.webp",
+        "alt": "AC9E1LE03 resource preview: Map the characters, setting, change and ending",
+        "caption": "Map the characters, setting, change and ending",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-17744486",
@@ -7984,7 +8672,41 @@
       "slides": 62
     },
     "seoTitle": "Year 1 Story Connections Slides | AC9E1LE02 | SkillrHub",
-    "metaDescription": "Year 1 Story Connections Slides (AC9E1LE02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Story Connections Slides (AC9E1LE02). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1StoryConnectionsSlidesAC9E1LE02AustralianCurriculumv917744486.pdf",
+      "sha256": "da553ecd96fba19d997017363b3aa6aa3e666402bf90aad86f21ec0a69bfd07f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 62,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17744486/preview-02.webp",
+        "alt": "AC9E1LE02 resource preview: Story detail, response and connection",
+        "caption": "Story detail, response and connection",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17744486/preview-03.webp",
+        "alt": "AC9E1LE02 resource preview: Track changing character feelings",
+        "caption": "Track changing character feelings",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17744486/preview-07.webp",
+        "alt": "AC9E1LE02 resource preview: Connect a story detail with a personal experience",
+        "caption": "Connect a story detail with a personal experience",
+        "width": 1200,
+        "height": 734,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-17737649",
@@ -10570,7 +11292,42 @@
       "testQuestions": 15
     },
     "seoTitle": "Year 1 English Story Connections Worksheets | AC9E1LE02 | SkillrHub",
-    "metaDescription": "Year 1 English Story Connections Worksheets (AC9E1LE02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 English Story Connections Worksheets (AC9E1LE02). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1EnglishStoryConnectionsWorksheetsAC9E1LE02VC2E1LE0217893389.pdf",
+      "sha256": "c2acca016f5286ec16348bcade57b24c1692cb20933fc69f1d4ffa785f146a2d",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "resourcePageCount": 76,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17893389/preview-06.webp",
+        "alt": "AC9E1LE02 resource preview: Read The Tiny Green Tip",
+        "caption": "Read The Tiny Green Tip",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17893389/preview-07.webp",
+        "alt": "AC9E1LE02 resource preview: Make a relevant personal connection",
+        "caption": "Make a relevant personal connection",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17893389/preview-09.webp",
+        "alt": "AC9E1LE02 resource preview: Connect a poem detail to a personal memory",
+        "caption": "Connect a poem detail to a personal memory",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 9
+      }
+    ],
+    "previewUrl": "/products/tpt-17893389/"
   },
   {
     "id": "tpt-17901544",
@@ -10629,7 +11386,41 @@
       "fileFormat": "PDF"
     },
     "seoTitle": "Year 1 Characters, Setting & Plot Worksheets | AC9E1LE03 | SkillrHub",
-    "metaDescription": "Year 1 Characters, Setting & Plot Worksheets (AC9E1LE03). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Characters, Setting & Plot Worksheets (AC9E1LE03). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1CharactersSettingPlotWorksheetsAC9E1LE03VC2E1LE0317901544.pdf",
+      "sha256": "4ebc0706a1ffb7959948422274f242fc9513f2c1663ea3e53654bdb0dfa6e934",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "resourcePageCount": 76,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17901544/preview-06.webp",
+        "alt": "AC9E1LE03 resource preview: Learn to identify where and when a story happens",
+        "caption": "Learn to identify where and when a story happens",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17901544/preview-07.webp",
+        "alt": "AC9E1LE03 resource preview: Use pictures to find a setting",
+        "caption": "Use pictures to find a setting",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17901544/preview-09.webp",
+        "alt": "AC9E1LE03 resource preview: Follow the order of plot events",
+        "caption": "Follow the order of plot events",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-17901393",
@@ -69705,7 +70496,52 @@
       "year"
     ],
     "usGrade": "1",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "SkillrHub_1ESS12_Daylight_Through_the_Year_Product_Preview.pdf",
+      "sha256": "77fb1fc9e38a2985ec70dfb7738b3f20c7369ed1ce1ae2353ef18d6f84fbb324",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-28",
+      "resourceSlideCount": 45
+    },
+    "previewImages": [
+      {
+        "sourcePage": 1,
+        "caption": "Included resource: Overview of daylight across the year",
+        "src": "/assets/product-previews/18868962/preview-01.webp",
+        "alt": "Included resource: 1-ESS1-2 teaching slides preview: Overview of daylight across the year",
+        "width": 1200,
+        "height": 1553
+      },
+      {
+        "sourcePage": 2,
+        "caption": "Included resource: Model filling and comparing daylight strips",
+        "src": "/assets/product-previews/18868962/preview-02.webp",
+        "alt": "Included resource: 1-ESS1-2 teaching slides preview: Model filling and comparing daylight strips",
+        "width": 1200,
+        "height": 1553
+      },
+      {
+        "sourcePage": 3,
+        "caption": "Included resource: Guided and class daylight recording",
+        "src": "/assets/product-previews/18868962/preview-03.webp",
+        "alt": "Included resource: 1-ESS1-2 teaching slides preview: Guided and class daylight recording",
+        "width": 1200,
+        "height": 1553
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18869493",
+      "productId": "18868962",
+      "title": "1st Grade Daylight Through the Year Science Slides | Sunrise & Sunset | 1-ESS1-2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Daylight-Through-the-Year-Slides-Worksheets-NGSS-1-ESS1-2-18869493",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Daylight-Through-the-Year-Science-Slides-Sunrise-Sunset-1-ESS1-2-18868962",
+      "nativePreviewRoute": "/Preview/1st-Grade-Daylight-Through-the-Year-Science-Slides-Sunrise-Sunset-1-ESS1-2-18868962",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "77fb1fc9e38a2985ec70dfb7738b3f20c7369ed1ce1ae2353ef18d6f84fbb324",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18869297",
@@ -71015,7 +71851,52 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "SkillrHub_HSNQA2_Defining_Quantities_for_Descriptive_Modeling_Product_Preview.pdf",
+      "sha256": "afb509b948c7afd859ceb3640acac09c2b255668a791901a026ac3c377a7611e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 82,
+      "reviewedAt": "2026-12-28"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18974860/preview-02.webp",
+        "alt": "Included resource: HSN.Q.A.2 teaching slides preview: Define a counting rule for bee visits",
+        "caption": "Included resource: Define a counting rule for bee visits",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18974860/preview-04.webp",
+        "alt": "Included resource: HSN.Q.A.2 teaching slides preview: Compare coating volume per square metre",
+        "caption": "Included resource: Compare coating volume per square metre",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18974860/preview-06.webp",
+        "alt": "Included resource: HSN.Q.A.2 teaching slides preview: Model a walking route using distance and rates",
+        "caption": "Included resource: Model a walking route using distance and rates",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 6
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18974900",
+      "productId": "18974860",
+      "title": "9th Grade Descriptive Modeling Slides | Defining Quantities | HSN-Q.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Descriptive-Modeling-Bundle-Defining-Quantities-HSN-QA2-18974900",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Descriptive-Modeling-Slides-Defining-Quantities-HSN-QA2-18974860",
+      "nativePreviewRoute": "/Preview/9th-Grade-Descriptive-Modeling-Slides-Defining-Quantities-HSN-Q-A-2-18974860",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "afb509b948c7afd859ceb3640acac09c2b255668a791901a026ac3c377a7611e",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18974887",
@@ -71152,7 +72033,52 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "SkillrHub_HSNQA1_Units_Formulas_and_Graph_Scales_Product_Preview.pdf",
+      "sha256": "891376632fcca69361af2ac1165d1e6639c0be046054466955210e637417c4ec",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 82,
+      "reviewedAt": "2026-12-28"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18974590/preview-02.webp",
+        "alt": "Included resource: HSN.Q.A.1 teaching slides preview: Convert kilograms to grams using units",
+        "caption": "Included resource: Convert kilograms to grams using units",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18974590/preview-04.webp",
+        "alt": "Included resource: HSN.Q.A.1 teaching slides preview: Explain the squared conversion factor for area",
+        "caption": "Included resource: Explain the squared conversion factor for area",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18974590/preview-06.webp",
+        "alt": "Included resource: HSN.Q.A.1 teaching slides preview: Interpret a graph using its scale and reference points",
+        "caption": "Included resource: Interpret a graph using its scale and reference points",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 6
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18974623",
+      "productId": "18974590",
+      "title": "9th Grade Unit Conversions & Graph Scales PowerPoint | Algebra 1 | HSN-Q.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Unit-Conversions-Graph-Scales-Bundle-Algebra-1-HSN-QA1-18974623",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Unit-Conversions-Graph-Scales-PowerPoint-Algebra-1-HSN-QA1-18974590",
+      "nativePreviewRoute": "/Preview/9th-Grade-Unit-Conversions-Graph-Scales-PowerPoint-Algebra-1-HSN-Q-A-1-18974590",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "891376632fcca69361af2ac1165d1e6639c0be046054466955210e637417c4ec",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18974590",
@@ -71321,7 +72247,52 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "SkillrHub_8EEA4_Calculate_with_Scientific_Notation_Product_Preview.pdf",
+      "sha256": "4b7160a35253e177da7f0ca9f2c663d7853ffe8cd76e4bb6ac8052cd371b7a17",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 93,
+      "reviewedAt": "2026-12-28"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18974152/preview-02.webp",
+        "alt": "Included resource: 8.EE.A.4 teaching slides preview: Add quantities written using a common power",
+        "caption": "Included resource: Add quantities written using a common power",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18974152/preview-04.webp",
+        "alt": "Included resource: 8.EE.A.4 teaching slides preview: Multiply in scientific notation and normalize",
+        "caption": "Included resource: Multiply in scientific notation and normalize",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18974152/preview-06.webp",
+        "alt": "Included resource: 8.EE.A.4 teaching slides preview: Add a decimal and scientific notation",
+        "caption": "Included resource: Add a decimal and scientific notation",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 6
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18974192",
+      "productId": "18974152",
+      "title": "8th Grade Scientific Notation Operations PowerPoint Slides | 8.EE.A.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Scientific-Notation-Operations-Bundle-Slides-Worksheets-8EEA4-18974192",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Scientific-Notation-Operations-PowerPoint-Slides-8EEA4-18974152",
+      "nativePreviewRoute": "/Preview/8th-Grade-Scientific-Notation-Operations-PowerPoint-Slides-8-EE-A-4-18974152",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "4b7160a35253e177da7f0ca9f2c663d7853ffe8cd76e4bb6ac8052cd371b7a17",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18974152",
@@ -71491,7 +72462,52 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "SkillrHub_8EEA3_Estimate_and_Compare_with_Powers_of_Ten_Product_Preview.pdf",
+      "sha256": "a5ea637206e0160d11acd353c205e6901cccf1577a9e3724028b991bea873a31",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 84,
+      "reviewedAt": "2026-12-28"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18973756/preview-02.webp",
+        "alt": "Included resource: 8.EE.A.3 teaching slides preview: Place powers of ten on a scale ladder",
+        "caption": "Included resource: Place powers of ten on a scale ladder",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18973756/preview-04.webp",
+        "alt": "Included resource: 8.EE.A.3 teaching slides preview: Estimate a large count to one significant digit",
+        "caption": "Included resource: Estimate a large count to one significant digit",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18973756/preview-06.webp",
+        "alt": "Included resource: 8.EE.A.3 teaching slides preview: Compare counts using a common power of ten",
+        "caption": "Included resource: Compare counts using a common power of ten",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 6
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18973798",
+      "productId": "18973756",
+      "title": "8th Grade Scientific Notation Slides | Powers of Ten & Estimation | 8.EE.A.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Scientific-Notation-Bundle-Estimation-Powers-of-Ten-8EEA3-18973798",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Scientific-Notation-Slides-Powers-of-Ten-Estimation-8EEA3-18973756",
+      "nativePreviewRoute": "/Preview/8th-Grade-Scientific-Notation-Slides-Powers-of-Ten-Estimation-8-EE-A-3-18973756",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "a5ea637206e0160d11acd353c205e6901cccf1577a9e3724028b991bea873a31",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18973766",
@@ -71526,7 +72542,52 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "SkillrHub_HSNRNA2_Radicals_and_Rational_Exponents_Product_Preview.pdf",
+      "sha256": "e45df7196017d00a2e90fd401c834a8e89909a5ad1fd29bf8e8c61b4e3ea86eb",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 78,
+      "reviewedAt": "2026-12-28"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18973233/preview-02.webp",
+        "alt": "Included resource: HSN.RN.A.2 teaching slides preview: Connect radical and rational exponent notation",
+        "caption": "Included resource: Connect radical and rational exponent notation",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18973233/preview-04.webp",
+        "alt": "Included resource: HSN.RN.A.2 teaching slides preview: Subtract a negative exponent",
+        "caption": "Included resource: Subtract a negative exponent",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18973233/preview-06.webp",
+        "alt": "Included resource: HSN.RN.A.2 teaching slides preview: Extract a perfect square and retain absolute value",
+        "caption": "Included resource: Extract a perfect square and retain absolute value",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 6
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18973766",
+      "productId": "18973233",
+      "title": "9th Grade Radicals & Rational Exponents Teaching Slides | HSN-RN.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Radicals-Rational-Exponents-Bundle-Algebra-1-HSN-RNA2-18973766",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Radicals-Rational-Exponents-Teaching-Slides-HSN-RNA2-18973233",
+      "nativePreviewRoute": "/Preview/9th-Grade-Radicals-Rational-Exponents-Teaching-Slides-HSN-RN-A-2-18973233",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "e45df7196017d00a2e90fd401c834a8e89909a5ad1fd29bf8e8c61b4e3ea86eb",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18973756",
@@ -71796,7 +72857,52 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "SkillrHub_HSNRNA1_Rational_Exponents_Product_Preview.pdf",
+      "sha256": "dd57f25738b0b0a4dce624c8354a5e7b53f3cfc4ef97a9f6649d589c71449683",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 73,
+      "reviewedAt": "2026-12-28"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18972809/preview-02.webp",
+        "alt": "Included resource: HSN.RN.A.1 teaching slides preview: Explain an nth root using exponent rules",
+        "caption": "Included resource: Explain an nth root using exponent rules",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18972809/preview-04.webp",
+        "alt": "Included resource: HSN.RN.A.1 teaching slides preview: Compare root-first and power-first approaches",
+        "caption": "Included resource: Compare root-first and power-first approaches",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18972809/preview-06.webp",
+        "alt": "Included resource: HSN.RN.A.1 teaching slides preview: Check the domain when the base is zero",
+        "caption": "Included resource: Check the domain when the base is zero",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 6
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18972842",
+      "productId": "18972809",
+      "title": "9th Grade Rational Exponents & Radicals Slides | Algebra 1 | HSN-RN.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Rational-Exponents-Radicals-Bundle-Algebra-1-HSN-RNA1-18972842",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Rational-Exponents-Radicals-Slides-Algebra-1-HSN-RNA1-18972809",
+      "nativePreviewRoute": "/Preview/9th-Grade-Rational-Exponents-Radicals-Slides-Algebra-1-HSN-RN-A-1-18972809",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "dd57f25738b0b0a4dce624c8354a5e7b53f3cfc4ef97a9f6649d589c71449683",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18972809",
@@ -71897,7 +73003,52 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "SkillrHub_8EEA1_Properties_of_Integer_Exponents_Product_Preview.pdf",
+      "sha256": "e7a1615d703fd1fd5efa8034288ec6a24a4f4c29db77787409f05bdd5e92b79e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 94,
+      "reviewedAt": "2026-12-28"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18972645/preview-02.webp",
+        "alt": "Included resource: 8.EE.A.1 teaching slides preview: Combine powers with the same base",
+        "caption": "Included resource: Combine powers with the same base",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18972645/preview-04.webp",
+        "alt": "Included resource: 8.EE.A.1 teaching slides preview: Explain a reciprocal of a fractional base",
+        "caption": "Included resource: Explain a reciprocal of a fractional base",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18972645/preview-06.webp",
+        "alt": "Included resource: 8.EE.A.1 teaching slides preview: Choose an exponent rule for a mixed expression",
+        "caption": "Included resource: Choose an exponent rule for a mixed expression",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 6
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18972684",
+      "productId": "18972645",
+      "title": "8th Grade Properties of Integer Exponents Teaching Slides | 8.EE.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Integer-Exponent-Rules-Bundle-Slides-Worksheets-8EEA1-18972684",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Properties-of-Integer-Exponents-Teaching-Slides-8EEA1-18972645",
+      "nativePreviewRoute": "/Preview/8th-Grade-Properties-of-Integer-Exponents-Teaching-Slides-8-EE-A-1-18972645",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "e7a1615d703fd1fd5efa8034288ec6a24a4f4c29db77787409f05bdd5e92b79e",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18972645",
@@ -72626,7 +73777,52 @@
     ],
     "listingConfirmedAt": "2026-12-27",
     "tptObservedAt": "2026-12-27",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "SkillrHub_HSNQA3_Measurement_Accuracy_and_Precision_Product_Preview.pdf",
+      "sha256": "6ecbdd96cd3d394938c01d9c9c72b5ed092752657a409ee4f06baf54a1f49ba1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 73,
+      "reviewedAt": "2026-12-28"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18983275/preview-02.webp",
+        "alt": "Included resource: HSN.Q.A.3 teaching slides preview: Compare reporting steps on measuring instruments",
+        "caption": "Included resource: Compare reporting steps on measuring instruments",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18983275/preview-04.webp",
+        "alt": "Included resource: HSN.Q.A.3 teaching slides preview: Explain a rounding interval using halfway values",
+        "caption": "Included resource: Explain a rounding interval using halfway values",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18983275/preview-06.webp",
+        "alt": "Included resource: HSN.Q.A.3 teaching slides preview: Compare absolute and percent error",
+        "caption": "Included resource: Compare absolute and percent error",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 6
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18983337",
+      "productId": "18983275",
+      "title": "9th Grade Measurement Accuracy & Precision Slides | Algebra 1 | HSN-Q.A.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Measurement-Accuracy-Precision-Bundle-Algebra-1-HSN-QA3-18983337",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Measurement-Accuracy-Precision-Slides-Algebra-1-HSN-QA3-18983275",
+      "nativePreviewRoute": "/Preview/9th-Grade-Measurement-Accuracy-Precision-Slides-Algebra-1-HSN-Q-A-3-18983275",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "6ecbdd96cd3d394938c01d9c9c72b5ed092752657a409ee4f06baf54a1f49ba1",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-18983329",
@@ -75144,6 +76340,51 @@
     ],
     "listingConfirmedAt": "2026-12-28",
     "tptObservedAt": "2026-12-28",
-    "packCount": 2
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demoAlgebra1InterpretingExpressionsWorksheetsTermsFactorsHSASSEA1ab18722823.pdf",
+      "sha256": "4172863778fa7f16e3503c2115aab8a1060d3d255973b95a26e992424971f125",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "resourcePageCount": 83,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18722823/preview-06.webp",
+        "alt": "Included resource: HSA.SSE.A.1a resource preview: Worked examples of terms, coefficients and constants",
+        "caption": "Included resource: Worked examples of terms, coefficients and constants",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18722823/preview-08.webp",
+        "alt": "Included resource: HSA.SSE.A.1a resource preview: Worked examples interpreting the factors of a product",
+        "caption": "Included resource: Worked examples interpreting the factors of a product",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18722823/preview-11.webp",
+        "alt": "Included resource: HSA.SSE.A.1a resource preview: Interpret components of real-world expressions",
+        "caption": "Included resource: Interpret components of real-world expressions",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 11
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "18984452",
+      "productId": "18722823",
+      "title": "Algebra 1 Interpreting Expressions Worksheets | Terms & Factors | HSA.SSE.A.1a,b",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Algebra-1-Interpreting-Expressions-Bundle-Slides-Worksheets-HSA-SSEA1-18984452",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Algebra-1-Interpreting-Expressions-Worksheets-Terms-Factors-HSASSEA1ab-18722823",
+      "nativePreviewRoute": "/Preview/Algebra-1-Interpreting-Expressions-Worksheets-Terms-Factors-HSA-SSE-A-1a-b-18722823",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "4172863778fa7f16e3503c2115aab8a1060d3d255973b95a26e992424971f125",
+      "verifiedAt": "2026-12-29"
+    }
   }
 ]

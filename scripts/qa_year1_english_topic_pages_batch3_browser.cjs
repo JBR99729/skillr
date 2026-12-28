@@ -52,6 +52,18 @@ fs.mkdirSync(out, {recursive:true});
           }
         }
 
+        // The optional matching resource sample is a native collapsed disclosure.
+        // Open it via its summary at every viewport before testing and capturing its real figure.
+        const productSamples = await page.locator('main details.support:has(> figure img[src^="/assets/product-previews/"])').all();
+        for(const sample of productSamples){
+          const summary=sample.locator(':scope > summary');
+          assert.equal(await sample.evaluate(e=>e.open),false,item.code+': preview initially collapsed');
+          await summary.evaluate(e=>e.scrollIntoView({block:'center',behavior:'instant'}));
+          await summary.click();
+          assert(await sample.evaluate(e=>e.open),item.code+': matching preview opens');
+          assert(await sample.locator('figure').isVisible(),item.code+': matching preview visible');
+          assert.equal(await sample.locator('a[href^="/products/"]').count(),1,item.code+': matching product link');
+        }
         for(const img of await page.locator('main img').all()){await img.evaluate(e=>e.loading='eager');await img.evaluate(e=>e.complete&&e.naturalWidth?Promise.resolve():new Promise((resolve,reject)=>{e.addEventListener('load',resolve,{once:true});e.addEventListener('error',()=>reject(new Error('Image load failed')),{once:true})}));}
         let htmlIndex=0;
         for(const model of width===1440 ? await page.locator('main figure:not(:has(svg))').all() : []){await model.evaluate(e=>e.scrollIntoView({block:'center',behavior:'instant'}));await model.screenshot({path:path.join(out,`${item.code}-${width}-native-${++htmlIndex}.png`)});}
@@ -66,6 +78,13 @@ fs.mkdirSync(out, {recursive:true});
             assert(result.focusable&&result.width>=520&&result.scrollable,item.code+': wide data table must remain readable and scrollable');
             await table.evaluate(e=>e.scrollLeft=e.scrollWidth);assert(await table.evaluate(e=>e.scrollLeft>0),item.code+': data table scroll');await table.evaluate(e=>e.scrollLeft=0);
           }
+        }
+        assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false,item.code+': expanded product preview overflows');
+        for(const sample of productSamples){
+          const summary=sample.locator(':scope > summary');
+          await summary.evaluate(e=>e.scrollIntoView({block:'center',behavior:'instant'}));
+          await summary.click();
+          assert.equal(await sample.evaluate(e=>e.open),false,item.code+': matching preview closes');
         }
         await retained.evaluate(e=>{e.open=false;e.querySelectorAll('details').forEach(d=>d.open=false)});
         // Capture the actual literary illustration in its page layout at every width.
