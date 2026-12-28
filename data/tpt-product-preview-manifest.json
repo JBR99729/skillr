@@ -22640,6 +22640,3474 @@
         "sourceSha256": "d014a77429f034e28a9bc57f5c06e47bb1458afcd1e71f0b11731423da0921c4",
         "verifiedAt": "2026-12-29"
       }
+    },
+    {
+      "productId": "17869356",
+      "code": "AC9M5N01",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5DecimalsWorksheetsTestTeachingPowerPointAC9M5N0117869356.pdf",
+        "sha256": "1fae962b265f2f4e829cae7f8beda37dc66b405a212540c754c67058d2e00694",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 7,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 60,
+        "resourceSlideCount": 7
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17869356/preview-02.webp",
+          "alt": "AC9M5N01 resource preview: Model 0.126 as tenths, hundredths and thousandths",
+          "caption": "Model 0.126 as tenths, hundredths and thousandths",
+          "width": 1200,
+          "height": 814,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/17869356/preview-03.webp",
+          "alt": "AC9M5N01 resource preview: Read decimal intervals on a number line",
+          "caption": "Read decimal intervals on a number line",
+          "width": 1200,
+          "height": 814,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17869356/preview-05.webp",
+          "alt": "AC9M5N01 resource preview: Practise locating decimals on number lines",
+          "caption": "Practise locating decimals on number lines",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/year-5-decimals-teaching-worksheet-pack/",
+      "topicPreviewUrl": "/year5/maths/ac9m5n01-interpret-compare-and-order-numbers-with-more-than-2-decimal/"
+    },
+    {
+      "productId": "18351907",
+      "code": "AC9M5N06",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5MultiplicationStrategiesTeachingSlidesAC9M5N06116Slides18351907.pdf",
+        "sha256": "6d9c9c2ed8a7c4efe8c1420f390316fd24dfbb9bf9a9657c55a84a00c3dcbb13",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 116
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18351907/preview-04.webp",
+          "alt": "AC9M5N06 resource preview: Balance factors and preserve area",
+          "caption": "Balance factors and preserve area",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18351907/preview-06.webp",
+          "alt": "AC9M5N06 resource preview: Connect multiplication grids and written methods",
+          "caption": "Connect multiplication grids and written methods",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18351907/preview-12.webp",
+          "alt": "AC9M5N06 resource preview: Guided try: record calculator trials",
+          "caption": "Guided try: record calculator trials",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18351907/",
+      "topicPreviewUrl": "/year5/maths/ac9m5n06-solve-problems-involving-multiplication-of-larger-numbers-by/"
+    },
+    {
+      "productId": "18351437",
+      "code": "AC9M5N05",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5AddingSubtractingFractionsTeachingSlidesAC9M5N05121Slides18351437.pdf",
+        "sha256": "e253145e2c3b9b5970791f793bfab695163d138bd4c56a3642096627f64265dc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 121
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18351437/preview-03.webp",
+          "alt": "AC9M5N05 resource preview: Join equal parts of one whole",
+          "caption": "Join equal parts of one whole",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18351437/preview-05.webp",
+          "alt": "AC9M5N05 resource preview: Rename related fraction units before adding",
+          "caption": "Rename related fraction units before adding",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18351437/preview-09.webp",
+          "alt": "AC9M5N05 resource preview: Exchange a whole when subtracting fractions",
+          "caption": "Exchange a whole when subtracting fractions",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18351437/",
+      "topicPreviewUrl": "/year5/maths/ac9m5n05-solve-problems-involving-addition-and-subtraction-of-fractions/"
+    },
+    {
+      "productId": "18348986",
+      "code": "AC9M5N03",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5ComparingOrderingFractionsTeachingSlidesAC9M5N03106Slides18348986.pdf",
+        "sha256": "004b4e59f15d6cf564eb3210636dcc633d58b602b9e0ca8c3ae09b62515f542a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 106
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18348986/preview-03.webp",
+          "alt": "AC9M5N03 resource preview: Keep the same whole when changing fractional units",
+          "caption": "Keep the same whole when changing fractional units",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18348986/preview-07.webp",
+          "alt": "AC9M5N03 resource preview: Compare fractions with related denominators",
+          "caption": "Compare fractions with related denominators",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18348986/preview-09.webp",
+          "alt": "AC9M5N03 resource preview: Guided plotting on aligned number lines",
+          "caption": "Guided plotting on aligned number lines",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18348986/",
+      "topicPreviewUrl": "/year5/maths/ac9m5n03-and-order-fractions-with-the-same-and-related-denominators/"
+    },
+    {
+      "productId": "18347682",
+      "code": "AC9M5N02",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5FactorsMultiplesDivisibilityTeachingSlidesAC9M5N02107Slides18347682.pdf",
+        "sha256": "2c8c2ded4ea0d119b55dcf4bc7878b7b4bd1ee21c50f4b6c9a953a96d00a7e56",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 107
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18347682/preview-03.webp",
+          "alt": "AC9M5N02 resource preview: Use arrays to identify factors and products",
+          "caption": "Use arrays to identify factors and products",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18347682/preview-05.webp",
+          "alt": "AC9M5N02 resource preview: Compare common factors",
+          "caption": "Compare common factors",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18347682/preview-08.webp",
+          "alt": "AC9M5N02 resource preview: Guided hands-on divisibility task",
+          "caption": "Guided hands-on divisibility task",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18347682/",
+      "topicPreviewUrl": "/year5/maths/ac9m5n02-express-natural-numbers-as-products-of-their-factors-recognise/"
+    },
+    {
+      "productId": "18346865",
+      "code": "AC9M5N01",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5DecimalPlaceValueTeachingSlides85SlidesAC9M5N0118346865.pdf",
+        "sha256": "63a0273579a6fc6592585180d23bd30db30b5dedbb0c066d4c539a8d6cfe6954",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 85
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18346865/preview-03.webp",
+          "alt": "AC9M5N01 resource preview: Model decimal place value from the original whole",
+          "caption": "Model decimal place value from the original whole",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18346865/preview-07.webp",
+          "alt": "AC9M5N01 resource preview: Compare and order decimals",
+          "caption": "Compare and order decimals",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18346865/preview-08.webp",
+          "alt": "AC9M5N01 resource preview: Construct a thousandths number line",
+          "caption": "Construct a thousandths number line",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18346865/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18367881",
+      "code": "AC9M5N07",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5DivisionRemaindersTeachingSlidesAC9M5N07126Slides18367881.pdf",
+        "sha256": "25e5d5b70558f056cab999788824ed10b42747e1432f5babba13d593a370893a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 126
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18367881/preview-03.webp",
+          "alt": "AC9M5N07 resource preview: Connect sharing and grouping",
+          "caption": "Connect sharing and grouping",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18367881/preview-06.webp",
+          "alt": "AC9M5N07 resource preview: Show written division and exchanges",
+          "caption": "Show written division and exchanges",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18367881/preview-08.webp",
+          "alt": "AC9M5N07 resource preview: Interpret full groups and enough containers",
+          "caption": "Interpret full groups and enough containers",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18367881/",
+      "topicPreviewUrl": "/year5/maths/ac9m5n07-solve-problems-involving-division-choosing-efficient-strategies/"
+    },
+    {
+      "productId": "18386561",
+      "code": "AC9M5A01",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5MultiplicationDivisionFactFamiliesSlides102SlidesAC9M5A0118386561.pdf",
+        "sha256": "c9671032a1621f7da5abae2fa03b7c19bf2bac75f6edfec8f487e5877093d7fc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 102
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18386561/preview-03.webp",
+          "alt": "AC9M5A01 resource preview: Connect sharing and multiplication",
+          "caption": "Connect sharing and multiplication",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18386561/preview-05.webp",
+          "alt": "AC9M5A01 resource preview: Develop a complete fact family",
+          "caption": "Develop a complete fact family",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18386561/preview-11.webp",
+          "alt": "AC9M5A01 resource preview: Guided try: find a missing factor",
+          "caption": "Guided try: find a missing factor",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18386561/",
+      "topicPreviewUrl": "/year5/maths/ac9m5a01-and-explain-the-connection-between-multiplication-and-division/"
+    },
+    {
+      "productId": "18369780",
+      "code": "AC9M5N09",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5MathematicalModellingTeachingSlides149SlidesAC9M5N0918369780.pdf",
+        "sha256": "10f29050c046d3af19ab28858e4abec29838c815ab718401dca2047fca250637",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 149
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18369780/preview-03.webp",
+          "alt": "AC9M5N09 resource preview: Build multiplicative models with arrays",
+          "caption": "Build multiplicative models with arrays",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18369780/preview-07.webp",
+          "alt": "AC9M5N09 resource preview: Compare exact unit prices",
+          "caption": "Compare exact unit prices",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18369780/preview-10.webp",
+          "alt": "AC9M5N09 resource preview: Plan within a budget",
+          "caption": "Plan within a budget",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18369780/",
+      "topicPreviewUrl": "/year5/maths/ac9m5n09-mathematical-modelling-to-solve-practical-problems-involving/"
+    },
+    {
+      "productId": "18385059",
+      "code": "AC9M5N10",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5AlgorithmsFactorsMultiplesSlides114SlidesAC9M5N1018385059.pdf",
+        "sha256": "13661c404381b7e13cebd41c7c60c7a19a616784efb2c57fa214b0f1046aba3b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 114
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18385059/preview-05.webp",
+          "alt": "AC9M5N10 resource preview: Follow both decision paths",
+          "caption": "Follow both decision paths",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18385059/preview-06.webp",
+          "alt": "AC9M5N10 resource preview: Connect arrays and factor pairs",
+          "caption": "Connect arrays and factor pairs",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18385059/preview-10.webp",
+          "alt": "AC9M5N10 resource preview: Test a faulty algorithm",
+          "caption": "Test a faulty algorithm",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18385059/",
+      "topicPreviewUrl": "/year5/maths/ac9m5n10-and-use-algorithms-involving-a-sequence-of-steps-and-decisions/"
+    },
+    {
+      "productId": "18369073",
+      "code": "AC9M5N08",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5EstimationReasonablenessTeachingSlidesAC9M5N08134Slides18369073.pdf",
+        "sha256": "e285f532a0af9e8eb41b631957f2f3beb10bc765086bc05d4828706143222219",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 134
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18369073/preview-03.webp",
+          "alt": "AC9M5N08 resource preview: Round using neighbours and distance",
+          "caption": "Round using neighbours and distance",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18369073/preview-09.webp",
+          "alt": "AC9M5N08 resource preview: Choose compatible numbers for division",
+          "caption": "Choose compatible numbers for division",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18369073/preview-11.webp",
+          "alt": "AC9M5N08 resource preview: Round an Australian cash total",
+          "caption": "Round an Australian cash total",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18369073/",
+      "topicPreviewUrl": "/year5/maths/ac9m5n08-check-and-explain-the-reasonableness-of-solutions-to-problems/"
+    },
+    {
+      "productId": "18404544",
+      "code": "AC9M5M04",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5AnglesTeachingSlides139SlidesProtractorSkillsAC9M5M0418404544.pdf",
+        "sha256": "4b4b42621bdbaf3559bb8eec3a7906af0f237314ae0c672ed4f7fb30f7335211",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 139
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18404544/preview-02.webp",
+          "alt": "AC9M5M04 resource preview: Estimate a turned wider angle",
+          "caption": "Estimate a turned wider angle",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18404544/preview-03.webp",
+          "alt": "AC9M5M04 resource preview: Measure from the right-pointing arm",
+          "caption": "Measure from the right-pointing arm",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18404544/preview-04.webp",
+          "alt": "AC9M5M04 resource preview: Guided try: measure and name an angle",
+          "caption": "Guided try: measure and name an angle",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18404544/",
+      "topicPreviewUrl": "/year5/maths/ac9m5m04-estimate-construct-and-measure-angles-in-degrees-using/"
+    },
+    {
+      "productId": "18403595",
+      "code": "AC9M5M03",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear51224HourTimeTeachingSlides129SlidesAC9M5M0318403595.pdf",
+        "sha256": "be7f6f2cf28f8d8722a5bee95deea8b9254f8e453f9ec1e9ab8f22ba6d7aaac1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 129
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18403595/preview-02.webp",
+          "alt": "AC9M5M03 resource preview: Compare 12-hour and 24-hour time systems",
+          "caption": "Compare 12-hour and 24-hour time systems",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18403595/preview-03.webp",
+          "alt": "AC9M5M03 resource preview: Read a clock at night close to 12",
+          "caption": "Read a clock at night close to 12",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18403595/preview-09.webp",
+          "alt": "AC9M5M03 resource preview: Investigate an airport timetable",
+          "caption": "Investigate an airport timetable",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18403595/",
+      "topicPreviewUrl": "/year5/maths/ac9m5m03-12-and-24-hour-time-systems-and-solve-practical-problems/"
+    },
+    {
+      "productId": "18402013",
+      "code": "AC9M5M02",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5PerimeterAreaTeachingSlides131SlidesAC9M5M0218402013.pdf",
+        "sha256": "6221b3537bec633abb5afda8c06a030c78fde948e932b45c8d06a1ed0d89a424",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 131
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18402013/preview-02.webp",
+          "alt": "AC9M5M02 resource preview: Calculate rectangle perimeter two ways",
+          "caption": "Calculate rectangle perimeter two ways",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18402013/preview-04.webp",
+          "alt": "AC9M5M02 resource preview: Find an L-shaped panel area two ways",
+          "caption": "Find an L-shaped panel area two ways",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18402013/preview-09.webp",
+          "alt": "AC9M5M02 resource preview: Trace a palm and estimate its area",
+          "caption": "Trace a palm and estimate its area",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18402013/",
+      "topicPreviewUrl": "/year5/maths/ac9m5m02-solve-practical-problems-involving-the-perimeter-and-area-of/"
+    },
+    {
+      "productId": "18400116",
+      "code": "AC9M5M01",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5MetricMeasurementTeachingSlides105SlidesAC9M5M0118400116.pdf",
+        "sha256": "8ca1deebde21b6572c5b08bba3004e49ccc48abbb14883e0d90c8a04060035b6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 105
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18400116/preview-02.webp",
+          "alt": "AC9M5M01 resource preview: Choose a suitable mass scale",
+          "caption": "Choose a suitable mass scale",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18400116/preview-03.webp",
+          "alt": "AC9M5M01 resource preview: Measure length without starting at zero",
+          "caption": "Measure length without starting at zero",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18400116/preview-05.webp",
+          "alt": "AC9M5M01 resource preview: Guided try: read a liquid scale",
+          "caption": "Guided try: read a liquid scale",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18400116/",
+      "topicPreviewUrl": "/year5/maths/ac9m5m01-choose-appropriate-metric-units-when-measuring-the-length-mass/"
+    },
+    {
+      "productId": "18398219",
+      "code": "AC9M5A02",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5UnknownValuesMultiplicationDivision123SlidesAC9M5A0218398219.pdf",
+        "sha256": "f7500f0f43d3ae01991bfb6c4610e0e94c081d8a2b37da303275648259296372",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 123
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18398219/preview-02.webp",
+          "alt": "AC9M5A02 resource preview: Find an unknown factor using equal packets",
+          "caption": "Find an unknown factor using equal packets",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18398219/preview-07.webp",
+          "alt": "AC9M5A02 resource preview: Split the rows of an array",
+          "caption": "Split the rows of an array",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18398219/preview-09.webp",
+          "alt": "AC9M5A02 resource preview: Make both sides of an equation the same value",
+          "caption": "Make both sides of an equation the same value",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18398219/",
+      "topicPreviewUrl": "/year5/maths/ac9m5a02-find-unknown-values-in-numerical-equations-involving/"
+    },
+    {
+      "productId": "18414393",
+      "code": "AC9M5SP01",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5ObjectsNetsTeachingSlides162SlidesAC9M5SP0118414393.pdf",
+        "sha256": "3255de71552ec3d99a537b6c42a33f95624a09374f4881b567c21f86381cae2e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 162
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18414393/preview-02.webp",
+          "alt": "AC9M5SP01 resource preview: Count faces, edges and vertices of a prism",
+          "caption": "Count faces, edges and vertices of a prism",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18414393/preview-04.webp",
+          "alt": "AC9M5SP01 resource preview: Follow the cube net fold one stage at a time",
+          "caption": "Follow the cube net fold one stage at a time",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18414393/preview-06.webp",
+          "alt": "AC9M5SP01 resource preview: Guided try: repair a pentagonal-prism net",
+          "caption": "Guided try: repair a pentagonal-prism net",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18414393/",
+      "topicPreviewUrl": "/year5/maths/ac9m5sp01-connect-objects-to-their-nets-and-build-objects-from-their/"
+    },
+    {
+      "productId": "18415282",
+      "code": "AC9M5SP02",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5CoordinatesMovementTeachingSlides119SlidesAC9M5SP0218415282.pdf",
+        "sha256": "b8cebcf595dd8672a4904668248d18eee4603e126a06eaa5d0bce84680667cec",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 119
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18415282/preview-02.webp",
+          "alt": "AC9M5SP02 resource preview: Build a coordinate grid and mark points",
+          "caption": "Build a coordinate grid and mark points",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18415282/preview-04.webp",
+          "alt": "AC9M5SP02 resource preview: Find the missing corner",
+          "caption": "Find the missing corner",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18415282/preview-08.webp",
+          "alt": "AC9M5SP02 resource preview: Guided try: route with blocks",
+          "caption": "Guided try: route with blocks",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18415282/",
+      "topicPreviewUrl": "/year5/maths/ac9m5sp02-construct-a-grid-coordinate-system-that-uses-coordinates-to/"
+    },
+    {
+      "productId": "18416989",
+      "code": "AC9M5SP03",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5TransformationsSymmetryTeachingSlides134SlidesAC9M5SP0318416989.pdf",
+        "sha256": "594ef7682e967087bd3d0ecdd49b8143efef2d01583b971cb75b2d6d900c0daa",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 134
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18416989/preview-02.webp",
+          "alt": "AC9M5SP03 resource preview: Translate a triangle on a grid",
+          "caption": "Translate a triangle on a grid",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18416989/preview-03.webp",
+          "alt": "AC9M5SP03 resource preview: Reflect a quadrilateral",
+          "caption": "Reflect a quadrilateral",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18416989/preview-04.webp",
+          "alt": "AC9M5SP03 resource preview: Rotate around a pivot outside the shape",
+          "caption": "Rotate around a pivot outside the shape",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18416989/",
+      "topicPreviewUrl": "/year5/maths/ac9m5sp03-and-perform-translations-reflections-and-rotations-of-shapes/"
+    },
+    {
+      "productId": "18418129",
+      "code": "AC9M5ST01",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5DataStatisticsTeachingSlides123SlidesAC9M5ST0118418129.pdf",
+        "sha256": "71c7d9260d77b88bd6fef31139f6faade4c55ef6b1f8c2dff73a51b2e37cff12",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 123
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18418129/preview-02.webp",
+          "alt": "AC9M5ST01 resource preview: Classify data from a craft club",
+          "caption": "Classify data from a craft club",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18418129/preview-04.webp",
+          "alt": "AC9M5ST01 resource preview: Build a frequency table and dot plot",
+          "caption": "Build a frequency table and dot plot",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18418129/preview-09.webp",
+          "alt": "AC9M5ST01 resource preview: Compare two groups using dot plots",
+          "caption": "Compare two groups using dot plots",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18418129/",
+      "topicPreviewUrl": "/year5/maths/ac9m5st01-acquire-validate-and-represent-data-for-nominal-and-ordinal/"
+    },
+    {
+      "productId": "18419291",
+      "code": "AC9M5ST02",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5LineGraphsTeachingSlides144SlidesAC9M5ST0218419291.pdf",
+        "sha256": "801e47028badfbabd1490293a84be29c152031fc05358fb1ee4828be077ddecf",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 144
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18419291/preview-02.webp",
+          "alt": "AC9M5ST02 resource preview: Read a fictional temperature line graph",
+          "caption": "Read a fictional temperature line graph",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18419291/preview-04.webp",
+          "alt": "AC9M5ST02 resource preview: Interpret seedling height over time",
+          "caption": "Interpret seedling height over time",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18419291/preview-07.webp",
+          "alt": "AC9M5ST02 resource preview: Compare two flower stems on a graph",
+          "caption": "Compare two flower stems on a graph",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18419291/",
+      "topicPreviewUrl": "/year5/maths/ac9m5st02-interpret-line-graphs-representing-change-over-time-discuss-the/"
+    },
+    {
+      "productId": "18421937",
+      "code": "AC9M5ST03",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5StatisticalInvestigationsTeachingSlides130SlidesAC9M5ST0318421937.pdf",
+        "sha256": "d7afe9eb8cdf5d737f41bd6623616fd1fc750a3114bc9b21d675eb3a4e326c8a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 130
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18421937/preview-02.webp",
+          "alt": "AC9M5ST03 resource preview: Choose a question that needs data records",
+          "caption": "Choose a question that needs data records",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18421937/preview-03.webp",
+          "alt": "AC9M5ST03 resource preview: Tally shapes and calculate frequencies",
+          "caption": "Tally shapes and calculate frequencies",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18421937/preview-10.webp",
+          "alt": "AC9M5ST03 resource preview: Plan and pilot a survey investigation",
+          "caption": "Plan and pilot a survey investigation",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18421937/",
+      "topicPreviewUrl": "/year5/maths/ac9m5st03-plan-and-conduct-statistical-investigations-by-posing-questions/"
+    },
+    {
+      "productId": "18423001",
+      "code": "AC9M5P01",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5ProbabilityTeachingSlidesEquallyLikelyOutcomesAC9M5P0118423001.pdf",
+        "sha256": "1909ca4dbd530e3c995c24c5b0257fc9784c6611405523f2d70ab491abf16902",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 107
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18423001/preview-02.webp",
+          "alt": "AC9M5P01 resource preview: Identify outcomes from marks and IDs",
+          "caption": "Identify outcomes from marks and IDs",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18423001/preview-03.webp",
+          "alt": "AC9M5P01 resource preview: Compare unequal spinner probabilities",
+          "caption": "Compare unequal spinner probabilities",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18423001/preview-08.webp",
+          "alt": "AC9M5P01 resource preview: Represent all 36 ordered pairs",
+          "caption": "Represent all 36 ordered pairs",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18423001/",
+      "topicPreviewUrl": "/year5/maths/ac9m5p01-list-the-possible-outcomes-of-chance-experiments-involving/"
+    },
+    {
+      "productId": "18432059",
+      "code": "AC9M5P02",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoYear5ProbabilityTeachingSlidesChanceExperimentsAC9M5P02127Slides18432059.pdf",
+        "sha256": "3841f525c035527ab11b20a8b60ef446dbbe2d40bf5be94071dc65a4fc458ae1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 127
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18432059/preview-02.webp",
+          "alt": "AC9M5P02 resource preview: Count a replacement-draw log",
+          "caption": "Count a replacement-draw log",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18432059/preview-05.webp",
+          "alt": "AC9M5P02 resource preview: Compare equal regions with repeated labels",
+          "caption": "Compare equal regions with repeated labels",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18432059/preview-09.webp",
+          "alt": "AC9M5P02 resource preview: Record every trial of a practical chance experiment",
+          "caption": "Record every trial of a practical chance experiment",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18432059/",
+      "topicPreviewUrl": "/year5/maths/ac9m5p02-conduct-repeated-chance-experiments-including-those-with-and/"
+    },
+    {
+      "productId": "18350125",
+      "code": "AC9M5N04",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "SkillrHub_AC9M5N04_Product_Preview.pdf",
+        "sha256": "99c27ca3882a60a607164e72db5488e8f32319c8a259f845128b2a676ff7d4a7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 101,
+        "sourceOrigin": "seller-owned OneDrive promotional PDF",
+        "nativeListingCoverSha256": "20d0c2a9f4a79fde6fc9f0f20dc988959b26e943d8bcf186eb97fa648ddf83e5"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18350125/preview-04.webp",
+          "alt": "AC9M5N04 resource preview: Read an exact hundred grid",
+          "caption": "Read an exact hundred grid",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18350125/preview-06.webp",
+          "alt": "AC9M5N04 resource preview: Explain equivalent fractions out of 100",
+          "caption": "Explain equivalent fractions out of 100",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18350125/preview-08.webp",
+          "alt": "AC9M5N04 resource preview: Compare equivalent percentage and fraction forms",
+          "caption": "Compare equivalent percentage and fraction forms",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18350125/",
+      "topicPreviewUrl": "/year5/maths/ac9m5n04-that-100-represents-the-complete-whole-and-use-percentages-to/"
+    },
+    {
+      "productId": "18338128",
+      "code": "AC9M5N04",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5PercentagesDecimalsFractionsWorksheetsAC9M5N018338128.pdf",
+        "sha256": "12832aca77820b918945e847c1f0fc745f728daf4d6795de38dd5b5df4adc899",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 80
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18338128/preview-06.webp",
+          "alt": "AC9M5N04 resource preview: Read and shade hundred grids",
+          "caption": "Read and shade hundred grids",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18338128/preview-07.webp",
+          "alt": "AC9M5N04 resource preview: Interpret percentages on a hundred grid",
+          "caption": "Interpret percentages on a hundred grid",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18338128/preview-08.webp",
+          "alt": "AC9M5N04 resource preview: Connect percentage, decimal and fraction notation",
+          "caption": "Connect percentage, decimal and fraction notation",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18338128/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18320867",
+      "code": "AC9M5N01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5DecimalPlaceValueWorksheetsCompareOrderDecimalsAC9M5N0118320867.pdf",
+        "sha256": "24af5868e4a229ab24f8b4a7f90b9de61565ba83c94658448aa75b5a8410a5a5",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 89
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18320867/preview-05.webp",
+          "alt": "AC9M5N01 resource preview: Keep the whole fixed when modelling decimals",
+          "caption": "Keep the whole fixed when modelling decimals",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18320867/preview-06.webp",
+          "alt": "AC9M5N01 resource preview: Construct a useful decimal number line",
+          "caption": "Construct a useful decimal number line",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18320867/preview-08.webp",
+          "alt": "AC9M5N01 resource preview: Practise number lines and decimal scales",
+          "caption": "Practise number lines and decimal scales",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18320867/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18336432",
+      "code": "AC9M5N03",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5ComparingOrderingFractionsWorksheetsAC9M5N0318336432.pdf",
+        "sha256": "552443cb48e4b038ec76c88cec6d13e048dbfd9ddbc7c9eebdcd55653f8a23c3",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 81
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18336432/preview-05.webp",
+          "alt": "AC9M5N03 resource preview: Follow equivalent-fraction patterns",
+          "caption": "Follow equivalent-fraction patterns",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18336432/preview-06.webp",
+          "alt": "AC9M5N03 resource preview: Compare fractions with visual models",
+          "caption": "Compare fractions with visual models",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18336432/preview-07.webp",
+          "alt": "AC9M5N03 resource preview: Practise comparing related denominators",
+          "caption": "Practise comparing related denominators",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18336432/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18351700",
+      "code": "AC9M5N10",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5FactorsMultiplesAlgorithmsWorksheetsAC9M5N1018351700.pdf",
+        "sha256": "64caffcf9501147317d4b607fb8ce2954f2bd49e9dc69dbeceb8afcecc5e8138",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 117
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18351700/preview-05.webp",
+          "alt": "AC9M5N10 resource preview: Use a decision to choose the next algorithm step",
+          "caption": "Use a decision to choose the next algorithm step",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18351700/preview-07.webp",
+          "alt": "AC9M5N10 resource preview: Digit sums for divisibility by 3 and 9",
+          "caption": "Digit sums for divisibility by 3 and 9",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18351700/preview-08.webp",
+          "alt": "AC9M5N10 resource preview: Practise divisibility tests",
+          "caption": "Practise divisibility tests",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18351700/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18349570",
+      "code": "AC9M5N07",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5DivisionRemaindersWorksheetsAC9M5N0718349570.pdf",
+        "sha256": "b94da47e6a1127aca4a0aa3348fc2a6f36e36e6f7012e89bc7263be5ba192078",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 117
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18349570/preview-06.webp",
+          "alt": "AC9M5N07 resource preview: Model short division with exchanges",
+          "caption": "Model short division with exchanges",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18349570/preview-07.webp",
+          "alt": "AC9M5N07 resource preview: Practise division with visual groups",
+          "caption": "Practise division with visual groups",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18349570/preview-08.webp",
+          "alt": "AC9M5N07 resource preview: Investigate and record a division result",
+          "caption": "Investigate and record a division result",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18349570/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18348818",
+      "code": "AC9M5N06",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5MultiplicationStrategiesWorksheetsAC9M5N0618348818.pdf",
+        "sha256": "22a5a5f9cbbedd02f165d105db908c740caa28c773e71941b24200a24f5968f4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 101
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18348818/preview-06.webp",
+          "alt": "AC9M5N06 resource preview: Connect multiplication grids and long multiplication",
+          "caption": "Connect multiplication grids and long multiplication",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18348818/preview-07.webp",
+          "alt": "AC9M5N06 resource preview: Practise using a multiplication grid",
+          "caption": "Practise using a multiplication grid",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18348818/preview-08.webp",
+          "alt": "AC9M5N06 resource preview: Record a calculator investigation",
+          "caption": "Record a calculator investigation",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18348818/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18347242",
+      "code": "AC9M5N05",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5AddSubtractFractionsWorksheetsAC9M5N0518347242.pdf",
+        "sha256": "b0be9ef211598d4b9592283f0e137ca17f68b2e375154c75dc612d1117c96f43",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 89
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18347242/preview-06.webp",
+          "alt": "AC9M5N05 resource preview: Rename fractions into equal-sized parts",
+          "caption": "Rename fractions into equal-sized parts",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18347242/preview-07.webp",
+          "alt": "AC9M5N05 resource preview: Practise fraction addition with visual models",
+          "caption": "Practise fraction addition with visual models",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18347242/preview-08.webp",
+          "alt": "AC9M5N05 resource preview: Show fractional hours on a clock",
+          "caption": "Show fractional hours on a clock",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18347242/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18336064",
+      "code": "AC9M5N02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5FactorsMultiplesDivisibilityWorksheetsAC9M5N0218336064.pdf",
+        "sha256": "257594e2832b83d4905c9782844bb4f2d96bf3a702e69cd753c855f3873b4936",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 71
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18336064/preview-05.webp",
+          "alt": "AC9M5N02 resource preview: Combine corresponding groups",
+          "caption": "Combine corresponding groups",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18336064/preview-06.webp",
+          "alt": "AC9M5N02 resource preview: Find every rectangle for a product",
+          "caption": "Find every rectangle for a product",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18336064/preview-07.webp",
+          "alt": "AC9M5N02 resource preview: Select and use a divisor test",
+          "caption": "Select and use a divisor test",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18336064/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18368437",
+      "code": "AC9M5A01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoCreateacompleteeditable169PowerPointforSkillrHubusingALLtheteaching18368437.pdf",
+        "sha256": "80f89363111776d7385341c7f953bc7fb60a1569d10bd9a100343221732343a1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 92
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18368437/preview-05.webp",
+          "alt": "AC9M5A01 resource preview: Connect inverse operations with an array",
+          "caption": "Connect inverse operations with an array",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18368437/preview-06.webp",
+          "alt": "AC9M5A01 resource preview: Model a multiplication and division fact family",
+          "caption": "Model a multiplication and division fact family",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18368437/preview-07.webp",
+          "alt": "AC9M5A01 resource preview: Explain why a fact family works",
+          "caption": "Explain why a fact family works",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18368437/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18397407",
+      "code": "AC9M5SP02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5CoordinatesGridReferencesWorksheetsPlottingPointsAC9M5SP0218397407.pdf",
+        "sha256": "0965abb5662e052d9647492369cbcae3aa1cc64457e70eb6302b8d4a2e93e0fc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 101
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18397407/preview-04.webp",
+          "alt": "AC9M5SP02 resource preview: Read a grid and ordered pairs",
+          "caption": "Read a grid and ordered pairs",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18397407/preview-05.webp",
+          "alt": "AC9M5SP02 resource preview: Model axes and origin",
+          "caption": "Model axes and origin",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18397407/preview-07.webp",
+          "alt": "AC9M5SP02 resource preview: Practise plotting points",
+          "caption": "Practise plotting points",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18397407/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18396908",
+      "code": "AC9M5SP01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear53DObjectsandNetsWorksheetsPrismsPyramidsCubesAC9M5SP0118396908.pdf",
+        "sha256": "9b7047e3d5ca810b98dc27fa6b6aa902c927b3e32afa59d148d7edbcf9f9c1bd",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18396908/preview-03.webp",
+          "alt": "AC9M5SP01 resource preview: Learn the concepts of faces, edges, vertices and nets",
+          "caption": "Learn the concepts of faces, edges, vertices and nets",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18396908/preview-04.webp",
+          "alt": "AC9M5SP01 resource preview: Explore cube nets",
+          "caption": "Explore cube nets",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18396908/preview-06.webp",
+          "alt": "AC9M5SP01 resource preview: Practise recognising nets",
+          "caption": "Practise recognising nets",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18396908/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18396603",
+      "code": "AC9M5M04",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5AnglesWorksheetsMeasureEstimateConstructAnglesAC9M5M0418396603.pdf",
+        "sha256": "402f149ed9d9d4b0211646e042583503ed415c8f1ce6db48f2d8fd7193897475",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 98
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18396603/preview-05.webp",
+          "alt": "AC9M5M04 resource preview: Model reflex angles and full turns",
+          "caption": "Model reflex angles and full turns",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18396603/preview-06.webp",
+          "alt": "AC9M5M04 resource preview: Check reasonable geometry",
+          "caption": "Check reasonable geometry",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18396603/preview-07.webp",
+          "alt": "AC9M5M04 resource preview: Practise angle measurement and classification",
+          "caption": "Practise angle measurement and classification",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18396603/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18386679",
+      "code": "AC9M5M03",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5TimeWorksheets12Hour24HourTimeTimetablesAC9M5M0318386679.pdf",
+        "sha256": "fd14193dc8d4975e82d3fcd10bc66203b24223a5f4725aa6adbfb7421825a2b1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 92
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18386679/preview-03.webp",
+          "alt": "AC9M5M03 resource preview: Time-system vocabulary and clock faces",
+          "caption": "Time-system vocabulary and clock faces",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18386679/preview-04.webp",
+          "alt": "AC9M5M03 resource preview: Model after-midday time",
+          "caption": "Model after-midday time",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18386679/preview-06.webp",
+          "alt": "AC9M5M03 resource preview: Practise converting time notation",
+          "caption": "Practise converting time notation",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18386679/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18386305",
+      "code": "AC9M5M01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5MetricMeasurementWorksheetsLengthMassCapacityAC9M5M0118386305.pdf",
+        "sha256": "8545141acb6b09d0885bb451c19f0d872bfe638f0af6d666549c165c22ace3ad",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 94
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18386305/preview-03.webp",
+          "alt": "AC9M5M01 resource preview: Select an appropriate unit for length",
+          "caption": "Select an appropriate unit for length",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18386305/preview-05.webp",
+          "alt": "AC9M5M01 resource preview: Relate kilograms to grams",
+          "caption": "Relate kilograms to grams",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18386305/preview-07.webp",
+          "alt": "AC9M5M01 resource preview: Practise measuring and converting units",
+          "caption": "Practise measuring and converting units",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18386305/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18383432",
+      "code": "AC9M5A02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5MissingNumberEquationsWorksheetsAC9M5A02MultiplicationDivision18383432.pdf",
+        "sha256": "2cd07c8187c6e5c63665b73d54625f011a5ebbe54c66f67bac5df75196524d76",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 98
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18383432/preview-04.webp",
+          "alt": "AC9M5A02 resource preview: Find an unknown factor from a product",
+          "caption": "Find an unknown factor from a product",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18383432/preview-05.webp",
+          "alt": "AC9M5A02 resource preview: Find a missing divisor",
+          "caption": "Find a missing divisor",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18383432/preview-07.webp",
+          "alt": "AC9M5A02 resource preview: Practise missing-number problems",
+          "caption": "Practise missing-number problems",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18383432/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18402168",
+      "code": "AC9M5M02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5PerimeterAreaWorksheets90Practice15TestAC9M5M0218402168.pdf",
+        "sha256": "a5e4c3c94f3bf3ed43b924d22b8f323b77aa703545fe9dfb06d30cafe0971f59",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18402168/preview-04.webp",
+          "alt": "AC9M5M02 resource preview: Model square perimeter",
+          "caption": "Model square perimeter",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18402168/preview-05.webp",
+          "alt": "AC9M5M02 resource preview: Split a composite area",
+          "caption": "Split a composite area",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18402168/preview-06.webp",
+          "alt": "AC9M5M02 resource preview: Practise rectangle perimeters",
+          "caption": "Practise rectangle perimeters",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18402168/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18350048",
+      "code": "AC9M5N08",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5EstimationRoundingWorksheetsAC9M5N0818350048.pdf",
+        "sha256": "61b0c08f0c9fd602603229365b1741f79569292d4460211b9abee2ba08fe2373",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 98
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18350048/preview-06.webp",
+          "alt": "AC9M5N08 resource preview: Change one operand to estimate",
+          "caption": "Change one operand to estimate",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18350048/preview-07.webp",
+          "alt": "AC9M5N08 resource preview: Practise estimating costs and checking reasonableness",
+          "caption": "Practise estimating costs and checking reasonableness",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18350048/preview-08.webp",
+          "alt": "AC9M5N08 resource preview: Record and compare estimates and calculator results",
+          "caption": "Record and compare estimates and calculator results",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18350048/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18351376",
+      "code": "AC9M5N09",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5MathematicalModellingWorksheetsAC9M5N0918351376.pdf",
+        "sha256": "331b4e88988fa1fb42f3ad5343b23108703ce21bf917400221b6b150bea9a216",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 102
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18351376/preview-05.webp",
+          "alt": "AC9M5N09 resource preview: Connect mathematical models to everyday problems",
+          "caption": "Connect mathematical models to everyday problems",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18351376/preview-07.webp",
+          "alt": "AC9M5N09 resource preview: Model equal groups and arrays",
+          "caption": "Model equal groups and arrays",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18351376/preview-08.webp",
+          "alt": "AC9M5N09 resource preview: Practise interpreting division situations",
+          "caption": "Practise interpreting division situations",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18351376/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18397652",
+      "code": "AC9M5SP03",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5TransformationsSymmetryWorksheetsTranslationReflectionRotation18397652.pdf",
+        "sha256": "af7c3f4b2c75e53c8b70f9d0c5088028f79e0a1413bcc68b73722cbebd40b11f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 103
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18397652/preview-04.webp",
+          "alt": "AC9M5SP03 resource preview: Explore transformations on a grid",
+          "caption": "Explore transformations on a grid",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18397652/preview-05.webp",
+          "alt": "AC9M5SP03 resource preview: Model a slide on a grid",
+          "caption": "Model a slide on a grid",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18397652/preview-06.webp",
+          "alt": "AC9M5SP03 resource preview: Mirror a triangle across a line",
+          "caption": "Mirror a triangle across a line",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18397652/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18397892",
+      "code": "AC9M5ST01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5DataStatisticsWorksheetsFrequencyTablesModeGraphsAC9M5ST018397892.pdf",
+        "sha256": "1890bc356683fee90bfd64e12ba8bd8717481648035290fd893b584ee427b921",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 102
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18397892/preview-04.webp",
+          "alt": "AC9M5ST01 resource preview: Learn categories and frequency with a bar graph",
+          "caption": "Learn categories and frequency with a bar graph",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18397892/preview-05.webp",
+          "alt": "AC9M5ST01 resource preview: Identify nominal data",
+          "caption": "Identify nominal data",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18397892/preview-09.webp",
+          "alt": "AC9M5ST01 resource preview: Practise representing data",
+          "caption": "Practise representing data",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18397892/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18398220",
+      "code": "AC9M5ST02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5LineGraphsWorksheetsChangeOverTimeTrendsDataAC9M5ST0218398220.pdf",
+        "sha256": "aad8747b4ed73fbe91dec9b6acbc42851742a19716e2ca37ef95d6721a7c7afb",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 123
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18398220/preview-04.webp",
+          "alt": "AC9M5ST02 resource preview: Read a line graph",
+          "caption": "Read a line graph",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18398220/preview-05.webp",
+          "alt": "AC9M5ST02 resource preview: Read and interpret the graph title",
+          "caption": "Read and interpret the graph title",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18398220/preview-07.webp",
+          "alt": "AC9M5ST02 resource preview: Practise interpreting change over time",
+          "caption": "Practise interpreting change over time",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18398220/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18398427",
+      "code": "AC9M5ST03",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5StatisticalInvestigationsWorksheetsSurveysDataGraphsAC9M5ST0318398427.pdf",
+        "sha256": "c14303d65a61b290f6307c17a853f8de56ef737aee61a365d6b469db3b7fce01",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 102
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18398427/preview-04.webp",
+          "alt": "AC9M5ST03 resource preview: Follow the statistical investigation cycle",
+          "caption": "Follow the statistical investigation cycle",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18398427/preview-05.webp",
+          "alt": "AC9M5ST03 resource preview: Plan an answerable inquiry",
+          "caption": "Plan an answerable inquiry",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18398427/preview-06.webp",
+          "alt": "AC9M5ST03 resource preview: Plan a fair observation",
+          "caption": "Plan a fair observation",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18398427/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18398846",
+      "code": "AC9M5P01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5ChanceProbabilityWorksheetsEquallyLikelyOutcomesAC9M5P0118398846.pdf",
+        "sha256": "7004d4a77e107fa1116b144fc3919991365446cbf6f3a22704ea6e7e7d0328a0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18398846/preview-04.webp",
+          "alt": "AC9M5P01 resource preview: Explore likelihood and equally likely outcomes",
+          "caption": "Explore likelihood and equally likely outcomes",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18398846/preview-05.webp",
+          "alt": "AC9M5P01 resource preview: Identify the completeness of a sample space",
+          "caption": "Identify the completeness of a sample space",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18398846/preview-09.webp",
+          "alt": "AC9M5P01 resource preview: Practise comparing outcomes on spinners",
+          "caption": "Practise comparing outcomes on spinners",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18398846/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18399481",
+      "code": "AC9M5P02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear5ChanceProbabilityWorksheetsRepeatedExperimentsAC9M5P0218399481.pdf",
+        "sha256": "f21fe62d20a67ca835a8b1b5ea66414ea2771a5bb18f53ce9160aa7e971d23f5",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 102
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18399481/preview-04.webp",
+          "alt": "AC9M5P02 resource preview: Record and interpret outcomes",
+          "caption": "Record and interpret outcomes",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18399481/preview-05.webp",
+          "alt": "AC9M5P02 resource preview: Explore repetitions of a chance experiment",
+          "caption": "Explore repetitions of a chance experiment",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18399481/preview-09.webp",
+          "alt": "AC9M5P02 resource preview: Plan an investigation with dice and frequency",
+          "caption": "Plan an investigation with dice and frequency",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18399481/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18351957",
+      "code": "AC9M5N06",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5MultiplicationStrategiesTeachingSlidesAC9M5N06116Slides18351907.pdf",
+        "sha256": "6d9c9c2ed8a7c4efe8c1420f390316fd24dfbb9bf9a9657c55a84a00c3dcbb13",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 116
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18351907/preview-04.webp",
+          "alt": "Included resource: AC9M5N06 resource preview: Balance factors and preserve area",
+          "caption": "Included resource: Balance factors and preserve area",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18351907/preview-06.webp",
+          "alt": "Included resource: AC9M5N06 resource preview: Connect multiplication grids and written methods",
+          "caption": "Included resource: Connect multiplication grids and written methods",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18351907/preview-12.webp",
+          "alt": "Included resource: AC9M5N06 resource preview: Guided try: record calculator trials",
+          "caption": "Included resource: Guided try: record calculator trials",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18351957/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18351957",
+        "productId": "18351907",
+        "title": "Year 5 Multiplication Strategies Teaching Slides | AC9M5N06",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Multiplication-Strategies-Bundle-Slides-Worksheets-AC9M5N06-18351957",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Multiplication-Strategies-Teaching-Slides-AC9M5N06-18351907",
+        "nativePreviewRoute": "/Preview/Year-5-Multiplication-Strategies-Teaching-Slides-AC9M5N06-116-Slides-18351907",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "6d9c9c2ed8a7c4efe8c1420f390316fd24dfbb9bf9a9657c55a84a00c3dcbb13",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18351474",
+      "code": "AC9M5N05",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5AddingSubtractingFractionsTeachingSlidesAC9M5N05121Slides18351437.pdf",
+        "sha256": "e253145e2c3b9b5970791f793bfab695163d138bd4c56a3642096627f64265dc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 121
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18351437/preview-03.webp",
+          "alt": "Included resource: AC9M5N05 resource preview: Join equal parts of one whole",
+          "caption": "Included resource: Join equal parts of one whole",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18351437/preview-05.webp",
+          "alt": "Included resource: AC9M5N05 resource preview: Rename related fraction units before adding",
+          "caption": "Included resource: Rename related fraction units before adding",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18351437/preview-09.webp",
+          "alt": "Included resource: AC9M5N05 resource preview: Exchange a whole when subtracting fractions",
+          "caption": "Included resource: Exchange a whole when subtracting fractions",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18351474/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18351474",
+        "productId": "18351437",
+        "title": "Year 5 Adding & Subtracting Fractions Teaching Slides | AC9M5N05",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Adding-Subtracting-Fractions-Bundle-Slides-Worksheets-AC9M5N05-18351474",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Adding-Subtracting-Fractions-Teaching-Slides-AC9M5N05-18351437",
+        "nativePreviewRoute": "/Preview/Year-5-Adding-Subtracting-Fractions-Teaching-Slides-AC9M5N05-121-Slides-18351437",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "e253145e2c3b9b5970791f793bfab695163d138bd4c56a3642096627f64265dc",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18350842",
+      "code": "AC9M5N04",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5PercentagesDecimalsFractionsWorksheetsAC9M5N018338128.pdf",
+        "sha256": "12832aca77820b918945e847c1f0fc745f728daf4d6795de38dd5b5df4adc899",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 80
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18338128/preview-06.webp",
+          "alt": "Included resource: AC9M5N04 resource preview: Read and shade hundred grids",
+          "caption": "Included resource: Read and shade hundred grids",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18338128/preview-07.webp",
+          "alt": "Included resource: AC9M5N04 resource preview: Interpret percentages on a hundred grid",
+          "caption": "Included resource: Interpret percentages on a hundred grid",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18338128/preview-08.webp",
+          "alt": "Included resource: AC9M5N04 resource preview: Connect percentage, decimal and fraction notation",
+          "caption": "Included resource: Connect percentage, decimal and fraction notation",
+          "width": 1200,
+          "height": 1757,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18350842/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18350842",
+        "productId": "18338128",
+        "title": "Year 5 Percentages, Decimals & Fractions Worksheets | AC9M5N0",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Percentages-Decimals-Fractions-Bundle-Slides-Worksheets-AC9M5N04-18350842",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Percentages-Decimals-Fractions-Worksheets-AC9M5N0-18338128",
+        "nativePreviewRoute": "/Preview/Year-5-Percentages-Decimals-Fractions-Worksheets-AC9M5N0-18338128",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "12832aca77820b918945e847c1f0fc745f728daf4d6795de38dd5b5df4adc899",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18349171",
+      "code": "AC9M5N03",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5ComparingOrderingFractionsTeachingSlidesAC9M5N03106Slides18348986.pdf",
+        "sha256": "004b4e59f15d6cf564eb3210636dcc633d58b602b9e0ca8c3ae09b62515f542a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 106
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18348986/preview-03.webp",
+          "alt": "Included resource: AC9M5N03 resource preview: Keep the same whole when changing fractional units",
+          "caption": "Included resource: Keep the same whole when changing fractional units",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18348986/preview-07.webp",
+          "alt": "Included resource: AC9M5N03 resource preview: Compare fractions with related denominators",
+          "caption": "Included resource: Compare fractions with related denominators",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18348986/preview-09.webp",
+          "alt": "Included resource: AC9M5N03 resource preview: Guided plotting on aligned number lines",
+          "caption": "Included resource: Guided plotting on aligned number lines",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18349171/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18349171",
+        "productId": "18348986",
+        "title": "Year 5 Comparing & Ordering Fractions Teaching Slides | AC9M5N03",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Comparing-Ordering-Fractions-AC9M5N03-Slides-Worksheets-Bundle-18349171",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Comparing-Ordering-Fractions-Teaching-Slides-AC9M5N03-18348986",
+        "nativePreviewRoute": "/Preview/Year-5-Comparing-Ordering-Fractions-Teaching-Slides-AC9M5N03-106-Slides-18348986",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "004b4e59f15d6cf564eb3210636dcc633d58b602b9e0ca8c3ae09b62515f542a",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18348423",
+      "code": "AC9M5N02",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5FactorsMultiplesDivisibilityTeachingSlidesAC9M5N02107Slides18347682.pdf",
+        "sha256": "2c8c2ded4ea0d119b55dcf4bc7878b7b4bd1ee21c50f4b6c9a953a96d00a7e56",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 107
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18347682/preview-03.webp",
+          "alt": "Included resource: AC9M5N02 resource preview: Use arrays to identify factors and products",
+          "caption": "Included resource: Use arrays to identify factors and products",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18347682/preview-05.webp",
+          "alt": "Included resource: AC9M5N02 resource preview: Compare common factors",
+          "caption": "Included resource: Compare common factors",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18347682/preview-08.webp",
+          "alt": "Included resource: AC9M5N02 resource preview: Guided hands-on divisibility task",
+          "caption": "Included resource: Guided hands-on divisibility task",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18348423/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18348423",
+        "productId": "18347682",
+        "title": "Year 5 Factors, Multiples & Divisibility Teaching Slides | AC9M5N02",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Factors-Multiples-Divisibility-AC9M5N02-Slides-Worksheets-Bundle-18348423",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Factors-Multiples-Divisibility-Teaching-Slides-AC9M5N02-18347682",
+        "nativePreviewRoute": "/Preview/Year-5-Factors-Multiples-Divisibility-Teaching-Slides-AC9M5N02-107-Slides-18347682",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "2c8c2ded4ea0d119b55dcf4bc7878b7b4bd1ee21c50f4b6c9a953a96d00a7e56",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18346963",
+      "code": "AC9M5N01",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5DecimalPlaceValueTeachingSlides85SlidesAC9M5N0118346865.pdf",
+        "sha256": "63a0273579a6fc6592585180d23bd30db30b5dedbb0c066d4c539a8d6cfe6954",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 85
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18346865/preview-03.webp",
+          "alt": "Included resource: AC9M5N01 resource preview: Model decimal place value from the original whole",
+          "caption": "Included resource: Model decimal place value from the original whole",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18346865/preview-07.webp",
+          "alt": "Included resource: AC9M5N01 resource preview: Compare and order decimals",
+          "caption": "Included resource: Compare and order decimals",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18346865/preview-08.webp",
+          "alt": "Included resource: AC9M5N01 resource preview: Construct a thousandths number line",
+          "caption": "Included resource: Construct a thousandths number line",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18346963/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18346963",
+        "productId": "18346865",
+        "title": "Year 5 Decimal Place Value Teaching Slides | AC9M5N01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Decimal-Place-Value-Bundle-Slides-Worksheets-AC9M5N01-18346963",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Decimal-Place-Value-Teaching-Slides-AC9M5N01-18346865",
+        "nativePreviewRoute": "/Preview/Year-5-Decimal-Place-Value-Teaching-Slides-85-Slides-AC9M5N01-18346865",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "63a0273579a6fc6592585180d23bd30db30b5dedbb0c066d4c539a8d6cfe6954",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18367947",
+      "code": "AC9M5N07",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5DivisionRemaindersTeachingSlidesAC9M5N07126Slides18367881.pdf",
+        "sha256": "25e5d5b70558f056cab999788824ed10b42747e1432f5babba13d593a370893a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 126
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18367881/preview-03.webp",
+          "alt": "Included resource: AC9M5N07 resource preview: Connect sharing and grouping",
+          "caption": "Included resource: Connect sharing and grouping",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18367881/preview-06.webp",
+          "alt": "Included resource: AC9M5N07 resource preview: Show written division and exchanges",
+          "caption": "Included resource: Show written division and exchanges",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18367881/preview-08.webp",
+          "alt": "Included resource: AC9M5N07 resource preview: Interpret full groups and enough containers",
+          "caption": "Included resource: Interpret full groups and enough containers",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18367947/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18367947",
+        "productId": "18367881",
+        "title": "Year 5 Division & Remainders Teaching Slides | AC9M5N07",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Division-Remainders-Bundle-Slides-Worksheets-AC9M5N07-18367947",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Division-Remainders-Teaching-Slides-AC9M5N07-18367881",
+        "nativePreviewRoute": "/Preview/Year-5-Division-Remainders-Teaching-Slides-AC9M5N07-126-Slides-18367881",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "25e5d5b70558f056cab999788824ed10b42747e1432f5babba13d593a370893a",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18386726",
+      "code": "AC9M5A01",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5MultiplicationDivisionFactFamiliesSlides102SlidesAC9M5A0118386561.pdf",
+        "sha256": "c9671032a1621f7da5abae2fa03b7c19bf2bac75f6edfec8f487e5877093d7fc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 102
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18386561/preview-03.webp",
+          "alt": "Included resource: AC9M5A01 resource preview: Connect sharing and multiplication",
+          "caption": "Included resource: Connect sharing and multiplication",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18386561/preview-05.webp",
+          "alt": "Included resource: AC9M5A01 resource preview: Develop a complete fact family",
+          "caption": "Included resource: Develop a complete fact family",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18386561/preview-11.webp",
+          "alt": "Included resource: AC9M5A01 resource preview: Guided try: find a missing factor",
+          "caption": "Included resource: Guided try: find a missing factor",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18386726/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18386726",
+        "productId": "18386561",
+        "title": "Year 5 Multiplication & Division Fact Families Slides | AC9M5A01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Multiplication-Division-Fact-Families-Slides-Worksheets-AC9M5A01-18386726",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Multiplication-Division-Fact-Families-Slides-AC9M5A01-18386561",
+        "nativePreviewRoute": "/Preview/Year-5-Multiplication-Division-Fact-Families-Slides-102-Slides-AC9M5A01-18386561",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "c9671032a1621f7da5abae2fa03b7c19bf2bac75f6edfec8f487e5877093d7fc",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18385253",
+      "code": "AC9M5N10",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5AlgorithmsFactorsMultiplesSlides114SlidesAC9M5N1018385059.pdf",
+        "sha256": "13661c404381b7e13cebd41c7c60c7a19a616784efb2c57fa214b0f1046aba3b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 114
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18385059/preview-05.webp",
+          "alt": "Included resource: AC9M5N10 resource preview: Follow both decision paths",
+          "caption": "Included resource: Follow both decision paths",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18385059/preview-06.webp",
+          "alt": "Included resource: AC9M5N10 resource preview: Connect arrays and factor pairs",
+          "caption": "Included resource: Connect arrays and factor pairs",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18385059/preview-10.webp",
+          "alt": "Included resource: AC9M5N10 resource preview: Test a faulty algorithm",
+          "caption": "Included resource: Test a faulty algorithm",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18385253/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18385253",
+        "productId": "18385059",
+        "title": "Year 5 Algorithms, Factors & Multiples Slides | AC9M5N10",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Algorithms-Factors-Multiples-Slides-Worksheets-Bundle-AC9M5N10-18385253",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Algorithms-Factors-Multiples-Slides-AC9M5N10-18385059",
+        "nativePreviewRoute": "/Preview/Year-5-Algorithms-Factors-Multiples-Slides-114-Slides-AC9M5N10-18385059",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "13661c404381b7e13cebd41c7c60c7a19a616784efb2c57fa214b0f1046aba3b",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18369837",
+      "code": "AC9M5N09",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5MathematicalModellingTeachingSlides149SlidesAC9M5N0918369780.pdf",
+        "sha256": "10f29050c046d3af19ab28858e4abec29838c815ab718401dca2047fca250637",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 149
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18369780/preview-03.webp",
+          "alt": "Included resource: AC9M5N09 resource preview: Build multiplicative models with arrays",
+          "caption": "Included resource: Build multiplicative models with arrays",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18369780/preview-07.webp",
+          "alt": "Included resource: AC9M5N09 resource preview: Compare exact unit prices",
+          "caption": "Included resource: Compare exact unit prices",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18369780/preview-10.webp",
+          "alt": "Included resource: AC9M5N09 resource preview: Plan within a budget",
+          "caption": "Included resource: Plan within a budget",
+          "width": 1200,
+          "height": 1258,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18369837/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18369837",
+        "productId": "18369780",
+        "title": "Year 5 Mathematical Modelling Teaching Slides | AC9M5N09",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Mathematical-Modelling-Bundle-Slides-Worksheets-AC9M5N09-18369837",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Mathematical-Modelling-Teaching-Slides-AC9M5N09-18369780",
+        "nativePreviewRoute": "/Preview/Year-5-Mathematical-Modelling-Teaching-Slides-149-Slides-AC9M5N09-18369780",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "10f29050c046d3af19ab28858e4abec29838c815ab718401dca2047fca250637",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18369131",
+      "code": "AC9M5N08",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5EstimationReasonablenessTeachingSlidesAC9M5N08134Slides18369073.pdf",
+        "sha256": "e285f532a0af9e8eb41b631957f2f3beb10bc765086bc05d4828706143222219",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 134
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18369073/preview-03.webp",
+          "alt": "Included resource: AC9M5N08 resource preview: Round using neighbours and distance",
+          "caption": "Included resource: Round using neighbours and distance",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18369073/preview-09.webp",
+          "alt": "Included resource: AC9M5N08 resource preview: Choose compatible numbers for division",
+          "caption": "Included resource: Choose compatible numbers for division",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18369073/preview-11.webp",
+          "alt": "Included resource: AC9M5N08 resource preview: Round an Australian cash total",
+          "caption": "Included resource: Round an Australian cash total",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18369131/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18369131",
+        "productId": "18369073",
+        "title": "Year 5 Estimation & Reasonableness Teaching Slides | AC9M5N08",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Estimation-Reasonableness-Bundle-Slides-Worksheets-AC9M5N08-18369131",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Estimation-Reasonableness-Teaching-Slides-AC9M5N08-18369073",
+        "nativePreviewRoute": "/Preview/Year-5-Estimation-Reasonableness-Teaching-Slides-AC9M5N08-134-Slides-18369073",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "e285f532a0af9e8eb41b631957f2f3beb10bc765086bc05d4828706143222219",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18404601",
+      "code": "AC9M5M04",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5AnglesTeachingSlides139SlidesProtractorSkillsAC9M5M0418404544.pdf",
+        "sha256": "4b4b42621bdbaf3559bb8eec3a7906af0f237314ae0c672ed4f7fb30f7335211",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 139
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18404544/preview-02.webp",
+          "alt": "Included resource: AC9M5M04 resource preview: Estimate a turned wider angle",
+          "caption": "Included resource: Estimate a turned wider angle",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18404544/preview-03.webp",
+          "alt": "Included resource: AC9M5M04 resource preview: Measure from the right-pointing arm",
+          "caption": "Included resource: Measure from the right-pointing arm",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18404544/preview-04.webp",
+          "alt": "Included resource: AC9M5M04 resource preview: Guided try: measure and name an angle",
+          "caption": "Included resource: Guided try: measure and name an angle",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18404601/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18404601",
+        "productId": "18404544",
+        "title": "Year 5 Angles Teaching Slides | Protractor Skills | AC9M5M04",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Angles-Bundle-Protractor-Skills-Slides-Worksheets-AC9M5M04-18404601",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Angles-Teaching-Slides-Protractor-Skills-AC9M5M04-18404544",
+        "nativePreviewRoute": "/Preview/Year-5-Angles-Teaching-Slides-139-Slides-Protractor-Skills-AC9M5M04-18404544",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "4b4b42621bdbaf3559bb8eec3a7906af0f237314ae0c672ed4f7fb30f7335211",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18403954",
+      "code": "AC9M5M03",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear51224HourTimeTeachingSlides129SlidesAC9M5M0318403595.pdf",
+        "sha256": "be7f6f2cf28f8d8722a5bee95deea8b9254f8e453f9ec1e9ab8f22ba6d7aaac1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 129
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18403595/preview-02.webp",
+          "alt": "Included resource: AC9M5M03 resource preview: Compare 12-hour and 24-hour time systems",
+          "caption": "Included resource: Compare 12-hour and 24-hour time systems",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18403595/preview-03.webp",
+          "alt": "Included resource: AC9M5M03 resource preview: Read a clock at night close to 12",
+          "caption": "Included resource: Read a clock at night close to 12",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18403595/preview-09.webp",
+          "alt": "Included resource: AC9M5M03 resource preview: Investigate an airport timetable",
+          "caption": "Included resource: Investigate an airport timetable",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18403954/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18403954",
+        "productId": "18403595",
+        "title": "Year 5 12 & 24 Hour Time Teaching Slides | AC9M5M03",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-12-24-Hour-Time-Bundle-Slides-Worksheets-AC9M5M03-18403954",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-12-24-Hour-Time-Teaching-Slides-AC9M5M03-18403595",
+        "nativePreviewRoute": "/Preview/Year-5-12-24-Hour-Time-Teaching-Slides-129-Slides-AC9M5M03-18403595",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "be7f6f2cf28f8d8722a5bee95deea8b9254f8e453f9ec1e9ab8f22ba6d7aaac1",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18402214",
+      "code": "AC9M5M02",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5PerimeterAreaTeachingSlides131SlidesAC9M5M0218402013.pdf",
+        "sha256": "6221b3537bec633abb5afda8c06a030c78fde948e932b45c8d06a1ed0d89a424",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 131
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18402013/preview-02.webp",
+          "alt": "Included resource: AC9M5M02 resource preview: Calculate rectangle perimeter two ways",
+          "caption": "Included resource: Calculate rectangle perimeter two ways",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18402013/preview-04.webp",
+          "alt": "Included resource: AC9M5M02 resource preview: Find an L-shaped panel area two ways",
+          "caption": "Included resource: Find an L-shaped panel area two ways",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18402013/preview-09.webp",
+          "alt": "Included resource: AC9M5M02 resource preview: Trace a palm and estimate its area",
+          "caption": "Included resource: Trace a palm and estimate its area",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18402214/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18402214",
+        "productId": "18402013",
+        "title": "Year 5 Perimeter & Area Teaching Slides | AC9M5M02",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Perimeter-Area-Bundle-Slides-Worksheets-AC9M5M02-18402214",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Perimeter-Area-Teaching-Slides-AC9M5M02-18402013",
+        "nativePreviewRoute": "/Preview/Year-5-Perimeter-Area-Teaching-Slides-131-Slides-AC9M5M02-18402013",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "6221b3537bec633abb5afda8c06a030c78fde948e932b45c8d06a1ed0d89a424",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18400471",
+      "code": "AC9M5M01",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5MetricMeasurementTeachingSlides105SlidesAC9M5M0118400116.pdf",
+        "sha256": "8ca1deebde21b6572c5b08bba3004e49ccc48abbb14883e0d90c8a04060035b6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 105
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18400116/preview-02.webp",
+          "alt": "Included resource: AC9M5M01 resource preview: Choose a suitable mass scale",
+          "caption": "Included resource: Choose a suitable mass scale",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18400116/preview-03.webp",
+          "alt": "Included resource: AC9M5M01 resource preview: Measure length without starting at zero",
+          "caption": "Included resource: Measure length without starting at zero",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18400116/preview-05.webp",
+          "alt": "Included resource: AC9M5M01 resource preview: Guided try: read a liquid scale",
+          "caption": "Included resource: Guided try: read a liquid scale",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18400471/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18400471",
+        "productId": "18400116",
+        "title": "Year 5 Metric Measurement Teaching Slides | AC9M5M01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Metric-Measurement-Bundle-Slides-Worksheets-AC9M5M01-18400471",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Metric-Measurement-Teaching-Slides-AC9M5M01-18400116",
+        "nativePreviewRoute": "/Preview/Year-5-Metric-Measurement-Teaching-Slides-105-Slides-AC9M5M01-18400116",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "8ca1deebde21b6572c5b08bba3004e49ccc48abbb14883e0d90c8a04060035b6",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18398293",
+      "code": "AC9M5A02",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5UnknownValuesMultiplicationDivision123SlidesAC9M5A0218398219.pdf",
+        "sha256": "f7500f0f43d3ae01991bfb6c4610e0e94c081d8a2b37da303275648259296372",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 123
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18398219/preview-02.webp",
+          "alt": "Included resource: AC9M5A02 resource preview: Find an unknown factor using equal packets",
+          "caption": "Included resource: Find an unknown factor using equal packets",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18398219/preview-07.webp",
+          "alt": "Included resource: AC9M5A02 resource preview: Split the rows of an array",
+          "caption": "Included resource: Split the rows of an array",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18398219/preview-09.webp",
+          "alt": "Included resource: AC9M5A02 resource preview: Make both sides of an equation the same value",
+          "caption": "Included resource: Make both sides of an equation the same value",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18398293/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18398293",
+        "productId": "18398219",
+        "title": "Year 5 Unknown Values Multiplication & Division Slides | AC9M5A02",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Unknown-Values-Multiplication-Division-Slides-Worksheets-AC9M5A02-18398293",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Unknown-Values-Multiplication-Division-Slides-AC9M5A02-18398219",
+        "nativePreviewRoute": "/Preview/Year-5-Unknown-Values-Multiplication-Division-123-Slides-AC9M5A02-18398219",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "f7500f0f43d3ae01991bfb6c4610e0e94c081d8a2b37da303275648259296372",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18432304",
+      "code": "AC9M5N03",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5ComparingOrderingFractionsTeachingSlidesAC9M5N03106Slides18348986.pdf",
+        "sha256": "004b4e59f15d6cf564eb3210636dcc633d58b602b9e0ca8c3ae09b62515f542a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 106
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18348986/preview-03.webp",
+          "alt": "Included resource: AC9M5N03 resource preview: Keep the same whole when changing fractional units",
+          "caption": "Included resource: Keep the same whole when changing fractional units",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18348986/preview-07.webp",
+          "alt": "Included resource: AC9M5N03 resource preview: Compare fractions with related denominators",
+          "caption": "Included resource: Compare fractions with related denominators",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18348986/preview-09.webp",
+          "alt": "Included resource: AC9M5N03 resource preview: Guided plotting on aligned number lines",
+          "caption": "Included resource: Guided plotting on aligned number lines",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18432304/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18432304",
+        "productId": "18348986",
+        "title": "Year 5 Comparing & Ordering Fractions Teaching Slides | AC9M5N03",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/AU-Year-5-Maths-Term-2-Bundle-Slides-Worksheets-6-Topics-18432304",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Comparing-Ordering-Fractions-Teaching-Slides-AC9M5N03-18348986",
+        "nativePreviewRoute": "/Preview/Year-5-Comparing-Ordering-Fractions-Teaching-Slides-AC9M5N03-106-Slides-18348986",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "004b4e59f15d6cf564eb3210636dcc633d58b602b9e0ca8c3ae09b62515f542a",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18432342",
+      "code": "AC9M5SP03",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5TransformationsSymmetryTeachingSlides134SlidesAC9M5SP0318416989.pdf",
+        "sha256": "594ef7682e967087bd3d0ecdd49b8143efef2d01583b971cb75b2d6d900c0daa",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 134
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18416989/preview-02.webp",
+          "alt": "Included resource: AC9M5SP03 resource preview: Translate a triangle on a grid",
+          "caption": "Included resource: Translate a triangle on a grid",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18416989/preview-03.webp",
+          "alt": "Included resource: AC9M5SP03 resource preview: Reflect a quadrilateral",
+          "caption": "Included resource: Reflect a quadrilateral",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18416989/preview-04.webp",
+          "alt": "Included resource: AC9M5SP03 resource preview: Rotate around a pivot outside the shape",
+          "caption": "Included resource: Rotate around a pivot outside the shape",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18432342/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18432342",
+        "productId": "18416989",
+        "title": "Year 5 Transformations & Symmetry Teaching Slides | AC9M5SP03",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/AU-Year-5-Maths-Term-4-Bundle-Slides-Worksheets-6-Topics-18432342",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Transformations-Symmetry-Teaching-Slides-AC9M5SP03-18416989",
+        "nativePreviewRoute": "/Preview/Year-5-Transformations-Symmetry-Teaching-Slides-134-Slides-AC9M5SP03-18416989",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "594ef7682e967087bd3d0ecdd49b8143efef2d01583b971cb75b2d6d900c0daa",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18432318",
+      "code": "AC9M5N08",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5EstimationReasonablenessTeachingSlidesAC9M5N08134Slides18369073.pdf",
+        "sha256": "e285f532a0af9e8eb41b631957f2f3beb10bc765086bc05d4828706143222219",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 134
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18369073/preview-03.webp",
+          "alt": "Included resource: AC9M5N08 resource preview: Round using neighbours and distance",
+          "caption": "Included resource: Round using neighbours and distance",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18369073/preview-09.webp",
+          "alt": "Included resource: AC9M5N08 resource preview: Choose compatible numbers for division",
+          "caption": "Included resource: Choose compatible numbers for division",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18369073/preview-11.webp",
+          "alt": "Included resource: AC9M5N08 resource preview: Round an Australian cash total",
+          "caption": "Included resource: Round an Australian cash total",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18432318/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18432318",
+        "productId": "18369073",
+        "title": "Year 5 Estimation & Reasonableness Teaching Slides | AC9M5N08",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/AU-Year-5-Maths-Term-3-Bundle-Slides-Worksheets-6-Topics-18432318",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Estimation-Reasonableness-Teaching-Slides-AC9M5N08-18369073",
+        "nativePreviewRoute": "/Preview/Year-5-Estimation-Reasonableness-Teaching-Slides-AC9M5N08-134-Slides-18369073",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "e285f532a0af9e8eb41b631957f2f3beb10bc765086bc05d4828706143222219",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18432281",
+      "code": "AC9M5N01",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5DecimalPlaceValueTeachingSlides85SlidesAC9M5N0118346865.pdf",
+        "sha256": "63a0273579a6fc6592585180d23bd30db30b5dedbb0c066d4c539a8d6cfe6954",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 85
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18346865/preview-03.webp",
+          "alt": "Included resource: AC9M5N01 resource preview: Model decimal place value from the original whole",
+          "caption": "Included resource: Model decimal place value from the original whole",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18346865/preview-07.webp",
+          "alt": "Included resource: AC9M5N01 resource preview: Compare and order decimals",
+          "caption": "Included resource: Compare and order decimals",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18346865/preview-08.webp",
+          "alt": "Included resource: AC9M5N01 resource preview: Construct a thousandths number line",
+          "caption": "Included resource: Construct a thousandths number line",
+          "width": 1200,
+          "height": 858,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18432281/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18432281",
+        "productId": "18346865",
+        "title": "Year 5 Decimal Place Value Teaching Slides | AC9M5N01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/AU-Year-5-Maths-Term-1-Bundle-Slides-Worksheets-6-Topics-18432281",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Decimal-Place-Value-Teaching-Slides-AC9M5N01-18346865",
+        "nativePreviewRoute": "/Preview/Year-5-Decimal-Place-Value-Teaching-Slides-85-Slides-AC9M5N01-18346865",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "63a0273579a6fc6592585180d23bd30db30b5dedbb0c066d4c539a8d6cfe6954",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18417060",
+      "code": "AC9M5SP03",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5TransformationsSymmetryTeachingSlides134SlidesAC9M5SP0318416989.pdf",
+        "sha256": "594ef7682e967087bd3d0ecdd49b8143efef2d01583b971cb75b2d6d900c0daa",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 134
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18416989/preview-02.webp",
+          "alt": "Included resource: AC9M5SP03 resource preview: Translate a triangle on a grid",
+          "caption": "Included resource: Translate a triangle on a grid",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18416989/preview-03.webp",
+          "alt": "Included resource: AC9M5SP03 resource preview: Reflect a quadrilateral",
+          "caption": "Included resource: Reflect a quadrilateral",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18416989/preview-04.webp",
+          "alt": "Included resource: AC9M5SP03 resource preview: Rotate around a pivot outside the shape",
+          "caption": "Included resource: Rotate around a pivot outside the shape",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18417060/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18417060",
+        "productId": "18416989",
+        "title": "Year 5 Transformations & Symmetry Teaching Slides | AC9M5SP03",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Transformations-Symmetry-Bundle-Slides-Worksheets-AC9M5SP03-18417060",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Transformations-Symmetry-Teaching-Slides-AC9M5SP03-18416989",
+        "nativePreviewRoute": "/Preview/Year-5-Transformations-Symmetry-Teaching-Slides-134-Slides-AC9M5SP03-18416989",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "594ef7682e967087bd3d0ecdd49b8143efef2d01583b971cb75b2d6d900c0daa",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18432152",
+      "code": "AC9M5P02",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5ProbabilityTeachingSlidesChanceExperimentsAC9M5P02127Slides18432059.pdf",
+        "sha256": "3841f525c035527ab11b20a8b60ef446dbbe2d40bf5be94071dc65a4fc458ae1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 127
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18432059/preview-02.webp",
+          "alt": "Included resource: AC9M5P02 resource preview: Count a replacement-draw log",
+          "caption": "Included resource: Count a replacement-draw log",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18432059/preview-05.webp",
+          "alt": "Included resource: AC9M5P02 resource preview: Compare equal regions with repeated labels",
+          "caption": "Included resource: Compare equal regions with repeated labels",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18432059/preview-09.webp",
+          "alt": "Included resource: AC9M5P02 resource preview: Record every trial of a practical chance experiment",
+          "caption": "Included resource: Record every trial of a practical chance experiment",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18432152/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18432152",
+        "productId": "18432059",
+        "title": "Year 5 Probability Teaching Slides | Chance Experiments | AC9M5P02",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Chance-Experiments-Bundle-Slides-Worksheets-AC9M5P02-18432152",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Probability-Teaching-Slides-Chance-Experiments-AC9M5P02-18432059",
+        "nativePreviewRoute": "/Preview/Year-5-Probability-Teaching-Slides-Chance-Experiments-AC9M5P02-127-Slides-18432059",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "3841f525c035527ab11b20a8b60ef446dbbe2d40bf5be94071dc65a4fc458ae1",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18423055",
+      "code": "AC9M5P01",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5ProbabilityTeachingSlidesEquallyLikelyOutcomesAC9M5P0118423001.pdf",
+        "sha256": "1909ca4dbd530e3c995c24c5b0257fc9784c6611405523f2d70ab491abf16902",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 107
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18423001/preview-02.webp",
+          "alt": "Included resource: AC9M5P01 resource preview: Identify outcomes from marks and IDs",
+          "caption": "Included resource: Identify outcomes from marks and IDs",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18423001/preview-03.webp",
+          "alt": "Included resource: AC9M5P01 resource preview: Compare unequal spinner probabilities",
+          "caption": "Included resource: Compare unequal spinner probabilities",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18423001/preview-08.webp",
+          "alt": "Included resource: AC9M5P01 resource preview: Represent all 36 ordered pairs",
+          "caption": "Included resource: Represent all 36 ordered pairs",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18423055/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18423055",
+        "productId": "18423001",
+        "title": "Year 5 Probability Teaching Slides | Equally Likely Outcomes | AC9M5P01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Probability-Bundle-Slides-Worksheets-AC9M5P01-18423055",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Probability-Teaching-Slides-Equally-Likely-Outcomes-AC9M5P01-18423001",
+        "nativePreviewRoute": "/Preview/Year-5-Probability-Teaching-Slides-Equally-Likely-Outcomes-AC9M5P01--18423001",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "1909ca4dbd530e3c995c24c5b0257fc9784c6611405523f2d70ab491abf16902",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18422122",
+      "code": "AC9M5ST03",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5StatisticalInvestigationsTeachingSlides130SlidesAC9M5ST0318421937.pdf",
+        "sha256": "d7afe9eb8cdf5d737f41bd6623616fd1fc750a3114bc9b21d675eb3a4e326c8a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 130
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18421937/preview-02.webp",
+          "alt": "Included resource: AC9M5ST03 resource preview: Choose a question that needs data records",
+          "caption": "Included resource: Choose a question that needs data records",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18421937/preview-03.webp",
+          "alt": "Included resource: AC9M5ST03 resource preview: Tally shapes and calculate frequencies",
+          "caption": "Included resource: Tally shapes and calculate frequencies",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18421937/preview-10.webp",
+          "alt": "Included resource: AC9M5ST03 resource preview: Plan and pilot a survey investigation",
+          "caption": "Included resource: Plan and pilot a survey investigation",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18422122/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18422122",
+        "productId": "18421937",
+        "title": "Year 5 Statistical Investigations Teaching Slides | AC9M5ST03",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Statistical-Investigations-Bundle-Slides-Worksheets-AC9M5ST03-18422122",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Statistical-Investigations-Teaching-Slides-AC9M5ST03-18421937",
+        "nativePreviewRoute": "/Preview/Year-5-Statistical-Investigations-Teaching-Slides-130-Slides-AC9M5ST03-18421937",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "d7afe9eb8cdf5d737f41bd6623616fd1fc750a3114bc9b21d675eb3a4e326c8a",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18419351",
+      "code": "AC9M5ST02",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5LineGraphsTeachingSlides144SlidesAC9M5ST0218419291.pdf",
+        "sha256": "801e47028badfbabd1490293a84be29c152031fc05358fb1ee4828be077ddecf",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 144
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18419291/preview-02.webp",
+          "alt": "Included resource: AC9M5ST02 resource preview: Read a fictional temperature line graph",
+          "caption": "Included resource: Read a fictional temperature line graph",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18419291/preview-04.webp",
+          "alt": "Included resource: AC9M5ST02 resource preview: Interpret seedling height over time",
+          "caption": "Included resource: Interpret seedling height over time",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18419291/preview-07.webp",
+          "alt": "Included resource: AC9M5ST02 resource preview: Compare two flower stems on a graph",
+          "caption": "Included resource: Compare two flower stems on a graph",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18419351/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18419351",
+        "productId": "18419291",
+        "title": "Year 5 Line Graphs Teaching Slides | AC9M5ST02",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Line-Graphs-Bundle-Slides-Worksheets-AC9M5ST02-18419351",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Line-Graphs-Teaching-Slides-AC9M5ST02-18419291",
+        "nativePreviewRoute": "/Preview/Year-5-Line-Graphs-Teaching-Slides-144-Slides-AC9M5ST02-18419291",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "801e47028badfbabd1490293a84be29c152031fc05358fb1ee4828be077ddecf",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18418206",
+      "code": "AC9M5ST01",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5DataStatisticsTeachingSlides123SlidesAC9M5ST0118418129.pdf",
+        "sha256": "71c7d9260d77b88bd6fef31139f6faade4c55ef6b1f8c2dff73a51b2e37cff12",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 123
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18418129/preview-02.webp",
+          "alt": "Included resource: AC9M5ST01 resource preview: Classify data from a craft club",
+          "caption": "Included resource: Classify data from a craft club",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18418129/preview-04.webp",
+          "alt": "Included resource: AC9M5ST01 resource preview: Build a frequency table and dot plot",
+          "caption": "Included resource: Build a frequency table and dot plot",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18418129/preview-09.webp",
+          "alt": "Included resource: AC9M5ST01 resource preview: Compare two groups using dot plots",
+          "caption": "Included resource: Compare two groups using dot plots",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18418206/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18418206",
+        "productId": "18418129",
+        "title": "Year 5 Data & Statistics Teaching Slides | AC9M5ST01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Data-Statistics-Bundle-Slides-Worksheets-AC9M5ST01-18418206",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Data-Statistics-Teaching-Slides-AC9M5ST01-18418129",
+        "nativePreviewRoute": "/Preview/Year-5-Data-Statistics-Teaching-Slides-123-Slides-AC9M5ST01-18418129",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "71c7d9260d77b88bd6fef31139f6faade4c55ef6b1f8c2dff73a51b2e37cff12",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18415342",
+      "code": "AC9M5SP02",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear5CoordinatesMovementTeachingSlides119SlidesAC9M5SP0218415282.pdf",
+        "sha256": "b8cebcf595dd8672a4904668248d18eee4603e126a06eaa5d0bce84680667cec",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 119
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18415282/preview-02.webp",
+          "alt": "Included resource: AC9M5SP02 resource preview: Build a coordinate grid and mark points",
+          "caption": "Included resource: Build a coordinate grid and mark points",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18415282/preview-04.webp",
+          "alt": "Included resource: AC9M5SP02 resource preview: Find the missing corner",
+          "caption": "Included resource: Find the missing corner",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18415282/preview-08.webp",
+          "alt": "Included resource: AC9M5SP02 resource preview: Guided try: route with blocks",
+          "caption": "Included resource: Guided try: route with blocks",
+          "width": 1200,
+          "height": 778,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18415342/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18415342",
+        "productId": "18415282",
+        "title": "Year 5 Coordinates & Movement Teaching Slides | AC9M5SP02",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Coordinates-Movement-Bundle-Slides-Worksheets-AC9M5SP02-18415342",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Coordinates-Movement-Teaching-Slides-AC9M5SP02-18415282",
+        "nativePreviewRoute": "/Preview/Year-5-Coordinates-Movement-Teaching-Slides-119-Slides-AC9M5SP02-18415282",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "b8cebcf595dd8672a4904668248d18eee4603e126a06eaa5d0bce84680667cec",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "18414452",
+      "code": "AC9M5SP01",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear53DObjectsandNetsWorksheetsPrismsPyramidsCubesAC9M5SP0118396908.pdf",
+        "sha256": "9b7047e3d5ca810b98dc27fa6b6aa902c927b3e32afa59d148d7edbcf9f9c1bd",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18396908/preview-03.webp",
+          "alt": "Included resource: AC9M5SP01 resource preview: Learn the concepts of faces, edges, vertices and nets",
+          "caption": "Included resource: Learn the concepts of faces, edges, vertices and nets",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18396908/preview-04.webp",
+          "alt": "Included resource: AC9M5SP01 resource preview: Explore cube nets",
+          "caption": "Included resource: Explore cube nets",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18396908/preview-06.webp",
+          "alt": "Included resource: AC9M5SP01 resource preview: Practise recognising nets",
+          "caption": "Included resource: Practise recognising nets",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18414452/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18414452",
+        "productId": "18396908",
+        "title": "Year 5 3D Objects and Nets Worksheets | Prisms, Pyramids & Cubes | AC9M5SP01",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-5-Objects-Nets-Bundle-Slides-Worksheets-AC9M5SP01-18414452",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-5-3D-Objects-and-Nets-Worksheets-Prisms-Pyramids-Cubes-AC9M5SP01-18396908",
+        "nativePreviewRoute": "/Preview/Year-5-3D-Objects-and-Nets-Worksheets-Prisms-Pyramids-Cubes-AC9M5SP01-18396908",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "9b7047e3d5ca810b98dc27fa6b6aa902c927b3e32afa59d148d7edbcf9f9c1bd",
+        "verifiedAt": "2026-12-29"
+      }
     }
   ]
 }
