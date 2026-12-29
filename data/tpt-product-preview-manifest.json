@@ -12530,7 +12530,7 @@
         "sha256": "4e3e7de40d8f276ee043abd4d180b8ef43e65010da221efc94b5d36d935f2a79",
         "sourceType": "seller-product-preview-pdf",
         "sourcePageCount": 10,
-        "resourceSlideCount": 56,
+        "resourceSlideCount": 62,
         "reviewedAt": "2026-12-29"
       },
       "images": [
@@ -32136,6 +32136,1676 @@
       ],
       "detailUrl": "/products/tpt-18769829/",
       "topicPreviewUrl": null
+    },
+    {
+      "productId": "18854514",
+      "code": "7.NS.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeAddingSubtractingRationalNumbersTeachingSlides7NSA118854514.pdf",
+        "sha256": "b59aaba50458719df6ad313318467a915ed44228cb14c4b87848ca5d6b8449d5",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 98
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18854514/preview-02.webp",
+          "alt": "7.NS.A.1 resource preview: Model opposite rational numbers making zero",
+          "caption": "Model opposite rational numbers making zero",
+          "width": 1200,
+          "height": 784,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18854514/preview-04.webp",
+          "alt": "7.NS.A.1 resource preview: Model addition and subtraction of signed fractions",
+          "caption": "Model addition and subtraction of signed fractions",
+          "width": 1200,
+          "height": 784,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18854514/preview-05.webp",
+          "alt": "7.NS.A.1 resource preview: Guided try: subtract unlike fractions",
+          "caption": "Guided try: subtract unlike fractions",
+          "width": 1200,
+          "height": 784,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18854514/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18176213",
+      "code": "1.NBT.C.6",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoGrade1SubtractingMultiplesof10Worksheets1NBTC618176213.pdf",
+        "sha256": "5b29430013b6fc5537b0f558e7f99b722e80ee1095b4671161d4c88e61ed81ae",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 45
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18176213/preview-03.webp",
+          "alt": "1.NBT.C.6 resource preview: Worked models: subtract tens",
+          "caption": "Worked models: subtract tens",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18176213/preview-04.webp",
+          "alt": "1.NBT.C.6 resource preview: Apply and explain subtraction with tens",
+          "caption": "Apply and explain subtraction with tens",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18176213/preview-05.webp",
+          "alt": "1.NBT.C.6 resource preview: Practice subtracting multiples of ten",
+          "caption": "Practice subtracting multiples of ten",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18176213/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18186564",
+      "code": "2.OA.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeAdditionSubtractionWordProblemsWithin1002OAA118186564.pdf",
+        "sha256": "e23eb51dc16936de30ded548fbe7064f2bc3758fb8abab5547c726bb8e579e1d",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 55
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18186564/preview-02.webp",
+          "alt": "2.OA.A.1 resource preview: Worked examples: find parts and compare amounts",
+          "caption": "Worked examples: find parts and compare amounts",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18186564/preview-03.webp",
+          "alt": "2.OA.A.1 resource preview: Solve comparison story problems",
+          "caption": "Solve comparison story problems",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18186564/preview-04.webp",
+          "alt": "2.OA.A.1 resource preview: Practise two-step addition and subtraction stories",
+          "caption": "Practise two-step addition and subtraction stories",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18186564/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18187732",
+      "code": "2.OA.B.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeAdditionSubtractionWithin20FactFluencyWorksheets2OAB218187732.pdf",
+        "sha256": "2387d68be930463071416ba1eb02076be07a5422ec02456be3bfa8dc644421d1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 55
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18187732/preview-02.webp",
+          "alt": "2.OA.B.2 resource preview: Worked examples: bridge through ten",
+          "caption": "Worked examples: bridge through ten",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18187732/preview-03.webp",
+          "alt": "2.OA.B.2 resource preview: Practise bridging through ten",
+          "caption": "Practise bridging through ten",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18187732/preview-04.webp",
+          "alt": "2.OA.B.2 resource preview: Use addition and subtraction facts",
+          "caption": "Use addition and subtraction facts",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18187732/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18187817",
+      "code": "2.OA.C.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeOddandEvenNumbersWorksheetsPairingDoubles2OAC318187817.pdf",
+        "sha256": "6814fe1cbdadf8ea26aedf10ef90fdc67a6d39e3f6aed9e41c0b373334bdf208",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 55
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18187817/preview-02.webp",
+          "alt": "2.OA.C.3 resource preview: Worked examples: count by twos and find even numbers",
+          "caption": "Worked examples: count by twos and find even numbers",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18187817/preview-03.webp",
+          "alt": "2.OA.C.3 resource preview: Practise counting in twos",
+          "caption": "Practise counting in twos",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18187817/preview-04.webp",
+          "alt": "2.OA.C.3 resource preview: Use pairs and equal groups to identify odd and even numbers",
+          "caption": "Use pairs and equal groups to identify odd and even numbers",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18187817/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18188038",
+      "code": "2.OA.C.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeArraysRepeatedAdditionWorksheetsRowsandColumns2OAC418188038.pdf",
+        "sha256": "0db3d5a4e938d26d0a0c7c2b58e71c2a24efef99a3cdfa74a04a91d3cec0ad30",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 55
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18188038/preview-02.webp",
+          "alt": "2.OA.C.4 resource preview: Worked examples: write equations for arrays",
+          "caption": "Worked examples: write equations for arrays",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18188038/preview-03.webp",
+          "alt": "2.OA.C.4 resource preview: Use arrays to write repeated addition",
+          "caption": "Use arrays to write repeated addition",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18188038/preview-04.webp",
+          "alt": "2.OA.C.4 resource preview: Draw arrays and explain your reasoning",
+          "caption": "Draw arrays and explain your reasoning",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18188038/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18189187",
+      "code": "2.NBT.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradePlaceValueWorksheetsHundredsTensOnes2NBTA118189187.pdf",
+        "sha256": "a81f022ca533e86b206c3842be957f0030ef0b85c0f5ea363165065ae0f8e793",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 55
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18189187/preview-02.webp",
+          "alt": "2.NBT.A.1 resource preview: Worked examples: count exact hundreds",
+          "caption": "Worked examples: count exact hundreds",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18189187/preview-03.webp",
+          "alt": "2.NBT.A.1 resource preview: Read hundreds and tens",
+          "caption": "Read hundreds and tens",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18189187/preview-04.webp",
+          "alt": "2.NBT.A.1 resource preview: Explain place-value models",
+          "caption": "Explain place-value models",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18189187/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18189707",
+      "code": "2.NBT.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeCountingSkipCountingWorksheetsto10002NBTA218189707.pdf",
+        "sha256": "9919dba16530aa8ef5169fe24e2f8ba6d607ba3407f376d083311561b6d6684b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 55
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18189707/preview-02.webp",
+          "alt": "2.NBT.A.2 resource preview: Worked examples: skip-count in fives and tens",
+          "caption": "Worked examples: skip-count in fives and tens",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18189707/preview-03.webp",
+          "alt": "2.NBT.A.2 resource preview: Complete skip-counting sequences",
+          "caption": "Complete skip-counting sequences",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18189707/preview-04.webp",
+          "alt": "2.NBT.A.2 resource preview: Practise counting by fives and tens",
+          "caption": "Practise counting by fives and tens",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18189707/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18190000",
+      "code": "2.NBT.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeNumberFormsWorksheetsStandardWordExpandedForm2NBTA318190000.pdf",
+        "sha256": "6026b90a244633a1572ce4c36973a8fbbdf94e477ede2e4bb6384da950a98d94",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 55
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18190000/preview-02.webp",
+          "alt": "2.NBT.A.3 resource preview: Worked examples: read and write word form",
+          "caption": "Worked examples: read and write word form",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18190000/preview-03.webp",
+          "alt": "2.NBT.A.3 resource preview: Use a place value chart to represent numbers",
+          "caption": "Use a place value chart to represent numbers",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18190000/preview-04.webp",
+          "alt": "2.NBT.A.3 resource preview: Explain expanded form",
+          "caption": "Explain expanded form",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18190000/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18190626",
+      "code": "2.NBT.A.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoComparing3DigitNumbersWorksheets2ndGradeMath2NBTA418190626.pdf",
+        "sha256": "fcb2d7349dc261e4eb11f767b611bf89e14d3fe1cea6530c84dc2b278e85e93e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 55
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18190626/preview-02.webp",
+          "alt": "2.NBT.A.4 resource preview: Worked examples: compare three-digit numbers",
+          "caption": "Worked examples: compare three-digit numbers",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18190626/preview-03.webp",
+          "alt": "2.NBT.A.4 resource preview: Compare numbers using hundreds, tens and ones",
+          "caption": "Compare numbers using hundreds, tens and ones",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18190626/preview-04.webp",
+          "alt": "2.NBT.A.4 resource preview: Use place value to explain comparisons",
+          "caption": "Use place value to explain comparisons",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18190626/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18190808",
+      "code": "2.NBT.B.5",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoAdditionSubtractionWithin100Worksheets2ndGradeMath2NBTB518190808.pdf",
+        "sha256": "f8da6b4463aa238eacad91a4be7ecc5ed1432875732d100db616cc26cd00b455",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 58
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18190808/preview-02.webp",
+          "alt": "2.NBT.B.5 resource preview: Worked examples: exchange to subtract",
+          "caption": "Worked examples: exchange to subtract",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18190808/preview-03.webp",
+          "alt": "2.NBT.B.5 resource preview: Subtract using place-value models",
+          "caption": "Subtract using place-value models",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18190808/preview-04.webp",
+          "alt": "2.NBT.B.5 resource preview: Practise addition and subtraction within 100",
+          "caption": "Practise addition and subtraction within 100",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18190808/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18192258",
+      "code": "2.NBT.B.6",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeAdditionWorksheetsAddFourTwoDigitNumbers2NBTB618192258.pdf",
+        "sha256": "dc79ab40ed5ae0b54ee63d61efe28b9851743648cea67a4061b7c7fd189f22ee",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 58
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18192258/preview-02-model-1.webp",
+          "alt": "2.NBT.B.6 resource preview: Worked example: add four numbers by grouping tens and ones",
+          "caption": "Worked example: add four numbers by grouping tens and ones (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 487,
+          "sourcePage": 2,
+          "sourcePanel": "model-1",
+          "sourceCropRect": [
+            30,
+            110,
+            582,
+            307
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18192258/preview-02-model-2.webp",
+          "alt": "2.NBT.B.6 resource preview: Worked example: add four numbers with a larger total",
+          "caption": "Worked example: add four numbers with a larger total (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 987,
+          "sourcePage": 2,
+          "sourcePanel": "model-2",
+          "sourceCropRect": [
+            30,
+            308,
+            582,
+            735
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18192258/preview-03.webp",
+          "alt": "2.NBT.B.6 resource preview: Practise adding four two-digit numbers",
+          "caption": "Practise adding four two-digit numbers",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        }
+      ],
+      "detailUrl": "/products/tpt-18192258/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18192508",
+      "code": "2.NBT.B.7",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGrade3DigitAdditionSubtractionWorksheets2NBTB718192508.pdf",
+        "sha256": "4b0412c628f624c7fc74c1882225e9b32bab09c820ca552c1218f297af61066c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 58
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18192508/preview-02-model-1.webp",
+          "alt": "2.NBT.B.7 resource preview: Worked example: add three-digit numbers without regrouping",
+          "caption": "Worked example: add three-digit numbers without regrouping (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 569,
+          "sourcePage": 2,
+          "sourcePanel": "model-1",
+          "sourceCropRect": [
+            30,
+            110,
+            582,
+            345
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18192508/preview-02-model-2.webp",
+          "alt": "2.NBT.B.7 resource preview: Worked example: exchange ten ones when adding",
+          "caption": "Worked example: exchange ten ones when adding (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 904,
+          "sourcePage": 2,
+          "sourcePanel": "model-2",
+          "sourceCropRect": [
+            30,
+            346,
+            582,
+            735
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18192508/preview-03.webp",
+          "alt": "2.NBT.B.7 resource preview: Practise adding within 1,000",
+          "caption": "Practise adding within 1,000",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        }
+      ],
+      "detailUrl": "/products/tpt-18192508/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18192704",
+      "code": "2.NBT.B.8",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeMentalMathWorksheetsAddSubtract10or1002NBTB818192704.pdf",
+        "sha256": "cefef191930801a7bc5a04f51ff74703f0099e542b5f79f5b4bab1041fda4cd2",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 58
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18192704/preview-02-model-1.webp",
+          "alt": "2.NBT.B.8 resource preview: Worked example: mentally add one ten",
+          "caption": "Worked example: mentally add one ten (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 646,
+          "sourcePage": 2,
+          "sourcePanel": "model-1",
+          "sourceCropRect": [
+            30,
+            110,
+            582,
+            380
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18192704/preview-02-model-2.webp",
+          "alt": "2.NBT.B.8 resource preview: Worked example: mentally subtract one ten",
+          "caption": "Worked example: mentally subtract one ten (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 828,
+          "sourcePage": 2,
+          "sourcePanel": "model-2",
+          "sourceCropRect": [
+            30,
+            381,
+            582,
+            735
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18192704/preview-03.webp",
+          "alt": "2.NBT.B.8 resource preview: Practise adding and subtracting tens or hundreds",
+          "caption": "Practise adding and subtracting tens or hundreds",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        }
+      ],
+      "detailUrl": "/products/tpt-18192704/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18192944",
+      "code": "2.NBT.B.9",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeAdditionSubtractionStrategiesWorksheets2NBTB918192944.pdf",
+        "sha256": "205dcbe4c8f43c4233af606ce1a72ec3f95ee73584efdb580dcdeef2aee708c7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 58
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18192944/preview-02-model-1.webp",
+          "alt": "2.NBT.B.9 resource preview: Worked example: split into tens and ones",
+          "caption": "Worked example: split into tens and ones (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 646,
+          "sourcePage": 2,
+          "sourcePanel": "model-1",
+          "sourceCropRect": [
+            30,
+            110,
+            582,
+            380
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18192944/preview-02-model-2.webp",
+          "alt": "2.NBT.B.9 resource preview: Worked example: make a new ten",
+          "caption": "Worked example: make a new ten (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 828,
+          "sourcePage": 2,
+          "sourcePanel": "model-2",
+          "sourceCropRect": [
+            30,
+            381,
+            582,
+            735
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18192944/preview-03.webp",
+          "alt": "2.NBT.B.9 resource preview: Practise explaining addition strategies",
+          "caption": "Practise explaining addition strategies",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        }
+      ],
+      "detailUrl": "/products/tpt-18192944/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18203698",
+      "code": "2.MD.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeMeasurementWorksheetsInchesCentimeters2MDA118203698.pdf",
+        "sha256": "af86f16ed6a4e05a55ddf38f871e0550bfd35993ef73904fd60c027dc6436607",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 59
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18203698/preview-02-model-1.webp",
+          "alt": "2.MD.A.1 resource preview: Worked example: read a centimetre ruler",
+          "caption": "Worked example: read a centimetre ruler (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 624,
+          "sourcePage": 2,
+          "sourcePanel": "model-1",
+          "sourceCropRect": [
+            30,
+            110,
+            582,
+            370
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18203698/preview-02-model-2.webp",
+          "alt": "2.MD.A.1 resource preview: Worked example: measure in inches",
+          "caption": "Worked example: measure in inches (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 850,
+          "sourcePage": 2,
+          "sourcePanel": "model-2",
+          "sourceCropRect": [
+            30,
+            371,
+            582,
+            735
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18203698/preview-03.webp",
+          "alt": "2.MD.A.1 resource preview: Practise measuring lengths with appropriate tools",
+          "caption": "Practise measuring lengths with appropriate tools",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        }
+      ],
+      "detailUrl": "/products/tpt-18203698/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18204208",
+      "code": "2.MD.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeMeasurementWorksheetsMeasureTwice2MDA218204208.pdf",
+        "sha256": "ceabbe8bd44c63a873c5ebd11fb94735ece00fc417f9e17f37289ff58d9c699b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 59
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18204208/preview-02-model-1.webp",
+          "alt": "2.MD.A.2 resource preview: Worked example: measure the same length in two units",
+          "caption": "Worked example: measure the same length in two units (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 580,
+          "sourcePage": 2,
+          "sourcePanel": "model-1",
+          "sourceCropRect": [
+            30,
+            110,
+            582,
+            350
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18204208/preview-02-model-2.webp",
+          "alt": "2.MD.A.2 resource preview: Worked example: keep the endpoints fixed",
+          "caption": "Worked example: keep the endpoints fixed (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 893,
+          "sourcePage": 2,
+          "sourcePanel": "model-2",
+          "sourceCropRect": [
+            30,
+            351,
+            582,
+            735
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18204208/preview-03.webp",
+          "alt": "2.MD.A.2 resource preview: Practise comparing measurements in inches and centimetres",
+          "caption": "Practise comparing measurements in inches and centimetres",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        }
+      ],
+      "detailUrl": "/products/tpt-18204208/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18204866",
+      "code": "2.MD.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeEstimatingLengthWorksheets2MDA375Questions18204866.pdf",
+        "sha256": "3a00c55460862398f074034094adc4f470ccb8dc3d27920c571fad65fff7030e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 59
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18204866/preview-02-model-1.webp",
+          "alt": "2.MD.A.3 resource preview: Worked example: use a known reference to estimate length",
+          "caption": "Worked example: use a known reference to estimate length (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 591,
+          "sourcePage": 2,
+          "sourcePanel": "model-1",
+          "sourceCropRect": [
+            30,
+            110,
+            582,
+            355
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18204866/preview-02-model-2.webp",
+          "alt": "2.MD.A.3 resource preview: Worked example: estimate a small length from a reference",
+          "caption": "Worked example: estimate a small length from a reference (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 883,
+          "sourcePage": 2,
+          "sourcePanel": "model-2",
+          "sourceCropRect": [
+            30,
+            356,
+            582,
+            735
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18204866/preview-03.webp",
+          "alt": "2.MD.A.3 resource preview: Practise choosing and using length references",
+          "caption": "Practise choosing and using length references",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        }
+      ],
+      "detailUrl": "/products/tpt-18204866/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18206266",
+      "code": "2.MD.A.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoCompareLengthsWorksheets2ndGradeMeasurement2MDA418206266.pdf",
+        "sha256": "c740a3c0b95f990cc497d994899085a2a6c5cc60a771db79139f7863163a8f03",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 59
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18206266/preview-02-model-1.webp",
+          "alt": "2.MD.A.4 resource preview: Worked example: compare two lengths from zero",
+          "caption": "Worked example: compare two lengths from zero (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 504,
+          "sourcePage": 2,
+          "sourcePanel": "model-1",
+          "sourceCropRect": [
+            30,
+            110,
+            582,
+            315
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18206266/preview-02-model-2.webp",
+          "alt": "2.MD.A.4 resource preview: Worked example: compare lengths measured in inches",
+          "caption": "Worked example: compare lengths measured in inches (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 970,
+          "sourcePage": 2,
+          "sourcePanel": "model-2",
+          "sourceCropRect": [
+            30,
+            316,
+            582,
+            735
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18206266/preview-03.webp",
+          "alt": "2.MD.A.4 resource preview: Practise measuring and comparing lengths",
+          "caption": "Practise measuring and comparing lengths",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        }
+      ],
+      "detailUrl": "/products/tpt-18206266/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18438285",
+      "code": "2.MD.B.5",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoGrade2LengthWordProblemsWorksheetsAddSubtract2MDB518438285.pdf",
+        "sha256": "acf092f4a254d1b5f198cf959a9e6e8d6aa1e8c2f18dcb816e897568acb0d29f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 71
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18438285/preview-02.webp",
+          "alt": "2.MD.B.5 resource preview: Worked example: combine lengths",
+          "caption": "Worked example: combine lengths",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18438285/preview-03.webp",
+          "alt": "2.MD.B.5 resource preview: Practise addition with lengths",
+          "caption": "Practise addition with lengths",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18438285/preview-04.webp",
+          "alt": "2.MD.B.5 resource preview: Use bar models for length word problems",
+          "caption": "Use bar models for length word problems",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18438285/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18439171",
+      "code": "2.MD.B.6",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoGrade2NumberLineWorksheetsAddSubtractWithin1002MDB618439171.pdf",
+        "sha256": "d5ffcaa1563bf37b20c1f7f61ec807fda26850a3065946e5e0c378078126467a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 74
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18439171/preview-02.webp",
+          "alt": "2.MD.B.6 resource preview: Worked example: lengths from zero",
+          "caption": "Worked example: lengths from zero",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18439171/preview-03.webp",
+          "alt": "2.MD.B.6 resource preview: Read points on number lines",
+          "caption": "Read points on number lines",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18439171/preview-04.webp",
+          "alt": "2.MD.B.6 resource preview: Represent addition using number-line jumps",
+          "caption": "Represent addition using number-line jumps",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18439171/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18439807",
+      "code": "2.MD.C.7",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoTellingTimeto5MinutesWorksheetsGrade2AnalogDigital2MDC718439807.pdf",
+        "sha256": "a4e84a7108e604ea4af6c5816c2525f0f3e9e7cd240356b9deeb6fa977ed8549",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 74
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18439807/preview-02.webp",
+          "alt": "2.MD.C.7 resource preview: Worked example: read an analog clock",
+          "caption": "Worked example: read an analog clock",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18439807/preview-03.webp",
+          "alt": "2.MD.C.7 resource preview: Practise reading clock hands",
+          "caption": "Practise reading clock hands",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18439807/preview-04.webp",
+          "alt": "2.MD.C.7 resource preview: Draw clock hands to match a digital time",
+          "caption": "Draw clock hands to match a digital time",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18439807/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18448852",
+      "code": "2.MD.C.8",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoGrade2MoneyWordProblemsWorksheetsUSCoinsBills2MDC818448852.pdf",
+        "sha256": "96611c064f6580b2e3baac331e5a5dca51080544fa6358a13ed8401edcab3812",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 74
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18448852/preview-02.webp",
+          "alt": "2.MD.C.8 resource preview: Worked example: count US coins and money",
+          "caption": "Worked example: count US coins and money",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18448852/preview-03.webp",
+          "alt": "2.MD.C.8 resource preview: Count coin values",
+          "caption": "Count coin values",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18448852/preview-04.webp",
+          "alt": "2.MD.C.8 resource preview: Solve money word problems",
+          "caption": "Solve money word problems",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18448852/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18449177",
+      "code": "2.MD.D.9",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoGrade2LinePlotsMeasurementWorksheetsInchesCentimeters2MDD918449177.pdf",
+        "sha256": "165b8a0e095891d8875e02e3354a63ee35e541a43a0fdaba3a2b4671a7701e14",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 99
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18449177/preview-02.webp",
+          "alt": "2.MD.D.9 resource preview: Worked example: measure whole-unit lengths",
+          "caption": "Worked example: measure whole-unit lengths",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18449177/preview-03.webp",
+          "alt": "2.MD.D.9 resource preview: Make and check line plots",
+          "caption": "Make and check line plots",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18449177/preview-04.webp",
+          "alt": "2.MD.D.9 resource preview: Practise reading and interpreting line plots",
+          "caption": "Practise reading and interpreting line plots",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18449177/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18449472",
+      "code": "2.MD.D.10",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradePictureGraphsBarGraphsWorksheets2MDD1018449472.pdf",
+        "sha256": "ce0cc28f9e828c55863b3893de826c60580da5773a007ecbaa3dabaa3d693503",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 118
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18449472/preview-03.webp",
+          "alt": "2.MD.D.10 resource preview: Worked example: read a picture graph",
+          "caption": "Worked example: read a picture graph",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18449472/preview-04.webp",
+          "alt": "2.MD.D.10 resource preview: Guided try: create a bar graph",
+          "caption": "Guided try: create a bar graph",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18449472/preview-05.webp",
+          "alt": "2.MD.D.10 resource preview: Worked example: solve graph problems",
+          "caption": "Worked example: solve graph problems",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18449472/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18450033",
+      "code": "2.G.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2DShapesCubesWorksheets2ndGradeGeometry2GA1118Pages18450033.pdf",
+        "sha256": "0be5a3940b9a37a38a2b85abaadb885e365e226e52850c4e4719f05aac7e0dda",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 118
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18450033/preview-06.webp",
+          "alt": "2.G.A.1 resource preview: Worked example: identify polygon attributes",
+          "caption": "Worked example: identify polygon attributes",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18450033/preview-08.webp",
+          "alt": "2.G.A.1 resource preview: Practise identifying shapes by attributes",
+          "caption": "Practise identifying shapes by attributes",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18450033/preview-10.webp",
+          "alt": "2.G.A.1 resource preview: Compare cubes and other solids",
+          "caption": "Compare cubes and other solids",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18450033/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18450290",
+      "code": "2.G.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradePartitioningRectanglesWorksheetsRowsColumns2GA218450290.pdf",
+        "sha256": "a206a21d889d90686eb135bed9a6f5eef6d156d0fb4fdaab18c3452f62c7e404",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 123
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18450290/preview-03.webp",
+          "alt": "2.G.A.2 resource preview: Worked example: read rows and columns",
+          "caption": "Worked example: read rows and columns",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18450290/preview-04.webp",
+          "alt": "2.G.A.2 resource preview: Guided try: partition rectangles",
+          "caption": "Guided try: partition rectangles",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18450290/preview-05.webp",
+          "alt": "2.G.A.2 resource preview: Worked example: count and check a square grid",
+          "caption": "Worked example: count and check a square grid",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18450290/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18452090",
+      "code": "2.G.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoHalvesThirdsFourthsWorksheets2ndGradeFractions2GA318452090.pdf",
+        "sha256": "01d7420ddfc245f063729fb3e40708bef694b7511bb98a377152133f66f22e36",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 127
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18452090/preview-06.webp",
+          "alt": "2.G.A.3 resource preview: Worked example: recognise equal shares",
+          "caption": "Worked example: recognise equal shares",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18452090/preview-08.webp",
+          "alt": "2.G.A.3 resource preview: Practise identifying equal parts",
+          "caption": "Practise identifying equal parts",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18452090/preview-10.webp",
+          "alt": "2.G.A.3 resource preview: Describe thirds in a partitioned rectangle",
+          "caption": "Describe thirds in a partitioned rectangle",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18452090/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18461720",
+      "code": "3.OA.D.9",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo3rdGradeArithmeticPatternsWorksheetsAdditionMultiplication3OAD918461720.pdf",
+        "sha256": "795e3c50ab374363c9cea0d053e5295e4343ca6284f9d1570cf6fdb51c2f7828",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 143
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18461720/preview-03.webp",
+          "alt": "3.OA.D.9 resource preview: Worked example: explain addition-table patterns",
+          "caption": "Worked example: explain addition-table patterns",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18461720/preview-04.webp",
+          "alt": "3.OA.D.9 resource preview: Worked example: compare multiplication patterns",
+          "caption": "Worked example: compare multiplication patterns",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18461720/preview-05.webp",
+          "alt": "3.OA.D.9 resource preview: Guided try: explain an arithmetic pattern",
+          "caption": "Guided try: explain an arithmetic pattern",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18461720/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18486338",
+      "code": "3.NF.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo3rdGradeFractionsWorksheetsEqualPartsUnitFractions3NFA118486338.pdf",
+        "sha256": "16c3880678e651ce801e59738f355d670cf98554b6d0073ef51a200e7598d0b4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 144
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18486338/preview-03.webp",
+          "alt": "3.NF.A.1 resource preview: Worked example: understand one whole and unit fractions",
+          "caption": "Worked example: understand one whole and unit fractions",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18486338/preview-04.webp",
+          "alt": "3.NF.A.1 resource preview: Worked example: build fractions from unit parts",
+          "caption": "Worked example: build fractions from unit parts",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18486338/preview-05.webp",
+          "alt": "3.NF.A.1 resource preview: Guided try: identify unit and fraction shares",
+          "caption": "Guided try: identify unit and fraction shares",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18486338/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18527021",
+      "code": "4.OA.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradeMultiplicativeComparisonWorksheetsEquationsModels4OAA118527021.pdf",
+        "sha256": "56ceb681e88f1926c8be1bc097a4581d2318a04e4709d0f9f941556b7d62bcb0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 118
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18527021/preview-03.webp",
+          "alt": "4.OA.A.1 resource preview: Worked example: read multiplication equations as comparisons",
+          "caption": "Worked example: read multiplication equations as comparisons",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18527021/preview-04.webp",
+          "alt": "4.OA.A.1 resource preview: Guided try: model comparisons with bar diagrams",
+          "caption": "Guided try: model comparisons with bar diagrams",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18527021/preview-05.webp",
+          "alt": "4.OA.A.1 resource preview: Practise multiplicative comparison equations",
+          "caption": "Practise multiplicative comparison equations",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18527021/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18608482",
+      "code": "6.SP.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeMeanMedianRangeWorksheetsCenterVariation6SPA318608482.pdf",
+        "sha256": "b6567d116ca7b82148dede03d97cb09a67e0ff3d46ffa1baa9b9ee42abaf6b66",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 130
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18608482/preview-06.webp",
+          "alt": "6.SP.A.3 resource preview: Worked examples: describe a typical value",
+          "caption": "Worked examples: describe a typical value",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18608482/preview-08.webp",
+          "alt": "6.SP.A.3 resource preview: Practise measures of centre",
+          "caption": "Practise measures of centre",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18608482/preview-10.webp",
+          "alt": "6.SP.A.3 resource preview: Use measures of centre and variation together",
+          "caption": "Use measures of centre and variation together",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18608482/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18697745",
+      "code": "7.SP.C.7",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo7thGradeProbabilityModelsWorksheetsUniformExperimental7SPC718697745.pdf",
+        "sha256": "ac0f21ff583712ea8fa4af766300abf277c4947e48ec3c6f93ff1162c3653113",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 67
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18697745/preview-06.webp",
+          "alt": "7.SP.C.7 resource preview: Worked models: combine equally likely outcomes",
+          "caption": "Worked models: combine equally likely outcomes",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18697745/preview-08.webp",
+          "alt": "7.SP.C.7 resource preview: Practise combining equally likely outcomes",
+          "caption": "Practise combining equally likely outcomes",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18697745/preview-10.webp",
+          "alt": "7.SP.C.7 resource preview: Use probability models to make predictions",
+          "caption": "Use probability models to make predictions",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18697745/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18814621",
+      "code": "AC9M7N09",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear7MathsMathematicalModellingWorksheetsPercentagesFinanceAC9M7N0918814621.pdf",
+        "sha256": "e652fa7d12ebbdf1dd8e6514ad8d9a02656d29213702c455f8334c5e6d62eb8d",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 52
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18814621/preview-06.webp",
+          "alt": "AC9M7N09 resource preview: Worked models: formulate a financial model",
+          "caption": "Worked models: formulate a financial model",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18814621/preview-08.webp",
+          "alt": "AC9M7N09 resource preview: Practise choosing representations",
+          "caption": "Practise choosing representations",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18814621/preview-10.webp",
+          "alt": "AC9M7N09 resource preview: Model proportions and signed changes",
+          "caption": "Model proportions and signed changes",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18814621/",
+      "topicPreviewUrl": "/year7/maths/ac9m7n09-mathematical-modelling-to-solve-practical-problems-involving/"
+    },
+    {
+      "productId": "18840684",
+      "code": "AC9M8A04",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear8AlgebraWorksheetsLinearFunctionsDigitalGraphingTasksAC9M8A0418840684.pdf",
+        "sha256": "d80f3f97287cb73410e67dff2c528a5fd69c94a9aa3070fcd8f8ae24e96d18ff",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 73
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18840684/preview-03.webp",
+          "alt": "AC9M8A04 resource preview: Compare rates of change in linear relationships",
+          "caption": "Compare rates of change in linear relationships",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18840684/preview-04.webp",
+          "alt": "AC9M8A04 resource preview: Worked examples: build a linear rule",
+          "caption": "Worked examples: build a linear rule",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18840684/preview-05.webp",
+          "alt": "AC9M8A04 resource preview: Practise checking conjectures using digital graphing",
+          "caption": "Practise checking conjectures using digital graphing",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18840684/",
+      "topicPreviewUrl": "/year8/maths/ac9m8a04-experiment-with-linear-functions-and-relations-using-digital/"
+    },
+    {
+      "productId": "18843634",
+      "code": "AC9M8M07",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear8MathsModellingWorksheetsRatioRatesFinancialLiteracyAC9M8M0718843634.pdf",
+        "sha256": "2b1208a080c79d55621e3727d3cfed48b5f7ac52b7a34781a88f4e0510cd4965",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 59
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18843634/preview-06.webp",
+          "alt": "AC9M8M07 resource preview: Worked examples: model ratios and rates",
+          "caption": "Worked examples: model ratios and rates",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18843634/preview-08.webp",
+          "alt": "AC9M8M07 resource preview: Practise scaling recipes and comparing ratios",
+          "caption": "Practise scaling recipes and comparing ratios",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18843634/preview-10.webp",
+          "alt": "AC9M8M07 resource preview: Apply ratios and rates to practical problems",
+          "caption": "Apply ratios and rates to practical problems",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18843634/",
+      "topicPreviewUrl": "/year8/maths/ac9m8m07-mathematical-modelling-to-solve-practical-problems-involving/"
+    },
+    {
+      "productId": "18844458",
+      "code": "AC9M8P03",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear8ProbabilityWorksheetsCompoundEventsDigitalSimulationsAC9M8P0318844458.pdf",
+        "sha256": "2b7fc92adf1b0a40c46464de1bc41d492e386db3ec8668c9169a867d450465de",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 65
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18844458/preview-06.webp",
+          "alt": "AC9M8P03 resource preview: Worked examples: list outcomes of compound experiments",
+          "caption": "Worked examples: list outcomes of compound experiments",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18844458/preview-08.webp",
+          "alt": "AC9M8P03 resource preview: Practise recording compound chance outcomes",
+          "caption": "Practise recording compound chance outcomes",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18844458/preview-10.webp",
+          "alt": "AC9M8P03 resource preview: Use simulations to estimate probabilities",
+          "caption": "Use simulations to estimate probabilities",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18844458/",
+      "topicPreviewUrl": "/year8/maths/ac9m8p03-conduct-repeated-chance-experiments-and-simulations-using/"
+    },
+    {
+      "productId": "18864118",
+      "code": "AC9M10M03",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear10TrigonometryPythagorasWorksheetsBearingsElevationAC9M10M0318864118.pdf",
+        "sha256": "27d24e659bb98b3cfc7e865d7328a8347bf733495a58fc0b2e58062a05e1151b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 103
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18864118/preview-05.webp",
+          "alt": "AC9M10M03 resource preview: Worked example: apply Pythagoras to a right triangle",
+          "caption": "Worked example: apply Pythagoras to a right triangle",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18864118/preview-07.webp",
+          "alt": "AC9M10M03 resource preview: Worked example: use trigonometry with an angle of elevation",
+          "caption": "Worked example: use trigonometry with an angle of elevation",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18864118/preview-10.webp",
+          "alt": "AC9M10M03 resource preview: Practise interpreting bearings",
+          "caption": "Practise interpreting bearings",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18864118/",
+      "topicPreviewUrl": "/year10/maths/ac9m10m03-solve-practical-problems-applying-pythagoras-theorem-and/"
     }
   ]
 }
