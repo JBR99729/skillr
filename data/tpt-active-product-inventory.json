@@ -1,7 +1,7 @@
 {
   "auditedAt": "2026-12-29",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1650,
+  "activeProductCount": 1663,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
@@ -13205,6 +13205,110 @@
       "title": "9th Grade Equations & Inequalities Bundle | Slides & Worksheets | HSA-CED.A.1",
       "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-Inequalities-Bundle-Slides-Worksheets-HSA-CEDA1-19020557",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-Inequalities-Bundle-Slides-Worksheets-HSA-CED-A-1-19020557-1798496375/original-19020557-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19022147",
+      "title": "8th Grade Coordinate Plane Distance Slides | Pythagorean Theorem | 8.G.B.8",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Coordinate-Plane-Distance-Slides-Pythagorean-Theorem-8GB8-19022147",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Coordinate-Plane-Distance-Slides-Pythagorean-Theorem-8-G-B-8-19022147-1798504908/original-19022147-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19022057",
+      "title": "9th Grade Equations & Inequalities Slides | Modeling Constraints | HSA-CED.A.3",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-Inequalities-Slides-Modeling-Constraints-HSA-CEDA3-19022057",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-Inequalities-Slides-Modeling-Constraints-HSA-CED-A-3-19022057-1798504088/original-19022057-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19021950",
+      "title": "FREE 6th Grade Rational Numbers Review | Back to School | 6.NS.C.6",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-6th-Grade-Rational-Numbers-Review-Back-to-School-6NSC6-19021950",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-6th-Grade-Rational-Numbers-Review-Back-to-School-6-NS-C-6-19021950-1798503448/original-19021950-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19021944",
+      "title": "FREE 5th Grade Place Value Worksheets | Back to School | 5.NBT.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-5th-Grade-Place-Value-Worksheets-Back-to-School-5NBTA1-19021944",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-5th-Grade-Place-Value-Worksheets-Back-to-School-5-NBT-A-1-19021944-1798503480/original-19021944-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19021933",
+      "title": "FREE 4th Grade Place Value Worksheets | Back to School | 4.NBT.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-4th-Grade-Place-Value-Worksheets-Back-to-School-4NBTA1-19021933",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-4th-Grade-Place-Value-Worksheets-Back-to-School-4-NBT-A-1-19021933-1798503511/original-19021933-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19021927",
+      "title": "FREE 3rd Grade Equal Groups & Multiplication | Back to School | 3.OA.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-3rd-Grade-Equal-Groups-Multiplication-Back-to-School-3OAA1-19021927",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-3rd-Grade-Equal-Groups-Multiplication-Back-to-School-3-OA-A-1-19021927-1798503537/original-19021927-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19021922",
+      "title": "FREE 2nd Grade Addition & Subtraction to 20 | Back to School | 2.OA.B.2",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-2nd-Grade-Addition-Subtraction-to-20-Back-to-School-2OAB2-19021922",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-2nd-Grade-Addition-Subtraction-to-20-Back-to-School-2-OA-B-2-19021922-1798503556/original-19021922-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19021907",
+      "title": "FREE 1st Grade Numbers to 120 Worksheets | Back to School | 1.NBT.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-1st-Grade-Numbers-to-120-Worksheets-Back-to-School-1NBTA1-19021907",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-1st-Grade-Numbers-to-120-Worksheets-Back-to-School-1-NBT-A-1-19021907-1798503584/original-19021907-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19021888",
+      "title": "FREE Kindergarten Back to School Math Review | Counting to 100 | K.CC.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Kindergarten-Back-to-School-Math-Review-Counting-to-100-KCCA1-19021888",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Kindergarten-Back-to-School-Math-Review-Counting-to-100-K-CC-A-1-19021888-1798503425/original-19021888-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19021539",
+      "title": "9th Grade Writing & Graphing Equations Bundle | HSA-CED.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Writing-Graphing-Equations-Bundle-HSA-CEDA2-19021539",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Writing-Graphing-Equations-Bundle-HSA-CED-A-2-19021539-1798501082/original-19021539-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19021538",
+      "title": "8th Grade Pythagorean Theorem Bundle | 2D & 3D Applications | 8.G.B.7",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-Bundle-2D-3D-Applications-8GB7-19021538",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Pythagorean-Theorem-Bundle-2D-3D-Applications-8-G-B-7-19021538-1798501128/original-19021538-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19021451",
+      "title": "8th Grade Pythagorean Theorem PowerPoint | 2D & 3D Applications | 8.G.B.7",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-PowerPoint-2D-3D-Applications-8GB7-19021451",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Pythagorean-Theorem-PowerPoint-2D-3D-Applications-8-G-B-7-19021451-1798500548/original-19021451-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19021395",
+      "title": "9th Grade Writing and Graphing Equations Teaching Slides | HSA-CED.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Writing-and-Graphing-Equations-Teaching-Slides-HSA-CEDA2-19021395",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Writing-and-Graphing-Equations-Teaching-Slides-HSA-CED-A-2-19021395-1798500197/original-19021395-1.jpg",
       "free": false,
       "observedAt": "2026-12-29"
     }
