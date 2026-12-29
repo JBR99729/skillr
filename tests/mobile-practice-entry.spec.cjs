@@ -44,6 +44,28 @@ for (const [name, device, width, height] of viewports) {
       await expect(page.locator('#search-year')).toHaveCSS('font-size', '16px');
       const noOverflow = () => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
       expect(await noOverflow()).toBe(true);
+      const free = page.getByRole('region', { name: 'Free worksheets and digital practice' });
+      await expect(free).toBeVisible();
+      await expect(free.getByRole('link', { name: 'Year 3 telling time (PDF)' })).toHaveAttribute('href', '/downloads/free-resources/skillr-free-year-3-telling-time-mini-pack.pdf');
+      await expect(free.getByRole('link', { name: 'Year 4 fractions (PDF)' })).toHaveAttribute('href', '/downloads/free-resources/skillr-free-year-4-fractions-mini-pack.pdf');
+      await expect(free.getByRole('link', { name: 'Browse free Australian worksheets' })).toHaveAttribute('href', '/worksheets/#free-worksheets-au');
+      await expect(free.getByRole('link', { name: 'Free US Common Core worksheets' })).toHaveAttribute('href', '/worksheets/#free-worksheets-us');
+      await expect(free.getByRole('link', { name: 'Start free digital practice' })).toHaveAttribute('href', 'https://app.skillrhub.com/?try=1');
+      await expect(free.getByRole('link', { name: 'Create a free parent account' })).toHaveAttribute('href', 'https://app.skillrhub.com/?signup=1');
+      await expect(free).toContainText('20 questions a day as a guest');
+      await expect(free).toContainText('TpT requires a free account to download');
+      for (const link of await free.getByRole('link').all()) {
+        expect((await link.boundingBox()).height).toBeGreaterThanOrEqual(44);
+      }
+      const cards = free.locator('.home-free-card');
+      const [print, digital] = await Promise.all([cards.nth(0).boundingBox(), cards.nth(1).boundingBox()]);
+      if (width <= 680) expect(digital.y).toBeGreaterThan(print.y + print.height - 1);
+      else expect(digital.x).toBeGreaterThan(print.x + print.width - 1);
+      const jump = page.getByRole('link', { name: 'Free printable worksheets and homeschool practice' });
+      await expect(jump).toHaveAttribute('href', '#free-learning-resources');
+      await jump.click();
+      await expect(page).toHaveURL(/#free-learning-resources$/);
+      expect(await noOverflow()).toBe(true);
       await search.fill('AC9M3M04');
       await page.getByRole('button', { name: 'Search', exact: true }).click();
       const practice = page.locator('#site-search-list a.sp-result-practice');
