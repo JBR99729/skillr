@@ -74,8 +74,14 @@ def main():
     p.add_argument("--live",action="store_true")
     p.add_argument("--output",default="seo-metadata-audit.csv")
     p.add_argument("--strict",action="store_true")
+    p.add_argument("--inventory-root", type=Path, help="For a live check, use the deployed/base sitemap inventory instead of unpublished candidate routes.")
     args=p.parse_args()
-    inventory=authoritative_urls()
+    if args.inventory_root is not None and not args.live:
+        p.error("--inventory-root is supported only with --live")
+    inventory = (authoritative_urls(args.inventory_root, require_children=True)
+                 if args.inventory_root is not None else authoritative_urls())
+    if args.inventory_root is not None:
+        print(f"Strict live audit inventory: {args.inventory_root}")
     urls=sorted(set(inventory))
     if not urls: raise SystemExit("Empty sitemap inventory")
     with ThreadPoolExecutor(max_workers=4 if args.live else 8) as pool:

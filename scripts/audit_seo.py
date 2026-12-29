@@ -47,15 +47,18 @@ def local_html(url: str) -> Path | None:
     return path if path.is_file() and path.suffix.lower() in {".html", ".htm"} else None
 
 
-def authoritative_urls() -> list[str]:
-    index = ROOT / "sitemap.xml"
+def authoritative_urls(inventory_root: Path = ROOT, *, require_children: bool = False) -> list[str]:
+    """Read the sitemap files from one checked-out repository tree."""
+    index = inventory_root / "sitemap.xml"
     root = ET.parse(index).getroot()
     urls: list[str] = []
     for loc in root.findall(".//{*}sitemap/{*}loc"):
         if not loc.text:
             continue
-        child = ROOT / Path(urlparse(loc.text.strip()).path).name
+        child = inventory_root / Path(urlparse(loc.text.strip()).path).name
         if not child.is_file():
+            if require_children:
+                raise ValueError(f"Missing child sitemap: {child.name}")
             print(f"WARN missing child sitemap: {child.name}")
             continue
         child_root = ET.parse(child).getroot()
