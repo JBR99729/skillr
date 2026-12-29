@@ -1,7 +1,7 @@
 {
   "observedAt": "2026-10-07",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "observedProductCount": 179,
+  "observedProductCount": 190,
   "codeCount": 121,
   "evidence": "All seven public store pages inspected. Existing catalogue names and code mappings retained; new listings copied from the live store. Prices and unsupported pack counts intentionally omitted.",
   "unmappedProductIds": [
@@ -199,16 +199,6 @@
       "curriculumCodes": [
         "AC9M3A03",
         "AC9M3N04"
-      ],
-      "freeSample": false
-    },
-    {
-      "productId": "17593120",
-      "name": "Year 3 Time Teaching Slides | Analogue Clocks & Duration",
-      "url": "https://www.teacherspayteachers.com/Product/Year-3-Time-Teaching-Slides-Analogue-Clocks-Duration-17593120",
-      "curriculumCodes": [
-        "AC9M3M03",
-        "AC9M3M04"
       ],
       "freeSample": false
     },
@@ -2988,7 +2978,6 @@
         "17592010",
         "17592266",
         "17593083",
-        "17593120",
         "17593166",
         "18016405",
         "18028503",
@@ -3013,7 +3002,6 @@
         "17492537",
         "17592266",
         "17593083",
-        "17593120",
         "17593166",
         "18016704",
         "18028503",

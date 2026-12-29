@@ -14,9 +14,14 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://skillrhub.com'
 DATE = '2026-10-07'
-LIVE_IDS = '''17273907,17720276,17718181,17717457,17792767,17719151,17718482,17856838,17842866,17842475,17842350,17678421,17813656,17812573,17812026,17811759,17811456,17803594,17793855,17811158,17793696,17792524,17728279,17727914,17716709,17710509,17844340,17843715,17843349,17840189,17810632,17804195,17804874,17804595,17803723,17802766,17802130,17795150,17730055,17729544,17728068,17710715,17795280,17794756,17794632,17794524,17791625,17621276,17684936,17593166,17746391,17746230,17746080,17745451,17745803,17745214,17744721,17744486,17744877,17743951,17679159,17678987,17678407,17677514,17676771,17737649,17737193,17737053,17736971,17737657,17737343,17736863,17736411,17670474,17676629,17669944,17669505,17669357,17669472,17594445,17594247,17593120,17839947,17594471,17204859,17594426,17594338,17204897,17593227,17204675,17204777,17204732,17594291,17592266,17593083,17567833,17745962,17728088,17670322,17620166,17620155,17620145,17592010,17526065,17492537,17273749,17204521,17869356,17869034,17867818,17867745,17867511,17867400,17867276,17867187,17866956,17865943,17865797,17865943,17865685,17865530,17865364,17865133,17864784,17864634'''.split(',')
+# This historical generator would replace current topic resource context using an
+# obsolete store observation. Do not let it undo verified preview/catalogue work.
+manifest_path = ROOT / 'data/tpt-product-preview-manifest.json'
+if manifest_path.exists() and json.loads(manifest_path.read_text()).get('products'):
+    raise SystemExit('Historical resource-context generator disabled when real product previews exist. Use the current exact-ID catalogue sync instead.')
+LIVE_IDS = '''17273907,17720276,17718181,17717457,17792767,17719151,17718482,17856838,17842866,17842475,17842350,17678421,17813656,17812573,17812026,17811759,17811456,17803594,17793855,17811158,17793696,17792524,17728279,17727914,17716709,17710509,17844340,17843715,17843349,17840189,17810632,17804195,17804874,17804595,17803723,17802766,17802130,17795150,17730055,17729544,17728068,17710715,17795280,17794756,17794632,17794524,17791625,17621276,17684936,17593166,17746391,17746230,17746080,17745451,17745803,17745214,17744721,17744486,17744877,17743951,17679159,17678987,17678407,17677514,17676771,17737649,17737193,17737053,17736971,17737657,17737343,17736863,17736411,17670474,17676629,17669944,17669505,17669357,17669472,17594445,17594247,17839947,17594471,17204859,17594426,17594338,17204897,17593227,17204675,17204777,17204732,17594291,17592266,17593083,17567833,17745962,17728088,17670322,17620166,17620155,17620145,17592010,17526065,17492537,17273749,17204521,17869356,17869034,17867818,17867745,17867511,17867400,17867276,17867187,17866956,17865943,17865797,17865943,17865685,17865530,17865364,17865133,17864784,17864634'''.split(',')
 LIVE_IDS = set(LIVE_IDS)
-assert len(LIVE_IDS) == 124
+assert len(LIVE_IDS) == 123
 
 def read(path):
     return json.loads((ROOT / path).read_text())
@@ -66,6 +71,8 @@ for p in sources:
 for line in (ROOT / 'data/tpt-observed-listings.tsv').read_text().splitlines():
     title, slug = line.split('\t')
     pid = slug.split('-')[-1]
+    if pid not in LIVE_IDS:
+        continue
     products[pid] = dict(productId=pid, name=title,
                          url='https://www.teacherspayteachers.com/Product/' + slug,
                          curriculumCodes=sorted(set(codes(title))))
@@ -164,7 +171,7 @@ for code, packs in sorted(by_code.items()):
                          productIds=[p['productId'] for p in packs]))
 
 snapshot = dict(observedAt=DATE, storefront='https://www.teacherspayteachers.com/store/skillrhub',
-                observedProductCount=124, codeCount=len(contexts),
+                observedProductCount=len(products), codeCount=len(contexts),
                 evidence='All seven public store pages inspected. Existing catalogue names and code mappings retained; new listings copied from the live store. Prices and unsupported pack counts intentionally omitted.',
                 unmappedProductIds=[p['productId'] for p in products.values() if not p['curriculumCodes']],
                 products=list(products.values()), codes=contexts)
@@ -182,7 +189,7 @@ p.write_text(owned(p.read_text(), 'skillr-tpt-static-directory', catalogue, '</m
 index = read('ai-index.json')
 index['tpt_resource_directory'] = dict(url=ORIGIN + '/data/tpt-resource-context.json',
                                     html_catalogue=ORIGIN + '/print-and-go.html#curriculum-resource-directory',
-                                    observed_at=DATE, listed_resources=124, curriculum_codes=len(contexts),
+                                    observed_at=DATE, listed_resources=len(products), curriculum_codes=len(contexts),
                                     access='Free website resources and separate TpT downloads. Refer to each listing for current price and contents.')
 write_json('ai-index.json', index)
 lines = ['## SkillrHub curriculum resources with TpT downloads', '',
