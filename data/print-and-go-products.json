@@ -5711,9 +5711,45 @@
     "hasSlides": true,
     "hasPrintables": false,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 151
+    },
     "seoTitle": "Year 1 Position & Direction Slides | AC9M1SP02 | SkillrHub",
-    "metaDescription": "Teaching slides (AC9M1SP02). Teach Year 1 students to describe position, follow routes and give clear directions."
+    "metaDescription": "Teaching slides (AC9M1SP02). Teach Year 1 students to describe position, follow routes and give clear directions.",
+    "previewSource": {
+      "fileName": "demoGiveFollowDirectionsYear1MathsLessonSlidesPracticeTestAC9M1SP0217710509.pdf",
+      "sha256": "afbfea5c620ff32881355d246826354d378a8e72b8c9fe420889dc9dea3cbc4f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 151
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17710509/preview-05.webp",
+        "alt": "AC9M1SP02 teaching slides preview: Worked example: follow a route to the library",
+        "caption": "Worked example: follow a route to the library",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17710509/preview-06.webp",
+        "alt": "AC9M1SP02 teaching slides preview: Worked example: give directions to the sandpit",
+        "caption": "Worked example: give directions to the sandpit",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17710509/preview-08.webp",
+        "alt": "AC9M1SP02 teaching slides preview: Practice: choose the correct position word",
+        "caption": "Practice: choose the correct position word",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-17684936",
@@ -5802,9 +5838,45 @@
     "hasSlides": true,
     "hasPrintables": false,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 41
+    },
     "seoTitle": "Year 1 Time & Duration Slides | AC9M1M03 | SkillrHub",
-    "metaDescription": "Teaching slides (AC9M1M03). Teach Year 1 students to understand time, order events and compare duration."
+    "metaDescription": "Teaching slides (AC9M1M03). Teach Year 1 students to understand time, order events and compare duration.",
+    "previewSource": {
+      "fileName": "demoTimeDurationEventSequencesYear1MathsLessonSlidesHomeLearningAC9M1M0317679159.pdf",
+      "sha256": "6445287f5fd1ca5df086ee3d4a1388c477a7a19a17cf887fa95c4230cd026bf4",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 41
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17679159/preview-02.webp",
+        "alt": "AC9M1M03 teaching slides preview: Worked example: sequence events in a day",
+        "caption": "Worked example: sequence events in a day",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17679159/preview-03.webp",
+        "alt": "AC9M1M03 teaching slides preview: Days of the week form a repeating cycle",
+        "caption": "Days of the week form a repeating cycle",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17679159/preview-05.webp",
+        "alt": "AC9M1M03 teaching slides preview: Use a clock hand to understand one hour",
+        "caption": "Use a clock hand to understand one hour",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-17678987",
@@ -5848,9 +5920,45 @@
     "hasSlides": true,
     "hasPrintables": false,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 45
+    },
     "seoTitle": "Year 1 Length Measurement Slides | AC9M1M02 | SkillrHub",
-    "metaDescription": "Teaching slides (AC9M1M02). Teach Year 1 students to measure length, height and distance using equal informal units."
+    "metaDescription": "Teaching slides (AC9M1M02). Teach Year 1 students to measure length, height and distance using equal informal units.",
+    "previewSource": {
+      "fileName": "demoMeasuringLengthwithInformalUnitsYear1MathsLessonSlidesHomeAC9M1M0217678987.pdf",
+      "sha256": "be7650e70f841f92d466a8fbcf0b7bf6e2f16179083dee3135d5745fb7c973fd",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 45
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17678987/preview-02.webp",
+        "alt": "AC9M1M02 teaching slides preview: Why informal units must be equal",
+        "caption": "Why informal units must be equal",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17678987/preview-04.webp",
+        "alt": "AC9M1M02 teaching slides preview: Worked example: repeat one pop stick to measure length",
+        "caption": "Worked example: repeat one pop stick to measure length",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17678987/preview-05.webp",
+        "alt": "AC9M1M02 teaching slides preview: Measure distance with equal footsteps",
+        "caption": "Measure distance with equal footsteps",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-17678407",
@@ -5893,9 +6001,45 @@
     "hasSlides": true,
     "hasPrintables": false,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 40
+    },
     "seoTitle": "Year 1 Measurement Comparisons Slides | AC9M1M01 | SkillrHub",
-    "metaDescription": "Teaching slides (AC9M1M01). Teach Year 1 students to compare and order everyday objects."
+    "metaDescription": "Teaching slides (AC9M1M01). Teach Year 1 students to compare and order everyday objects.",
+    "previewSource": {
+      "fileName": "demoComparingMeasurementsYear1MathsLessonSlidesHomeLearningGuideAC9M1M0117678407.pdf",
+      "sha256": "cbdce6d228cc0d24332f32842dc2e3f73175e7c6eddf59a9df59f105bc49425f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 40
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17678407/preview-02.webp",
+        "alt": "AC9M1M01 teaching slides preview: Compare lengths using the same starting line",
+        "caption": "Compare lengths using the same starting line",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17678407/preview-04.webp",
+        "alt": "AC9M1M01 teaching slides preview: Compare mass with a balance",
+        "caption": "Compare mass with a balance",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17678407/preview-06.webp",
+        "alt": "AC9M1M01 teaching slides preview: Compare how long activities take",
+        "caption": "Compare how long activities take",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-17677514",
@@ -5938,9 +6082,45 @@
     "hasSlides": true,
     "hasPrintables": false,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 36
+    },
     "seoTitle": "Year 1 Repeating Patterns Slides | AC9M1A02 | SkillrHub",
-    "metaDescription": "Teaching slides (AC9M1A02). Teach Year 1 students to recognise, continue and create repeating patterns."
+    "metaDescription": "Teaching slides (AC9M1A02). Teach Year 1 students to recognise, continue and create repeating patterns.",
+    "previewSource": {
+      "fileName": "demoRepeatingPatternsYear1MathsLessonSlidesHomeschoolPackAC9M1A0217677514.pdf",
+      "sha256": "ba33477d225b0afe3b7c2ad139fc362abf59b54c40ec0df1e007ef3b107100ab",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 36
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17677514/preview-02.webp",
+        "alt": "AC9M1A02 teaching slides preview: Recognise an AB pattern",
+        "caption": "Recognise an AB pattern",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17677514/preview-03.webp",
+        "alt": "AC9M1A02 teaching slides preview: Identify the smallest repeating unit",
+        "caption": "Identify the smallest repeating unit",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17677514/preview-04.webp",
+        "alt": "AC9M1A02 teaching slides preview: Repair a repeating pattern mistake",
+        "caption": "Repair a repeating pattern mistake",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-17676771",
@@ -5982,9 +6162,45 @@
     "hasSlides": true,
     "hasPrintables": false,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 36
+    },
     "seoTitle": "Year 1 Skip Counting by 2s 5s 10s Slides | AC9M1A01 | SkillrHub",
-    "metaDescription": "Teaching slides (AC9M1A01). Teach Year 1 students to recognise, continue and create skip-counting patterns."
+    "metaDescription": "Teaching slides (AC9M1A01). Teach Year 1 students to recognise, continue and create skip-counting patterns.",
+    "previewSource": {
+      "fileName": "demoSkipCountingby2s5s10sYear1LessonSlidesHomeschoolPackAC9M1A0117676771.pdf",
+      "sha256": "d42c4830b704756904400007a9f86116dd7c314f367cdaad1bd43b0a773c7c7c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 36
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17676771/preview-03.webp",
+        "alt": "AC9M1A01 teaching slides preview: Count by twos with pairs and a number line",
+        "caption": "Count by twos with pairs and a number line",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17676771/preview-07.webp",
+        "alt": "AC9M1A01 teaching slides preview: Repair a skip-counting pattern error",
+        "caption": "Repair a skip-counting pattern error",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17676771/preview-08.webp",
+        "alt": "AC9M1A01 teaching slides preview: Skip count from different starting numbers",
+        "caption": "Skip count from different starting numbers",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-17669944",
@@ -6027,9 +6243,45 @@
     "hasSlides": true,
     "hasPrintables": true,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 28
+    },
     "seoTitle": "Year 1 Addition & Subtraction to 20 Slides | AC9M1N04 | SkillrHub",
-    "metaDescription": "Year 1 teaching slides (AC9M1N04). Students use counters, ten-frames, number lines and part-part-whole thinking to add and take away within 20."
+    "metaDescription": "Year 1 teaching slides (AC9M1N04). Students use counters, ten-frames, number lines and part-part-whole thinking to add and take away within 20.",
+    "previewSource": {
+      "fileName": "demoAdditionSubtractionto20Year1MathsLessonSlidesWorksheetsAC9M1N0417669944.pdf",
+      "sha256": "d63f6ba45be77403028b5f78d39813e578b37c6801466994808128ebee67e719",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 28
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17669944/preview-06.webp",
+        "alt": "AC9M1N04 teaching slides preview: Worked example: make ten to add 8 + 5",
+        "caption": "Worked example: make ten to add 8 + 5",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17669944/preview-07.webp",
+        "alt": "AC9M1N04 teaching slides preview: Worked example: bridge back through ten to subtract 6 from 15",
+        "caption": "Worked example: bridge back through ten to subtract 6 from 15",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17669944/preview-08.webp",
+        "alt": "AC9M1N04 teaching slides preview: Guided practice: use make-ten for 7 + 6",
+        "caption": "Guided practice: use make-ten for 7 + 6",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-17669505",
@@ -6074,9 +6326,45 @@
     "hasSlides": true,
     "hasPrintables": true,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 27
+    },
     "seoTitle": "Year 1 Equal Groups & Skip Counting Slides | AC9M1N03 | SkillrHub",
-    "metaDescription": "Year 1 teaching slides (AC9M1N03). Model an equal group, count the groups, then practise finding the total."
+    "metaDescription": "Year 1 teaching slides (AC9M1N03). Model an equal group, count the groups, then practise finding the total.",
+    "previewSource": {
+      "fileName": "demoEqualGroupsSkipCountingYear1MathsLessonSlidesWorksheetsAC9M1N0317669505.pdf",
+      "sha256": "e55766207ed4d589e01022dad10c53d42955400ed414fe5c675e31a39cbd8245",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 11,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 27
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17669505/preview-03.webp",
+        "alt": "AC9M1N03 teaching slides preview: Share 12 counters into three equal groups",
+        "caption": "Share 12 counters into three equal groups",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17669505/preview-04.webp",
+        "alt": "AC9M1N03 teaching slides preview: Worked example: six groups of two",
+        "caption": "Worked example: six groups of two",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17669505/preview-07.webp",
+        "alt": "AC9M1N03 teaching slides preview: Guided example: count five groups of five",
+        "caption": "Guided example: count five groups of five",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-17669357",
@@ -6120,9 +6408,45 @@
     "hasSlides": true,
     "hasPrintables": true,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 16
+    },
     "seoTitle": "Year 1 Numbers to 120 Slides | AC9M1N01 | SkillrHub",
-    "metaDescription": "Teaching slides (AC9M1N01). Teach numbers to 120 with clear, visual Year 1 maths lessons that build confidence with number lines, number charts and ordering."
+    "metaDescription": "Teaching slides (AC9M1N01). Teach numbers to 120 with clear, visual Year 1 maths lessons that build confidence with number lines, number charts and ordering.",
+    "previewSource": {
+      "fileName": "demoNumbersto120Year1MathsLessonSlidesWorksheetsAC9M1N0117669357.pdf",
+      "sha256": "0a9a7e6c4bf54c19b11ed588a92163d8acfff3f809e55dbf13304ca020d54852",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 16
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17669357/preview-03.webp",
+        "alt": "AC9M1N01 teaching slides preview: One more and one less on a number line",
+        "caption": "One more and one less on a number line",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17669357/preview-04.webp",
+        "alt": "AC9M1N01 teaching slides preview: Worked example: the number after 99",
+        "caption": "Worked example: the number after 99",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17669357/preview-05.webp",
+        "alt": "AC9M1N01 teaching slides preview: Read the last three rows of a 120 chart",
+        "caption": "Read the last three rows of a 120 chart",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-17669472",
@@ -6169,9 +6493,45 @@
     "hasSlides": true,
     "hasPrintables": true,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 25
+    },
     "seoTitle": "Year 1 Number Partitioning & Place Value Slides | SkillrHub",
-    "metaDescription": "Year 1 teaching slides (AC9M1N02). Students use part-part-whole thinking, number bonds and place-value models to show numbers in more than one way."
+    "metaDescription": "Year 1 teaching slides (AC9M1N02). Students use part-part-whole thinking, number bonds and place-value models to show numbers in more than one way.",
+    "previewSource": {
+      "fileName": "demoNumberPartitioningYear1MathsLessonSlidesWorksheetsAC9M1N0217669472.pdf",
+      "sha256": "6dbf4e5f10f81101614f4810a659660ca03c656f5e8de3bd899a31561f9003a6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 25
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17669472/preview-03.webp",
+        "alt": "AC9M1N02 teaching slides preview: Number bonds for 8 and 10",
+        "caption": "Number bonds for 8 and 10",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17669472/preview-05.webp",
+        "alt": "AC9M1N02 teaching slides preview: Zero ones in 50",
+        "caption": "Zero ones in 50",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17669472/preview-06.webp",
+        "alt": "AC9M1N02 teaching slides preview: Partition 46 in two ways",
+        "caption": "Partition 46 in two ways",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-17620166",
@@ -6746,9 +7106,45 @@
     "hasSlides": true,
     "hasPrintables": false,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 83
+    },
     "seoTitle": "Year 1 Data Collection Slides | AC9M1ST01 | SkillrHub",
-    "metaDescription": "Teaching slides (AC9M1ST01). Teach Year 1 students how to collect, sort and record data."
+    "metaDescription": "Teaching slides (AC9M1ST01). Teach Year 1 students how to collect, sort and record data.",
+    "previewSource": {
+      "fileName": "demoCollectingRecordingDataYear1MathsLessonSlidesAC9M1ST0117710715.pdf",
+      "sha256": "bf9dbc19f5ca31d6e4213e53accacd7752bb5f674f450b21fb00de11e57faad9",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 83
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17710715/preview-02.webp",
+        "alt": "AC9M1ST01 teaching slides preview: Collect data to answer a question",
+        "caption": "Collect data to answer a question",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17710715/preview-04.webp",
+        "alt": "AC9M1ST01 teaching slides preview: Record class survey responses",
+        "caption": "Record class survey responses",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17710715/preview-08.webp",
+        "alt": "AC9M1ST01 teaching slides preview: Worked example: tally playground favourites",
+        "caption": "Worked example: tally playground favourites",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-17720276",
@@ -7355,10 +7751,45 @@
     "hasPrintables": false,
     "market": "au",
     "verifiedListingFacts": {
-      "answers": "Answer keys included"
+      "answers": "Answer keys included",
+      "slides": 103
     },
     "seoTitle": "Foundation Familiar Shapes Slides | AC9MFSP01 | SkillrHub",
-    "metaDescription": "Foundation Familiar Shapes Slides (AC9MFSP01). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Familiar Shapes Slides (AC9MFSP01). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoFoundationFamiliarShapesSlidesAC9MFSP01AustralianCurriculumv917811158.pdf",
+      "sha256": "98f744fc8e2b27559dd823cbae6dc5180495956bef855b0648f90bd5162bc92e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 103
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17811158/preview-02.webp",
+        "alt": "AC9MFSP01 teaching slides preview: Practice: recognise a square after rotation",
+        "caption": "Practice: recognise a square after rotation",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17811158/preview-03.webp",
+        "alt": "AC9MFSP01 teaching slides preview: Practice: sort shapes by curved parts",
+        "caption": "Practice: sort shapes by curved parts",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17811158/preview-06.webp",
+        "alt": "AC9MFSP01 teaching slides preview: Practice: choose a shape made with three straight sticks",
+        "caption": "Practice: choose a shape made with three straight sticks",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-17812573",
@@ -7699,7 +8130,41 @@
       "slides": 104
     },
     "seoTitle": "Foundation Counting & Comparing to 20 Slides | AC9MFN03 | SkillrHub",
-    "metaDescription": "Foundation Counting & Comparing to 20 Teaching Slides (AC9MFN03). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Counting & Comparing to 20 Teaching Slides (AC9MFN03). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoFoundationCountingComparingto20AC9MFN03AustralianCurriculumv917803594.pdf",
+      "sha256": "461aade6745dca72472faa0fbef4766258013e1530e0cf43d514a4bf32219657",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 104
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17803594/preview-02.webp",
+        "alt": "AC9MFN03 teaching slides preview: Touch each counter once when counting",
+        "caption": "Touch each counter once when counting",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17803594/preview-05.webp",
+        "alt": "AC9MFN03 teaching slides preview: Practice: compare collections using number rather than width",
+        "caption": "Practice: compare collections using number rather than width",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17803594/preview-06.webp",
+        "alt": "AC9MFN03 teaching slides preview: Use ten-frames to represent fourteen",
+        "caption": "Use ten-frames to represent fourteen",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-17793855",
@@ -8378,7 +8843,41 @@
       "slides": 103
     },
     "seoTitle": "Foundation Measurement Comparisons Slides | AC9MFM01 | SkillrHub",
-    "metaDescription": "Foundation Measurement Comparisons Teaching Slides (AC9MFM01). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Measurement Comparisons Teaching Slides (AC9MFM01). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoFoundationMeasurementComparisonsAC9MFM01AustralianCurriculumv917804874.pdf",
+      "sha256": "3aae21fa848ac47cd5399edbfb820b22b50eb04a8f256886674313a2bfecbbb3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 103
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17804874/preview-03.webp",
+        "alt": "AC9MFM01 teaching slides preview: Practice: compare two ribbons from a common starting line",
+        "caption": "Practice: compare two ribbons from a common starting line",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17804874/preview-04.webp",
+        "alt": "AC9MFM01 teaching slides preview: Practice: compare capacity using a cup and pot",
+        "caption": "Practice: compare capacity using a cup and pot",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17804874/preview-06.webp",
+        "alt": "AC9MFM01 teaching slides preview: Practice: compare the duration of two sand timers",
+        "caption": "Practice: compare the duration of two sand timers",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-17804595",
@@ -8425,7 +8924,41 @@
       "testQuestions": 18
     },
     "seoTitle": "Foundation Fair Shares & Equal Groups Slides | AC9MFN06 | SkillrHub",
-    "metaDescription": "Foundation Fair Shares & Equal Groups Teaching Slides (AC9MFN06). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Fair Shares & Equal Groups Teaching Slides (AC9MFN06). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoFoundationFairSharesEqualGroupsAC9MFN06AustralianCurriculumv917804595.pdf",
+      "sha256": "0f0509b2fc9c3f098c958e3ddfaae76bed69e8032201794dcea524d21180b946",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 102
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17804595/preview-02.webp",
+        "alt": "AC9MFN06 teaching slides preview: Practice: make a fair share using eight counters",
+        "caption": "Practice: make a fair share using eight counters",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17804595/preview-04.webp",
+        "alt": "AC9MFN06 teaching slides preview: Practice: recognise a group with a different number",
+        "caption": "Practice: recognise a group with a different number",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17804595/preview-07.webp",
+        "alt": "AC9MFN06 teaching slides preview: Practice: count pairs of socks",
+        "caption": "Practice: count pairs of socks",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-17810632",
@@ -8471,7 +9004,41 @@
       "answers": "Answer keys included"
     },
     "seoTitle": "Foundation Repeating Patterns Slides | AC9MFA01 | SkillrHub",
-    "metaDescription": "Foundation Repeating Patterns Slides (AC9MFA01). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Repeating Patterns Slides (AC9MFA01). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoFoundationRepeatingPatternsSlidesAC9MFA01AustralianCurriculumv917810632.pdf",
+      "sha256": "345eb394cdac77e92e4ac6e7ed4d50f9bc72595c1e1746da1e2d8131d787118a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 103
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17810632/preview-02.webp",
+        "alt": "AC9MFA01 teaching slides preview: Practice: identify the repeating part",
+        "caption": "Practice: identify the repeating part",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17810632/preview-05.webp",
+        "alt": "AC9MFA01 teaching slides preview: Practice: recognise a longer repeating unit",
+        "caption": "Practice: recognise a longer repeating unit",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17810632/preview-07.webp",
+        "alt": "AC9MFA01 teaching slides preview: Practice: repair a broken pattern",
+        "caption": "Practice: repair a broken pattern",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-17804195",
@@ -8518,7 +9085,41 @@
       "testQuestions": 18
     },
     "seoTitle": "Foundation Joining and Taking Away Slides | AC9MFN05 | SkillrHub",
-    "metaDescription": "Foundation Joining and Taking Away Teaching Slides (AC9MFN05). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Joining and Taking Away Teaching Slides (AC9MFN05). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoFoundationJoiningandTakingAwayAC9MFN05AustralianCurriculumv917804195.pdf",
+      "sha256": "b253d1fa6b37f5d80313128fa3e1c0d13be24b6b59ef1f33623c26c321fd969a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 102
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17804195/preview-04.webp",
+        "alt": "AC9MFN05 teaching slides preview: Practice: join one counter to a group of four",
+        "caption": "Practice: join one counter to a group of four",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17804195/preview-07.webp",
+        "alt": "AC9MFN05 teaching slides preview: Guided example: take two away on a number line",
+        "caption": "Guided example: take two away on a number line",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17804195/preview-08.webp",
+        "alt": "AC9MFN05 teaching slides preview: Practice: choose the frame that matches a joining story",
+        "caption": "Practice: choose the frame that matches a joining story",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-17803723",
@@ -8565,7 +9166,41 @@
       "answers": "Answer keys included"
     },
     "seoTitle": "Foundation Parts and Wholes to 10 Slides | AC9MFN04 | SkillrHub",
-    "metaDescription": "Foundation Parts and Wholes to 10 Teaching Slides (AC9MFN04). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Parts and Wholes to 10 Teaching Slides (AC9MFN04). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoFoundationPartsandWholesto10AC9MFN04AustralianCurriculumv917803723.pdf",
+      "sha256": "e1a7aa6c8d66462228ca620573ee18826e7567c9d859881e8582e184ebde7cb6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 104
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17803723/preview-03.webp",
+        "alt": "AC9MFN04 teaching slides preview: Practice: compare two ways to split four",
+        "caption": "Practice: compare two ways to split four",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17803723/preview-05.webp",
+        "alt": "AC9MFN04 teaching slides preview: Practice: identify the whole in a ten-frame",
+        "caption": "Practice: identify the whole in a ten-frame",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17803723/preview-06.webp",
+        "alt": "AC9MFN04 teaching slides preview: Practice: complete a five-frame",
+        "caption": "Practice: complete a five-frame",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-17802766",
@@ -8612,7 +9247,41 @@
       "testQuestions": 18
     },
     "seoTitle": "Foundation Subitising 0–5 Slides | AC9MFN02 | SkillrHub",
-    "metaDescription": "Foundation Subitising 0–5 Slides (AC9MFN02). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Subitising 0–5 Slides (AC9MFN02). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoFoundationSubitising05SlidesAC9MFN02AustralianCurriculumv917802766.pdf",
+      "sha256": "ba792da635534de2db7eb147169780c305fccb0bb6c772d73e407819d9c91fbf",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 102
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17802766/preview-02.webp",
+        "alt": "AC9MFN02 teaching slides preview: Recognise zero to three at a glance",
+        "caption": "Recognise zero to three at a glance",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17802766/preview-06.webp",
+        "alt": "AC9MFN02 teaching slides preview: Recognise four in different arrangements",
+        "caption": "Recognise four in different arrangements",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17802766/preview-07.webp",
+        "alt": "AC9MFN02 teaching slides preview: Show three with different representations",
+        "caption": "Show three with different representations",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-17802130",
@@ -8655,11 +9324,45 @@
     "hasPrintables": false,
     "market": "au",
     "verifiedListingFacts": {
-      "slides": 20,
+      "slides": 101,
       "testQuestions": 18
     },
     "seoTitle": "Foundation Numbers 0–20 Slides | AC9MFN01 | SkillrHub",
-    "metaDescription": "Foundation Numbers 0–20 Slides (AC9MFN01). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Numbers 0–20 Slides (AC9MFN01). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoFoundationNumbers020SlidesAC9MFN01AustralianCurriculumv917802130.pdf",
+      "sha256": "3d9f99b48766519e5b979818aecd49573e0b19b0e4195f84b2e8415ab8b572ea",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 101
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17802130/preview-04.webp",
+        "alt": "AC9MFN01 teaching slides preview: Match the numeral seven to a ten-frame",
+        "caption": "Match the numeral seven to a ten-frame",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17802130/preview-06.webp",
+        "alt": "AC9MFN01 teaching slides preview: Represent seventeen to twenty with ten-frames",
+        "caption": "Represent seventeen to twenty with ten-frames",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17802130/preview-08.webp",
+        "alt": "AC9MFN01 teaching slides preview: Read numbers in order from zero to twenty",
+        "caption": "Read numbers in order from zero to twenty",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-17795150",
@@ -87722,7 +88425,41 @@
       "pages": 105
     },
     "seoTitle": "Grade 10 Circle Area & Volume Formula… Worksheets | SkillrHub",
-    "metaDescription": "Grade 10 Circle Area & Volume Formula Derivations Worksheets (Common Core HSG.GMD.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "Grade 10 Circle Area & Volume Formula Derivations Worksheets (Common Core HSG.GMD.A.1). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoCircleAreaVolumeFormulaDerivationsWorksheetsHSGGMDA118782116.pdf",
+      "sha256": "bca0a8ae45707bfdaba85f66d7ddd83efcffe1739c48ce3ee17d0eb34abfa9f7",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 17,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 105
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18782116/preview-06.webp",
+        "alt": "HSG.GMD.A.1 worksheet preview: Why the ratio C/d stays constant when a circle is enlarged",
+        "caption": "Why the ratio C/d stays constant when a circle is enlarged",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18782116/preview-08.webp",
+        "alt": "HSG.GMD.A.1 worksheet preview: Worked example: cylinder volume from constant-area slices",
+        "caption": "Worked example: cylinder volume from constant-area slices",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18782116/preview-13.webp",
+        "alt": "HSG.GMD.A.1 worksheet preview: Practice: circle circumference and polygon bounds",
+        "caption": "Practice: circle circumference and polygon bounds",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 13
+      }
+    ]
   },
   {
     "id": "tpt-18781763",
