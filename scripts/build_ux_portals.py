@@ -84,7 +84,7 @@ def nav(current: str) -> str:
         ("/teach/", "Teach"),
         ("/products/", "Products"),
         ("/worksheets/", "Worksheets"),
-        ("/dashboard/", "Dashboard"),
+        ("https://app.skillrhub.com/", "Parent dashboard"),
         ("/sitemap.html", "Sitemap"),
     ]
     items = "".join(

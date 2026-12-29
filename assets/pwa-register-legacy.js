@@ -135,7 +135,7 @@
       const items = [
         ["Learn", "/learn/"], ["Teach", "/teach/"], ["Products", "/products/"],
         ["Homeschool", "/homeschooling-australia/"],
-        ["Worksheets & Homework", "/worksheets/"], ["Dashboard", "/dashboard/"],
+        ["Worksheets & Homework", "/worksheets/"], ["Parent dashboard", "https://app.skillrhub.com/"],
         ["Print & Go", "/print-and-go.html"], ["Teach & Explain", "/teach-and-explain.html"],
         ["Updates", "/updates.html"]
       ];
@@ -225,7 +225,7 @@
         footer.prepend(footerNav);
       }
       footerNav.replaceChildren(...[
-        ["Home", "/"], ["Dashboard", "/dashboard/"], ["Blogs", "/blogs/"],
+        ["Home", "/"], ["Parent dashboard", "https://app.skillrhub.com/"], ["Blogs", "/blogs/"],
         ["Worksheets", "/worksheets/"], ["About", "/about.html"],
         ["Features", "/why-skillrhub.html"], ["Contact", "/contact.html"],
         ["💬 Request a Feature / Feedback", "/contact.html"], ["Support SkillrHub", "/support-skillrhub.html"],

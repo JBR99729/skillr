@@ -123,7 +123,7 @@ function renderPage(year, subject) {
     <nav class="main-nav" aria-label="Main navigation">
       <a href="/">Home</a>
       <a href="/worksheets/" aria-current="page">Worksheets</a>
-      <a href="/dashboard/">Dashboard</a>
+      <a href="https://app.skillrhub.com/">Parent dashboard</a>
       <a href="/blogs/">Blogs</a>
       <a href="/about.html">About</a>
       <a href="/contact.html">Contact</a>

@@ -156,7 +156,7 @@ function page(market) {
   <!-- ADSENSE DISABLED PENDING APPROVAL: <script async src="https://pagead2.googlesyndication.com/pagead/js?client=ca-pub-7734963540104771" crossorigin="anonymous"></script> -->
 </head>
 <body><div class="container blog">
-<nav class="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/blogs/">Blogs</a><a href="/worksheets/">Worksheets</a><a href="/dashboard/">Dashboard</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav>
+<nav class="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/blogs/">Blogs</a><a href="/worksheets/">Worksheets</a><a href="https://app.skillrhub.com/">Parent dashboard</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav>
 <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blogs/">Blogs</a></li><li aria-current="page">${esc(market.h1)}</li></ol></nav>
 <main><article>
 <header><p class="eyebrow">${esc(market.eyebrow)}</p><h1>${esc(market.h1)}</h1><p><strong>SkillrHub's main curriculum focus is Australia, but its K-10 Maths, English and Science topic pathways can also help learners worldwide because the core learning topics overlap across many school systems.</strong></p><p>Published ${today} • SkillrHub</p></header>
