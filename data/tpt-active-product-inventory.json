@@ -1,7 +1,7 @@
 {
   "auditedAt": "2026-12-29",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1640,
+  "activeProductCount": 1650,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
@@ -13127,6 +13127,86 @@
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Foundation-Science-Worksheet-Materials-Properties-AC9SFU03-18956167-1798130161/original-18956167-1.jpg",
       "free": true,
       "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "19018736",
+      "title": "8th Grade Similarity & Transformations Slides | Dilations | 8.G.A.4",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Similarity-Transformations-Slides-Dilations-8GA4-19018736",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Similarity-Transformations-Slides-Dilations-8-G-A-4-19018736-1798487715/original-19018736-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19018796",
+      "title": "8th Grade Similarity & Transformations Bundle | Slides & Worksheets | 8.G.A.4",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Similarity-Transformations-Bundle-Slides-Worksheets-8GA4-19018796",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Similarity-Transformations-Bundle-Slides-Worksheets-8-G-A-4-19018796-1798488105/original-19018796-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19019059",
+      "title": "8th Grade Angle Relationships & AA Triangle Similarity Slides | 8.G.A.5",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Angle-Relationships-AA-Triangle-Similarity-Slides-8GA5-19019059",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Angle-Relationships-AA-Triangle-Similarity-Slides-8-G-A-5-19019059-1798489427/original-19019059-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19019113",
+      "title": "8th Grade Angle Relationships & AA Similarity Bundle | 8.G.A.5",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Angle-Relationships-AA-Similarity-Bundle-8GA5-19019113",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Angle-Relationships-AA-Similarity-Bundle-8-G-A-5-19019113-1798490450/original-19019113-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19019391",
+      "title": "9th Grade Operations with Rational Expressions Slides | HSA-APR.D.7",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Operations-with-Rational-Expressions-Slides-HSA-APRD7-19019391",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Operations-with-Rational-Expressions-Slides-HSA-APR-D-7-19019391-1798491095/original-19019391-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19019642",
+      "title": "9th Grade Rational Expressions Bundle | Slides & Worksheets | HSA-APR.D.7",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Rational-Expressions-Bundle-Slides-Worksheets-HSA-APRD7-19019642",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Rational-Expressions-Bundle-Slides-Worksheets-HSA-APR-D-7-19019642-1798492364/original-19019642-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19020201",
+      "title": "8th Grade Pythagorean Theorem Slides | Proof & Converse | 8.G.B.6",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-Slides-Proof-Converse-8GB6-19020201",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Pythagorean-Theorem-Slides-Proof-Converse-8-G-B-6-19020201-1798494587/original-19020201-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19020264",
+      "title": "8th Grade Pythagorean Theorem Bundle | Proof & Converse | 8.G.B.6",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-Bundle-Proof-Converse-8GB6-19020264",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Pythagorean-Theorem-Bundle-Proof-Converse-8-G-B-6-19020264-1798494940/original-19020264-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19020496",
+      "title": "9th Grade Creating Equations and Inequalities Teaching Slides | HSA-CED.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Creating-Equations-and-Inequalities-Teaching-Slides-HSA-CEDA1-19020496",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Creating-Equations-and-Inequalities-Teaching-Slides-HSA-CED-A-1-19020496-1798496096/original-19020496-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19020557",
+      "title": "9th Grade Equations & Inequalities Bundle | Slides & Worksheets | HSA-CED.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-Inequalities-Bundle-Slides-Worksheets-HSA-CEDA1-19020557",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-Inequalities-Bundle-Slides-Worksheets-HSA-CED-A-1-19020557-1798496375/original-19020557-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
     }
   ],
   "duplicateListings": {

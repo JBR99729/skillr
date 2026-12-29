@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'scripts/audit_full_metadata.py'
+      - 'scripts/audit_seo.py'
       - '.github/workflows/full-metadata-audit.yml'
       - '**/*.html'
       - 'sitemap*.xml'
@@ -17,8 +18,24 @@ jobs:
       - uses: actions/checkout@v4
       - name: Audit repository metadata
         run: python3 scripts/audit_full_metadata.py --output repository-metadata.csv --strict
+      # New PR routes are intentionally not on production yet. The repository
+      # audit above validates every candidate route; the live audit must instead
+      # verify every base-branch route with the same strict checks.
+      - name: Checkout base sitemap inventory
+        if: ${{ !cancelled() && github.event_name == 'pull_request' }}
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: production-baseline
+          sparse-checkout: |
+            /sitemap.xml
+            /sitemap-*.xml
+          sparse-checkout-cone-mode: false
+      - name: Audit production responses against base inventory
+        if: ${{ !cancelled() && github.event_name == 'pull_request' }}
+        run: python3 scripts/audit_full_metadata.py --live --inventory-root production-baseline --output production-metadata.csv --strict
       - name: Audit production responses
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && github.event_name != 'pull_request' }}
         run: python3 scripts/audit_full_metadata.py --live --output production-metadata.csv --strict
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}

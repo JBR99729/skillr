@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-29",
-  "expectedCount": 1640,
+  "expectedCount": 1650,
   "pages": 1,
-  "source": "Incremental reconciliation of 28 Dec full store snapshot: confirmed seller inactivation of 17593120, exact corrected native thumbnail receipts, seller count 1645 (five newly listed resources not mapped in this targeted reconciliation).",
+  "source": "Previous verified inventory with seller-confirmed retirement and ten exact active native newest listings; storefront reported 1650 on 29 December 2026.",
   "priorSnapshot": "tpt-observed-store-20261228.json",
   "duplicateListings": {
     "18984422": "18984198"
@@ -20910,9 +20910,124 @@
       "description": "Name materials, sort objects and compare how paper towel and a plastic lid respond to water. Includes 10 Foundation Science questions and an answer key.",
       "text": "FREE Foundation Science Worksheet | Materials & Properties | AC9SFU03\nCreated by\nSkillrhub\nName materials, sort objects and compare how paper towel and a plastic lid respond to water. Includes 10 Foundation Science questions and an answer key.\nFREE\nLog in to Download",
       "observedAt": "2026-12-25"
+    },
+    {
+      "productId": "19018736",
+      "title": "8th Grade Similarity & Transformations Slides | Dilations | 8.G.A.4",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Similarity-Transformations-Slides-Dilations-8GA4-19018736",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Similarity-Transformations-Slides-Dilations-8-G-A-4-19018736-1798487715/original-19018736-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Model scale factors and map similar figures using dilations and rigid transformations.",
+      "text": "8th Grade Similarity & Transformations Slides | Dilations | 8.G.A.4\nModel scale factors and map similar figures using dilations and rigid transformations."
+    },
+    {
+      "productId": "19018796",
+      "title": "8th Grade Similarity & Transformations Bundle | Slides & Worksheets | 8.G.A.4",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Similarity-Transformations-Bundle-Slides-Worksheets-8GA4-19018796",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Similarity-Transformations-Bundle-Slides-Worksheets-8-G-A-4-19018796-1798488105/original-19018796-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach scale factors and similarity through dilations and rigid transformations using a matched slide deck and worksheets.",
+      "text": "8th Grade Similarity & Transformations Bundle | Slides & Worksheets | 8.G.A.4\nTeach scale factors and similarity through dilations and rigid transformations using a matched slide deck and worksheets.",
+      "packCount": 2
+    },
+    {
+      "productId": "19019059",
+      "title": "8th Grade Angle Relationships & AA Triangle Similarity Slides | 8.G.A.5",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Angle-Relationships-AA-Triangle-Similarity-Slides-8GA5-19019059",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Angle-Relationships-AA-Triangle-Similarity-Slides-8-G-A-5-19019059-1798489427/original-19019059-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Explain angle relationships and prove triangles are similar using AA.",
+      "text": "8th Grade Angle Relationships & AA Triangle Similarity Slides | 8.G.A.5\nExplain angle relationships and prove triangles are similar using AA."
+    },
+    {
+      "productId": "19019113",
+      "title": "8th Grade Angle Relationships & AA Similarity Bundle | 8.G.A.5",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Angle-Relationships-AA-Similarity-Bundle-8GA5-19019113",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Angle-Relationships-AA-Similarity-Bundle-8-G-A-5-19019113-1798490450/original-19019113-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach angle relationships and AA similarity with matching teaching slides and printable worksheets.",
+      "text": "8th Grade Angle Relationships & AA Similarity Bundle | 8.G.A.5\nTeach angle relationships and AA similarity with matching teaching slides and printable worksheets.",
+      "packCount": 2
+    },
+    {
+      "productId": "19019391",
+      "title": "9th Grade Operations with Rational Expressions Slides | HSA-APR.D.7",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Operations-with-Rational-Expressions-Slides-HSA-APRD7-19019391",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Operations-with-Rational-Expressions-Slides-HSA-APR-D-7-19019391-1798491095/original-19019391-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Model operations with rational expressions while preserving original domain restrictions.",
+      "text": "9th Grade Operations with Rational Expressions Slides | HSA-APR.D.7\nModel operations with rational expressions while preserving original domain restrictions."
+    },
+    {
+      "productId": "19019642",
+      "title": "9th Grade Rational Expressions Bundle | Slides & Worksheets | HSA-APR.D.7",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Rational-Expressions-Bundle-Slides-Worksheets-HSA-APRD7-19019642",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Rational-Expressions-Bundle-Slides-Worksheets-HSA-APR-D-7-19019642-1798492364/original-19019642-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach arithmetic with rational expressions and original domain restrictions using matched slides and worksheets.",
+      "text": "9th Grade Rational Expressions Bundle | Slides & Worksheets | HSA-APR.D.7\nTeach arithmetic with rational expressions and original domain restrictions using matched slides and worksheets.",
+      "packCount": 2
+    },
+    {
+      "productId": "19020201",
+      "title": "8th Grade Pythagorean Theorem Slides | Proof & Converse | 8.G.B.6",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-Slides-Proof-Converse-8GB6-19020201",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Pythagorean-Theorem-Slides-Proof-Converse-8-G-B-6-19020201-1798494587/original-19020201-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Explain the Pythagorean theorem with a visual area proof and justify the converse.",
+      "text": "8th Grade Pythagorean Theorem Slides | Proof & Converse | 8.G.B.6\nExplain the Pythagorean theorem with a visual area proof and justify the converse."
+    },
+    {
+      "productId": "19020264",
+      "title": "8th Grade Pythagorean Theorem Bundle | Proof & Converse | 8.G.B.6",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-Bundle-Proof-Converse-8GB6-19020264",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Pythagorean-Theorem-Bundle-Proof-Converse-8-G-B-6-19020264-1798494940/original-19020264-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach the Pythagorean theorem and its converse with visual slides and matching printable practice.",
+      "text": "8th Grade Pythagorean Theorem Bundle | Proof & Converse | 8.G.B.6\nTeach the Pythagorean theorem and its converse with visual slides and matching printable practice.",
+      "packCount": 2
+    },
+    {
+      "productId": "19020496",
+      "title": "9th Grade Creating Equations and Inequalities Teaching Slides | HSA-CED.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Creating-Equations-and-Inequalities-Teaching-Slides-HSA-CEDA1-19020496",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Creating-Equations-and-Inequalities-Teaching-Slides-HSA-CED-A-1-19020496-1798496096/original-19020496-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Model word problems using one-variable equations and inequalities, then solve and interpret the result.",
+      "text": "9th Grade Creating Equations and Inequalities Teaching Slides | HSA-CED.A.1\nModel word problems using one-variable equations and inequalities, then solve and interpret the result."
+    },
+    {
+      "productId": "19020557",
+      "title": "9th Grade Equations & Inequalities Bundle | Slides & Worksheets | HSA-CED.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-Inequalities-Bundle-Slides-Worksheets-HSA-CEDA1-19020557",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-Inequalities-Bundle-Slides-Worksheets-HSA-CED-A-1-19020557-1798496375/original-19020557-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach and practice one-variable modeling, equations, inequalities and interpreting solutions.",
+      "text": "9th Grade Equations & Inequalities Bundle | Slides & Worksheets | HSA-CED.A.1\nTeach and practice one-variable modeling, equations, inequalities and interpreting solutions.",
+      "packCount": 2
     }
   ],
-  "storefrontReportedCount": 1645,
+  "storefrontReportedCount": 1650,
   "previousSnapshot": "data/tpt-observed-store-20261227.json",
   "pendingReview": []
 }
