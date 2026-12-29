@@ -52,7 +52,7 @@ def review_block(code, records):
             '<summary><strong>About this resource, access and review</strong></summary><div class="curriculum-detail-body">'
             '<p>Published and maintained by <a href="/about.html">SkillrHub</a>. Australian Curriculum v9 code: <strong>' + code + '</strong>.</p>'
             + '<p>Free learning resources and examples for this Australian Curriculum topic. Try free practice questions in published banks and save progress with a free account, confirmed email and selected learner profile. Optional paid worksheet packs are separate.</p>'
-            '<p>Supported guests: 20 free questions daily. Registered accounts: 500 free questions in total across subjects, including guest questions already used. Some banks require an account. <a href="/faq.html#free-practice">Read the access details</a>.</p>'
+            '<p>On supported skills, guests can try up to 20 free questions daily. Create a free adult account to save progress and access available practice. Published topic assessments require signing in and selecting a learner. <a href="/faq.html#free-practice">Read the access details</a>.</p>'
             + status + '<p><a href="/editorial-standards.html">Read our editorial standards</a> · '
             '<a href="/contact.html#contact-email">Report a correction for ' + code + '</a></p>'
             '</div></details><!-- resource-review:end -->\n')

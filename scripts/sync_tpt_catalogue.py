@@ -63,6 +63,7 @@ for row in rows:
         body = text.split('Skillrhub\n', 1)[1] if 'Skillrhub\n' in text else title
         sentences = re.findall(r'.*?[.!?](?:\s|$)', body[:600])
         description = ' '.join(s.strip() for s in sentences[:2]) or title+'. Preview the resource on Teachers Pay Teachers.'
+        description = re.sub(r'^DESCRIPTION\s*(?=Help\b)', '', description)
         p = dict(id='tpt-'+pid, title=title, year=year, yearLabel='Foundation' if year==0 else f'Year {year}',
                  subject=subject, subjectLabel={'science':'Science','english':'English','maths':'Maths'}[subject],
                  topics=sorted(set(re.findall(r'[a-z]{3,}', title.lower()))), curriculumCodes=codes,

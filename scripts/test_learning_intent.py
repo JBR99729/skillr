@@ -30,7 +30,7 @@ class LearningIntentTests(unittest.TestCase):
             block = re.search(r'<!-- resource-review:start -->(.*?)<!-- resource-review:end -->', source, re.S)[1]
             for phrase in ['Free learning resources and examples', 'free practice questions in published banks',
                            'free account, confirmed email and selected learner profile', 'paid worksheet packs',
-                           '20 free questions daily', '500 free questions in total', '/faq.html#free-practice']:
+                           '20 free questions daily', 'Create a free adult account to save progress', '/faq.html#free-practice']:
                 self.assertIn(phrase, block, str(path))
 
     def test_both_ai_guides_have_the_same_offer_and_access_information(self):
