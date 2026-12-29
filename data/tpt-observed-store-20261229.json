@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-29",
-  "expectedCount": 1669,
+  "expectedCount": 1680,
   "pages": 1,
-  "source": "Prior reconciled inventory minus one confirmed retired duplicate, plus seven exact active native newest listings; observed current storefront reported 1669 on 29 December 2026.",
+  "source": "Prior reconciled inventory plus eleven exact active native newest listings; observed current storefront reported 1680 on 29 December 2026.",
   "priorSnapshot": "tpt-observed-store-20261228.json",
   "duplicateListings": {},
   "products": [
@@ -21230,9 +21230,137 @@
       "isBundle": false,
       "description": "Translate constraints into equations and inequalities, model feasible solutions, and justify results with printable practice.",
       "text": "9th Grade Equations & Inequalities Worksheets | Constraints | HSA-CED.A.3\nTranslate constraints into equations and inequalities, model feasible solutions, and justify results with printable practice."
+    },
+    {
+      "productId": "19024277",
+      "title": "8th Grade Line of Best Fit Bundle | Slides & Worksheets | 8.SP.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Line-of-Best-Fit-Bundle-Slides-Worksheets-8SPA2-19024277",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Line-of-Best-Fit-Bundle-Slides-Worksheets-8-SP-A-2-19024277-1798525050/original-19024277-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach and practise fitting lines to scatter plots with teaching slides and printable worksheets.",
+      "text": "8th Grade Line of Best Fit Bundle | Slides & Worksheets | 8.SP.A.2\nTeach and practise fitting lines to scatter plots with teaching slides and printable worksheets.",
+      "packCount": 2
+    },
+    {
+      "productId": "19024239",
+      "title": "8th Grade Line of Best Fit Teaching Slides | Scatter Plots | 8.SP.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Line-of-Best-Fit-Teaching-Slides-Scatter-Plots-8SPA2-19024239",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Line-of-Best-Fit-Teaching-Slides-Scatter-Plots-8-SP-A-2-19024239-1798524653/original-19024239-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Fit and evaluate lines on scatter plots, compare models and justify a line of fit using worked examples and guided practice.",
+      "text": "8th Grade Line of Best Fit Teaching Slides | Scatter Plots | 8.SP.A.2\nFit and evaluate lines on scatter plots, compare models and justify a line of fit using worked examples and guided practice."
+    },
+    {
+      "productId": "19024015",
+      "title": "9th Grade Rational & Radical Equations Bundle | HSA-REI.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Rational-Radical-Equations-Bundle-HSA-REIA2-19024015",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Rational-Radical-Equations-Bundle-HSA-REI-A-2-19024015-1798522970/original-19024015-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach and practise solving rational and radical equations and checking extraneous solutions with teaching slides and printable worksheets.",
+      "text": "9th Grade Rational & Radical Equations Bundle | HSA-REI.A.2\nTeach and practise solving rational and radical equations and checking extraneous solutions with teaching slides and printable worksheets.",
+      "packCount": 2
+    },
+    {
+      "productId": "19023973",
+      "title": "9th Grade Rational & Radical Equations Slides | HSA-REI.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Rational-Radical-Equations-Slides-HSA-REIA2-19023973",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Rational-Radical-Equations-Slides-HSA-REI-A-2-19023973-1798522669/original-19023973-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Solve rational and radical equations and check for extraneous solutions with worked models and guided practice.",
+      "text": "9th Grade Rational & Radical Equations Slides | HSA-REI.A.2\nSolve rational and radical equations and check for extraneous solutions with worked models and guided practice."
+    },
+    {
+      "productId": "19023859",
+      "title": "8th Grade Math Term 3 Bundle | Geometry Slides & Worksheets",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Math-Term-3-Bundle-Geometry-Slides-Worksheets-19023859",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Math-Term-3-Bundle-Geometry-Slides-Worksheets-19023859-1798522331/original-19023859-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach rigid transformations, similarity, the Pythagorean theorem and volume using nine teaching decks and nine printable worksheet packs.",
+      "text": "8th Grade Math Term 3 Bundle | Geometry Slides & Worksheets\nTeach rigid transformations, similarity, the Pythagorean theorem and volume using nine teaching decks and nine printable worksheet packs.",
+      "packCount": 18
+    },
+    {
+      "productId": "19023849",
+      "title": "8th Grade Math Term 2 Bundle | Linear Equations & Functions",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Math-Term-2-Bundle-Linear-Equations-Functions-19023849",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Math-Term-2-Bundle-Linear-Equations-Functions-19023849-1798527081/original-19023849-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach slope, linear equations, systems and functions using nine teaching decks and nine printable worksheet packs.",
+      "text": "8th Grade Math Term 2 Bundle | Linear Equations & Functions\nTeach slope, linear equations, systems and functions using nine teaching decks and nine printable worksheet packs.",
+      "packCount": 18
+    },
+    {
+      "productId": "19023832",
+      "title": "8th Grade Math Term 1 Bundle | Number System, Exponents & Roots",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Math-Term-1-Bundle-Number-System-Exponents-Roots-19023832",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Math-Term-1-Bundle-Number-System-Exponents-Roots-19023832-1798522178/original-19023832-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach rational and irrational numbers, exponents, roots and scientific notation with six teaching decks and six printable worksheet packs.",
+      "text": "8th Grade Math Term 1 Bundle | Number System, Exponents & Roots\nTeach rational and irrational numbers, exponents, roots and scientific notation with six teaching decks and six printable worksheet packs.",
+      "packCount": 12
+    },
+    {
+      "productId": "19023728",
+      "title": "8th Grade Scatter Plots Bundle | Slides & Worksheets | 8.SP.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Scatter-Plots-Bundle-Slides-Worksheets-8SPA1-19023728",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Scatter-Plots-Bundle-Slides-Worksheets-8-SP-A-1-19023728-1798521764/original-19023728-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach and practise using scatter plots to describe associations in bivariate data with matched slides and printable worksheets.",
+      "text": "8th Grade Scatter Plots Bundle | Slides & Worksheets | 8.SP.A.1\nTeach and practise using scatter plots to describe associations in bivariate data with matched slides and printable worksheets.",
+      "packCount": 2
+    },
+    {
+      "productId": "19023702",
+      "title": "8th Grade Scatter Plots Teaching Slides | Bivariate Data | 8.SP.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Scatter-Plots-Teaching-Slides-Bivariate-Data-8SPA1-19023702",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Scatter-Plots-Teaching-Slides-Bivariate-Data-8-SP-A-1-19023702-1798520072/original-19023702-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Construct and interpret scatter plots and describe associations, clusters and outliers using worked examples and guided practice.",
+      "text": "8th Grade Scatter Plots Teaching Slides | Bivariate Data | 8.SP.A.1\nConstruct and interpret scatter plots and describe associations, clusters and outliers using worked examples and guided practice."
+    },
+    {
+      "productId": "19023572",
+      "title": "9th Grade Solving Equations Bundle | Justify Each Step | HSA-REI.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Solving-Equations-Bundle-Justify-Each-Step-HSA-REIA1-19023572",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Solving-Equations-Bundle-Justify-Each-Step-HSA-REI-A-1-19023572-1798519041/original-19023572-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach and practise solving equations and justifying each step using matching teaching slides and printable worksheets.",
+      "text": "9th Grade Solving Equations Bundle | Justify Each Step | HSA-REI.A.1\nTeach and practise solving equations and justifying each step using matching teaching slides and printable worksheets.",
+      "packCount": 2
+    },
+    {
+      "productId": "19023535",
+      "title": "9th Grade Solving Linear Equations Slides | Justify Each Step | HSA-REI.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Solving-Linear-Equations-Slides-Justify-Each-Step-HSA-REIA1-19023535",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Solving-Linear-Equations-Slides-Justify-Each-Step-HSA-REI-A-1-19023535-1798518643/original-19023535-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Solve linear equations and justify equation transformations with worked examples and guided practice.",
+      "text": "9th Grade Solving Linear Equations Slides | Justify Each Step | HSA-REI.A.1\nSolve linear equations and justify equation transformations with worked examples and guided practice."
     }
   ],
-  "storefrontReportedCount": 1669,
+  "storefrontReportedCount": 1680,
   "previousSnapshot": "data/tpt-observed-store-20261227.json",
   "pendingReview": []
 }
