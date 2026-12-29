@@ -41550,6 +41550,1201 @@
         "sourceSha256": "4ec41676da39eda1456535ec25bb0a155ea6369b38a2d9bad8785bae4a18e7e9",
         "verifiedAt": "2026-12-29"
       }
+    },
+    {
+      "productId": "18693574",
+      "code": "7.G.B.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "SkillrHub_US_Grade7_7GB4_Product_Preview.pdf",
+        "sha256": "f678c258eed78be048ff9b53bf3c0e3d8e6e6513b6e164f7b3843c59927bf04c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 78,
+        "sourceOrigin": "Seller-owned Library original standalone promotional PDF (exact buyer-member length and visually matching native cover verified)",
+        "nativePreviewArchiveSha256": "bc560db7c475c3767d3f678063f7adc7e1f639ef83b2b8031851c5400e9952e3",
+        "nativeListingCoverSha256": "e688dfce0b722183cea31fb5f5cd2c30d31f28418f494b764636bdb099014ac0"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18693574/preview-06.webp",
+          "alt": "7.G.B.4 resource preview: Find circumference: worked models",
+          "caption": "Find circumference: worked models",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18693574/preview-08.webp",
+          "alt": "7.G.B.4 resource preview: Practise finding circumference",
+          "caption": "Practise finding circumference",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18693574/preview-09.webp",
+          "alt": "7.G.B.4 resource preview: Practise finding circle area",
+          "caption": "Practise finding circle area",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18693574/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18697810",
+      "code": "7.SP.C.8",
+      "format": "worksheet",
+      "source": {
+        "fileName": "SkillrHub_US_Grade7_7SPC8_Product_Preview.pdf",
+        "sha256": "0ec6292538dfb9947269294950a6bd8248b1a6481b80a8d2d6e601b1e1057ef2",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 81,
+        "sourceOrigin": "Seller-owned Library original standalone promotional PDF (exact buyer-member length and visually matching native cover verified)",
+        "nativePreviewArchiveSha256": "8862e008a2a047c059e6e817fa482c3971d614c14e68870321eb2b9e8d1475dc",
+        "nativeListingCoverSha256": "a1e23e4b6bb697a3838ef9cdce55497d4895c07845336d3465e6b444540a1856"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18697810/preview-06.webp",
+          "alt": "7.SP.C.8 resource preview: Read sample-space tables: worked model",
+          "caption": "Read sample-space tables: worked model",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18697810/preview-08.webp",
+          "alt": "7.SP.C.8 resource preview: Practise reading sample-space tables",
+          "caption": "Practise reading sample-space tables",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18697810/preview-09.webp",
+          "alt": "7.SP.C.8 resource preview: Practise calculating compound-event probabilities",
+          "caption": "Practise calculating compound-event probabilities",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18697810/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18697938",
+      "code": "8.NS.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeRationalIrrationalNumbersWorksheetsDecimalForms8NSA118697938.pdf",
+        "sha256": "6b5b3f328f2ddd7dedcad3a63288001ad193f22f2dfe2d297a9e8130746a5ddf",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 72
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18697938/preview-06.webp",
+          "alt": "8.NS.A.1 resource preview: Find repeating cycles using long division: worked example",
+          "caption": "Find repeating cycles using long division: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18697938/preview-08.webp",
+          "alt": "8.NS.A.1 resource preview: Interpret decimal expansions: practice sample",
+          "caption": "Interpret decimal expansions: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18697938/preview-09.webp",
+          "alt": "8.NS.A.1 resource preview: Convert immediately repeating decimals to fractions: practice sample",
+          "caption": "Convert immediately repeating decimals to fractions: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18697938/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18698510",
+      "code": "8.EE.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeExponentRulesWorksheetsZeroNegativeExponents8EEA118698510.pdf",
+        "sha256": "bf403e5724f3b1854b322dc8ea637427b8e32f255fba62075d7b11ca09e02792",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 64
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18698510/preview-06.webp",
+          "alt": "8.EE.A.1 resource preview: Dividing powers with the same base: worked example",
+          "caption": "Dividing powers with the same base: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18698510/preview-08.webp",
+          "alt": "8.EE.A.1 resource preview: Divide powers with the same base: practice sample",
+          "caption": "Divide powers with the same base: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18698510/preview-09.webp",
+          "alt": "8.EE.A.1 resource preview: Use zero and negative exponents: practice sample",
+          "caption": "Use zero and negative exponents: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18698510/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18698630",
+      "code": "8.EE.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeSquareCubeRootsWorksheetsRadicalsEquations8EEA218698630.pdf",
+        "sha256": "2e683a093fe2766c0412d2156d8b0f7687136563c21c2364e912289040b02df6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 64
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18698630/preview-06.webp",
+          "alt": "8.EE.A.2 resource preview: Evaluate cube roots: worked example",
+          "caption": "Evaluate cube roots: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18698630/preview-08.webp",
+          "alt": "8.EE.A.2 resource preview: Evaluate cube roots: practice sample",
+          "caption": "Evaluate cube roots: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18698630/preview-09.webp",
+          "alt": "8.EE.A.2 resource preview: Solve cubic equations of the form x³ = p: practice sample",
+          "caption": "Solve cubic equations of the form x³ = p: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18698630/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18698717",
+      "code": "8.EE.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeScientificNotationWorksheetsPowersof10Estimation8EEA318698717.pdf",
+        "sha256": "09c00f113ffa8e0d5ff2757018b5f5f22b5a47666f2dc1ad9d9b0dd333b32f45",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 64
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18698717/preview-06.webp",
+          "alt": "8.EE.A.3 resource preview: Estimate large quantities using powers of ten: worked example",
+          "caption": "Estimate large quantities using powers of ten: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18698717/preview-08.webp",
+          "alt": "8.EE.A.3 resource preview: Estimate large quantities: practice sample",
+          "caption": "Estimate large quantities: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18698717/preview-09.webp",
+          "alt": "8.EE.A.3 resource preview: Compare large and small estimates: practice sample",
+          "caption": "Compare large and small estimates: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18698717/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18706955",
+      "code": "8.EE.A.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeScientificNotationWorksheetsAllFourOperations8EEA418706955.pdf",
+        "sha256": "c022a718666da09ed13e360fae6b50befda9832e4121146c05bc7467d7ebe696",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 64
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18706955/preview-06.webp",
+          "alt": "8.EE.A.4 resource preview: Multiply numbers in scientific notation: worked example",
+          "caption": "Multiply numbers in scientific notation: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18706955/preview-08.webp",
+          "alt": "8.EE.A.4 resource preview: Multiply numbers in scientific notation: practice sample",
+          "caption": "Multiply numbers in scientific notation: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18706955/preview-09.webp",
+          "alt": "8.EE.A.4 resource preview: Operate with mixed number forms: practice sample",
+          "caption": "Operate with mixed number forms: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18706955/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18707019",
+      "code": "8.EE.B.5",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeProportionalRelationshipsWorksheetsSlopeUnitRate8EEB518707019.pdf",
+        "sha256": "2763dc22b05bfa1a351a4de0aa32a3ee3819cbc45fc647e9e07b09e4a61e351a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 165
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18707019/preview-06.webp",
+          "alt": "8.EE.B.5 resource preview: Graph an equation or a unit rate: worked example",
+          "caption": "Graph an equation or a unit rate: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18707019/preview-08.webp",
+          "alt": "8.EE.B.5 resource preview: Graph an equation or unit rate: practice sample",
+          "caption": "Graph an equation or unit rate: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18707019/preview-09.webp",
+          "alt": "8.EE.B.5 resource preview: Compare a graph and an equation: practice sample",
+          "caption": "Compare a graph and an equation: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18707019/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18707105",
+      "code": "8.EE.B.6",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeSlopeLinearEquationsWorksheetsSimilarTriangles8EEB618707105.pdf",
+        "sha256": "276b2eb7821ebac66bbbd6074105d98d3bb7cc13c4567337aac13f2836f92fdc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 130
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18707105/preview-06.webp",
+          "alt": "8.EE.B.6 resource preview: Use similar slope triangles: worked example",
+          "caption": "Use similar slope triangles: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18707105/preview-08.webp",
+          "alt": "8.EE.B.6 resource preview: Use similar slope triangles: practice sample",
+          "caption": "Use similar slope triangles: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18707105/preview-09.webp",
+          "alt": "8.EE.B.6 resource preview: Derive y = mx + b: practice sample",
+          "caption": "Derive y = mx + b: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18707105/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18707152",
+      "code": "8.EE.C.7a",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeSolvingMultiStepLinearEquationsWorksheets8EEC7a7b18707152.pdf",
+        "sha256": "ce3dda82eaa4e1125524b6c8a5d29eb26c134ce7089b07ca7d53a723c6bd5e9e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 71
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18707152/preview-06.webp",
+          "alt": "8.EE.C.7a–b resource preview: Collect terms on both sides: worked example",
+          "caption": "Collect terms on both sides: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18707152/preview-08.webp",
+          "alt": "8.EE.C.7a–b resource preview: Collect terms on both sides: practice sample",
+          "caption": "Collect terms on both sides: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18707152/preview-09.webp",
+          "alt": "8.EE.C.7a–b resource preview: Solve with fractional coefficients: practice sample",
+          "caption": "Solve with fractional coefficients: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18707152/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18707198",
+      "code": "8.EE.C.8a",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeSystemsofEquationsWorksheetsGraphingAlgebra8EEC8ac18707198.pdf",
+        "sha256": "84f6bfa011c7a675ee1047a2bc6e61532c4869b67daddf923f3dcb8013d186c1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 101
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18707198/preview-06.webp",
+          "alt": "8.EE.C.8a–c resource preview: Estimate intersections using graphs: worked example",
+          "caption": "Estimate intersections using graphs: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18707198/preview-08.webp",
+          "alt": "8.EE.C.8a–c resource preview: Estimate intersections using graphs: practice sample",
+          "caption": "Estimate intersections using graphs: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18707198/preview-09.webp",
+          "alt": "8.EE.C.8a–c resource preview: Solve systems by elimination: practice sample",
+          "caption": "Solve systems by elimination: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18707198/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18707568",
+      "code": "8.F.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeFunctionsWorksheetsInputsOutputsOrderedPairs8FA118707568.pdf",
+        "sha256": "f7357fb0a5467966c585f9a17d39494236852d76e793f72509118c68850cc882",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 119
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18707568/preview-06.webp",
+          "alt": "8.F.A.1 resource preview: Check input-output tables: worked example",
+          "caption": "Check input-output tables: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18707568/preview-08.webp",
+          "alt": "8.F.A.1 resource preview: Check input-output tables: practice sample",
+          "caption": "Check input-output tables: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18707568/preview-09.webp",
+          "alt": "8.F.A.1 resource preview: Evaluate rules and write ordered pairs: practice sample",
+          "caption": "Evaluate rules and write ordered pairs: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18707568/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18707627",
+      "code": "8.F.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeComparingFunctionsWorksheetsTablesGraphsEquations8FA218707627.pdf",
+        "sha256": "4e1332b0a64dd295a6067ea1a086283f78262e1cac184293403ab67b352a4a6a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 128
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18707627/preview-06.webp",
+          "alt": "8.F.A.2 resource preview: Compare equations and graphs: worked example",
+          "caption": "Compare equations and graphs: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18707627/preview-08.webp",
+          "alt": "8.F.A.2 resource preview: Compare equations and graphs: practice sample",
+          "caption": "Compare equations and graphs: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18707627/preview-09.webp",
+          "alt": "8.F.A.2 resource preview: Compare tables and graphs: practice sample",
+          "caption": "Compare tables and graphs: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18707627/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18707745",
+      "code": "8.F.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeLinearNonlinearFunctionsWorksheetsTablesGraphs8FA318707745.pdf",
+        "sha256": "ff34f4d25be0425df9f74be2107384e87eae656268f7e88e780ce668376d3dd9",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 112
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18707745/preview-06.webp",
+          "alt": "8.F.A.3 resource preview: Check changes in equal-step tables: worked example",
+          "caption": "Check changes in equal-step tables: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18707745/preview-08.webp",
+          "alt": "8.F.A.3 resource preview: Check changes in equal-step tables: practice sample",
+          "caption": "Check changes in equal-step tables: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18707745/preview-09.webp",
+          "alt": "8.F.A.3 resource preview: Compare rates with unequal input steps: practice sample",
+          "caption": "Compare rates with unequal input steps: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18707745/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18707857",
+      "code": "8.F.B.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeLinearFunctionWorksheetsRateofChangeInitialValue8FB418707857.pdf",
+        "sha256": "486831143d323e9b5d1835ee107f5c4479b3068917400fe060e670795e0e5059",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 105
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18707857/preview-06.webp",
+          "alt": "8.F.B.4 resource preview: Build a linear model from two points: worked example",
+          "caption": "Build a linear model from two points: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18707857/preview-08.webp",
+          "alt": "8.F.B.4 resource preview: Build models from two points: practice sample",
+          "caption": "Build models from two points: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18707857/preview-09.webp",
+          "alt": "8.F.B.4 resource preview: Build a model from a graph: practice sample",
+          "caption": "Build a model from a graph: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18707857/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18707939",
+      "code": "8.F.B.5",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeInterpretingSketchingFunctionGraphsWorksheets8FB518707939.pdf",
+        "sha256": "1c1566a58e3375d0a77e62fd273352c491163b8a69b6b5bee58a12fd54325dee",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 170
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18707939/preview-06.webp",
+          "alt": "8.F.B.5 resource preview: Compare how fast the output changes: worked example",
+          "caption": "Compare how fast the output changes: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18707939/preview-08.webp",
+          "alt": "8.F.B.5 resource preview: Compare how fast the output changes: practice sample",
+          "caption": "Compare how fast the output changes: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18707939/preview-09.webp",
+          "alt": "8.F.B.5 resource preview: Interpret a graph in context: practice sample",
+          "caption": "Interpret a graph in context: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18707939/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18708554",
+      "code": "8.G.A.1a",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeWorksheetsTranslationsReflectionsRotations8GA1ac18708554.pdf",
+        "sha256": "c644f70b58e95a400970b3fc6280d7c4452a9b9323151be0cb2f25aefe5c017d",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 252
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18708554/preview-05.webp",
+          "alt": "8.G.A.1a–c resource preview: Useful vocabulary: rigid transformations",
+          "caption": "Useful vocabulary: rigid transformations",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18708554/preview-08.webp",
+          "alt": "8.G.A.1a–c resource preview: Reflect and rotate lines and segments: practice sample",
+          "caption": "Reflect and rotate lines and segments: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18708554/preview-09.webp",
+          "alt": "8.G.A.1a–c resource preview: Measure images of angles: practice sample",
+          "caption": "Measure images of angles: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18708554/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18708591",
+      "code": "8.G.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeCongruenceRigidTransformationsWorksheets8GA218708591.pdf",
+        "sha256": "f33cda7186b06e18ebd76718c3dc8c27c2f2eb074cfafd0f0e0a32a821d5fac6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 106
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18708591/preview-06.webp",
+          "alt": "8.G.A.2 resource preview: Show congruence with one move: worked example",
+          "caption": "Show congruence with one move: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18708591/preview-08.webp",
+          "alt": "8.G.A.2 resource preview: Show congruence with one move: practice sample",
+          "caption": "Show congruence with one move: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18708591/preview-09.webp",
+          "alt": "8.G.A.2 resource preview: Check when a reflection is needed: practice sample",
+          "caption": "Check when a reflection is needed: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18708591/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18708643",
+      "code": "8.G.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeTransformationsWorksheetsCoordinateRulesDilations8GA318708643.pdf",
+        "sha256": "3837c22da3ba2a70fb9417e538aa8995060ee902f94858670052fb03e3de7227",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 99
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18708643/preview-06.webp",
+          "alt": "8.G.A.3 resource preview: Reflect across axes and lines: worked example",
+          "caption": "Reflect across axes and lines: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18708643/preview-08.webp",
+          "alt": "8.G.A.3 resource preview: Reflect across axes and lines: practice sample",
+          "caption": "Reflect across axes and lines: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18708643/preview-09.webp",
+          "alt": "8.G.A.3 resource preview: Dilate about the origin: practice sample",
+          "caption": "Dilate about the origin: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18708643/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18708722",
+      "code": "8.G.A.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeSimilarityDilationsWorksheetsRigidTransformations8GA418708722.pdf",
+        "sha256": "5daa842dddb34996a96cc8d36a516c275cbe77d03c277d7ec45786a52ca2300c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18708722/preview-06.webp",
+          "alt": "8.G.A.4 resource preview: Show similarity with one dilation: worked example",
+          "caption": "Show similarity with one dilation: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18708722/preview-08.webp",
+          "alt": "8.G.A.4 resource preview: Show similarity with one dilation: practice sample",
+          "caption": "Show similarity with one dilation: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18708722/preview-09.webp",
+          "alt": "8.G.A.4 resource preview: Dilate and turn or reflect: practice sample",
+          "caption": "Dilate and turn or reflect: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18708722/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18708769",
+      "code": "8.G.A.5",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeAngleRelationshipsAASimilarityWorksheets8GA518708769.pdf",
+        "sha256": "274b4b6c68003b78cc05317772d9461b330eefe5b33edd5dee63142a185bcf8e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 121
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18708769/preview-06.webp",
+          "alt": "8.G.A.5 resource preview: Use same-side interior angles: worked example",
+          "caption": "Use same-side interior angles: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18708769/preview-08.webp",
+          "alt": "8.G.A.5 resource preview: Use same-side interior angles: practice sample",
+          "caption": "Use same-side interior angles: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18708769/preview-09.webp",
+          "alt": "8.G.A.5 resource preview: Use the exterior angle sum: practice sample",
+          "caption": "Use the exterior angle sum: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18708769/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18708831",
+      "code": "8.G.B.6",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradePythagoreanTheoremProofConverseWorksheets8GB618708831.pdf",
+        "sha256": "5d6fc01919eac9945a5acc687f40485aa55cfa169553def5437d19f2ff3f56a1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 93
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18708831/preview-06.webp",
+          "alt": "8.G.B.6 resource preview: Prove the inner region is a square: worked example",
+          "caption": "Prove the inner region is a square: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18708831/preview-08.webp",
+          "alt": "8.G.B.6 resource preview: Prove the inner region is a square: practice sample",
+          "caption": "Prove the inner region is a square: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18708831/preview-09.webp",
+          "alt": "8.G.B.6 resource preview: Distinguish theorem and converse: practice sample",
+          "caption": "Distinguish theorem and converse: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18708831/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18708926",
+      "code": "8.G.B.7",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradePythagoreanTheoremWorksheets2D3DWordProblems8GB718708926.pdf",
+        "sha256": "631def16be6a48a3c2f89811d55225078206a88b3f82b6f8294f763d928f59c5",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 92
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18708926/preview-06.webp",
+          "alt": "8.G.B.7 resource preview: Find a missing leg: worked example",
+          "caption": "Find a missing leg: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18708926/preview-08.webp",
+          "alt": "8.G.B.7 resource preview: Find a missing leg: practice sample",
+          "caption": "Find a missing leg: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18708926/preview-09.webp",
+          "alt": "8.G.B.7 resource preview: Model two-dimensional situations: practice sample",
+          "caption": "Model two-dimensional situations: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18708926/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18708996",
+      "code": "8.G.B.8",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeDistanceBetweenTwoPointsWorksheetsPythagoreanTheorem8GB818708996.pdf",
+        "sha256": "72dfd3ee8c013d1523683901faf834a5bfdb9b87ff2fc6c28c6acc5f60059788",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 97
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18708996/preview-06.webp",
+          "alt": "8.G.B.8 resource preview: Build a right triangle on a grid: worked example",
+          "caption": "Build a right triangle on a grid: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18708996/preview-08.webp",
+          "alt": "8.G.B.8 resource preview: Build a right triangle on a grid: practice sample",
+          "caption": "Build a right triangle on a grid: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18708996/preview-09.webp",
+          "alt": "8.G.B.8 resource preview: Find distance without plotting: practice sample",
+          "caption": "Find distance without plotting: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18708996/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18709026",
+      "code": "8.G.C.9",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeVolumeWorksheetsCylindersConesSpheres8GC918709026.pdf",
+        "sha256": "9181d928dafe84bec62f19fcec1deca136b9c6f84105df327a15e2ecd9e701ab",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 89
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18709026/preview-06.webp",
+          "alt": "8.G.C.9 resource preview: Find cone volume: worked example",
+          "caption": "Find cone volume: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18709026/preview-08.webp",
+          "alt": "8.G.C.9 resource preview: Find cone volume: practice sample",
+          "caption": "Find cone volume: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18709026/preview-09.webp",
+          "alt": "8.G.C.9 resource preview: Find a missing dimension: practice sample",
+          "caption": "Find a missing dimension: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18709026/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18709369",
+      "code": "8.SP.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeScatterPlotWorksheetsBivariateDataAssociation8SPA118709369.pdf",
+        "sha256": "b3094fa2979d4c4913b6e38453b5045b7030c7cee2aa5706e532a393eb699610",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 162
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18709369/preview-06.webp",
+          "alt": "8.SP.A.1 resource preview: Read scatter plot points in context: worked example",
+          "caption": "Read scatter plot points in context: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18709369/preview-08.webp",
+          "alt": "8.SP.A.1 resource preview: Read points in context: practice sample",
+          "caption": "Read points in context: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18709369/preview-09.webp",
+          "alt": "8.SP.A.1 resource preview: Distinguish linear and nonlinear patterns: practice sample",
+          "caption": "Distinguish linear and nonlinear patterns: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18709369/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18709430",
+      "code": "8.SP.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeLineofBestFitWorksheetsScatterPlotsModelFit8SPA218709430.pdf",
+        "sha256": "e98ec3504f144aa6695e30996cd7678b1cb68e24deef2efd6733058190fc235a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 179
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18709430/preview-06.webp",
+          "alt": "8.SP.A.2 resource preview: Read gaps from a fitted line: worked example",
+          "caption": "Read gaps from a fitted line: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18709430/preview-08.webp",
+          "alt": "8.SP.A.2 resource preview: Read gaps from a fitted line: practice sample",
+          "caption": "Read gaps from a fitted line: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18709430/preview-09.webp",
+          "alt": "8.SP.A.2 resource preview: Sketch a line that fits: practice sample",
+          "caption": "Sketch a line that fits: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18709430/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18709472",
+      "code": "8.SP.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeLinearModelsWorksheetsSlopeInterceptPredictions8SPA318709472.pdf",
+        "sha256": "0792160d7a719cd13be9c9f1a03df9dc0dffacbcd1a5ffd2627029f60fb8c4f0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 97
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18709472/preview-06.webp",
+          "alt": "8.SP.A.3 resource preview: Interpret slope in context: worked example",
+          "caption": "Interpret slope in context: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18709472/preview-08.webp",
+          "alt": "8.SP.A.3 resource preview: Interpret slope in context: practice sample",
+          "caption": "Interpret slope in context: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18709472/preview-09.webp",
+          "alt": "8.SP.A.3 resource preview: Solve for an input and compare models: practice sample",
+          "caption": "Solve for an input and compare models: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18709472/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18709548",
+      "code": "8.SP.A.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo8thGradeTwoWayTablesWorksheetsRelativeFrequencyAssociation8SPA18709548.pdf",
+        "sha256": "c57780bed60a136fa779e40279e80dc5fc8ab61d339f6e945e76a7b18f6b6c71",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 136
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18709548/preview-06.webp",
+          "alt": "8.SP.A.4 resource preview: Build a two-way frequency table: worked example",
+          "caption": "Build a two-way frequency table: worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18709548/preview-08.webp",
+          "alt": "8.SP.A.4 resource preview: Build a two-way frequency table: practice sample",
+          "caption": "Build a two-way frequency table: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18709548/preview-09.webp",
+          "alt": "8.SP.A.4 resource preview: Use column relative frequencies: practice sample",
+          "caption": "Use column relative frequencies: practice sample",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18709548/",
+      "topicPreviewUrl": null
     }
   ]
 }
