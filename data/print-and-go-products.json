@@ -77645,7 +77645,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "9th Grade Linear & Exponential Models Worksheets | SkillrHub",
-    "metaDescription": "9th Grade Linear & Exponential Models Worksheets (Common Core HSF.LE.B.5). Preview contents and view the current price on TpT."
+    "metaDescription": "9th Grade Linear & Exponential Models Worksheets (Common Core HSF.LE.B.5). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo9thGradeLinearExponentialModelsWorksheetsParametersFLEB518754492.pdf",
+      "sha256": "224db85bc8727f03264b757ca0e257d2ce6315a56ce29f3352cd067168e47cf9",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 115
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18754492/preview-05.webp",
+        "alt": "HSF.LE.B.5 resource preview: Interpret starting values and linear rates: worked example",
+        "caption": "Interpret starting values and linear rates: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18754492/preview-09.webp",
+        "alt": "HSF.LE.B.5 resource preview: Interpret exponential starting amounts and factors: worked example",
+        "caption": "Interpret exponential starting amounts and factors: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18754492/preview-12.webp",
+        "alt": "HSF.LE.B.5 resource preview: Interpret starting values and linear rates: practice sample",
+        "caption": "Interpret starting values and linear rates: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 115
+    }
   },
   {
     "id": "tpt-18742121",
@@ -77833,7 +77870,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "9th Grade Comparing Center & Spread Worksheets | SkillrHub",
-    "metaDescription": "9th Grade Comparing Center & Spread Worksheets (Common Core HSS.ID.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "9th Grade Comparing Center & Spread Worksheets (Common Core HSS.ID.A.2). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo9thGradeComparingCenterSpreadWorksheetsMeanMedianIQRSIDA218767695.pdf",
+      "sha256": "f4c4cd697fcfb8175bf1231258a1dc94edf3b3ddcc29f3959e1bd2023a2d0db2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 117
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18767695/preview-05.webp",
+        "alt": "HSS.ID.A.2 resource preview: Compare means and medians: worked example",
+        "caption": "Compare means and medians: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18767695/preview-09.webp",
+        "alt": "HSS.ID.A.2 resource preview: Compare quartiles and IQR: guided practice",
+        "caption": "Compare quartiles and IQR: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18767695/preview-12.webp",
+        "alt": "HSS.ID.A.2 resource preview: Compare means and medians: practice sample",
+        "caption": "Compare means and medians: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 117
+    }
   },
   {
     "id": "tpt-18769472",
@@ -77871,7 +77945,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "10th Grade Geometry Definitions Worksheets | HSG.CO.A.1 | SkillrHub",
-    "metaDescription": "10th Grade Geometry Definitions Worksheets (Common Core HSG.CO.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "10th Grade Geometry Definitions Worksheets (Common Core HSG.CO.A.1). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo10thGradeGeometryDefinitionsWorksheetsLinesAnglesCirclesGCOA118769472.pdf",
+      "sha256": "11483947697ca6b10435b3e583ca550d27d6ca2128822c100f7add30002e6e8f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 118
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18769472/preview-05.webp",
+        "alt": "HSG.CO.A.1 resource preview: Points, lines, and line segments: worked example",
+        "caption": "Points, lines, and line segments: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18769472/preview-09.webp",
+        "alt": "HSG.CO.A.1 resource preview: Angles and rays: guided practice",
+        "caption": "Angles and rays: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18769472/preview-12.webp",
+        "alt": "HSG.CO.A.1 resource preview: Points, lines, and line segments: practice sample",
+        "caption": "Points, lines, and line segments: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 118
+    }
   },
   {
     "id": "tpt-18742439",
@@ -78058,7 +78169,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "9th Grade Exponential vs. Polynomial Growth Worksheets | SkillrHub",
-    "metaDescription": "9th Grade Exponential vs. Polynomial Growth Worksheets (Common Core HSF.LE.A.3). Preview contents and view the current price on TpT."
+    "metaDescription": "9th Grade Exponential vs. Polynomial Growth Worksheets (Common Core HSF.LE.A.3). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo9thGradeExponentialvsPolynomialGrowthWorksheetsFLEA318754439.pdf",
+      "sha256": "72a48adc96a6e6c69b72a43df8625beb0461a89450b767a12e6be8eb9b304b52",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 141
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18754439/preview-05.webp",
+        "alt": "HSF.LE.A.3 resource preview: Track exponential and linear models in a table: worked example",
+        "caption": "Track exponential and linear models in a table: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18754439/preview-09.webp",
+        "alt": "HSF.LE.A.3 resource preview: Read a delayed crossover in a graph: worked example",
+        "caption": "Read a delayed crossover in a graph: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18754439/preview-12.webp",
+        "alt": "HSF.LE.A.3 resource preview: Track exponential and linear models in a table: practice sample",
+        "caption": "Track exponential and linear models in a table: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 141
+    }
   },
   {
     "id": "tpt-18754409",
@@ -78095,7 +78243,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "9th Grade Writing Linear & Exponential… Worksheets | SkillrHub",
-    "metaDescription": "9th Grade Writing Linear & Exponential Functions Worksheets (Common Core HSF.LE.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "9th Grade Writing Linear & Exponential Functions Worksheets (Common Core HSF.LE.A.2). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo9thGradeWritingLinearExponentialFunctionsWorksheetsFLEA218754409.pdf",
+      "sha256": "a23db1ff984fb90a624e3e0a27b9d3a7f27b92838fde0af1b11ee89a11b9165e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 121
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18754409/preview-05.webp",
+        "alt": "HSF.LE.A.2 resource preview: Construct a linear function from words: worked example",
+        "caption": "Construct a linear function from words: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18754409/preview-07.webp",
+        "alt": "HSF.LE.A.2 resource preview: Construct a linear function from points, graphs, and tables: worked example",
+        "caption": "Construct a linear function from points, graphs, and tables: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18754409/preview-12.webp",
+        "alt": "HSF.LE.A.2 resource preview: Construct a linear function from words: practice sample",
+        "caption": "Construct a linear function from words: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 121
+    }
   },
   {
     "id": "tpt-18754367",
@@ -78518,7 +78703,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "9th Grade Solving Exponential Equations with… Worksheets | SkillrHub",
-    "metaDescription": "9th Grade Solving Exponential Equations with Logarithms Worksheets (Common Core HSF.LE.A.4). Preview contents and view the current price on TpT."
+    "metaDescription": "9th Grade Solving Exponential Equations with Logarithms Worksheets (Common Core HSF.LE.A.4). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo9thGradeSolvingExponentialEquationswithLogarithmsWorksheetsFLEA418754464.pdf",
+      "sha256": "992773941c6e65f10c1d6f9b2b335750459721ca864832762642653eaf10cad0",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 101
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18754464/preview-05.webp",
+        "alt": "HSF.LE.A.4 resource preview: Isolate the exponential and use base 2: worked example",
+        "caption": "Isolate the exponential and use base 2: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18754464/preview-09.webp",
+        "alt": "HSF.LE.A.4 resource preview: Solve models with base e: worked example",
+        "caption": "Solve models with base e: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18754464/preview-12.webp",
+        "alt": "HSF.LE.A.4 resource preview: Isolate the exponential and use base 2: practice sample",
+        "caption": "Isolate the exponential and use base 2: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 101
+    }
   },
   {
     "id": "tpt-18754262",
@@ -79233,7 +79455,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "9th Grade Correlation Coefficient Worksheets | HSS.ID.C.8 | SkillrHub",
-    "metaDescription": "9th Grade Correlation Coefficient Worksheets (Common Core HSS.ID.C.8). Preview contents and view the current price on TpT."
+    "metaDescription": "9th Grade Correlation Coefficient Worksheets (Common Core HSS.ID.C.8). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo9thGradeCorrelationCoefficientWorksheetsScatterPlotsrSIDC818767983.pdf",
+      "sha256": "7c4221e7f0932ba5a5ac362a9122e63908f00063eca4615037581134cb7e4ec6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 140
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18767983/preview-05.webp",
+        "alt": "HSS.ID.C.8 resource preview: Calculate r with technology: worked example",
+        "caption": "Calculate r with technology: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18767983/preview-09.webp",
+        "alt": "HSS.ID.C.8 resource preview: Interpret sign and magnitude: guided practice",
+        "caption": "Interpret sign and magnitude: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18767983/preview-12.webp",
+        "alt": "HSS.ID.C.8 resource preview: Calculate r with technology: practice sample",
+        "caption": "Calculate r with technology: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 140
+    }
   },
   {
     "id": "tpt-18767916",
@@ -79269,7 +79528,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "9th Grade Slope & Y-Intercept in Context Worksheets | SkillrHub",
-    "metaDescription": "9th Grade Slope & Y-Intercept in Context Worksheets (Common Core HSS.ID.C.7). Preview contents and view the current price on TpT."
+    "metaDescription": "9th Grade Slope & Y-Intercept in Context Worksheets (Common Core HSS.ID.C.7). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo9thGradeSlopeYInterceptinContextWorksheetsSIDC718767916.pdf",
+      "sha256": "69e873471b397fe091cccc77f67dfdd02bba018dde4885b97834ef0227ef5fc3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 127
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18767916/preview-05.webp",
+        "alt": "HSS.ID.C.7 resource preview: Interpret the slope: worked example",
+        "caption": "Interpret the slope: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18767916/preview-09.webp",
+        "alt": "HSS.ID.C.7 resource preview: Interpret the intercept: guided practice",
+        "caption": "Interpret the intercept: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18767916/preview-12.webp",
+        "alt": "HSS.ID.C.7 resource preview: Interpret the slope: practice sample",
+        "caption": "Interpret the slope: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 127
+    }
   },
   {
     "id": "tpt-18767868",
@@ -79311,7 +79607,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "9th Grade Scatter Plots, Lines of Best Fit… Worksheets | SkillrHub",
-    "metaDescription": "9th Grade Scatter Plots, Lines of Best Fit & Residuals Worksheets (Common Core math). Preview contents and view the current price on TpT."
+    "metaDescription": "9th Grade Scatter Plots, Lines of Best Fit & Residuals Worksheets (Common Core math). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo9thGradeScatterPlotsLinesofBestFitResidualsWorksheetsSIDB618767868.pdf",
+      "sha256": "89006c24741f9b9ddce9e67b321da30dd36c5934b20acc6b509d6c9040b69635",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 146
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18767868/preview-05.webp",
+        "alt": "HSS.ID.B.6 resource preview: Construct and describe scatterplots: worked example",
+        "caption": "Construct and describe scatterplots: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18767868/preview-09.webp",
+        "alt": "HSS.ID.B.6 resource preview: Choose and use fitted models (S.ID.B.6a): guided practice",
+        "caption": "Choose and use fitted models (S.ID.B.6a): guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18767868/preview-12.webp",
+        "alt": "HSS.ID.B.6 resource preview: Construct and describe scatterplots: practice sample",
+        "caption": "Construct and describe scatterplots: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 146
+    }
   },
   {
     "id": "tpt-18767793",
@@ -79349,7 +79682,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "9th Grade Two-Way Tables & Relative Frequency Worksheets | SkillrHub",
-    "metaDescription": "9th Grade Two-Way Tables & Relative Frequency Worksheets (Common Core HSS.ID.B.5). Preview contents and view the current price on TpT."
+    "metaDescription": "9th Grade Two-Way Tables & Relative Frequency Worksheets (Common Core HSS.ID.B.5). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo9thGradeTwoWayTablesRelativeFrequencyWorksheetsSIDB518767793.pdf",
+      "sha256": "79d74889973a1b7e50840dc0b50a135247118fc736b9b29f790d666668d937ce",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 150
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18767793/preview-05.webp",
+        "alt": "HSS.ID.B.5 resource preview: Read and complete two-way count tables: worked example",
+        "caption": "Read and complete two-way count tables: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18767793/preview-09.webp",
+        "alt": "HSS.ID.B.5 resource preview: Find joint relative frequencies: guided practice",
+        "caption": "Find joint relative frequencies: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18767793/preview-12.webp",
+        "alt": "HSS.ID.B.5 resource preview: Read and complete two-way count tables: practice sample",
+        "caption": "Read and complete two-way count tables: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 150
+    }
   },
   {
     "id": "tpt-18767764",
@@ -79386,7 +79756,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "9th Grade Normal Distribution Worksheets | HSS.ID.A.4 | SkillrHub",
-    "metaDescription": "9th Grade Normal Distribution Worksheets (Common Core HSS.ID.A.4). Preview contents and view the current price on TpT."
+    "metaDescription": "9th Grade Normal Distribution Worksheets (Common Core HSS.ID.A.4). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo9thGradeNormalDistributionWorksheetsZScoresPercentilesSIDA418767764.pdf",
+      "sha256": "11d070f1204e7fa52a4f1c0537159bfcc0c91eba48e1ee11f2443ef15bb3b7af",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 117
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18767764/preview-05.webp",
+        "alt": "HSS.ID.A.4 resource preview: Decide whether a normal model is suitable: worked example",
+        "caption": "Decide whether a normal model is suitable: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18767764/preview-09.webp",
+        "alt": "HSS.ID.A.4 resource preview: Build and read model parameters: guided practice",
+        "caption": "Build and read model parameters: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18767764/preview-12.webp",
+        "alt": "HSS.ID.A.4 resource preview: Decide whether a normal model is suitable: practice sample",
+        "caption": "Decide whether a normal model is suitable: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 117
+    }
   },
   {
     "id": "tpt-18767723",
@@ -79424,7 +79831,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "9th Grade Data Distributions & Outliers Worksheets | SkillrHub",
-    "metaDescription": "9th Grade Data Distributions & Outliers Worksheets (Common Core HSS.ID.A.3). Preview contents and view the current price on TpT."
+    "metaDescription": "9th Grade Data Distributions & Outliers Worksheets (Common Core HSS.ID.A.3). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo9thGradeDataDistributionsOutliersWorksheetsShapeSpreadSIDA318767723.pdf",
+      "sha256": "416671bfd239a16c3f328d11f69e1fe7c0bb4d6e3c2ac2829a825d36862817ad",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 129
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18767723/preview-05.webp",
+        "alt": "HSS.ID.A.3 resource preview: Describe the shape of a distribution: worked example",
+        "caption": "Describe the shape of a distribution: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18767723/preview-09.webp",
+        "alt": "HSS.ID.A.3 resource preview: Interpret center and spread in context: guided practice",
+        "caption": "Interpret center and spread in context: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18767723/preview-12.webp",
+        "alt": "HSS.ID.A.3 resource preview: Describe the shape of a distribution: practice sample",
+        "caption": "Describe the shape of a distribution: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 129
+    }
   },
   {
     "id": "tpt-18767671",
@@ -79461,7 +79905,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "9th Grade Dot Plots, Histograms & Box Plots Worksheets | SkillrHub",
-    "metaDescription": "9th Grade Dot Plots, Histograms & Box Plots Worksheets (Common Core HSS.ID.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "9th Grade Dot Plots, Histograms & Box Plots Worksheets (Common Core HSS.ID.A.1). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo9thGradeDotPlotsHistogramsBoxPlotsWorksheetsSIDA118767671.pdf",
+      "sha256": "c01bdf7508f01d42dfdcd9dc9266f0f73123b295f6853fe2f6894d851a1ad7c8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 152
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18767671/preview-05.webp",
+        "alt": "HSS.ID.A.1 resource preview: Build a dot plot: worked example",
+        "caption": "Build a dot plot: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18767671/preview-09.webp",
+        "alt": "HSS.ID.A.1 resource preview: Read a dot plot: guided practice",
+        "caption": "Read a dot plot: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18767671/preview-12.webp",
+        "alt": "HSS.ID.A.1 resource preview: Build a dot plot: practice sample",
+        "caption": "Build a dot plot: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 152
+    }
   },
   {
     "id": "tpt-18754324",
@@ -79650,7 +80131,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "10th Grade Geometry Transformations Worksheets | SkillrHub",
-    "metaDescription": "10th Grade Geometry Transformations Worksheets (Common Core HSG.CO.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "10th Grade Geometry Transformations Worksheets (Common Core HSG.CO.A.2). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo10thGradeGeometryTransformationsWorksheetsRigidMotionsGCOA218769615.pdf",
+      "sha256": "44daa5568bf572ea0f5d30ed525a05505c2617cd6c3d97874b9a2acd0566dd24",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 111
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18769615/preview-05.webp",
+        "alt": "HSG.CO.A.2 resource preview: Plane transformations as functions: worked example",
+        "caption": "Plane transformations as functions: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18769615/preview-09.webp",
+        "alt": "HSG.CO.A.2 resource preview: Translate and compare distances: guided practice",
+        "caption": "Translate and compare distances: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18769615/preview-12.webp",
+        "alt": "HSG.CO.A.2 resource preview: Plane transformations as functions: practice sample",
+        "caption": "Plane transformations as functions: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 111
+    }
   },
   {
     "id": "tpt-18800980",
@@ -81828,7 +82346,41 @@
       "pages": 152
     },
     "seoTitle": "Grade 9 Triangle Proportionality… Worksheets | SkillrHub",
-    "metaDescription": "Grade 9 Triangle Proportionality & Pythagorean Proof Worksheets (Common Core HSG.SRT.B.4). Preview contents and view the current price on TpT."
+    "metaDescription": "Grade 9 Triangle Proportionality & Pythagorean Proof Worksheets (Common Core HSG.SRT.B.4). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoTriangleProportionalityPythagoreanProofWorksheetsHSGSRTB418778815.pdf",
+      "sha256": "4fa0434be02f051ecff9f64e745019f5fcf4d60a3dcbcb52a5a58b72c82f5b97",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 152
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18778815/preview-05.webp",
+        "alt": "HSG.SRT.B.4 resource preview: Use parallel sides to find divided lengths: worked example",
+        "caption": "Use parallel sides to find divided lengths: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18778815/preview-09.webp",
+        "alt": "HSG.SRT.B.4 resource preview: Use the converse to establish parallelism: guided practice",
+        "caption": "Use the converse to establish parallelism: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18778815/preview-12.webp",
+        "alt": "HSG.SRT.B.4 resource preview: Use parallel sides to find divided lengths: practice sample",
+        "caption": "Use parallel sides to find divided lengths: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18770118",
@@ -81867,7 +82419,41 @@
       "pages": 152
     },
     "seoTitle": "10th Grade Inscribed Polygon Worksheets | HSG.CO.D.13 | SkillrHub",
-    "metaDescription": "10th Grade Inscribed Polygon Worksheets (Common Core HSG.CO.D.13). Preview contents and view the current price on TpT."
+    "metaDescription": "10th Grade Inscribed Polygon Worksheets (Common Core HSG.CO.D.13). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo10thGradeInscribedPolygonWorksheetsCompassConstructionsGCOD1318770118.pdf",
+      "sha256": "97f0d303eb5806dfaf4e8923f112ecca5dae96a9f0b755b089910366ae0dece5",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 152
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18770118/preview-05.webp",
+        "alt": "HSG.CO.D.13 resource preview: Construct a regular hexagon: worked example",
+        "caption": "Construct a regular hexagon: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18770118/preview-09.webp",
+        "alt": "HSG.CO.D.13 resource preview: Construct an equilateral triangle: guided practice",
+        "caption": "Construct an equilateral triangle: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18770118/preview-12.webp",
+        "alt": "HSG.CO.D.13 resource preview: Construct a regular hexagon: practice sample",
+        "caption": "Construct a regular hexagon: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18770097",
@@ -81905,7 +82491,41 @@
       "pages": 152
     },
     "seoTitle": "10th Grade Constructions Worksheets | HSG.CO.D.12 | SkillrHub",
-    "metaDescription": "10th Grade Constructions Worksheets (Common Core HSG.CO.D.12). Preview contents and view the current price on TpT."
+    "metaDescription": "10th Grade Constructions Worksheets (Common Core HSG.CO.D.12). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo10thGradeConstructionsWorksheetsCompassStraightedgeGCOD1218770097.pdf",
+      "sha256": "829e3050595818af6a9c9875a555c0b7bc84c744f9858cf77c3e53ac2ea4e1e6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 152
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18770097/preview-05.webp",
+        "alt": "HSG.CO.D.12 resource preview: Copy a segment: worked example",
+        "caption": "Copy a segment: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18770097/preview-09.webp",
+        "alt": "HSG.CO.D.12 resource preview: Copy an angle: guided practice",
+        "caption": "Copy an angle: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18770097/preview-12.webp",
+        "alt": "HSG.CO.D.12 resource preview: Copy a segment: practice sample",
+        "caption": "Copy a segment: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18780468",
@@ -82028,7 +82648,41 @@
       "pages": 133
     },
     "seoTitle": "Grade 10 Right Triangle Trigonometry Worksheets | SkillrHub",
-    "metaDescription": "Grade 10 Right Triangle Trigonometry Worksheets (Common Core HSG.SRT.C.6). Preview contents and view the current price on TpT."
+    "metaDescription": "Grade 10 Right Triangle Trigonometry Worksheets (Common Core HSG.SRT.C.6). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoRightTriangleTrigonometryWorksheetsSineCosineTangentHSGSRTC618778931.pdf",
+      "sha256": "006cd99ea2e3644fc0b638a949688514204c7f945a0f8f6ede0a64f6998cf42b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 133
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18778931/preview-05.webp",
+        "alt": "HSG.SRT.C.6 resource preview: Label sides relative to an acute angle: worked example",
+        "caption": "Label sides relative to an acute angle: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18778931/preview-09.webp",
+        "alt": "HSG.SRT.C.6 resource preview: Define sine, cosine, and tangent: guided practice",
+        "caption": "Define sine, cosine, and tangent: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18778931/preview-12.webp",
+        "alt": "HSG.SRT.C.6 resource preview: Label sides relative to an acute angle: practice sample",
+        "caption": "Label sides relative to an acute angle: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18778878",
@@ -82069,7 +82723,41 @@
       "pages": 120
     },
     "seoTitle": "Grade 9 Triangle Congruence & Similarity Worksheets | SkillrHub",
-    "metaDescription": "Grade 9 Triangle Congruence & Similarity Worksheets (Common Core HSG.SRT.B.5). Preview contents and view the current price on TpT."
+    "metaDescription": "Grade 9 Triangle Congruence & Similarity Worksheets (Common Core HSG.SRT.B.5). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoTriangleCongruenceSimilarityWorksheetsGeometryProofsHSGSRTB518778878.pdf",
+      "sha256": "a538df6bda15786daa5438a7f1a4c3602d3954b2a125cac0299cbb2c7fece0e4",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 120
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18778878/preview-05.webp",
+        "alt": "HSG.SRT.B.5 resource preview: Use AA and match corresponding sides: worked example",
+        "caption": "Use AA and match corresponding sides: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18778878/preview-09.webp",
+        "alt": "HSG.SRT.B.5 resource preview: Use SAS and SSS similarity to solve: guided practice",
+        "caption": "Use SAS and SSS similarity to solve: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18778878/preview-12.webp",
+        "alt": "HSG.SRT.B.5 resource preview: Use AA and match corresponding sides: practice sample",
+        "caption": "Use AA and match corresponding sides: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18778521",
@@ -82111,7 +82799,41 @@
       "pages": 130
     },
     "seoTitle": "10th Grade Dilations Worksheets | HSG.SRT.A.1 | SkillrHub",
-    "metaDescription": "10th Grade Dilations Worksheets (Common Core HSG.SRT.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "10th Grade Dilations Worksheets (Common Core HSG.SRT.A.1). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo10thGradeDilationsWorksheetsCenterScaleFactorLineImagesGSRTA118778521.pdf",
+      "sha256": "867a546048fa9bf2c3f48077c05f0f76470577b03c93e37fc076f6367e1d4acd",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 130
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18778521/preview-05.webp",
+        "alt": "HSG.SRT.A.1 resource preview: Construct point images: worked example",
+        "caption": "Construct point images: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18778521/preview-09.webp",
+        "alt": "HSG.SRT.A.1 resource preview: Test lines through the center: guided practice",
+        "caption": "Test lines through the center: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18778521/preview-12.webp",
+        "alt": "HSG.SRT.A.1 resource preview: Construct point images: practice sample",
+        "caption": "Construct point images: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18770079",
@@ -82151,7 +82873,41 @@
       "pages": 132
     },
     "seoTitle": "10th Grade Parallelogram Proofs Worksheets | HSG.CO.C.11 | SkillrHub",
-    "metaDescription": "10th Grade Parallelogram Proofs Worksheets (Common Core HSG.CO.C.11). Preview contents and view the current price on TpT."
+    "metaDescription": "10th Grade Parallelogram Proofs Worksheets (Common Core HSG.CO.C.11). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo10thGradeParallelogramProofsWorksheetsSidesAnglesDiagonalsGCOC1118770079.pdf",
+      "sha256": "cd1c547c61185eba442681c404082ce6e75279485a5f1cffcfaafb81f5713e49",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 132
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18770079/preview-05.webp",
+        "alt": "HSG.CO.C.11 resource preview: Prove opposite sides congruent: worked example",
+        "caption": "Prove opposite sides congruent: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18770079/preview-09.webp",
+        "alt": "HSG.CO.C.11 resource preview: Prove opposite angles congruent: guided practice",
+        "caption": "Prove opposite angles congruent: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18770079/preview-12.webp",
+        "alt": "HSG.CO.C.11 resource preview: Prove opposite sides congruent: practice sample",
+        "caption": "Prove opposite sides congruent: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18770053",
@@ -82191,7 +82947,41 @@
       "pages": 125
     },
     "seoTitle": "10th Grade Triangle Proofs Worksheets | HSG.CO.C.10 | SkillrHub",
-    "metaDescription": "10th Grade Triangle Proofs Worksheets (Common Core HSG.CO.C.10). Preview contents and view the current price on TpT."
+    "metaDescription": "10th Grade Triangle Proofs Worksheets (Common Core HSG.CO.C.10). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo10thGradeTriangleProofsWorksheetsAngleSumMidsegmentsGCOC1018770053.pdf",
+      "sha256": "6155d9b15228720a10fcc86884c7793337b47d19b3e5653e073df9a548aeea4c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 125
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18770053/preview-05.webp",
+        "alt": "HSG.CO.C.10 resource preview: Prove the sum of triangle angles: worked example",
+        "caption": "Prove the sum of triangle angles: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18770053/preview-09.webp",
+        "alt": "HSG.CO.C.10 resource preview: Prove the isosceles base-angle theorem: guided practice",
+        "caption": "Prove the isosceles base-angle theorem: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18770053/preview-12.webp",
+        "alt": "HSG.CO.C.10 resource preview: Prove the sum of triangle angles: practice sample",
+        "caption": "Prove the sum of triangle angles: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18770032",
@@ -82231,7 +83021,41 @@
       "pages": 140
     },
     "seoTitle": "10th Grade Geometry Proofs Worksheets | HSG.CO.C.9 | SkillrHub",
-    "metaDescription": "10th Grade Geometry Proofs Worksheets (Common Core HSG.CO.C.9). Preview contents and view the current price on TpT."
+    "metaDescription": "10th Grade Geometry Proofs Worksheets (Common Core HSG.CO.C.9). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo10thGradeGeometryProofsWorksheetsLineAngleTheoremsGCOC918770032.pdf",
+      "sha256": "90b8e9938386dbf489e01da12cdd227df335759720060d432aa0427a47206be3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 140
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18770032/preview-05.webp",
+        "alt": "HSG.CO.C.9 resource preview: Prove the vertical-angle theorem: worked example",
+        "caption": "Prove the vertical-angle theorem: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18770032/preview-09.webp",
+        "alt": "HSG.CO.C.9 resource preview: Prove corresponding angles congruent: guided practice",
+        "caption": "Prove corresponding angles congruent: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18770032/preview-12.webp",
+        "alt": "HSG.CO.C.9 resource preview: Prove the vertical-angle theorem: practice sample",
+        "caption": "Prove the vertical-angle theorem: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18769957",
@@ -82382,7 +83206,41 @@
       "pages": 116
     },
     "seoTitle": "10th Grade Geometry Worksheets | HSG.CO.A.4 | SkillrHub",
-    "metaDescription": "10th Grade Geometry Worksheets (Common Core HSG.CO.A.4). Preview contents and view the current price on TpT."
+    "metaDescription": "10th Grade Geometry Worksheets (Common Core HSG.CO.A.4). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo10thGradeGeometryWorksheetsRotationsReflectionsTranslationsGCOA418769741.pdf",
+      "sha256": "1cecb48a202936d8aae6322cea3b961ea51d77510ad791f10b0b46b54d07053e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 116
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18769741/preview-05.webp",
+        "alt": "HSG.CO.A.4 resource preview: Define rotations using circles and angles: worked example",
+        "caption": "Define rotations using circles and angles: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18769741/preview-09.webp",
+        "alt": "HSG.CO.A.4 resource preview: Verify the center and directed turn: guided practice",
+        "caption": "Verify the center and directed turn: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18769741/preview-12.webp",
+        "alt": "HSG.CO.A.4 resource preview: Define rotations using circles and angles: practice sample",
+        "caption": "Define rotations using circles and angles: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18813249",
@@ -87050,7 +87908,41 @@
       "pages": 117
     },
     "seoTitle": "9th & 10th Grade AA Triangle Similarity Worksheets | SkillrHub",
-    "metaDescription": "9th & 10th Grade AA Triangle Similarity Worksheets (Common Core HSG.SRT.A.3). Preview contents and view the current price on TpT."
+    "metaDescription": "9th & 10th Grade AA Triangle Similarity Worksheets (Common Core HSG.SRT.A.3). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo9th10thGradeAATriangleSimilarityWorksheetsGeometryHSGSRTA318778705.pdf",
+      "sha256": "e1898112e9b6cf338ff97fa7030557f5df4c874854ebeac720faf26961a1d836",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 117
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18778705/preview-05.webp",
+        "alt": "HSG.SRT.A.3 resource preview: Find the third angle and correspondence: worked example",
+        "caption": "Find the third angle and correspondence: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18778705/preview-09.webp",
+        "alt": "HSG.SRT.A.3 resource preview: Choose a dilation to align one side: guided practice",
+        "caption": "Choose a dilation to align one side: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18778705/preview-12.webp",
+        "alt": "HSG.SRT.A.3 resource preview: Find the third angle and correspondence: practice sample",
+        "caption": "Find the third angle and correspondence: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18778602",
@@ -87090,7 +87982,41 @@
       "pages": 120
     },
     "seoTitle": "10th Grade Geometry Similarity Transformations Worksheets | SkillrHub",
-    "metaDescription": "10th Grade Geometry Similarity Transformations Worksheets (Common Core HSG.SRT.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "10th Grade Geometry Similarity Transformations Worksheets (Common Core HSG.SRT.A.2). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo10thGradeGeometrySimilarityTransformationsWorksheetsHSGSRTA218778602.pdf",
+      "sha256": "72df38354c08e135ad4b3af865a8f5eab22c10c8a2237fe7fff316c064d7ff2e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 120
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18778602/preview-05.webp",
+        "alt": "HSG.SRT.A.2 resource preview: Match corresponding vertices: worked example",
+        "caption": "Match corresponding vertices: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18778602/preview-09.webp",
+        "alt": "HSG.SRT.A.2 resource preview: Build a dilation and translation: guided practice",
+        "caption": "Build a dilation and translation: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18778602/preview-12.webp",
+        "alt": "HSG.SRT.A.2 resource preview: Match corresponding vertices: practice sample",
+        "caption": "Match corresponding vertices: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18770012",
@@ -87131,7 +88057,41 @@
       "pages": 111
     },
     "seoTitle": "10th Grade Triangle Congruence Worksheets | HSG.CO.B.8 | SkillrHub",
-    "metaDescription": "10th Grade Triangle Congruence Worksheets (Common Core HSG.CO.B.8). Preview contents and view the current price on TpT."
+    "metaDescription": "10th Grade Triangle Congruence Worksheets (Common Core HSG.CO.B.8). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo10thGradeTriangleCongruenceWorksheetsASASASSSSProofsGCOB818770012.pdf",
+      "sha256": "c5305f501ad57d85857f0271995fef220ea1c55dba30ee6fc9355195243274a5",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 111
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18770012/preview-05.webp",
+        "alt": "HSG.CO.B.8 resource preview: Identify included sides and angles: worked example",
+        "caption": "Identify included sides and angles: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18770012/preview-09.webp",
+        "alt": "HSG.CO.B.8 resource preview: Derive SAS by aligning a side: guided practice",
+        "caption": "Derive SAS by aligning a side: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18770012/preview-12.webp",
+        "alt": "HSG.CO.B.8 resource preview: Identify included sides and angles: practice sample",
+        "caption": "Identify included sides and angles: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18769983",
@@ -87170,7 +88130,41 @@
       "pages": 114
     },
     "seoTitle": "10th Grade Triangle Congruence Worksheets | HSG.CO.B.7 | SkillrHub",
-    "metaDescription": "10th Grade Triangle Congruence Worksheets (Common Core HSG.CO.B.7). Preview contents and view the current price on TpT."
+    "metaDescription": "10th Grade Triangle Congruence Worksheets (Common Core HSG.CO.B.7). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo10thGradeTriangleCongruenceWorksheetsCorrespondingPartsGCOB718769983.pdf",
+      "sha256": "baf29189924567ad3b79d06a62474effdf211004b5dab8b814d1b8bb09c4eddb",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 114
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18769983/preview-05.webp",
+        "alt": "HSG.CO.B.7 resource preview: Match triangle vertices in order: worked example",
+        "caption": "Match triangle vertices in order: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18769983/preview-09.webp",
+        "alt": "HSG.CO.B.7 resource preview: Read corresponding sides and angles: guided practice",
+        "caption": "Read corresponding sides and angles: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18769983/preview-12.webp",
+        "alt": "HSG.CO.B.7 resource preview: Match triangle vertices in order: practice sample",
+        "caption": "Match triangle vertices in order: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18769709",
@@ -87209,7 +88203,41 @@
       "pages": 131
     },
     "seoTitle": "10th Grade Rotational & Reflection Symmetry Worksheets | SkillrHub",
-    "metaDescription": "10th Grade Rotational & Reflection Symmetry Worksheets (Common Core HSG.CO.A.3). Preview contents and view the current price on TpT."
+    "metaDescription": "10th Grade Rotational & Reflection Symmetry Worksheets (Common Core HSG.CO.A.3). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo10thGradeRotationalReflectionSymmetryWorksheetsPolygonsGCOA318769709.pdf",
+      "sha256": "d8a91d281c433d533760757223942bc54db1ab73a6a57feb15e630bdd53ee0e4",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 16,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 131
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18769709/preview-05.webp",
+        "alt": "HSG.CO.A.3 resource preview: Symmetries of rectangles: worked example",
+        "caption": "Symmetries of rectangles: worked example",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18769709/preview-09.webp",
+        "alt": "HSG.CO.A.3 resource preview: Symmetries of parallelograms: guided practice",
+        "caption": "Symmetries of parallelograms: guided practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/18769709/preview-12.webp",
+        "alt": "HSG.CO.A.3 resource preview: Symmetries of rectangles: practice sample",
+        "caption": "Symmetries of rectangles: practice sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12
+      }
+    ]
   },
   {
     "id": "tpt-18825295",
