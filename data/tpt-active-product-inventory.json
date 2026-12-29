@@ -1,7 +1,7 @@
 {
   "auditedAt": "2026-12-29",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1669,
+  "activeProductCount": 1680,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
@@ -13358,6 +13358,94 @@
       "title": "9th Grade Equations & Inequalities Worksheets | Constraints | HSA-CED.A.3",
       "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-Inequalities-Worksheets-Constraints-HSA-CEDA3-19022215",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-Inequalities-Worksheets-Constraints-HSA-CED-A-3-19022215-1798505526/original-19022215-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19024277",
+      "title": "8th Grade Line of Best Fit Bundle | Slides & Worksheets | 8.SP.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Line-of-Best-Fit-Bundle-Slides-Worksheets-8SPA2-19024277",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Line-of-Best-Fit-Bundle-Slides-Worksheets-8-SP-A-2-19024277-1798525050/original-19024277-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19024239",
+      "title": "8th Grade Line of Best Fit Teaching Slides | Scatter Plots | 8.SP.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Line-of-Best-Fit-Teaching-Slides-Scatter-Plots-8SPA2-19024239",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Line-of-Best-Fit-Teaching-Slides-Scatter-Plots-8-SP-A-2-19024239-1798524653/original-19024239-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19024015",
+      "title": "9th Grade Rational & Radical Equations Bundle | HSA-REI.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Rational-Radical-Equations-Bundle-HSA-REIA2-19024015",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Rational-Radical-Equations-Bundle-HSA-REI-A-2-19024015-1798522970/original-19024015-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19023973",
+      "title": "9th Grade Rational & Radical Equations Slides | HSA-REI.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Rational-Radical-Equations-Slides-HSA-REIA2-19023973",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Rational-Radical-Equations-Slides-HSA-REI-A-2-19023973-1798522669/original-19023973-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19023859",
+      "title": "8th Grade Math Term 3 Bundle | Geometry Slides & Worksheets",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Math-Term-3-Bundle-Geometry-Slides-Worksheets-19023859",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Math-Term-3-Bundle-Geometry-Slides-Worksheets-19023859-1798522331/original-19023859-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19023849",
+      "title": "8th Grade Math Term 2 Bundle | Linear Equations & Functions",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Math-Term-2-Bundle-Linear-Equations-Functions-19023849",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Math-Term-2-Bundle-Linear-Equations-Functions-19023849-1798527081/original-19023849-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19023832",
+      "title": "8th Grade Math Term 1 Bundle | Number System, Exponents & Roots",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Math-Term-1-Bundle-Number-System-Exponents-Roots-19023832",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Math-Term-1-Bundle-Number-System-Exponents-Roots-19023832-1798522178/original-19023832-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19023728",
+      "title": "8th Grade Scatter Plots Bundle | Slides & Worksheets | 8.SP.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Scatter-Plots-Bundle-Slides-Worksheets-8SPA1-19023728",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Scatter-Plots-Bundle-Slides-Worksheets-8-SP-A-1-19023728-1798521764/original-19023728-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19023702",
+      "title": "8th Grade Scatter Plots Teaching Slides | Bivariate Data | 8.SP.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Scatter-Plots-Teaching-Slides-Bivariate-Data-8SPA1-19023702",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Scatter-Plots-Teaching-Slides-Bivariate-Data-8-SP-A-1-19023702-1798520072/original-19023702-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19023572",
+      "title": "9th Grade Solving Equations Bundle | Justify Each Step | HSA-REI.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Solving-Equations-Bundle-Justify-Each-Step-HSA-REIA1-19023572",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Solving-Equations-Bundle-Justify-Each-Step-HSA-REI-A-1-19023572-1798519041/original-19023572-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19023535",
+      "title": "9th Grade Solving Linear Equations Slides | Justify Each Step | HSA-REI.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Solving-Linear-Equations-Slides-Justify-Each-Step-HSA-REIA1-19023535",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Solving-Linear-Equations-Slides-Justify-Each-Step-HSA-REI-A-1-19023535-1798518643/original-19023535-1.jpg",
       "free": false,
       "observedAt": "2026-12-29"
     }
