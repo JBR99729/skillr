@@ -44,8 +44,9 @@ class FreeSampleTests(unittest.TestCase):
         expected = [p['listingId'] for p in resources()]
         self.assertEqual(set(ids), set(expected))
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(len(ids), 84)
-        self.assertEqual(sum(p['kind'] == 'worksheets' for p in resources()), 81)
+        self.assertEqual(len(ids), 91)
+        self.assertTrue({"19021888", "19021907", "19021922", "19021927", "19021933", "19021944", "19021950"}.issubset(ids))
+        self.assertEqual(sum(p['kind'] == 'worksheets' for p in resources()), 88)
         self.assertEqual(sum(p['kind'] == 'slides' for p in resources()), 3)
         self.assertNotIn('.pdf', block)
 
@@ -68,6 +69,9 @@ class FreeSampleTests(unittest.TestCase):
         index = json.loads((ROOT / 'ai-index.json').read_text())['free_tpt_resources']
         self.assertEqual(index['total_resources'], len(items))
         self.assertEqual(index['printable_worksheet_resources'], sum(p['kind'] == 'worksheets' for p in items))
+        self.assertEqual(index['teaching_resources'], sum(p['kind'] == 'slides' for p in items))
+        for market, key in [('au', 'australian_printable_resources'), ('us', 'us_printable_resources')]:
+            self.assertEqual(index[key], sum(p['kind'] == 'worksheets' and p['market'] == market for p in items))
         full = (ROOT / 'llms-full.txt').read_text().split('<!-- free-tpt-resources:start -->')[1].split('<!-- free-tpt-resources:end -->')[0]
         for item in items:
             self.assertIn(item['tptUrl'], full)
