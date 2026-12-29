@@ -33806,6 +33806,1958 @@
       ],
       "detailUrl": "/products/tpt-18864118/",
       "topicPreviewUrl": "/year10/maths/ac9m10m03-solve-practical-problems-applying-pythagoras-theorem-and/"
+    },
+    {
+      "productId": "19018736",
+      "code": "8.G.A.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo8thGradeSimilarityTransformationsSlidesDilations8GA419018736.pdf",
+        "sha256": "31cd85fc4243aece3d4f80a1162e3ffa00034219e1a146aa84ed47318746c3a7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 124
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19018736/preview-02.webp",
+          "alt": "8.G.A.4 resource preview: Reduce around a marked center",
+          "caption": "Reduce around a marked center",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19018736/preview-03.webp",
+          "alt": "8.G.A.4 resource preview: Scale first, then place the anchor",
+          "caption": "Scale first, then place the anchor",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19018736/preview-05.webp",
+          "alt": "8.G.A.4 resource preview: Investigate why one matching point is insufficient",
+          "caption": "Investigate why one matching point is insufficient",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-19018736/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19019059",
+      "code": "8.G.A.5",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo8thGradeAngleRelationshipsAATriangleSimilaritySlides8GA519019059.pdf",
+        "sha256": "35b0ae4e8d180ebc2952ad8246a62483017f18eaeeeb9e35b705d598aab7fcd3",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 114
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19019059/preview-02.webp",
+          "alt": "8.G.A.5 resource preview: Triangle angles make 180 degrees",
+          "caption": "Triangle angles make 180 degrees",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19019059/preview-03.webp",
+          "alt": "8.G.A.5 resource preview: Explain why two matching angle pairs are enough",
+          "caption": "Explain why two matching angle pairs are enough",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19019059/preview-05.webp",
+          "alt": "8.G.A.5 resource preview: Investigate why one matching angle is insufficient",
+          "caption": "Investigate why one matching angle is insufficient",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-19019059/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19019391",
+      "code": "HSA.APR.D.7",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo9thGradeOperationswithRationalExpressionsSlidesHSAAPRD719019391.pdf",
+        "sha256": "dedb4053e59e9c58bb5af56f27beb69fd097161ac15c62f9cc4e9ac8b198333c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 111
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19019391/preview-02.webp",
+          "alt": "HSA.APR.D.7 resource preview: Build a common denominator",
+          "caption": "Build a common denominator",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19019391/preview-03.webp",
+          "alt": "HSA.APR.D.7 resource preview: Pair shared factors in a worked model",
+          "caption": "Pair shared factors in a worked model",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19019391/preview-05.webp",
+          "alt": "HSA.APR.D.7 resource preview: Decide which operation comes first",
+          "caption": "Decide which operation comes first",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-19019391/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19020201",
+      "code": "8.G.B.6",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo8thGradePythagoreanTheoremSlidesProofConverse8GB619020201.pdf",
+        "sha256": "f7a960f8d0d3bf980aa1a86d38f2062bb04ab239ad7277e9af76385dc2a95ae8",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 128
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19020201/preview-02.webp",
+          "alt": "8.G.B.6 resource preview: Explain why the inner region is a square",
+          "caption": "Explain why the inner region is a square",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19020201/preview-03.webp",
+          "alt": "8.G.B.6 resource preview: Explore the area proof",
+          "caption": "Explore the area proof",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19020201/preview-05.webp",
+          "alt": "8.G.B.6 resource preview: Distinguish a square from a rhombus",
+          "caption": "Distinguish a square from a rhombus",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-19020201/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19020496",
+      "code": "HSA.CED.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo9thGradeCreatingEquationsandInequalitiesTeachingSlidesHSACEDA119020496.pdf",
+        "sha256": "85510f8b20f3c921372118d762e4fe56536c8b0718012efa4cd6f917503f63c1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 108
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19020496/preview-02.webp",
+          "alt": "HSA.CED.A.1 resource preview: Turn a word problem into a linear equation",
+          "caption": "Turn a word problem into a linear equation",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19020496/preview-03.webp",
+          "alt": "HSA.CED.A.1 resource preview: Build and solve an area model",
+          "caption": "Build and solve an area model",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19020496/preview-06.webp",
+          "alt": "HSA.CED.A.1 resource preview: Choose the least number of packs",
+          "caption": "Choose the least number of packs",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-19020496/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "17864634",
+      "code": "AC9M1N01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1Numbersto120WorksheetsTestAustralianCurriculumAC9M1N0117864634.pdf",
+        "sha256": "17357cb49da8894255c0282b4004dd061abaac327836cba92ebbd105ab9f44d2",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 40
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17864634/preview-05.webp",
+          "alt": "AC9M1N01 resource preview: Picture vocabulary: numerals, number names and place value",
+          "caption": "Picture vocabulary: numerals, number names and place value",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17864634/preview-07.webp",
+          "alt": "AC9M1N01 resource preview: Read and write numbers to 120",
+          "caption": "Read and write numbers to 120",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/17864634/preview-08.webp",
+          "alt": "AC9M1N01 resource preview: Count collections in tens",
+          "caption": "Count collections in tens",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-17864634/",
+      "topicPreviewUrl": "/year1/maths/ac9m1n01-numbers-to-120/"
+    },
+    {
+      "productId": "17864784",
+      "code": "AC9M1N02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1PlaceValueNumberPartitioningWorksheetsTensandOnesAC9M1N0217864784.pdf",
+        "sha256": "443d3b4f6031d4e7de6c870ae8c7926472fd8d213e4d8707f3b0efd23392039c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 38
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17864784/preview-05.webp",
+          "alt": "AC9M1N02 resource preview: Define whole, part and partition",
+          "caption": "Define whole, part and partition",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17864784/preview-07.webp",
+          "alt": "AC9M1N02 resource preview: Partition numbers using number bonds",
+          "caption": "Partition numbers using number bonds",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/17864784/preview-08.webp",
+          "alt": "AC9M1N02 resource preview: Represent tens and ones",
+          "caption": "Represent tens and ones",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/year-1-place-value-number-partitioning/",
+      "topicPreviewUrl": "/year1/maths/ac9m1n02-partitioning-tens-and-ones/"
+    },
+    {
+      "productId": "17865133",
+      "code": "AC9M1N03",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1MathsEqualGroupsSkipCounting5DayWorksheetsTestAC9M1N0317865133.pdf",
+        "sha256": "cbf97a8010799960752fb7513d072e4c4a1f67de9312857e40f43844a5027f95",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 40
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17865133/preview-05.webp",
+          "alt": "AC9M1N03 resource preview: Picture vocabulary for equal groups and skip counting",
+          "caption": "Picture vocabulary for equal groups and skip counting",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17865133/preview-07.webp",
+          "alt": "AC9M1N03 resource preview: Identify equal groups of counters",
+          "caption": "Identify equal groups of counters",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/17865133/preview-08.webp",
+          "alt": "AC9M1N03 resource preview: Count in fives and tens",
+          "caption": "Count in fives and tens",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/year-1-equal-groups-skip-counting/",
+      "topicPreviewUrl": "/year1/maths/ac9m1n03-skip-counting-and-equal-groups/"
+    },
+    {
+      "productId": "17865364",
+      "code": "AC9M1N04",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1MathsAdditionSubtractionto205DayWorksheetsTestAC9M1N0417865364.pdf",
+        "sha256": "adc392e5ff92f8ac7a6829378b73c9bd304d5116319722c43ea75991265ee9f3",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 46
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17865364/preview-05.webp",
+          "alt": "AC9M1N04 resource preview: Parts, wholes, addition and subtraction vocabulary",
+          "caption": "Parts, wholes, addition and subtraction vocabulary",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17865364/preview-07.webp",
+          "alt": "AC9M1N04 resource preview: Join parts and complete number bonds",
+          "caption": "Join parts and complete number bonds",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/17865364/preview-08.webp",
+          "alt": "AC9M1N04 resource preview: Subtract within 20 using a number line",
+          "caption": "Subtract within 20 using a number line",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/year-1-addition-subtraction-to-20/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "17865530",
+      "code": "AC9M1N05",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1MathsWordProblemsMoney6DayWorksheetsTestAC9M1N0517865530.pdf",
+        "sha256": "cb37b272366e49deeaf845fe462a1878153e1cc6da177007ce91624362f1baab",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 46
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17865530/preview-05.webp",
+          "alt": "AC9M1N05 resource preview: Vocabulary for addition and subtraction stories",
+          "caption": "Vocabulary for addition and subtraction stories",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17865530/preview-07.webp",
+          "alt": "AC9M1N05 resource preview: Model joining collections in word problems",
+          "caption": "Model joining collections in word problems",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/17865530/preview-08.webp",
+          "alt": "AC9M1N05 resource preview: Work with money in dollars",
+          "caption": "Work with money in dollars",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/year-1-word-problems-money/",
+      "topicPreviewUrl": "/year1/maths/ac9m1n05-additive-problem-solving-and-money/"
+    },
+    {
+      "productId": "17865685",
+      "code": "AC9M1N06",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1MathsEqualSharingGrouping5DayWorksheetsTestAC9M1N0617865685.pdf",
+        "sha256": "5a5742e453a697b66487d6f1f50aed03c8371547b96ff265e6ab7961faf4c892",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 43
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17865685/preview-05.webp",
+          "alt": "AC9M1N06 resource preview: Picture vocabulary for equal sharing",
+          "caption": "Picture vocabulary for equal sharing",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17865685/preview-07.webp",
+          "alt": "AC9M1N06 resource preview: Share objects fairly between children",
+          "caption": "Share objects fairly between children",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/17865685/preview-08.webp",
+          "alt": "AC9M1N06 resource preview: Show and count equal groups",
+          "caption": "Show and count equal groups",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/year-1-equal-sharing-grouping/",
+      "topicPreviewUrl": "/year1/maths/ac9m1n06-equal-sharing-and-grouping/"
+    },
+    {
+      "productId": "17865943",
+      "code": "AC9M1A02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "AC9M1A02_Flattened_Preview.pdf",
+        "sha256": "1c527367b6a4f61118354e8f38a2f15c7466fc94108ae30b45f8418ecde8da66",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 48
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17865943/preview-03.webp",
+          "alt": "AC9M1A02 resource preview: Continue, create and repair repeating patterns",
+          "caption": "Continue, create and repair repeating patterns",
+          "width": 1200,
+          "height": 1820,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17865943/preview-04.webp",
+          "alt": "AC9M1A02 resource preview: Identify the smallest repeating unit",
+          "caption": "Identify the smallest repeating unit",
+          "width": 1200,
+          "height": 1820,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/17865943/preview-05.webp",
+          "alt": "AC9M1A02 resource preview: Repair and compare repeating and growing patterns",
+          "caption": "Repair and compare repeating and growing patterns",
+          "width": 1200,
+          "height": 1820,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/year-1-repeating-patterns/",
+      "topicPreviewUrl": "/year1/maths/ac9m1a02-repeating-patterns/"
+    },
+    {
+      "productId": "17866956",
+      "code": "AC9M1M01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1MathsComparingMeasurements6DayWorksheetsTestAC9M1M0117866956.pdf",
+        "sha256": "98b8d5fecf23720d27f62abf3add682a79ff7a52f307279ade112d2c8947c9ca",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 44
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17866956/preview-05.webp",
+          "alt": "AC9M1M01 resource preview: Vocabulary for comparing measures fairly",
+          "caption": "Vocabulary for comparing measures fairly",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17866956/preview-07.webp",
+          "alt": "AC9M1M01 resource preview: Use a common starting point",
+          "caption": "Use a common starting point",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/17866956/preview-09.webp",
+          "alt": "AC9M1M01 resource preview: Compare and order mass with balances",
+          "caption": "Compare and order mass with balances",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/year-1-comparing-measurements/",
+      "topicPreviewUrl": "/year1/maths/ac9m1m01-comparing-length-mass-capacity-and-duration/"
+    },
+    {
+      "productId": "17867187",
+      "code": "AC9M1M02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1MathsMeasuringLength6DayWorksheetsTestAC9M1M0217867187.pdf",
+        "sha256": "baeac510a329032db01d0bb876abdba3835eb74b450a7676ff8672402a068e2c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 42
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17867187/preview-05.webp",
+          "alt": "AC9M1M02 resource preview: Length, height, distance and uniform units",
+          "caption": "Length, height, distance and uniform units",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17867187/preview-08.webp",
+          "alt": "AC9M1M02 resource preview: Select a unit and estimate length",
+          "caption": "Select a unit and estimate length",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/17867187/preview-09.webp",
+          "alt": "AC9M1M02 resource preview: Recognise gaps and overlaps in measuring",
+          "caption": "Recognise gaps and overlaps in measuring",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/year-1-measuring-length/",
+      "topicPreviewUrl": "/year1/maths/ac9m1m02-measuring-length-with-informal-units/"
+    },
+    {
+      "productId": "17867276",
+      "code": "AC9M1M03",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1MathsTimeDuration6DayWorksheetsTestAC9M1M0317867276.pdf",
+        "sha256": "f5c201ac7370e52d6291d9ead78b530bc3e32c3a7bf01ebb3e0ec337dbf62dad",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 42
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17867276/preview-05.webp",
+          "alt": "AC9M1M03 resource preview: Before, after, sequence, day, week and month",
+          "caption": "Before, after, sequence, day, week and month",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17867276/preview-08.webp",
+          "alt": "AC9M1M03 resource preview: Use a calendar to find dates",
+          "caption": "Use a calendar to find dates",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/17867276/preview-09.webp",
+          "alt": "AC9M1M03 resource preview: Compare how long events last",
+          "caption": "Compare how long events last",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/year-1-time-duration/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "17867400",
+      "code": "AC9M1SP01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1MathsShapesObjects6DayWorksheetsTestAC9M1SP0117867400.pdf",
+        "sha256": "69a5716dfbe80484a6fc616bd94725d64f5f89dae2e5dd072351276a49ad9079",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 47
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17867400/preview-05.webp",
+          "alt": "AC9M1SP01 resource preview: Picture vocabulary for two-dimensional shapes",
+          "caption": "Picture vocabulary for two-dimensional shapes",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17867400/preview-07.webp",
+          "alt": "AC9M1SP01 resource preview: Recognise shapes by their features",
+          "caption": "Recognise shapes by their features",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/17867400/preview-09.webp",
+          "alt": "AC9M1SP01 resource preview: Compare and sort shapes by a rule",
+          "caption": "Compare and sort shapes by a rule",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/year-1-shapes-objects/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "17867511",
+      "code": "AC9M1SP02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1MathsDirectionsWorksheetsAC9M1SP02VICVC2M1SP0217867511.pdf",
+        "sha256": "fdeb41e3c909f3f5343d2d0946f987c62065efb650ab8afc76809845bde90b8f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 5,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 49
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17867511/preview-03.webp",
+          "alt": "AC9M1SP02 resource preview: Left, right, forward, backward and facing",
+          "caption": "Left, right, forward, backward and facing",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/17867511/preview-04.webp",
+          "alt": "AC9M1SP02 resource preview: Follow a route on a map",
+          "caption": "Follow a route on a map",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/17867511/preview-05.webp",
+          "alt": "AC9M1SP02 resource preview: Give and explain directions",
+          "caption": "Give and explain directions",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/year-1-give-follow-directions/",
+      "topicPreviewUrl": "/year1/maths/ac9m1sp02-directions-and-location/"
+    },
+    {
+      "productId": "17867745",
+      "code": "AC9M1ST01",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1MathsCollectingRecordingData6DayWorksheetsTestAC9M1ST0117867745.pdf",
+        "sha256": "ee3d8b69c94ade66dcd7b641231a7c8e1e3169cc09695b0e733e36740a6764c1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 60
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17867745/preview-05.webp",
+          "alt": "AC9M1ST01 resource preview: Data, question, response, category and survey vocabulary",
+          "caption": "Data, question, response, category and survey vocabulary",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17867745/preview-08.webp",
+          "alt": "AC9M1ST01 resource preview: Collect and record responses in a table",
+          "caption": "Collect and record responses in a table",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/17867745/preview-09.webp",
+          "alt": "AC9M1ST01 resource preview: Organise results using lists and tally marks",
+          "caption": "Organise results using lists and tally marks",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/year-1-collecting-recording-data/",
+      "topicPreviewUrl": "/year1/maths/ac9m1st01-collecting-categorical-data/"
+    },
+    {
+      "productId": "18452382",
+      "code": "3.OA.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoEqualGroupsMultiplicationWorksheets3rdGradeMath3OAA118452382.pdf",
+        "sha256": "6f1ff6abad063de49a2a280e12161393e8d62d344dd7f30506d43cde688169e1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 132
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18452382/preview-07.webp",
+          "alt": "3.OA.A.1 resource preview: Read equal groups in a worked model",
+          "caption": "Read equal groups in a worked model",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18452382/preview-08.webp",
+          "alt": "3.OA.A.1 resource preview: Identify group size and number of groups",
+          "caption": "Identify group size and number of groups",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18452382/preview-09.webp",
+          "alt": "3.OA.A.1 resource preview: Connect an array to a multiplication equation",
+          "caption": "Connect an array to a multiplication equation",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18452382/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18457516",
+      "code": "3.OA.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoDivisionWorksheetsEqualSharingGrouping3rdGradeMath3OAA218457516.pdf",
+        "sha256": "837971863047239c7012f9b15a3306329b25e266cde0cb1caf0814af6cc4c233",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 132
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18457516/preview-07.webp",
+          "alt": "3.OA.A.2 resource preview: Make equal groups from counters",
+          "caption": "Make equal groups from counters",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18457516/preview-08.webp",
+          "alt": "3.OA.A.2 resource preview: Share counters equally across trays",
+          "caption": "Share counters equally across trays",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18457516/preview-09.webp",
+          "alt": "3.OA.A.2 resource preview: Group counters in threes",
+          "caption": "Group counters in threes",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18457516/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18459059",
+      "code": "3.OA.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoMultiplicationDivisionWordProblems3rdGradeWorksheets3OAA318459059.pdf",
+        "sha256": "c6731489a7e85598f477bd707e31e1899753e11ac6c8b09642bb4f82c7c81800",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 142
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18459059/preview-07.webp",
+          "alt": "3.OA.A.3 resource preview: Model a measurement division word problem",
+          "caption": "Model a measurement division word problem",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18459059/preview-08.webp",
+          "alt": "3.OA.A.3 resource preview: Model an array word problem",
+          "caption": "Model an array word problem",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18459059/preview-09.webp",
+          "alt": "3.OA.A.3 resource preview: Draw an array and solve a word problem",
+          "caption": "Draw an array and solve a word problem",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18459059/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18459215",
+      "code": "3.OA.A.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoMissingNumberMultiplicationDivisionWorksheets3rdGradeMath3OAA418459215.pdf",
+        "sha256": "e30789a6a9114cedb172672767fcd50c883977396b3b9fbde2805bdc6f6b5b4c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 143
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18459215/preview-07.webp",
+          "alt": "3.OA.A.4 resource preview: Read, check and repair a missing-number equation",
+          "caption": "Read, check and repair a missing-number equation",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18459215/preview-08.webp",
+          "alt": "3.OA.A.4 resource preview: Solve a multiplication unknown",
+          "caption": "Solve a multiplication unknown",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18459215/preview-09.webp",
+          "alt": "3.OA.A.4 resource preview: Model a missing factor using an array",
+          "caption": "Model a missing factor using an array",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18459215/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18459715",
+      "code": "3.OA.B.5",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoMultiplicationPropertiesDivisionStrategiesGrade3Worksheets3OAB518459715.pdf",
+        "sha256": "e6ec0ba4cd7ee856f412e337f985020c4b0781b3cf06cfe31ead43bc8b9b13f6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 143
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18459715/preview-07.webp",
+          "alt": "3.OA.B.5 resource preview: Regroup three factors in a worked example",
+          "caption": "Regroup three factors in a worked example",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18459715/preview-08.webp",
+          "alt": "3.OA.B.5 resource preview: Turn factors using an array",
+          "caption": "Turn factors using an array",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18459715/preview-09.webp",
+          "alt": "3.OA.B.5 resource preview: Regroup factors to find a product",
+          "caption": "Regroup factors to find a product",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18459715/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18459941",
+      "code": "3.OA.B.6",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoDivisionasaMissingFactorWorksheets3rdGradeMath3OAB618459941.pdf",
+        "sha256": "29d3e539628fb1973e127ad180b6fa866f0fc29bc012f36f9c66e51fdc02d0d8",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 143
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18459941/preview-07.webp",
+          "alt": "3.OA.B.6 resource preview: Use multiplication to find a missing divisor",
+          "caption": "Use multiplication to find a missing divisor",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18459941/preview-08.webp",
+          "alt": "3.OA.B.6 resource preview: Model an unknown using equal groups",
+          "caption": "Model an unknown using equal groups",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18459941/preview-09.webp",
+          "alt": "3.OA.B.6 resource preview: Use a bar model to find the missing factor",
+          "caption": "Use a bar model to find the missing factor",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18459941/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18460606",
+      "code": "3.OA.C.7",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoMultiplicationDivisionFluencyWorksheets3rdGradeMath3OAC718460606.pdf",
+        "sha256": "1b9a20a05a5f28b8b3512e69fdb89adc96c25157147b4fb1f4c7206ecb8304ba",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 143
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18460606/preview-07.webp",
+          "alt": "3.OA.C.7 resource preview: Use efficient division strategies",
+          "caption": "Use efficient division strategies",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18460606/preview-08.webp",
+          "alt": "3.OA.C.7 resource preview: Build efficient multiplication facts",
+          "caption": "Build efficient multiplication facts",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18460606/preview-09.webp",
+          "alt": "3.OA.C.7 resource preview: Apply multiplication fluency in a word problem",
+          "caption": "Apply multiplication fluency in a word problem",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18460606/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18461155",
+      "code": "3.OA.D.8",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoTwoStepWordProblemsWorksheets3rdGradeMathAllOperations3OAD818461155.pdf",
+        "sha256": "f21c093bd9987f3480a254559e3c347314df12189694043b8afc3e4c15b248bd",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 144
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18461155/preview-07.webp",
+          "alt": "3.OA.D.8 resource preview: Connect subtraction and division in a two-step model",
+          "caption": "Connect subtraction and division in a two-step model",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18461155/preview-08.webp",
+          "alt": "3.OA.D.8 resource preview: Plan additive steps using a flow model",
+          "caption": "Plan additive steps using a flow model",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18461155/preview-09.webp",
+          "alt": "3.OA.D.8 resource preview: Solve a two-step shopping problem",
+          "caption": "Solve a two-step shopping problem",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18461155/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18473138",
+      "code": "3.NBT.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo3rdGradeRoundingWorksheetsNearest101003NBTA118473138.pdf",
+        "sha256": "782bdac18957083292643f63bc0f69f0d96bf2795a07a80bfdcf51dee27c7d1a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 144
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18473138/preview-07.webp",
+          "alt": "3.NBT.A.1 resource preview: Round to the nearest hundred using a number line",
+          "caption": "Round to the nearest hundred using a number line",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18473138/preview-08.webp",
+          "alt": "3.NBT.A.1 resource preview: Round to the nearest ten using a number line",
+          "caption": "Round to the nearest ten using a number line",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18473138/preview-09.webp",
+          "alt": "3.NBT.A.1 resource preview: Explain rounding a whole number",
+          "caption": "Explain rounding a whole number",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18473138/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18473804",
+      "code": "3.NBT.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo3rdGradeAdditionSubtractionWithin1000Worksheets3NBTA218473804.pdf",
+        "sha256": "6b511b0079b005a0225c066e23d77f9142a9ead341a78add05d73cbafa46a380",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 145
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18473804/preview-07.webp",
+          "alt": "3.NBT.A.2 resource preview: Subtract within 1,000 with trades",
+          "caption": "Subtract within 1,000 with trades",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18473804/preview-08.webp",
+          "alt": "3.NBT.A.2 resource preview: Add within 1,000 using place value",
+          "caption": "Add within 1,000 using place value",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18473804/preview-09.webp",
+          "alt": "3.NBT.A.2 resource preview: Practise addition with regrouping",
+          "caption": "Practise addition with regrouping",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18473804/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18474057",
+      "code": "3.NBT.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo3rdGradeMultiplyingbyMultiplesof10Worksheets3NBTA318474057.pdf",
+        "sha256": "2de45188cf9ee21a053083d0a7461431fd464fbd28410f32f1f5afbdb52e5ae8",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 145
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18474057/preview-07.webp",
+          "alt": "3.NBT.A.3 resource preview: Use facts and properties to multiply by tens",
+          "caption": "Use facts and properties to multiply by tens",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18474057/preview-08.webp",
+          "alt": "3.NBT.A.3 resource preview: Model and count groups of tens",
+          "caption": "Model and count groups of tens",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18474057/preview-09.webp",
+          "alt": "3.NBT.A.3 resource preview: Multiply multiples of ten in context",
+          "caption": "Multiply multiples of ten in context",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18474057/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18487223",
+      "code": "3.NF.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo3rdGradeEquivalentFractionsComparingFractionsWorksheets3NFA318487223.pdf",
+        "sha256": "eda5f9979a38ed0b6abaee5a34041e7600d636ad60ed56f166e21f6ca664a35d",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 145
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18487223/preview-07.webp",
+          "alt": "3.NF.A.3 resource preview: Represent a whole number as a fraction",
+          "caption": "Represent a whole number as a fraction",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18487223/preview-08.webp",
+          "alt": "3.NF.A.3 resource preview: Explain equivalent fractions with area models",
+          "caption": "Explain equivalent fractions with area models",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18487223/preview-09.webp",
+          "alt": "3.NF.A.3 resource preview: Compare equivalent fractions on number lines",
+          "caption": "Compare equivalent fractions on number lines",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18487223/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18488992",
+      "code": "3.MD.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoTellingTimeElapsedTimeWorksheets3rdGradeMath3MDA118488992.pdf",
+        "sha256": "0bdcd8b29d53b64197003eefecfc93674de4818289481bfaa713b81f753d74d4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 148
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18488992/preview-07.webp",
+          "alt": "3.MD.A.1 resource preview: Measure elapsed minutes on a timeline",
+          "caption": "Measure elapsed minutes on a timeline",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18488992/preview-08.webp",
+          "alt": "3.MD.A.1 resource preview: Read an analogue clock to the minute",
+          "caption": "Read an analogue clock to the minute",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18488992/preview-09.webp",
+          "alt": "3.MD.A.1 resource preview: Read the start time of a swimming lesson",
+          "caption": "Read the start time of a swimming lesson",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18488992/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18498013",
+      "code": "3.MD.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoLiquidVolumeMassWorksheets3rdGradeMeasurement3MDA218498013.pdf",
+        "sha256": "3371655d9bf3a4927591ee4d7668637ed8c71c3d87ef19133d34c4134a48c316",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 149
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18498013/preview-07.webp",
+          "alt": "3.MD.A.2 resource preview: Read mass in grams from a scale",
+          "caption": "Read mass in grams from a scale",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18498013/preview-08.webp",
+          "alt": "3.MD.A.2 resource preview: Read liquid volume in litres",
+          "caption": "Read liquid volume in litres",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18498013/preview-09.webp",
+          "alt": "3.MD.A.2 resource preview: Interpret the scale of a measuring vessel",
+          "caption": "Interpret the scale of a measuring vessel",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18498013/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18498993",
+      "code": "3.MD.B.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoScaledPictureBarGraphWorksheets3rdGradeMath3MDB318498993.pdf",
+        "sha256": "156594f699d3e3dc799e3d134609ae2349dc0b522929959a180fa2b42fa86be7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 175
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18498993/preview-07.webp",
+          "alt": "3.MD.B.3 resource preview: Interpret scaled bar graphs",
+          "caption": "Interpret scaled bar graphs",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18498993/preview-08.webp",
+          "alt": "3.MD.B.3 resource preview: Read a scaled picture graph",
+          "caption": "Read a scaled picture graph",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18498993/preview-09.webp",
+          "alt": "3.MD.B.3 resource preview: Interpret picture-graph frequency",
+          "caption": "Interpret picture-graph frequency",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18498993/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18499786",
+      "code": "3.MD.B.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoMeasuringLengthLinePlotWorksheets3rdGradeMath3MDB418499786.pdf",
+        "sha256": "0b820f5369f4300d2e4db42a4128ebbf3d2c6ab2793a0f3603832143a96f16e6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 166
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18499786/preview-07.webp",
+          "alt": "3.MD.B.4 resource preview: Read half- and quarter-inch rulers",
+          "caption": "Read half- and quarter-inch rulers",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18499786/preview-08.webp",
+          "alt": "3.MD.B.4 resource preview: Measure a segment from a ruler diagram",
+          "caption": "Measure a segment from a ruler diagram",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18499786/preview-09.webp",
+          "alt": "3.MD.B.4 resource preview: Explain a ruler measurement error",
+          "caption": "Explain a ruler measurement error",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18499786/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18502308",
+      "code": "3.MD.C.5",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoAreaUnitSquaresWorksheets3rdGradeMathPracticeTest3MDC518502308.pdf",
+        "sha256": "26e8d7718b57d821e5e1d12a3187343ee8abb8682f046971045cfdf308840c05",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 115
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18502308/preview-07.webp",
+          "alt": "3.MD.C.5 resource preview: Recognise unit squares and distinguish area",
+          "caption": "Recognise unit squares and distinguish area",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18502308/preview-08.webp",
+          "alt": "3.MD.C.5 resource preview: Explain which shapes are unit squares",
+          "caption": "Explain which shapes are unit squares",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18502308/preview-09.webp",
+          "alt": "3.MD.C.5 resource preview: Count unit squares to compare area",
+          "caption": "Count unit squares to compare area",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18502308/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18504001",
+      "code": "3.MD.C.6",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoAreaUnitSquaresWorksheets3rdGradeMathPracticeTest3MDC618504001.pdf",
+        "sha256": "2d1f59ee97bd24eac5edb2128396b86aeaff7c3af1d30b2f7498e36abe1b2669",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 126
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18504001/preview-07.webp",
+          "alt": "3.MD.C.6 resource preview: Measure and record standard square units",
+          "caption": "Measure and record standard square units",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18504001/preview-08.webp",
+          "alt": "3.MD.C.6 resource preview: Find area in square inches and feet",
+          "caption": "Find area in square inches and feet",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18504001/preview-09.webp",
+          "alt": "3.MD.C.6 resource preview: Count tiled area without gaps",
+          "caption": "Count tiled area without gaps",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18504001/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18524811",
+      "code": "3.MD.C.7",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo3rdGradeAreaWorksheetsMultiplicationDistributiveProperty3MDC718524811.pdf",
+        "sha256": "9b360b1605773b1944d09485db864a6cc288d52ac96a838f8b9bf80d6b078285",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 155
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18524811/preview-07.webp",
+          "alt": "3.MD.C.7 resource preview: Connect area, equal rows and multiplication",
+          "caption": "Connect area, equal rows and multiplication",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18524811/preview-08.webp",
+          "alt": "3.MD.C.7 resource preview: Compare tile coverage and write products",
+          "caption": "Compare tile coverage and write products",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18524811/preview-09.webp",
+          "alt": "3.MD.C.7 resource preview: Solve rectangle area problems",
+          "caption": "Solve rectangle area problems",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18524811/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18524834",
+      "code": "3.MD.D.8",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo3rdGradePerimeterWorksheetsMissingSidesAreaComparisons3MDD818524834.pdf",
+        "sha256": "60d7a52f0a5a4e6bb02a4d03525cfb88d4c96d4ee9997c53ef74a0cd09cccfdc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 139
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18524834/preview-07.webp",
+          "alt": "3.MD.D.8 resource preview: Trace boundaries and find perimeter",
+          "caption": "Trace boundaries and find perimeter",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18524834/preview-08.webp",
+          "alt": "3.MD.D.8 resource preview: Calculate perimeter from side lengths",
+          "caption": "Calculate perimeter from side lengths",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18524834/preview-09.webp",
+          "alt": "3.MD.D.8 resource preview: Find the outside perimeter of joined rectangles",
+          "caption": "Find the outside perimeter of joined rectangles",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18524834/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18524869",
+      "code": "3.G.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo3rdGradeQuadrilateralWorksheetsShapeAttributesClassification3GA118524869.pdf",
+        "sha256": "14362ba35d809dd861a41ed32ea1654f3a1158d06e3312e18123e715789e0d10",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 139
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18524869/preview-07.webp",
+          "alt": "3.G.A.1 resource preview: Identify quadrilaterals by their attributes",
+          "caption": "Identify quadrilaterals by their attributes",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18524869/preview-08.webp",
+          "alt": "3.G.A.1 resource preview: Compare and classify shapes by side count",
+          "caption": "Compare and classify shapes by side count",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18524869/preview-09.webp",
+          "alt": "3.G.A.1 resource preview: Recognise quadrilaterals including concave shapes",
+          "caption": "Recognise quadrilaterals including concave shapes",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18524869/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18524905",
+      "code": "3.G.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo3rdGradeFractionWorksheetsEqualAreaPartsUnitFractions3GA218524905.pdf",
+        "sha256": "8446af3c9d0843975b38fbd1f12a221807c68025f46113102cd766a0450955ac",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 189
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18524905/preview-07.webp",
+          "alt": "3.G.A.2 resource preview: Check equal areas and name each fractional part",
+          "caption": "Check equal areas and name each fractional part",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18524905/preview-08.webp",
+          "alt": "3.G.A.2 resource preview: Explain equal-area regions with cell counts",
+          "caption": "Explain equal-area regions with cell counts",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18524905/preview-09.webp",
+          "alt": "3.G.A.2 resource preview: Compare equal areas in four-part partitions",
+          "caption": "Compare equal areas in four-part partitions",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18524905/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "17593227",
+      "code": "AC9M3M03",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoYear3TimeTeachingSlidesAnalogueClocksDuration60SlidePack17593166.pdf",
+        "sha256": "3443d343e9980debbcbb157b821c55ba6e35faf739d526bd2b20787c24228644",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "resourceSlideCount": 60,
+        "reviewedAt": "2026-12-29"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17593166/preview-09.webp",
+          "alt": "Included resource: Year 3 time slides resource preview: Choose seconds, minutes, hours and days for familiar activities",
+          "caption": "Included resource: Choose seconds, minutes, hours and days for familiar activities",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/17593166/preview-10.webp",
+          "alt": "Included resource: Year 3 time slides resource preview: Connect units of time",
+          "caption": "Included resource: Connect units of time",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 10
+        },
+        {
+          "src": "/assets/product-previews/17593166/preview-11.webp",
+          "alt": "Included resource: Year 3 time slides resource preview: Compare 90 minutes with two hours",
+          "caption": "Included resource: Compare 90 minutes with two hours",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-17593227/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "17593227",
+        "productId": "17593166",
+        "title": "Year 3 Telling Time Slides | Analogue Clocks & Elapsed Time",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Time-Slides-Worksheets-Bundle-AC9M3M03M04-VIC-VC2M3M03M04-17593227",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Telling-Time-Slides-Analogue-Clocks-Elapsed-Time-17593166",
+        "nativePreviewRoute": "/Preview/Year-3-Time-Teaching-Slides-Analogue-Clocks-Duration-60-Slide-Pack-17593166",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "3443d343e9980debbcbb157b821c55ba6e35faf739d526bd2b20787c24228644",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "19018796",
+      "code": "8.G.A.4",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo8thGradeSimilarityTransformationsSlidesDilations8GA419018736.pdf",
+        "sha256": "31cd85fc4243aece3d4f80a1162e3ffa00034219e1a146aa84ed47318746c3a7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 124
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19018736/preview-02.webp",
+          "alt": "Included resource: 8.G.A.4 resource preview: Reduce around a marked center",
+          "caption": "Included resource: Reduce around a marked center",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19018736/preview-03.webp",
+          "alt": "Included resource: 8.G.A.4 resource preview: Scale first, then place the anchor",
+          "caption": "Included resource: Scale first, then place the anchor",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19018736/preview-05.webp",
+          "alt": "Included resource: 8.G.A.4 resource preview: Investigate why one matching point is insufficient",
+          "caption": "Included resource: Investigate why one matching point is insufficient",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-19018796/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19018796",
+        "productId": "19018736",
+        "title": "8th Grade Similarity & Transformations Slides | Dilations | 8.G.A.4",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Similarity-Transformations-Bundle-Slides-Worksheets-8GA4-19018796",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Similarity-Transformations-Slides-Dilations-8GA4-19018736",
+        "nativePreviewRoute": "/Preview/8th-Grade-Similarity-Transformations-Slides-Dilations-8-G-A-4-19018736",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "31cd85fc4243aece3d4f80a1162e3ffa00034219e1a146aa84ed47318746c3a7",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "19019113",
+      "code": "8.G.A.5",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo8thGradeAngleRelationshipsAATriangleSimilaritySlides8GA519019059.pdf",
+        "sha256": "35b0ae4e8d180ebc2952ad8246a62483017f18eaeeeb9e35b705d598aab7fcd3",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 114
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19019059/preview-02.webp",
+          "alt": "Included resource: 8.G.A.5 resource preview: Triangle angles make 180 degrees",
+          "caption": "Included resource: Triangle angles make 180 degrees",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19019059/preview-03.webp",
+          "alt": "Included resource: 8.G.A.5 resource preview: Explain why two matching angle pairs are enough",
+          "caption": "Included resource: Explain why two matching angle pairs are enough",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19019059/preview-05.webp",
+          "alt": "Included resource: 8.G.A.5 resource preview: Investigate why one matching angle is insufficient",
+          "caption": "Included resource: Investigate why one matching angle is insufficient",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-19019113/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19019113",
+        "productId": "19019059",
+        "title": "8th Grade Angle Relationships & AA Triangle Similarity Slides | 8.G.A.5",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Angle-Relationships-AA-Similarity-Bundle-8GA5-19019113",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Angle-Relationships-AA-Triangle-Similarity-Slides-8GA5-19019059",
+        "nativePreviewRoute": "/Preview/8th-Grade-Angle-Relationships-AA-Triangle-Similarity-Slides-8-G-A-5-19019059",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "35b0ae4e8d180ebc2952ad8246a62483017f18eaeeeb9e35b705d598aab7fcd3",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "19019642",
+      "code": "HSA.APR.D.7",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo9thGradeOperationswithRationalExpressionsSlidesHSAAPRD719019391.pdf",
+        "sha256": "dedb4053e59e9c58bb5af56f27beb69fd097161ac15c62f9cc4e9ac8b198333c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 111
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19019391/preview-02.webp",
+          "alt": "Included resource: HSA.APR.D.7 resource preview: Build a common denominator",
+          "caption": "Included resource: Build a common denominator",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19019391/preview-03.webp",
+          "alt": "Included resource: HSA.APR.D.7 resource preview: Pair shared factors in a worked model",
+          "caption": "Included resource: Pair shared factors in a worked model",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19019391/preview-05.webp",
+          "alt": "Included resource: HSA.APR.D.7 resource preview: Decide which operation comes first",
+          "caption": "Included resource: Decide which operation comes first",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-19019642/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19019642",
+        "productId": "19019391",
+        "title": "9th Grade Operations with Rational Expressions Slides | HSA-APR.D.7",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Rational-Expressions-Bundle-Slides-Worksheets-HSA-APRD7-19019642",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Operations-with-Rational-Expressions-Slides-HSA-APRD7-19019391",
+        "nativePreviewRoute": "/Preview/9th-Grade-Operations-with-Rational-Expressions-Slides-HSA-APR-D-7-19019391",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "dedb4053e59e9c58bb5af56f27beb69fd097161ac15c62f9cc4e9ac8b198333c",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "19020264",
+      "code": "8.G.B.6",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo8thGradePythagoreanTheoremSlidesProofConverse8GB619020201.pdf",
+        "sha256": "f7a960f8d0d3bf980aa1a86d38f2062bb04ab239ad7277e9af76385dc2a95ae8",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 128
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19020201/preview-02.webp",
+          "alt": "Included resource: 8.G.B.6 resource preview: Explain why the inner region is a square",
+          "caption": "Included resource: Explain why the inner region is a square",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19020201/preview-03.webp",
+          "alt": "Included resource: 8.G.B.6 resource preview: Explore the area proof",
+          "caption": "Included resource: Explore the area proof",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19020201/preview-05.webp",
+          "alt": "Included resource: 8.G.B.6 resource preview: Distinguish a square from a rhombus",
+          "caption": "Included resource: Distinguish a square from a rhombus",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-19020264/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19020264",
+        "productId": "19020201",
+        "title": "8th Grade Pythagorean Theorem Slides | Proof & Converse | 8.G.B.6",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-Bundle-Proof-Converse-8GB6-19020264",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-Slides-Proof-Converse-8GB6-19020201",
+        "nativePreviewRoute": "/Preview/8th-Grade-Pythagorean-Theorem-Slides-Proof-Converse-8-G-B-6-19020201",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "f7a960f8d0d3bf980aa1a86d38f2062bb04ab239ad7277e9af76385dc2a95ae8",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "19020557",
+      "code": "HSA.CED.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo9thGradeCreatingEquationsandInequalitiesTeachingSlidesHSACEDA119020496.pdf",
+        "sha256": "85510f8b20f3c921372118d762e4fe56536c8b0718012efa4cd6f917503f63c1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 108
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19020496/preview-02.webp",
+          "alt": "Included resource: HSA.CED.A.1 resource preview: Turn a word problem into a linear equation",
+          "caption": "Included resource: Turn a word problem into a linear equation",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19020496/preview-03.webp",
+          "alt": "Included resource: HSA.CED.A.1 resource preview: Build and solve an area model",
+          "caption": "Included resource: Build and solve an area model",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19020496/preview-06.webp",
+          "alt": "Included resource: HSA.CED.A.1 resource preview: Choose the least number of packs",
+          "caption": "Included resource: Choose the least number of packs",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-19020557/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19020557",
+        "productId": "19020496",
+        "title": "9th Grade Creating Equations and Inequalities Teaching Slides | HSA-CED.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-Inequalities-Bundle-Slides-Worksheets-HSA-CEDA1-19020557",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Creating-Equations-and-Inequalities-Teaching-Slides-HSA-CEDA1-19020496",
+        "nativePreviewRoute": "/Preview/9th-Grade-Creating-Equations-and-Inequalities-Teaching-Slides-HSA-CED-A-1-19020496",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "85510f8b20f3c921372118d762e4fe56536c8b0718012efa4cd6f917503f63c1",
+        "verifiedAt": "2026-12-29"
+      }
     }
   ]
 }

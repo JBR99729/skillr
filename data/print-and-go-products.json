@@ -3722,11 +3722,46 @@
     "verifiedListingFacts": {
       "practiceQuestions": 60,
       "testQuestions": 16,
-      "answers": "Answer keys included"
+      "answers": "Answer keys included",
+      "pages": 60
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Collecting Data Worksheets | AC9M1ST01 | SkillrHub",
-    "metaDescription": "Year 1 Maths Collecting Data Worksheets (AC9M1ST01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Collecting Data Worksheets (AC9M1ST01). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1MathsCollectingRecordingData6DayWorksheetsTestAC9M1ST0117867745.pdf",
+      "sha256": "ee3d8b69c94ade66dcd7b641231a7c8e1e3169cc09695b0e733e36740a6764c1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 60
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17867745/preview-05.webp",
+        "alt": "AC9M1ST01 resource preview: Data, question, response, category and survey vocabulary",
+        "caption": "Data, question, response, category and survey vocabulary",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17867745/preview-08.webp",
+        "alt": "AC9M1ST01 resource preview: Collect and record responses in a table",
+        "caption": "Collect and record responses in a table",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17867745/preview-09.webp",
+        "alt": "AC9M1ST01 resource preview: Organise results using lists and tally marks",
+        "caption": "Organise results using lists and tally marks",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "year-1-give-follow-directions",
@@ -3767,7 +3802,41 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Directions Worksheets | AC9M1SP02 | SkillrHub",
-    "metaDescription": "Year 1 Maths Directions Worksheets (AC9M1SP02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Directions Worksheets (AC9M1SP02). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1MathsDirectionsWorksheetsAC9M1SP02VICVC2M1SP0217867511.pdf",
+      "sha256": "fdeb41e3c909f3f5343d2d0946f987c62065efb650ab8afc76809845bde90b8f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 5,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 49
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17867511/preview-03.webp",
+        "alt": "AC9M1SP02 resource preview: Left, right, forward, backward and facing",
+        "caption": "Left, right, forward, backward and facing",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17867511/preview-04.webp",
+        "alt": "AC9M1SP02 resource preview: Follow a route on a map",
+        "caption": "Follow a route on a map",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17867511/preview-05.webp",
+        "alt": "AC9M1SP02 resource preview: Give and explain directions",
+        "caption": "Give and explain directions",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "year-1-shapes-objects",
@@ -3809,7 +3878,41 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Shapes & Objects Worksheets | AC9M1SP01 | SkillrHub",
-    "metaDescription": "Year 1 Maths Shapes & Objects Worksheets (AC9M1SP01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Shapes & Objects Worksheets (AC9M1SP01). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1MathsShapesObjects6DayWorksheetsTestAC9M1SP0117867400.pdf",
+      "sha256": "69a5716dfbe80484a6fc616bd94725d64f5f89dae2e5dd072351276a49ad9079",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 47
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17867400/preview-05.webp",
+        "alt": "AC9M1SP01 resource preview: Picture vocabulary for two-dimensional shapes",
+        "caption": "Picture vocabulary for two-dimensional shapes",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17867400/preview-07.webp",
+        "alt": "AC9M1SP01 resource preview: Recognise shapes by their features",
+        "caption": "Recognise shapes by their features",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17867400/preview-09.webp",
+        "alt": "AC9M1SP01 resource preview: Compare and sort shapes by a rule",
+        "caption": "Compare and sort shapes by a rule",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "year-1-time-duration",
@@ -3850,7 +3953,41 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Time & Duration Worksheets | AC9M1M03 | SkillrHub",
-    "metaDescription": "Year 1 Maths Time & Duration Worksheets (AC9M1M03). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Time & Duration Worksheets (AC9M1M03). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1MathsTimeDuration6DayWorksheetsTestAC9M1M0317867276.pdf",
+      "sha256": "f5c201ac7370e52d6291d9ead78b530bc3e32c3a7bf01ebb3e0ec337dbf62dad",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 42
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17867276/preview-05.webp",
+        "alt": "AC9M1M03 resource preview: Before, after, sequence, day, week and month",
+        "caption": "Before, after, sequence, day, week and month",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17867276/preview-08.webp",
+        "alt": "AC9M1M03 resource preview: Use a calendar to find dates",
+        "caption": "Use a calendar to find dates",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17867276/preview-09.webp",
+        "alt": "AC9M1M03 resource preview: Compare how long events last",
+        "caption": "Compare how long events last",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "year-1-measuring-length",
@@ -3891,7 +4028,41 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Measuring Length Worksheets | AC9M1M02 | SkillrHub",
-    "metaDescription": "Year 1 Maths Measuring Length Worksheets (AC9M1M02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Measuring Length Worksheets (AC9M1M02). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1MathsMeasuringLength6DayWorksheetsTestAC9M1M0217867187.pdf",
+      "sha256": "baeac510a329032db01d0bb876abdba3835eb74b450a7676ff8672402a068e2c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 42
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17867187/preview-05.webp",
+        "alt": "AC9M1M02 resource preview: Length, height, distance and uniform units",
+        "caption": "Length, height, distance and uniform units",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17867187/preview-08.webp",
+        "alt": "AC9M1M02 resource preview: Select a unit and estimate length",
+        "caption": "Select a unit and estimate length",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17867187/preview-09.webp",
+        "alt": "AC9M1M02 resource preview: Recognise gaps and overlaps in measuring",
+        "caption": "Recognise gaps and overlaps in measuring",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "year-1-comparing-measurements",
@@ -3931,7 +4102,41 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Comparing Measures Worksheets | AC9M1M01 | SkillrHub",
-    "metaDescription": "Year 1 Maths Comparing Measures Worksheets (AC9M1M01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Comparing Measures Worksheets (AC9M1M01). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1MathsComparingMeasurements6DayWorksheetsTestAC9M1M0117866956.pdf",
+      "sha256": "98b8d5fecf23720d27f62abf3add682a79ff7a52f307279ade112d2c8947c9ca",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 44
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17866956/preview-05.webp",
+        "alt": "AC9M1M01 resource preview: Vocabulary for comparing measures fairly",
+        "caption": "Vocabulary for comparing measures fairly",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17866956/preview-07.webp",
+        "alt": "AC9M1M01 resource preview: Use a common starting point",
+        "caption": "Use a common starting point",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17866956/preview-09.webp",
+        "alt": "AC9M1M01 resource preview: Compare and order mass with balances",
+        "caption": "Compare and order mass with balances",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "year-1-repeating-patterns",
@@ -3971,7 +4176,41 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Repeating Patterns Worksheets | AC9M1A02 | SkillrHub",
-    "metaDescription": "Year 1 Maths Repeating Patterns Worksheets (AC9M1A02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Repeating Patterns Worksheets (AC9M1A02). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "AC9M1A02_Flattened_Preview.pdf",
+      "sha256": "1c527367b6a4f61118354e8f38a2f15c7466fc94108ae30b45f8418ecde8da66",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 5,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 48
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17865943/preview-03.webp",
+        "alt": "AC9M1A02 resource preview: Continue, create and repair repeating patterns",
+        "caption": "Continue, create and repair repeating patterns",
+        "width": 1200,
+        "height": 1820,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17865943/preview-04.webp",
+        "alt": "AC9M1A02 resource preview: Identify the smallest repeating unit",
+        "caption": "Identify the smallest repeating unit",
+        "width": 1200,
+        "height": 1820,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17865943/preview-05.webp",
+        "alt": "AC9M1A02 resource preview: Repair and compare repeating and growing patterns",
+        "caption": "Repair and compare repeating and growing patterns",
+        "width": 1200,
+        "height": 1820,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "year-1-skip-counting-patterns",
@@ -4056,7 +4295,41 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths: Equal Sharing & Grouping 5-Day… Worksheets | SkillrHub",
-    "metaDescription": "Year 1 Maths: Equal Sharing & Grouping 5-Day Worksheets & Test (AC9M1N06). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths: Equal Sharing & Grouping 5-Day Worksheets & Test (AC9M1N06). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1MathsEqualSharingGrouping5DayWorksheetsTestAC9M1N0617865685.pdf",
+      "sha256": "5a5742e453a697b66487d6f1f50aed03c8371547b96ff265e6ab7961faf4c892",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 43
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17865685/preview-05.webp",
+        "alt": "AC9M1N06 resource preview: Picture vocabulary for equal sharing",
+        "caption": "Picture vocabulary for equal sharing",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17865685/preview-07.webp",
+        "alt": "AC9M1N06 resource preview: Share objects fairly between children",
+        "caption": "Share objects fairly between children",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17865685/preview-08.webp",
+        "alt": "AC9M1N06 resource preview: Show and count equal groups",
+        "caption": "Show and count equal groups",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "year-1-word-problems-money",
@@ -4100,7 +4373,41 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths: Word Problems & Money 6-Day… Worksheets | SkillrHub",
-    "metaDescription": "Year 1 Maths: Word Problems & Money 6-Day Worksheets & Test (AC9M1N05). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths: Word Problems & Money 6-Day Worksheets & Test (AC9M1N05). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1MathsWordProblemsMoney6DayWorksheetsTestAC9M1N0517865530.pdf",
+      "sha256": "cb37b272366e49deeaf845fe462a1878153e1cc6da177007ce91624362f1baab",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 46
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17865530/preview-05.webp",
+        "alt": "AC9M1N05 resource preview: Vocabulary for addition and subtraction stories",
+        "caption": "Vocabulary for addition and subtraction stories",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17865530/preview-07.webp",
+        "alt": "AC9M1N05 resource preview: Model joining collections in word problems",
+        "caption": "Model joining collections in word problems",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17865530/preview-08.webp",
+        "alt": "AC9M1N05 resource preview: Work with money in dollars",
+        "caption": "Work with money in dollars",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "year-1-addition-subtraction-to-20",
@@ -4143,7 +4450,41 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths: Addition & Subtraction to 20… Worksheets | SkillrHub",
-    "metaDescription": "Year 1 Maths: Addition & Subtraction to 20 5-Day Worksheets & Test (AC9M1N04). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths: Addition & Subtraction to 20 5-Day Worksheets & Test (AC9M1N04). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1MathsAdditionSubtractionto205DayWorksheetsTestAC9M1N0417865364.pdf",
+      "sha256": "adc392e5ff92f8ac7a6829378b73c9bd304d5116319722c43ea75991265ee9f3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 46
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17865364/preview-05.webp",
+        "alt": "AC9M1N04 resource preview: Parts, wholes, addition and subtraction vocabulary",
+        "caption": "Parts, wholes, addition and subtraction vocabulary",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17865364/preview-07.webp",
+        "alt": "AC9M1N04 resource preview: Join parts and complete number bonds",
+        "caption": "Join parts and complete number bonds",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17865364/preview-08.webp",
+        "alt": "AC9M1N04 resource preview: Subtract within 20 using a number line",
+        "caption": "Subtract within 20 using a number line",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "year-1-equal-groups-skip-counting",
@@ -4188,7 +4529,41 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths: Equal Groups & Skip Counting… Worksheets | SkillrHub",
-    "metaDescription": "Year 1 Maths: Equal Groups & Skip Counting 5-Day Worksheets & Test (AC9M1N03). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths: Equal Groups & Skip Counting 5-Day Worksheets & Test (AC9M1N03). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1MathsEqualGroupsSkipCounting5DayWorksheetsTestAC9M1N0317865133.pdf",
+      "sha256": "cbf97a8010799960752fb7513d072e4c4a1f67de9312857e40f43844a5027f95",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 40
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17865133/preview-05.webp",
+        "alt": "AC9M1N03 resource preview: Picture vocabulary for equal groups and skip counting",
+        "caption": "Picture vocabulary for equal groups and skip counting",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17865133/preview-07.webp",
+        "alt": "AC9M1N03 resource preview: Identify equal groups of counters",
+        "caption": "Identify equal groups of counters",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17865133/preview-08.webp",
+        "alt": "AC9M1N03 resource preview: Count in fives and tens",
+        "caption": "Count in fives and tens",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "year-1-place-value-number-partitioning",
@@ -4233,7 +4608,41 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Place Value & Number Partitioning Worksheets | SkillrHub",
-    "metaDescription": "Year 1 Place Value & Number Partitioning Worksheets (AC9M1N02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Place Value & Number Partitioning Worksheets (AC9M1N02). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1PlaceValueNumberPartitioningWorksheetsTensandOnesAC9M1N0217864784.pdf",
+      "sha256": "443d3b4f6031d4e7de6c870ae8c7926472fd8d213e4d8707f3b0efd23392039c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 38
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17864784/preview-05.webp",
+        "alt": "AC9M1N02 resource preview: Define whole, part and partition",
+        "caption": "Define whole, part and partition",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17864784/preview-07.webp",
+        "alt": "AC9M1N02 resource preview: Partition numbers using number bonds",
+        "caption": "Partition numbers using number bonds",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17864784/preview-08.webp",
+        "alt": "AC9M1N02 resource preview: Represent tens and ones",
+        "caption": "Represent tens and ones",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "year-1-maths-practice-assessment",
@@ -9820,7 +10229,41 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths: Numbers to 120 6-Day & Test Worksheets | SkillrHub",
-    "metaDescription": "Year 1 Maths: Numbers to 120 6-Day Worksheets & Test (AC9M1N01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths: Numbers to 120 6-Day Worksheets & Test (AC9M1N01). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear1Numbersto120WorksheetsTestAustralianCurriculumAC9M1N0117864634.pdf",
+      "sha256": "17357cb49da8894255c0282b4004dd061abaac327836cba92ebbd105ab9f44d2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 40
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17864634/preview-05.webp",
+        "alt": "AC9M1N01 resource preview: Picture vocabulary: numerals, number names and place value",
+        "caption": "Picture vocabulary: numerals, number names and place value",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17864634/preview-07.webp",
+        "alt": "AC9M1N01 resource preview: Read and write numbers to 120",
+        "caption": "Read and write numbers to 120",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17864634/preview-08.webp",
+        "alt": "AC9M1N01 resource preview: Count collections in tens",
+        "caption": "Count collections in tens",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "tpt-17839947",
@@ -10003,7 +10446,52 @@
     "verifiedListingFacts": {},
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 3 Time Bundle | SkillrHub",
-    "metaDescription": "Year 3 Time Slides & Worksheets Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 3 Time Slides & Worksheets Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear3TimeTeachingSlidesAnalogueClocksDuration60SlidePack17593166.pdf",
+      "sha256": "3443d343e9980debbcbb157b821c55ba6e35faf739d526bd2b20787c24228644",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "resourceSlideCount": 60,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17593166/preview-09.webp",
+        "alt": "Included resource: Year 3 time slides resource preview: Choose seconds, minutes, hours and days for familiar activities",
+        "caption": "Included resource: Choose seconds, minutes, hours and days for familiar activities",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 9
+      },
+      {
+        "src": "/assets/product-previews/17593166/preview-10.webp",
+        "alt": "Included resource: Year 3 time slides resource preview: Connect units of time",
+        "caption": "Included resource: Connect units of time",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 10
+      },
+      {
+        "src": "/assets/product-previews/17593166/preview-11.webp",
+        "alt": "Included resource: Year 3 time slides resource preview: Compare 90 minutes with two hours",
+        "caption": "Included resource: Compare 90 minutes with two hours",
+        "width": 1200,
+        "height": 733,
+        "sourcePage": 11
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "17593227",
+      "productId": "17593166",
+      "title": "Year 3 Telling Time Slides | Analogue Clocks & Elapsed Time",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Time-Slides-Worksheets-Bundle-AC9M3M03M04-VIC-VC2M3M03M04-17593227",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Telling-Time-Slides-Analogue-Clocks-Elapsed-Time-17593166",
+      "nativePreviewRoute": "/Preview/Year-3-Time-Teaching-Slides-Analogue-Clocks-Duration-60-Slide-Pack-17593166",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "3443d343e9980debbcbb157b821c55ba6e35faf739d526bd2b20787c24228644",
+      "verifiedAt": "2026-12-29"
+    }
   },
   {
     "id": "tpt-17745962",
@@ -50047,7 +50535,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Two-Step Word Problems Worksheets | 3.OA.D.8 | SkillrHub",
-    "metaDescription": "3rd Grade Two-Step Word Problems Worksheets (Common Core 3.OA.D.8). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Two-Step Word Problems Worksheets (Common Core 3.OA.D.8). Preview contents and view the current price on TpT.",
+    "verifiedListingFacts": {
+      "pages": 144
+    },
+    "previewSource": {
+      "fileName": "demoTwoStepWordProblemsWorksheets3rdGradeMathAllOperations3OAD818461155.pdf",
+      "sha256": "f21c093bd9987f3480a254559e3c347314df12189694043b8afc3e4c15b248bd",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 144
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18461155/preview-07.webp",
+        "alt": "3.OA.D.8 resource preview: Connect subtraction and division in a two-step model",
+        "caption": "Connect subtraction and division in a two-step model",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18461155/preview-08.webp",
+        "alt": "3.OA.D.8 resource preview: Plan additive steps using a flow model",
+        "caption": "Plan additive steps using a flow model",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18461155/preview-09.webp",
+        "alt": "3.OA.D.8 resource preview: Solve a two-step shopping problem",
+        "caption": "Solve a two-step shopping problem",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18460606",
@@ -50084,7 +50609,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Multiplication & Division Fluency Worksheets | SkillrHub",
-    "metaDescription": "3rd Grade Multiplication & Division Fluency Worksheets (Common Core 3.OA.C.7). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Multiplication & Division Fluency Worksheets (Common Core 3.OA.C.7). Preview contents and view the current price on TpT.",
+    "verifiedListingFacts": {
+      "pages": 143
+    },
+    "previewSource": {
+      "fileName": "demoMultiplicationDivisionFluencyWorksheets3rdGradeMath3OAC718460606.pdf",
+      "sha256": "1b9a20a05a5f28b8b3512e69fdb89adc96c25157147b4fb1f4c7206ecb8304ba",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 143
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18460606/preview-07.webp",
+        "alt": "3.OA.C.7 resource preview: Use efficient division strategies",
+        "caption": "Use efficient division strategies",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18460606/preview-08.webp",
+        "alt": "3.OA.C.7 resource preview: Build efficient multiplication facts",
+        "caption": "Build efficient multiplication facts",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18460606/preview-09.webp",
+        "alt": "3.OA.C.7 resource preview: Apply multiplication fluency in a word problem",
+        "caption": "Apply multiplication fluency in a word problem",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18459941",
@@ -50121,7 +50683,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Division as a Missing Factor Worksheets | SkillrHub",
-    "metaDescription": "3rd Grade Division as a Missing Factor Worksheets (Common Core 3.OA.B.6). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Division as a Missing Factor Worksheets (Common Core 3.OA.B.6). Preview contents and view the current price on TpT.",
+    "verifiedListingFacts": {
+      "pages": 143
+    },
+    "previewSource": {
+      "fileName": "demoDivisionasaMissingFactorWorksheets3rdGradeMath3OAB618459941.pdf",
+      "sha256": "29d3e539628fb1973e127ad180b6fa866f0fc29bc012f36f9c66e51fdc02d0d8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 143
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18459941/preview-07.webp",
+        "alt": "3.OA.B.6 resource preview: Use multiplication to find a missing divisor",
+        "caption": "Use multiplication to find a missing divisor",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18459941/preview-08.webp",
+        "alt": "3.OA.B.6 resource preview: Model an unknown using equal groups",
+        "caption": "Model an unknown using equal groups",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18459941/preview-09.webp",
+        "alt": "3.OA.B.6 resource preview: Use a bar model to find the missing factor",
+        "caption": "Use a bar model to find the missing factor",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18459715",
@@ -50158,7 +50757,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Multiplication Properties & Division Worksheets | SkillrHub",
-    "metaDescription": "3rd Grade Multiplication Properties & Division Worksheets (Common Core 3.OA.B.5). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Multiplication Properties & Division Worksheets (Common Core 3.OA.B.5). Preview contents and view the current price on TpT.",
+    "verifiedListingFacts": {
+      "pages": 143
+    },
+    "previewSource": {
+      "fileName": "demoMultiplicationPropertiesDivisionStrategiesGrade3Worksheets3OAB518459715.pdf",
+      "sha256": "e6ec0ba4cd7ee856f412e337f985020c4b0781b3cf06cfe31ead43bc8b9b13f6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 143
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18459715/preview-07.webp",
+        "alt": "3.OA.B.5 resource preview: Regroup three factors in a worked example",
+        "caption": "Regroup three factors in a worked example",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18459715/preview-08.webp",
+        "alt": "3.OA.B.5 resource preview: Turn factors using an array",
+        "caption": "Turn factors using an array",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18459715/preview-09.webp",
+        "alt": "3.OA.B.5 resource preview: Regroup factors to find a product",
+        "caption": "Regroup factors to find a product",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18459215",
@@ -50196,7 +50832,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Missing Number Multiplication… Worksheets | SkillrHub",
-    "metaDescription": "3rd Grade Missing Number Multiplication & Division Worksheets (Common Core 3.OA.A.4). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Missing Number Multiplication & Division Worksheets (Common Core 3.OA.A.4). Preview contents and view the current price on TpT.",
+    "verifiedListingFacts": {
+      "pages": 143
+    },
+    "previewSource": {
+      "fileName": "demoMissingNumberMultiplicationDivisionWorksheets3rdGradeMath3OAA418459215.pdf",
+      "sha256": "e30789a6a9114cedb172672767fcd50c883977396b3b9fbde2805bdc6f6b5b4c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 143
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18459215/preview-07.webp",
+        "alt": "3.OA.A.4 resource preview: Read, check and repair a missing-number equation",
+        "caption": "Read, check and repair a missing-number equation",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18459215/preview-08.webp",
+        "alt": "3.OA.A.4 resource preview: Solve a multiplication unknown",
+        "caption": "Solve a multiplication unknown",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18459215/preview-09.webp",
+        "alt": "3.OA.A.4 resource preview: Model a missing factor using an array",
+        "caption": "Model a missing factor using an array",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18459059",
@@ -50233,7 +50906,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Multiplication & Division Word… Worksheets | SkillrHub",
-    "metaDescription": "3rd Grade Multiplication & Division Word Problem Worksheets (Common Core 3.OA.A.3). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Multiplication & Division Word Problem Worksheets (Common Core 3.OA.A.3). Preview contents and view the current price on TpT.",
+    "verifiedListingFacts": {
+      "pages": 142
+    },
+    "previewSource": {
+      "fileName": "demoMultiplicationDivisionWordProblems3rdGradeWorksheets3OAA318459059.pdf",
+      "sha256": "c6731489a7e85598f477bd707e31e1899753e11ac6c8b09642bb4f82c7c81800",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 142
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18459059/preview-07.webp",
+        "alt": "3.OA.A.3 resource preview: Model a measurement division word problem",
+        "caption": "Model a measurement division word problem",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18459059/preview-08.webp",
+        "alt": "3.OA.A.3 resource preview: Model an array word problem",
+        "caption": "Model an array word problem",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18459059/preview-09.webp",
+        "alt": "3.OA.A.3 resource preview: Draw an array and solve a word problem",
+        "caption": "Draw an array and solve a word problem",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18457516",
@@ -50271,7 +50981,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Division Worksheets | 3.OA.A.2 | SkillrHub",
-    "metaDescription": "3rd Grade Division Worksheets (Common Core 3.OA.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Division Worksheets (Common Core 3.OA.A.2). Preview contents and view the current price on TpT.",
+    "verifiedListingFacts": {
+      "pages": 132
+    },
+    "previewSource": {
+      "fileName": "demoDivisionWorksheetsEqualSharingGrouping3rdGradeMath3OAA218457516.pdf",
+      "sha256": "837971863047239c7012f9b15a3306329b25e266cde0cb1caf0814af6cc4c233",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 132
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18457516/preview-07.webp",
+        "alt": "3.OA.A.2 resource preview: Make equal groups from counters",
+        "caption": "Make equal groups from counters",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18457516/preview-08.webp",
+        "alt": "3.OA.A.2 resource preview: Share counters equally across trays",
+        "caption": "Share counters equally across trays",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18457516/preview-09.webp",
+        "alt": "3.OA.A.2 resource preview: Group counters in threes",
+        "caption": "Group counters in threes",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18452382",
@@ -50308,7 +51055,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Equal Groups & Multiplication Worksheets | SkillrHub",
-    "metaDescription": "3rd Grade Equal Groups & Multiplication Worksheets (Common Core 3.OA.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Equal Groups & Multiplication Worksheets (Common Core 3.OA.A.1). Preview contents and view the current price on TpT.",
+    "verifiedListingFacts": {
+      "pages": 132
+    },
+    "previewSource": {
+      "fileName": "demoEqualGroupsMultiplicationWorksheets3rdGradeMath3OAA118452382.pdf",
+      "sha256": "6f1ff6abad063de49a2a280e12161393e8d62d344dd7f30506d43cde688169e1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 132
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18452382/preview-07.webp",
+        "alt": "3.OA.A.1 resource preview: Read equal groups in a worked model",
+        "caption": "Read equal groups in a worked model",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18452382/preview-08.webp",
+        "alt": "3.OA.A.1 resource preview: Identify group size and number of groups",
+        "caption": "Identify group size and number of groups",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18452382/preview-09.webp",
+        "alt": "3.OA.A.1 resource preview: Connect an array to a multiplication equation",
+        "caption": "Connect an array to a multiplication equation",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18452090",
@@ -51441,7 +52225,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Multiplying by Multiples of 10 Worksheets | SkillrHub",
-    "metaDescription": "3rd Grade Multiplying by Multiples of 10 Worksheets (Common Core 3.NBT.A.3). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Multiplying by Multiples of 10 Worksheets (Common Core 3.NBT.A.3). Preview contents and view the current price on TpT.",
+    "verifiedListingFacts": {
+      "pages": 145
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradeMultiplyingbyMultiplesof10Worksheets3NBTA318474057.pdf",
+      "sha256": "2de45188cf9ee21a053083d0a7461431fd464fbd28410f32f1f5afbdb52e5ae8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 145
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18474057/preview-07.webp",
+        "alt": "3.NBT.A.3 resource preview: Use facts and properties to multiply by tens",
+        "caption": "Use facts and properties to multiply by tens",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18474057/preview-08.webp",
+        "alt": "3.NBT.A.3 resource preview: Model and count groups of tens",
+        "caption": "Model and count groups of tens",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18474057/preview-09.webp",
+        "alt": "3.NBT.A.3 resource preview: Multiply multiples of ten in context",
+        "caption": "Multiply multiples of ten in context",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18473804",
@@ -51478,7 +52299,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Addition & Subtraction Within 1,000 Worksheets | SkillrHub",
-    "metaDescription": "3rd Grade Addition & Subtraction Within 1,000 Worksheets (Common Core 3.NBT.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Addition & Subtraction Within 1,000 Worksheets (Common Core 3.NBT.A.2). Preview contents and view the current price on TpT.",
+    "verifiedListingFacts": {
+      "pages": 145
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradeAdditionSubtractionWithin1000Worksheets3NBTA218473804.pdf",
+      "sha256": "6b511b0079b005a0225c066e23d77f9142a9ead341a78add05d73cbafa46a380",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 145
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18473804/preview-07.webp",
+        "alt": "3.NBT.A.2 resource preview: Subtract within 1,000 with trades",
+        "caption": "Subtract within 1,000 with trades",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18473804/preview-08.webp",
+        "alt": "3.NBT.A.2 resource preview: Add within 1,000 using place value",
+        "caption": "Add within 1,000 using place value",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18473804/preview-09.webp",
+        "alt": "3.NBT.A.2 resource preview: Practise addition with regrouping",
+        "caption": "Practise addition with regrouping",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18473138",
@@ -51514,7 +52372,44 @@
     "subjectLabel": "Math",
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Rounding Worksheets | 3.NBT.A.1 | SkillrHub",
-    "metaDescription": "3rd Grade Rounding Worksheets (Common Core 3.NBT.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Rounding Worksheets (Common Core 3.NBT.A.1). Preview contents and view the current price on TpT.",
+    "verifiedListingFacts": {
+      "pages": 144
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradeRoundingWorksheetsNearest101003NBTA118473138.pdf",
+      "sha256": "782bdac18957083292643f63bc0f69f0d96bf2795a07a80bfdcf51dee27c7d1a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 144
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18473138/preview-07.webp",
+        "alt": "3.NBT.A.1 resource preview: Round to the nearest hundred using a number line",
+        "caption": "Round to the nearest hundred using a number line",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18473138/preview-08.webp",
+        "alt": "3.NBT.A.1 resource preview: Round to the nearest ten using a number line",
+        "caption": "Round to the nearest ten using a number line",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18473138/preview-09.webp",
+        "alt": "3.NBT.A.1 resource preview: Explain rounding a whole number",
+        "caption": "Explain rounding a whole number",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18473112",
@@ -56931,7 +57826,44 @@
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Fraction Worksheets | 3.G.A.2 | SkillrHub",
     "metaDescription": "3rd Grade Fraction Worksheets (Common Core 3.G.A.2). Preview contents and view the current price on TpT.",
-    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed."
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "verifiedListingFacts": {
+      "pages": 189
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradeFractionWorksheetsEqualAreaPartsUnitFractions3GA218524905.pdf",
+      "sha256": "8446af3c9d0843975b38fbd1f12a221807c68025f46113102cd766a0450955ac",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 189
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18524905/preview-07.webp",
+        "alt": "3.G.A.2 resource preview: Check equal areas and name each fractional part",
+        "caption": "Check equal areas and name each fractional part",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18524905/preview-08.webp",
+        "alt": "3.G.A.2 resource preview: Explain equal-area regions with cell counts",
+        "caption": "Explain equal-area regions with cell counts",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18524905/preview-09.webp",
+        "alt": "3.G.A.2 resource preview: Compare equal areas in four-part partitions",
+        "caption": "Compare equal areas in four-part partitions",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18524869",
@@ -56968,7 +57900,44 @@
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Quadrilateral Worksheets | 3.G.A.1 | SkillrHub",
     "metaDescription": "3rd Grade Quadrilateral Worksheets (Common Core 3.G.A.1). Preview contents and view the current price on TpT.",
-    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed."
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "verifiedListingFacts": {
+      "pages": 139
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradeQuadrilateralWorksheetsShapeAttributesClassification3GA118524869.pdf",
+      "sha256": "14362ba35d809dd861a41ed32ea1654f3a1158d06e3312e18123e715789e0d10",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 139
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18524869/preview-07.webp",
+        "alt": "3.G.A.1 resource preview: Identify quadrilaterals by their attributes",
+        "caption": "Identify quadrilaterals by their attributes",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18524869/preview-08.webp",
+        "alt": "3.G.A.1 resource preview: Compare and classify shapes by side count",
+        "caption": "Compare and classify shapes by side count",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18524869/preview-09.webp",
+        "alt": "3.G.A.1 resource preview: Recognise quadrilaterals including concave shapes",
+        "caption": "Recognise quadrilaterals including concave shapes",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18524834",
@@ -57006,7 +57975,44 @@
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Perimeter Worksheets | 3.MD.D.8 | SkillrHub",
     "metaDescription": "3rd Grade Perimeter Worksheets (Common Core 3.MD.D.8). Preview contents and view the current price on TpT.",
-    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed."
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "verifiedListingFacts": {
+      "pages": 139
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradePerimeterWorksheetsMissingSidesAreaComparisons3MDD818524834.pdf",
+      "sha256": "60d7a52f0a5a4e6bb02a4d03525cfb88d4c96d4ee9997c53ef74a0cd09cccfdc",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 139
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18524834/preview-07.webp",
+        "alt": "3.MD.D.8 resource preview: Trace boundaries and find perimeter",
+        "caption": "Trace boundaries and find perimeter",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18524834/preview-08.webp",
+        "alt": "3.MD.D.8 resource preview: Calculate perimeter from side lengths",
+        "caption": "Calculate perimeter from side lengths",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18524834/preview-09.webp",
+        "alt": "3.MD.D.8 resource preview: Find the outside perimeter of joined rectangles",
+        "caption": "Find the outside perimeter of joined rectangles",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18524811",
@@ -57043,7 +58049,44 @@
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Area Worksheets | 3.MD.C.7 | SkillrHub",
     "metaDescription": "3rd Grade Area Worksheets (Common Core 3.MD.C.7). Preview contents and view the current price on TpT.",
-    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed."
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "verifiedListingFacts": {
+      "pages": 155
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradeAreaWorksheetsMultiplicationDistributiveProperty3MDC718524811.pdf",
+      "sha256": "9b360b1605773b1944d09485db864a6cc288d52ac96a838f8b9bf80d6b078285",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 155
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18524811/preview-07.webp",
+        "alt": "3.MD.C.7 resource preview: Connect area, equal rows and multiplication",
+        "caption": "Connect area, equal rows and multiplication",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18524811/preview-08.webp",
+        "alt": "3.MD.C.7 resource preview: Compare tile coverage and write products",
+        "caption": "Compare tile coverage and write products",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18524811/preview-09.webp",
+        "alt": "3.MD.C.7 resource preview: Solve rectangle area problems",
+        "caption": "Solve rectangle area problems",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18504001",
@@ -57082,7 +58125,44 @@
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Area & Unit Squares Worksheets | 3.MD.C.6 | SkillrHub",
     "metaDescription": "3rd Grade Area & Unit Squares Worksheets (Common Core 3.MD.C.6). Preview contents and view the current price on TpT.",
-    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed."
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "verifiedListingFacts": {
+      "pages": 126
+    },
+    "previewSource": {
+      "fileName": "demoAreaUnitSquaresWorksheets3rdGradeMathPracticeTest3MDC618504001.pdf",
+      "sha256": "2d1f59ee97bd24eac5edb2128396b86aeaff7c3af1d30b2f7498e36abe1b2669",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 126
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18504001/preview-07.webp",
+        "alt": "3.MD.C.6 resource preview: Measure and record standard square units",
+        "caption": "Measure and record standard square units",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18504001/preview-08.webp",
+        "alt": "3.MD.C.6 resource preview: Find area in square inches and feet",
+        "caption": "Find area in square inches and feet",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18504001/preview-09.webp",
+        "alt": "3.MD.C.6 resource preview: Count tiled area without gaps",
+        "caption": "Count tiled area without gaps",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18502199",
@@ -57230,7 +58310,44 @@
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Area & Unit Squares Worksheets | 3.MD.C.5 | SkillrHub",
     "metaDescription": "3rd Grade Area & Unit Squares Worksheets (Common Core 3.MD.C.5). Preview contents and view the current price on TpT.",
-    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed."
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "verifiedListingFacts": {
+      "pages": 115
+    },
+    "previewSource": {
+      "fileName": "demoAreaUnitSquaresWorksheets3rdGradeMathPracticeTest3MDC518502308.pdf",
+      "sha256": "26e8d7718b57d821e5e1d12a3187343ee8abb8682f046971045cfdf308840c05",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 115
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18502308/preview-07.webp",
+        "alt": "3.MD.C.5 resource preview: Recognise unit squares and distinguish area",
+        "caption": "Recognise unit squares and distinguish area",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18502308/preview-08.webp",
+        "alt": "3.MD.C.5 resource preview: Explain which shapes are unit squares",
+        "caption": "Explain which shapes are unit squares",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18502308/preview-09.webp",
+        "alt": "3.MD.C.5 resource preview: Count unit squares to compare area",
+        "caption": "Count unit squares to compare area",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18499786",
@@ -57268,7 +58385,44 @@
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Measuring Length & Line Plot Worksheets | SkillrHub",
     "metaDescription": "3rd Grade Measuring Length & Line Plot Worksheets (Common Core 3.MD.B.4). Preview contents and view the current price on TpT.",
-    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed."
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "verifiedListingFacts": {
+      "pages": 166
+    },
+    "previewSource": {
+      "fileName": "demoMeasuringLengthLinePlotWorksheets3rdGradeMath3MDB418499786.pdf",
+      "sha256": "0b820f5369f4300d2e4db42a4128ebbf3d2c6ab2793a0f3603832143a96f16e6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 166
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18499786/preview-07.webp",
+        "alt": "3.MD.B.4 resource preview: Read half- and quarter-inch rulers",
+        "caption": "Read half- and quarter-inch rulers",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18499786/preview-08.webp",
+        "alt": "3.MD.B.4 resource preview: Measure a segment from a ruler diagram",
+        "caption": "Measure a segment from a ruler diagram",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18499786/preview-09.webp",
+        "alt": "3.MD.B.4 resource preview: Explain a ruler measurement error",
+        "caption": "Explain a ruler measurement error",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18498993",
@@ -57305,7 +58459,44 @@
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Scaled Picture & Bar Graph Worksheets | SkillrHub",
     "metaDescription": "3rd Grade Scaled Picture & Bar Graph Worksheets (Common Core 3.MD.B.3). Preview contents and view the current price on TpT.",
-    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed."
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "verifiedListingFacts": {
+      "pages": 175
+    },
+    "previewSource": {
+      "fileName": "demoScaledPictureBarGraphWorksheets3rdGradeMath3MDB318498993.pdf",
+      "sha256": "156594f699d3e3dc799e3d134609ae2349dc0b522929959a180fa2b42fa86be7",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 175
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18498993/preview-07.webp",
+        "alt": "3.MD.B.3 resource preview: Interpret scaled bar graphs",
+        "caption": "Interpret scaled bar graphs",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18498993/preview-08.webp",
+        "alt": "3.MD.B.3 resource preview: Read a scaled picture graph",
+        "caption": "Read a scaled picture graph",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18498993/preview-09.webp",
+        "alt": "3.MD.B.3 resource preview: Interpret picture-graph frequency",
+        "caption": "Interpret picture-graph frequency",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18498013",
@@ -57341,7 +58532,44 @@
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Liquid Volume & Mass Worksheets | 3.MD.A.2 | SkillrHub",
     "metaDescription": "3rd Grade Liquid Volume & Mass Worksheets (Common Core 3.MD.A.2). Preview contents and view the current price on TpT.",
-    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed."
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "verifiedListingFacts": {
+      "pages": 149
+    },
+    "previewSource": {
+      "fileName": "demoLiquidVolumeMassWorksheets3rdGradeMeasurement3MDA218498013.pdf",
+      "sha256": "3371655d9bf3a4927591ee4d7668637ed8c71c3d87ef19133d34c4134a48c316",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 149
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18498013/preview-07.webp",
+        "alt": "3.MD.A.2 resource preview: Read mass in grams from a scale",
+        "caption": "Read mass in grams from a scale",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18498013/preview-08.webp",
+        "alt": "3.MD.A.2 resource preview: Read liquid volume in litres",
+        "caption": "Read liquid volume in litres",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18498013/preview-09.webp",
+        "alt": "3.MD.A.2 resource preview: Interpret the scale of a measuring vessel",
+        "caption": "Interpret the scale of a measuring vessel",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18488992",
@@ -57378,7 +58606,44 @@
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Telling Time & Elapsed Time Worksheets | SkillrHub",
     "metaDescription": "3rd Grade Telling Time & Elapsed Time Worksheets (Common Core 3.MD.A.1). Preview contents and view the current price on TpT.",
-    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed."
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "verifiedListingFacts": {
+      "pages": 148
+    },
+    "previewSource": {
+      "fileName": "demoTellingTimeElapsedTimeWorksheets3rdGradeMath3MDA118488992.pdf",
+      "sha256": "0bdcd8b29d53b64197003eefecfc93674de4818289481bfaa713b81f753d74d4",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 148
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18488992/preview-07.webp",
+        "alt": "3.MD.A.1 resource preview: Measure elapsed minutes on a timeline",
+        "caption": "Measure elapsed minutes on a timeline",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18488992/preview-08.webp",
+        "alt": "3.MD.A.1 resource preview: Read an analogue clock to the minute",
+        "caption": "Read an analogue clock to the minute",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18488992/preview-09.webp",
+        "alt": "3.MD.A.1 resource preview: Read the start time of a swimming lesson",
+        "caption": "Read the start time of a swimming lesson",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18487223",
@@ -57414,7 +58679,44 @@
     "format": "Printable worksheets",
     "seoTitle": "3rd Grade Equivalent Fractions & Comparing… Worksheets | SkillrHub",
     "metaDescription": "3rd Grade Equivalent Fractions & Comparing Fractions Worksheets (Common Core 3.NF.A.3). Preview contents and view the current price on TpT.",
-    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed."
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "verifiedListingFacts": {
+      "pages": 145
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradeEquivalentFractionsComparingFractionsWorksheets3NFA318487223.pdf",
+      "sha256": "eda5f9979a38ed0b6abaee5a34041e7600d636ad60ed56f166e21f6ca664a35d",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 145
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18487223/preview-07.webp",
+        "alt": "3.NF.A.3 resource preview: Represent a whole number as a fraction",
+        "caption": "Represent a whole number as a fraction",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18487223/preview-08.webp",
+        "alt": "3.NF.A.3 resource preview: Explain equivalent fractions with area models",
+        "caption": "Explain equivalent fractions with area models",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18487223/preview-09.webp",
+        "alt": "3.NF.A.3 resource preview: Compare equivalent fractions on number lines",
+        "caption": "Compare equivalent fractions on number lines",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-18486338",
@@ -94155,6 +95457,754 @@
       "nativePreviewRoute": "/Preview/Algebra-1-Interpreting-Expressions-Worksheets-Terms-Factors-HSA-SSE-A-1a-b-18722823",
       "membershipSource": "native-tpt-public-main-preview-product",
       "sourceSha256": "4172863778fa7f16e3503c2115aab8a1060d3d255973b95a26e992424971f125",
+      "verifiedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "tpt-19018736",
+    "title": "8th Grade Similarity & Transformations Slides | Dilations | 8.G.A.4",
+    "url": "/products/tpt-19018736/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Similarity-Transformations-Slides-Dilations-8GA4-19018736",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Similarity-Transformations-Slides-Dilations-8-G-A-4-19018736-1798487715/original-19018736-1.jpg",
+    "year": 8,
+    "yearLabel": "Grade 8",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "8",
+    "curriculumCodes": [
+      "8.G.A.4"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Model scale factors and map similar figures using dilations and rigid transformations.",
+    "seoTitle": "Grade 8 Similarity With Transformations Slides | SkillrHub",
+    "metaDescription": "Model scale factors and map similar figures using dilations and rigid transformations.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "similarity",
+      "with",
+      "transformations"
+    ],
+    "listingConfirmedAt": "2026-12-29",
+    "tptObservedAt": "2026-12-29",
+    "verifiedListingFacts": {
+      "slides": 124
+    },
+    "previewSource": {
+      "fileName": "demo8thGradeSimilarityTransformationsSlidesDilations8GA419018736.pdf",
+      "sha256": "31cd85fc4243aece3d4f80a1162e3ffa00034219e1a146aa84ed47318746c3a7",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-29",
+      "resourceSlideCount": 124
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19018736/preview-02.webp",
+        "alt": "8.G.A.4 resource preview: Reduce around a marked center",
+        "caption": "Reduce around a marked center",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19018736/preview-03.webp",
+        "alt": "8.G.A.4 resource preview: Scale first, then place the anchor",
+        "caption": "Scale first, then place the anchor",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19018736/preview-05.webp",
+        "alt": "8.G.A.4 resource preview: Investigate why one matching point is insufficient",
+        "caption": "Investigate why one matching point is insufficient",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 5
+      }
+    ]
+  },
+  {
+    "id": "tpt-19018796",
+    "title": "8th Grade Similarity & Transformations Bundle | Slides & Worksheets | 8.G.A.4",
+    "url": "/products/tpt-19018796/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Similarity-Transformations-Bundle-Slides-Worksheets-8GA4-19018796",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Similarity-Transformations-Bundle-Slides-Worksheets-8-G-A-4-19018796-1798488105/original-19018796-1.jpg",
+    "year": 8,
+    "yearLabel": "Grade 8",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "8",
+    "curriculumCodes": [
+      "8.G.A.4"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach scale factors and similarity through dilations and rigid transformations using a matched slide deck and worksheets.",
+    "seoTitle": "Grade 8 Similarity And Transformations Bundle | SkillrHub",
+    "metaDescription": "Teach scale factors and similarity through dilations and rigid transformations using a matched slide deck and worksheets.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "similarity",
+      "and",
+      "transformations"
+    ],
+    "listingConfirmedAt": "2026-12-29",
+    "tptObservedAt": "2026-12-29",
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo8thGradeSimilarityTransformationsSlidesDilations8GA419018736.pdf",
+      "sha256": "31cd85fc4243aece3d4f80a1162e3ffa00034219e1a146aa84ed47318746c3a7",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-29",
+      "resourceSlideCount": 124
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19018736/preview-02.webp",
+        "alt": "Included resource: 8.G.A.4 resource preview: Reduce around a marked center",
+        "caption": "Included resource: Reduce around a marked center",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19018736/preview-03.webp",
+        "alt": "Included resource: 8.G.A.4 resource preview: Scale first, then place the anchor",
+        "caption": "Included resource: Scale first, then place the anchor",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19018736/preview-05.webp",
+        "alt": "Included resource: 8.G.A.4 resource preview: Investigate why one matching point is insufficient",
+        "caption": "Included resource: Investigate why one matching point is insufficient",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 5
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "19018796",
+      "productId": "19018736",
+      "title": "8th Grade Similarity & Transformations Slides | Dilations | 8.G.A.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Similarity-Transformations-Bundle-Slides-Worksheets-8GA4-19018796",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Similarity-Transformations-Slides-Dilations-8GA4-19018736",
+      "nativePreviewRoute": "/Preview/8th-Grade-Similarity-Transformations-Slides-Dilations-8-G-A-4-19018736",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "31cd85fc4243aece3d4f80a1162e3ffa00034219e1a146aa84ed47318746c3a7",
+      "verifiedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "tpt-19019059",
+    "title": "8th Grade Angle Relationships & AA Triangle Similarity Slides | 8.G.A.5",
+    "url": "/products/tpt-19019059/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Angle-Relationships-AA-Triangle-Similarity-Slides-8GA5-19019059",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Angle-Relationships-AA-Triangle-Similarity-Slides-8-G-A-5-19019059-1798489427/original-19019059-1.jpg",
+    "year": 8,
+    "yearLabel": "Grade 8",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "8",
+    "curriculumCodes": [
+      "8.G.A.5"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Explain angle relationships and prove triangles are similar using AA.",
+    "seoTitle": "Grade 8 Angle Relationships And Aa Similarity Slides | SkillrHub",
+    "metaDescription": "Explain angle relationships and prove triangles are similar using AA.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "angle",
+      "relationships",
+      "and",
+      "similarity"
+    ],
+    "listingConfirmedAt": "2026-12-29",
+    "tptObservedAt": "2026-12-29",
+    "verifiedListingFacts": {
+      "slides": 114
+    },
+    "previewSource": {
+      "fileName": "demo8thGradeAngleRelationshipsAATriangleSimilaritySlides8GA519019059.pdf",
+      "sha256": "35b0ae4e8d180ebc2952ad8246a62483017f18eaeeeb9e35b705d598aab7fcd3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-29",
+      "resourceSlideCount": 114
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19019059/preview-02.webp",
+        "alt": "8.G.A.5 resource preview: Triangle angles make 180 degrees",
+        "caption": "Triangle angles make 180 degrees",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19019059/preview-03.webp",
+        "alt": "8.G.A.5 resource preview: Explain why two matching angle pairs are enough",
+        "caption": "Explain why two matching angle pairs are enough",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19019059/preview-05.webp",
+        "alt": "8.G.A.5 resource preview: Investigate why one matching angle is insufficient",
+        "caption": "Investigate why one matching angle is insufficient",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 5
+      }
+    ]
+  },
+  {
+    "id": "tpt-19019113",
+    "title": "8th Grade Angle Relationships & AA Similarity Bundle | 8.G.A.5",
+    "url": "/products/tpt-19019113/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Angle-Relationships-AA-Similarity-Bundle-8GA5-19019113",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Angle-Relationships-AA-Similarity-Bundle-8-G-A-5-19019113-1798490450/original-19019113-1.jpg",
+    "year": 8,
+    "yearLabel": "Grade 8",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "8",
+    "curriculumCodes": [
+      "8.G.A.5"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach angle relationships and AA similarity with matching teaching slides and printable worksheets.",
+    "seoTitle": "Grade 8 Angle Relationships And Aa Similarity Bundle | SkillrHub",
+    "metaDescription": "Teach angle relationships and AA similarity with matching teaching slides and printable worksheets.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "angle",
+      "relationships",
+      "and",
+      "similarity"
+    ],
+    "listingConfirmedAt": "2026-12-29",
+    "tptObservedAt": "2026-12-29",
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo8thGradeAngleRelationshipsAATriangleSimilaritySlides8GA519019059.pdf",
+      "sha256": "35b0ae4e8d180ebc2952ad8246a62483017f18eaeeeb9e35b705d598aab7fcd3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-29",
+      "resourceSlideCount": 114
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19019059/preview-02.webp",
+        "alt": "Included resource: 8.G.A.5 resource preview: Triangle angles make 180 degrees",
+        "caption": "Included resource: Triangle angles make 180 degrees",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19019059/preview-03.webp",
+        "alt": "Included resource: 8.G.A.5 resource preview: Explain why two matching angle pairs are enough",
+        "caption": "Included resource: Explain why two matching angle pairs are enough",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19019059/preview-05.webp",
+        "alt": "Included resource: 8.G.A.5 resource preview: Investigate why one matching angle is insufficient",
+        "caption": "Included resource: Investigate why one matching angle is insufficient",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 5
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "19019113",
+      "productId": "19019059",
+      "title": "8th Grade Angle Relationships & AA Triangle Similarity Slides | 8.G.A.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Angle-Relationships-AA-Similarity-Bundle-8GA5-19019113",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Angle-Relationships-AA-Triangle-Similarity-Slides-8GA5-19019059",
+      "nativePreviewRoute": "/Preview/8th-Grade-Angle-Relationships-AA-Triangle-Similarity-Slides-8-G-A-5-19019059",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "35b0ae4e8d180ebc2952ad8246a62483017f18eaeeeb9e35b705d598aab7fcd3",
+      "verifiedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "tpt-19019391",
+    "title": "9th Grade Operations with Rational Expressions Slides | HSA-APR.D.7",
+    "url": "/products/tpt-19019391/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Operations-with-Rational-Expressions-Slides-HSA-APRD7-19019391",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Operations-with-Rational-Expressions-Slides-HSA-APR-D-7-19019391-1798491095/original-19019391-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSA.APR.D.7"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Model operations with rational expressions while preserving original domain restrictions.",
+    "seoTitle": "Grade 9 Rational Expressions Slides | SkillrHub",
+    "metaDescription": "Model operations with rational expressions while preserving original domain restrictions.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "rational",
+      "expressions"
+    ],
+    "listingConfirmedAt": "2026-12-29",
+    "tptObservedAt": "2026-12-29",
+    "verifiedListingFacts": {
+      "slides": 111
+    },
+    "previewSource": {
+      "fileName": "demo9thGradeOperationswithRationalExpressionsSlidesHSAAPRD719019391.pdf",
+      "sha256": "dedb4053e59e9c58bb5af56f27beb69fd097161ac15c62f9cc4e9ac8b198333c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-29",
+      "resourceSlideCount": 111
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19019391/preview-02.webp",
+        "alt": "HSA.APR.D.7 resource preview: Build a common denominator",
+        "caption": "Build a common denominator",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19019391/preview-03.webp",
+        "alt": "HSA.APR.D.7 resource preview: Pair shared factors in a worked model",
+        "caption": "Pair shared factors in a worked model",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19019391/preview-05.webp",
+        "alt": "HSA.APR.D.7 resource preview: Decide which operation comes first",
+        "caption": "Decide which operation comes first",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 5
+      }
+    ]
+  },
+  {
+    "id": "tpt-19019642",
+    "title": "9th Grade Rational Expressions Bundle | Slides & Worksheets | HSA-APR.D.7",
+    "url": "/products/tpt-19019642/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Rational-Expressions-Bundle-Slides-Worksheets-HSA-APRD7-19019642",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Rational-Expressions-Bundle-Slides-Worksheets-HSA-APR-D-7-19019642-1798492364/original-19019642-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSA.APR.D.7"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach arithmetic with rational expressions and original domain restrictions using matched slides and worksheets.",
+    "seoTitle": "Grade 9 Rational Expressions Bundle | SkillrHub",
+    "metaDescription": "Teach arithmetic with rational expressions and original domain restrictions using matched slides and worksheets.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "rational",
+      "expressions"
+    ],
+    "listingConfirmedAt": "2026-12-29",
+    "tptObservedAt": "2026-12-29",
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo9thGradeOperationswithRationalExpressionsSlidesHSAAPRD719019391.pdf",
+      "sha256": "dedb4053e59e9c58bb5af56f27beb69fd097161ac15c62f9cc4e9ac8b198333c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-29",
+      "resourceSlideCount": 111
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19019391/preview-02.webp",
+        "alt": "Included resource: HSA.APR.D.7 resource preview: Build a common denominator",
+        "caption": "Included resource: Build a common denominator",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19019391/preview-03.webp",
+        "alt": "Included resource: HSA.APR.D.7 resource preview: Pair shared factors in a worked model",
+        "caption": "Included resource: Pair shared factors in a worked model",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19019391/preview-05.webp",
+        "alt": "Included resource: HSA.APR.D.7 resource preview: Decide which operation comes first",
+        "caption": "Included resource: Decide which operation comes first",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 5
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "19019642",
+      "productId": "19019391",
+      "title": "9th Grade Operations with Rational Expressions Slides | HSA-APR.D.7",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Rational-Expressions-Bundle-Slides-Worksheets-HSA-APRD7-19019642",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Operations-with-Rational-Expressions-Slides-HSA-APRD7-19019391",
+      "nativePreviewRoute": "/Preview/9th-Grade-Operations-with-Rational-Expressions-Slides-HSA-APR-D-7-19019391",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "dedb4053e59e9c58bb5af56f27beb69fd097161ac15c62f9cc4e9ac8b198333c",
+      "verifiedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "tpt-19020201",
+    "title": "8th Grade Pythagorean Theorem Slides | Proof & Converse | 8.G.B.6",
+    "url": "/products/tpt-19020201/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-Slides-Proof-Converse-8GB6-19020201",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Pythagorean-Theorem-Slides-Proof-Converse-8-G-B-6-19020201-1798494587/original-19020201-1.jpg",
+    "year": 8,
+    "yearLabel": "Grade 8",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "8",
+    "curriculumCodes": [
+      "8.G.B.6"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Explain the Pythagorean theorem with a visual area proof and justify the converse.",
+    "seoTitle": "Grade 8 Pythagorean Theorem And Converse Slides | SkillrHub",
+    "metaDescription": "Explain the Pythagorean theorem with a visual area proof and justify the converse.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "pythagorean",
+      "theorem",
+      "and",
+      "converse"
+    ],
+    "listingConfirmedAt": "2026-12-29",
+    "tptObservedAt": "2026-12-29",
+    "verifiedListingFacts": {
+      "slides": 128
+    },
+    "previewSource": {
+      "fileName": "demo8thGradePythagoreanTheoremSlidesProofConverse8GB619020201.pdf",
+      "sha256": "f7a960f8d0d3bf980aa1a86d38f2062bb04ab239ad7277e9af76385dc2a95ae8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-29",
+      "resourceSlideCount": 128
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19020201/preview-02.webp",
+        "alt": "8.G.B.6 resource preview: Explain why the inner region is a square",
+        "caption": "Explain why the inner region is a square",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19020201/preview-03.webp",
+        "alt": "8.G.B.6 resource preview: Explore the area proof",
+        "caption": "Explore the area proof",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19020201/preview-05.webp",
+        "alt": "8.G.B.6 resource preview: Distinguish a square from a rhombus",
+        "caption": "Distinguish a square from a rhombus",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 5
+      }
+    ]
+  },
+  {
+    "id": "tpt-19020264",
+    "title": "8th Grade Pythagorean Theorem Bundle | Proof & Converse | 8.G.B.6",
+    "url": "/products/tpt-19020264/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-Bundle-Proof-Converse-8GB6-19020264",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Pythagorean-Theorem-Bundle-Proof-Converse-8-G-B-6-19020264-1798494940/original-19020264-1.jpg",
+    "year": 8,
+    "yearLabel": "Grade 8",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "8",
+    "curriculumCodes": [
+      "8.G.B.6"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach the Pythagorean theorem and its converse with visual slides and matching printable practice.",
+    "seoTitle": "Grade 8 Pythagorean Theorem And Converse Bundle | SkillrHub",
+    "metaDescription": "Teach the Pythagorean theorem and its converse with visual slides and matching printable practice.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "pythagorean",
+      "theorem",
+      "and",
+      "converse"
+    ],
+    "listingConfirmedAt": "2026-12-29",
+    "tptObservedAt": "2026-12-29",
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo8thGradePythagoreanTheoremSlidesProofConverse8GB619020201.pdf",
+      "sha256": "f7a960f8d0d3bf980aa1a86d38f2062bb04ab239ad7277e9af76385dc2a95ae8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-29",
+      "resourceSlideCount": 128
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19020201/preview-02.webp",
+        "alt": "Included resource: 8.G.B.6 resource preview: Explain why the inner region is a square",
+        "caption": "Included resource: Explain why the inner region is a square",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19020201/preview-03.webp",
+        "alt": "Included resource: 8.G.B.6 resource preview: Explore the area proof",
+        "caption": "Included resource: Explore the area proof",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19020201/preview-05.webp",
+        "alt": "Included resource: 8.G.B.6 resource preview: Distinguish a square from a rhombus",
+        "caption": "Included resource: Distinguish a square from a rhombus",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 5
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "19020264",
+      "productId": "19020201",
+      "title": "8th Grade Pythagorean Theorem Slides | Proof & Converse | 8.G.B.6",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-Bundle-Proof-Converse-8GB6-19020264",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-Slides-Proof-Converse-8GB6-19020201",
+      "nativePreviewRoute": "/Preview/8th-Grade-Pythagorean-Theorem-Slides-Proof-Converse-8-G-B-6-19020201",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "f7a960f8d0d3bf980aa1a86d38f2062bb04ab239ad7277e9af76385dc2a95ae8",
+      "verifiedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "tpt-19020496",
+    "title": "9th Grade Creating Equations and Inequalities Teaching Slides | HSA-CED.A.1",
+    "url": "/products/tpt-19020496/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Creating-Equations-and-Inequalities-Teaching-Slides-HSA-CEDA1-19020496",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Creating-Equations-and-Inequalities-Teaching-Slides-HSA-CED-A-1-19020496-1798496096/original-19020496-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSA.CED.A.1"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Model word problems using one-variable equations and inequalities, then solve and interpret the result.",
+    "seoTitle": "Grade 9 Creating Equations And Inequalities Slides | SkillrHub",
+    "metaDescription": "Model word problems using one-variable equations and inequalities, then solve and interpret the result.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "creating",
+      "equations",
+      "and",
+      "inequalities"
+    ],
+    "listingConfirmedAt": "2026-12-29",
+    "tptObservedAt": "2026-12-29",
+    "verifiedListingFacts": {
+      "slides": 108
+    },
+    "previewSource": {
+      "fileName": "demo9thGradeCreatingEquationsandInequalitiesTeachingSlidesHSACEDA119020496.pdf",
+      "sha256": "85510f8b20f3c921372118d762e4fe56536c8b0718012efa4cd6f917503f63c1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-29",
+      "resourceSlideCount": 108
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19020496/preview-02.webp",
+        "alt": "HSA.CED.A.1 resource preview: Turn a word problem into a linear equation",
+        "caption": "Turn a word problem into a linear equation",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19020496/preview-03.webp",
+        "alt": "HSA.CED.A.1 resource preview: Build and solve an area model",
+        "caption": "Build and solve an area model",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19020496/preview-06.webp",
+        "alt": "HSA.CED.A.1 resource preview: Choose the least number of packs",
+        "caption": "Choose the least number of packs",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 6
+      }
+    ]
+  },
+  {
+    "id": "tpt-19020557",
+    "title": "9th Grade Equations & Inequalities Bundle | Slides & Worksheets | HSA-CED.A.1",
+    "url": "/products/tpt-19020557/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-Inequalities-Bundle-Slides-Worksheets-HSA-CEDA1-19020557",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-Inequalities-Bundle-Slides-Worksheets-HSA-CED-A-1-19020557-1798496375/original-19020557-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSA.CED.A.1"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach and practice one-variable modeling, equations, inequalities and interpreting solutions.",
+    "seoTitle": "Grade 9 Equations And Inequalities Bundle | SkillrHub",
+    "metaDescription": "Teach and practice one-variable modeling, equations, inequalities and interpreting solutions.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "equations",
+      "and",
+      "inequalities"
+    ],
+    "listingConfirmedAt": "2026-12-29",
+    "tptObservedAt": "2026-12-29",
+    "packCount": 2,
+    "previewSource": {
+      "fileName": "demo9thGradeCreatingEquationsandInequalitiesTeachingSlidesHSACEDA119020496.pdf",
+      "sha256": "85510f8b20f3c921372118d762e4fe56536c8b0718012efa4cd6f917503f63c1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-29",
+      "resourceSlideCount": 108
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19020496/preview-02.webp",
+        "alt": "Included resource: HSA.CED.A.1 resource preview: Turn a word problem into a linear equation",
+        "caption": "Included resource: Turn a word problem into a linear equation",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19020496/preview-03.webp",
+        "alt": "Included resource: HSA.CED.A.1 resource preview: Build and solve an area model",
+        "caption": "Included resource: Build and solve an area model",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19020496/preview-06.webp",
+        "alt": "Included resource: HSA.CED.A.1 resource preview: Choose the least number of packs",
+        "caption": "Included resource: Choose the least number of packs",
+        "width": 1200,
+        "height": 976,
+        "sourcePage": 6
+      }
+    ],
+    "bundlePreviewComponent": {
+      "bundleProductId": "19020557",
+      "productId": "19020496",
+      "title": "9th Grade Creating Equations and Inequalities Teaching Slides | HSA-CED.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-Inequalities-Bundle-Slides-Worksheets-HSA-CEDA1-19020557",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Creating-Equations-and-Inequalities-Teaching-Slides-HSA-CEDA1-19020496",
+      "nativePreviewRoute": "/Preview/9th-Grade-Creating-Equations-and-Inequalities-Teaching-Slides-HSA-CED-A-1-19020496",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "85510f8b20f3c921372118d762e4fe56536c8b0718012efa4cd6f917503f63c1",
       "verifiedAt": "2026-12-29"
     }
   }
