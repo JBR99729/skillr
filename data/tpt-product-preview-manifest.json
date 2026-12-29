@@ -43814,6 +43814,1072 @@
         "sourceSha256": "50a9aa7db77177987474f12a23123f04c7faa20a56863d48eb5656086f1ad8f7",
         "verifiedAt": "2026-12-30"
       }
+    },
+    {
+      "productId": "18722972",
+      "code": "HSA.SSE.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoAlgebra1RewritingExpressionsWorksheetsFactoringStructureHSASSEA218722972.pdf",
+        "sha256": "be6b212687daae0be539037b911def2e8033c4cbf8e3f969e1f31fee2b1e4799",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18722972/preview-06.webp",
+          "alt": "HSA.SSE.A.2 resource preview: Find common factors and shared groups: worked example",
+          "caption": "Find common factors and shared groups: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18722972/preview-08.webp",
+          "alt": "HSA.SSE.A.2 resource preview: Recognize perfect-square trinomials: worked example",
+          "caption": "Recognize perfect-square trinomials: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18722972/preview-12.webp",
+          "alt": "HSA.SSE.A.2 resource preview: Find common factors and shared groups: practice sample",
+          "caption": "Find common factors and shared groups: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18722972/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18723438",
+      "code": "HSA.SSE.B.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoAlgebra1WorksheetsFactoringCompletingtheSquareExponentsHSASSEB318723438.pdf",
+        "sha256": "d2221e0c85703e608082af768564a1defcd884a059e5692046d1984d0baa41d1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18723438/preview-06.webp",
+          "alt": "HSA.SSE.B.3 resource preview: Factor to reveal zeros: worked example",
+          "caption": "Factor to reveal zeros: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18723438/preview-08.webp",
+          "alt": "HSA.SSE.B.3 resource preview: Complete the square: worked example",
+          "caption": "Complete the square: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18723438/preview-12.webp",
+          "alt": "HSA.SSE.B.3 resource preview: Factor to reveal zeros: practice sample",
+          "caption": "Factor to reveal zeros: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18723438/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18723537",
+      "code": "HSA.SSE.B.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoFiniteGeometricSeriesWorksheetsSumsApplicationsAlgebra2HSASSEB418723537.pdf",
+        "sha256": "1fc276bfeabc6aacc25c354f53f381623157157356c9c13181f8030b1f3e3c71",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18723537/preview-06.webp",
+          "alt": "HSA.SSE.B.4 resource preview: Identify and index finite geometric sums: worked example",
+          "caption": "Identify and index finite geometric sums: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18723537/preview-08.webp",
+          "alt": "HSA.SSE.B.4 resource preview: Evaluate sums accurately: worked example",
+          "caption": "Evaluate sums accurately: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18723537/preview-12.webp",
+          "alt": "HSA.SSE.B.4 resource preview: Identify and index finite geometric sums: practice sample",
+          "caption": "Identify and index finite geometric sums: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18723537/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18723794",
+      "code": "HSA.APR.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoPolynomialOperationsWorksheetsAddSubtractMultiplyHSAAPRA118723794.pdf",
+        "sha256": "ea9f84cf750bb3896c3f4658de50b4d97785bc977d179171a01741c356be1c9e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18723794/preview-06.webp",
+          "alt": "HSA.APR.A.1 resource preview: Recognize and organize polynomials: worked example",
+          "caption": "Recognize and organize polynomials: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18723794/preview-08.webp",
+          "alt": "HSA.APR.A.1 resource preview: Subtract polynomials: worked example",
+          "caption": "Subtract polynomials: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18723794/preview-12.webp",
+          "alt": "HSA.APR.A.1 resource preview: Recognize and organize polynomials: practice sample",
+          "caption": "Recognize and organize polynomials: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18723794/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18723862",
+      "code": "HSA.APR.B.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo9thGradeRemainderFactorTheoremWorksheetsPolynomialsHSAAPRB218723862.pdf",
+        "sha256": "b5885267197fa062728666e03be7a2ed3febdd2c006d835f24a87f1fde0e9a0e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18723862/preview-06.webp",
+          "alt": "HSA.APR.B.2 resource preview: Evaluate polynomials at a given input: worked example",
+          "caption": "Evaluate polynomials at a given input: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18723862/preview-08.webp",
+          "alt": "HSA.APR.B.2 resource preview: Connect evaluation and the division identity: worked example",
+          "caption": "Connect evaluation and the division identity: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18723862/preview-12.webp",
+          "alt": "HSA.APR.B.2 resource preview: Evaluate polynomials at a given input: practice sample",
+          "caption": "Evaluate polynomials at a given input: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18723862/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18723943",
+      "code": "HSA.APR.B.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo9thGradePolynomialZerosGraphingWorksheetsFactoringHSAAPRB318723943.pdf",
+        "sha256": "12043694fc5dc9b90518f2dcdc30047f779a8ca4942df149b51fc517498ce141",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 96
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18723943/preview-06.webp",
+          "alt": "HSA.APR.B.3 resource preview: Read real zeros from linear factors: worked example",
+          "caption": "Read real zeros from linear factors: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18723943/preview-08.webp",
+          "alt": "HSA.APR.B.3 resource preview: Use multiplicity to decide crossing or touching: worked example",
+          "caption": "Use multiplicity to decide crossing or touching: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18723943/preview-12.webp",
+          "alt": "HSA.APR.B.3 resource preview: Sketch from factors and intercepts: practice sample",
+          "caption": "Sketch from factors and intercepts: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18723943/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18723963",
+      "code": "HSA.APR.C.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo9thGradePolynomialIdentitiesWorksheetsAlgebraProofsHSAAPRC418723963.pdf",
+        "sha256": "0dc1c6a2d754cbb39cc11743fb2fdecdb04e74ee3108eacc47a5cb1f40788a4e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18723963/preview-06.webp",
+          "alt": "HSA.APR.C.4 resource preview: Decide whether an equation is an identity: worked example",
+          "caption": "Decide whether an equation is an identity: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18723963/preview-08.webp",
+          "alt": "HSA.APR.C.4 resource preview: Use identities to calculate efficiently: worked example",
+          "caption": "Use identities to calculate efficiently: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18723963/preview-12.webp",
+          "alt": "HSA.APR.C.4 resource preview: Decide whether an equation is an identity: practice sample",
+          "caption": "Decide whether an equation is an identity: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18723963/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18742031",
+      "code": "HSA.REI.C.7",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoHighSchoolLinearQuadraticSystemsWorksheetsGraphingHSAREIC718742031.pdf",
+        "sha256": "fa4797ce8352cbe13275fbacc57fc9aca0d7c630d060b11f4a22a2671ba07631",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 123
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18742031/preview-05.webp",
+          "alt": "HSA.REI.C.7 resource preview: Intersect parabolas with horizontal lines: worked example",
+          "caption": "Intersect parabolas with horizontal lines: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18742031/preview-07.webp",
+          "alt": "HSA.REI.C.7 resource preview: Distinguish two, one, and no intersections: worked example",
+          "caption": "Distinguish two, one, and no intersections: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18742031/preview-12.webp",
+          "alt": "HSA.REI.C.7 resource preview: Intersect parabolas with horizontal lines: practice sample",
+          "caption": "Intersect parabolas with horizontal lines: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18742031/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18742052",
+      "code": "HSA.REI.C.8",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoHighSchoolMatrixEquationsWorksheetsLinearSystemsHSAREIC818742052.pdf",
+        "sha256": "62450b9ef7c0a39f4dfdff467a2762c8a44567a648f6e88b92c36471a29f6e06",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18742052/preview-05.webp",
+          "alt": "HSA.REI.C.8 resource preview: Identify the coefficient matrix and vectors: worked example",
+          "caption": "Identify the coefficient matrix and vectors: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18742052/preview-07.webp",
+          "alt": "HSA.REI.C.8 resource preview: Read a matrix equation and check a proposed vector: worked example",
+          "caption": "Read a matrix equation and check a proposed vector: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18742052/preview-12.webp",
+          "alt": "HSA.REI.C.8 resource preview: Identify the coefficient matrix and vectors: practice sample",
+          "caption": "Identify the coefficient matrix and vectors: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18742052/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18742074",
+      "code": "HSA.REI.C.9",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoHighSchoolInverseMatrixWorksheetsSolvingLinearSystemsHSAREIC918742074.pdf",
+        "sha256": "21b512b76a1701a965506f121a7947fae8ac7ba54dc471aaeb2e715e31a165e9",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18742074/preview-05.webp",
+          "alt": "HSA.REI.C.9 resource preview: Decide whether a matrix has an inverse: worked example",
+          "caption": "Decide whether a matrix has an inverse: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18742074/preview-07.webp",
+          "alt": "HSA.REI.C.9 resource preview: Check inverses with the identity matrix: worked example",
+          "caption": "Check inverses with the identity matrix: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18742074/preview-12.webp",
+          "alt": "HSA.REI.C.9 resource preview: Decide whether a matrix has an inverse: practice sample",
+          "caption": "Decide whether a matrix has an inverse: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18742074/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18742099",
+      "code": "HSA.REI.D.10",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoGraphingEquationsinTwoVariablesWorksheetsHSAlgebraHSAREID1018742099.pdf",
+        "sha256": "86b81707761aa9a580249ca5ed089dc692b37f45ee35c4783c2f6ba92fc9bddb",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 125
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18742099/preview-05.webp",
+          "alt": "HSA.REI.D.10 resource preview: Verify points and graph linear equations: worked example",
+          "caption": "Verify points and graph linear equations: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18742099/preview-07.webp",
+          "alt": "HSA.REI.D.10 resource preview: Read and graph parabolas as solution sets: worked example",
+          "caption": "Read and graph parabolas as solution sets: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18742099/preview-12.webp",
+          "alt": "HSA.REI.D.10 resource preview: Verify points and graph linear equations: practice sample",
+          "caption": "Verify points and graph linear equations: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18742099/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18742121",
+      "code": "HSA.REI.D.11",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoSolvingEquationsbyGraphingWorksheetsHSAlgebraHSAREID1118742121.pdf",
+        "sha256": "8ec0c9283b9117c499e9d7ce07dfbc3aa81d5167973537791b3780a98f31375b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 102
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18742121/preview-05.webp",
+          "alt": "HSA.REI.D.11 resource preview: Read and explain intersections: worked example",
+          "caption": "Read and explain intersections: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18742121/preview-07.webp",
+          "alt": "HSA.REI.D.11 resource preview: Respect the domain of rational graphs: worked example",
+          "caption": "Respect the domain of rational graphs: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18742121/preview-12.webp",
+          "alt": "HSA.REI.D.11 resource preview: Read and explain intersections: practice sample",
+          "caption": "Read and explain intersections: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18742121/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18742144",
+      "code": "HSA.REI.D.12",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoGraphingLinearInequalitiesSystemsWorksheetsHSAlgebraHSAREID1218742144.pdf",
+        "sha256": "353a76a6e94e097138671bd0b18514247b52053e013d83106088862e2c1f16af",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 127
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18742144/preview-05.webp",
+          "alt": "HSA.REI.D.12 resource preview: Draw and interpret the boundary line: worked example",
+          "caption": "Draw and interpret the boundary line: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18742144/preview-07.webp",
+          "alt": "HSA.REI.D.12 resource preview: Graph inequalities in different forms: worked example",
+          "caption": "Graph inequalities in different forms: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18742144/preview-12.webp",
+          "alt": "HSA.REI.D.12 resource preview: Draw and interpret the boundary line: practice sample",
+          "caption": "Draw and interpret the boundary line: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18742144/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18742332",
+      "code": "HSF.IF.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo10thGradeFunctionsWorksheetsDomainRangeVerticalLineTestFIFA118742332.pdf",
+        "sha256": "512f80d763fe8d815030aca28648009470187b9dd53ca9c256305c2c09b14ca1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 96
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18742332/preview-05.webp",
+          "alt": "HSF.IF.A.1 resource preview: Decide whether a relation is a function: worked example",
+          "caption": "Decide whether a relation is a function: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18742332/preview-07.webp",
+          "alt": "HSF.IF.A.1 resource preview: Identify domains and ranges: worked example",
+          "caption": "Identify domains and ranges: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18742332/preview-12.webp",
+          "alt": "HSF.IF.A.1 resource preview: Decide whether a relation is a function: practice sample",
+          "caption": "Decide whether a relation is a function: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18742332/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18742371",
+      "code": "HSF.IF.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo10thGradeFunctionNotationWorksheetsEvaluateFunctionsFIFA218742371.pdf",
+        "sha256": "1cac775845feb566452b7f89d0f49e0a6ff8288f1933534589d08e456a87fc4e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 92
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18742371/preview-05.webp",
+          "alt": "HSF.IF.A.2 resource preview: Evaluate linear rules: worked example",
+          "caption": "Evaluate linear rules: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18742371/preview-07.webp",
+          "alt": "HSF.IF.A.2 resource preview: Evaluate nonlinear rules: worked example",
+          "caption": "Evaluate nonlinear rules: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18742371/preview-12.webp",
+          "alt": "HSF.IF.A.2 resource preview: Evaluate linear rules: practice sample",
+          "caption": "Evaluate linear rules: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18742371/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18742407",
+      "code": "HSF.IF.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo10thGradeSequencesasFunctionsWorksheetsRecursiveRulesFIFA318742407.pdf",
+        "sha256": "67e09c78fb7b545bcf23cb8d31658f4e39fa5620aceea6971ea1bb9e6c7d6d8c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 91
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18742407/preview-05.webp",
+          "alt": "HSF.IF.A.3 resource preview: Identify a sequence’s index domain: worked example",
+          "caption": "Identify a sequence’s index domain: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18742407/preview-07.webp",
+          "alt": "HSF.IF.A.3 resource preview: Evaluate explicit sequence rules: worked example",
+          "caption": "Evaluate explicit sequence rules: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18742407/preview-12.webp",
+          "alt": "HSF.IF.A.3 resource preview: Identify a sequence’s index domain: practice sample",
+          "caption": "Identify a sequence’s index domain: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18742407/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18742439",
+      "code": "HSF.IF.B.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo10thGradeKeyFeaturesofFunctionsWorksheetsGraphsTablesFIFB418742439.pdf",
+        "sha256": "d8a1d1bc589ce826a056127aa44dde586270c5820bda582b1dad2d93fac3079e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 146
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18742439/preview-05.webp",
+          "alt": "HSF.IF.B.4 resource preview: Interpret intercepts in context: worked example",
+          "caption": "Interpret intercepts in context: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18742439/preview-07.webp",
+          "alt": "HSF.IF.B.4 resource preview: Interpret intercepts in context: guided practice",
+          "caption": "Interpret intercepts in context: guided practice",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18742439/preview-12.webp",
+          "alt": "HSF.IF.B.4 resource preview: Interpret intercepts in context: practice sample",
+          "caption": "Interpret intercepts in context: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18742439/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18742483",
+      "code": "HSF.IF.B.5",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo10thGradeFunctionDomainWorksheetsGraphsRealWorldContextFIFB518742483.pdf",
+        "sha256": "a737d185b8a5f4a942ad6aa2d12fd7dde3660690f36ff0a8c781bb0386162d0e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 124
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18742483/preview-05.webp",
+          "alt": "HSF.IF.B.5 resource preview: Read domain from continuous graphs: worked example",
+          "caption": "Read domain from continuous graphs: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18742483/preview-07.webp",
+          "alt": "HSF.IF.B.5 resource preview: Read domain from continuous graphs: guided practice",
+          "caption": "Read domain from continuous graphs: guided practice",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18742483/preview-12.webp",
+          "alt": "HSF.IF.B.5 resource preview: Read domain from continuous graphs: practice sample",
+          "caption": "Read domain from continuous graphs: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18742483/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18742512",
+      "code": "HSF.IF.B.6",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo10thGradeAverageRateofChangeWorksheetsGraphsTablesFIFB618742512.pdf",
+        "sha256": "8f2bec2594de4323c517d4033b322be7aa45a3fd5b0457f7fa7fd8e506690232",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 110
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18742512/preview-05.webp",
+          "alt": "HSF.IF.B.6 resource preview: Calculate a rate from a formula: worked example",
+          "caption": "Calculate a rate from a formula: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18742512/preview-07.webp",
+          "alt": "HSF.IF.B.6 resource preview: Calculate a rate from a table: worked example",
+          "caption": "Calculate a rate from a table: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18742512/preview-12.webp",
+          "alt": "HSF.IF.B.6 resource preview: Calculate a rate from a formula: practice sample",
+          "caption": "Calculate a rate from a formula: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18742512/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18742550",
+      "code": "HSF.IF.C.7",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo10thGradeGraphingFunctionsWorksheetsKeyFeaturesFIFC7ae18742550.pdf",
+        "sha256": "dbe905eff2ae918023ed61a0fa31fcf47c54dc931028901e558202051ab66fb4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 153
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18742550/preview-05.webp",
+          "alt": "HSF.IF.C.7 resource preview: 7a: graph lines and parabolas: worked example",
+          "caption": "7a: graph lines and parabolas: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18742550/preview-07.webp",
+          "alt": "HSF.IF.C.7 resource preview: 7a: graph lines and parabolas: guided practice",
+          "caption": "7a: graph lines and parabolas: guided practice",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18742550/preview-12.webp",
+          "alt": "HSF.IF.C.7 resource preview: 7a: graph lines and parabolas: practice sample",
+          "caption": "7a: graph lines and parabolas: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18742550/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18742589",
+      "code": "HSF.IF.C.8",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo10thGradeQuadraticExponentialFunctionsWorksheetsFIFC8ab18742589.pdf",
+        "sha256": "1c93c849c2fc88138435d78b92830603ddf49dc07a75dcff7e0cbdef621d5755",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 87
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18742589/preview-05.webp",
+          "alt": "HSF.IF.C.8 resource preview: 8a: factor quadratics to reveal zeros: worked example",
+          "caption": "8a: factor quadratics to reveal zeros: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18742589/preview-07.webp",
+          "alt": "HSF.IF.C.8 resource preview: 8a: complete the square to reveal a vertex: worked example",
+          "caption": "8a: complete the square to reveal a vertex: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18742589/preview-12.webp",
+          "alt": "HSF.IF.C.8 resource preview: 8a: factor quadratics to reveal zeros: practice sample",
+          "caption": "8a: factor quadratics to reveal zeros: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18742589/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18742651",
+      "code": "HSF.IF.C.9",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo10thGradeComparingFunctionsWorksheetsGraphsTablesRulesFIFC918742651.pdf",
+        "sha256": "11733c497b2f191a3a6639f26b240c5277dc60b866efea2ca202d0aaf9145c46",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 145
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18742651/preview-05.webp",
+          "alt": "HSF.IF.C.9 resource preview: Compare linear formulas with tables: worked example",
+          "caption": "Compare linear formulas with tables: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18742651/preview-07.webp",
+          "alt": "HSF.IF.C.9 resource preview: Compare linear formulas with tables: guided practice",
+          "caption": "Compare linear formulas with tables: guided practice",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18742651/preview-12.webp",
+          "alt": "HSF.IF.C.9 resource preview: Compare linear formulas with tables: practice sample",
+          "caption": "Compare linear formulas with tables: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18742651/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18754236",
+      "code": "HSF.BF.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo9thGradeBuildingFunctionsWorksheetsOperationsCompositionFBFA118754236.pdf",
+        "sha256": "51735cc70a5eb65436e29cfaa7b375ce04f8575e7df86b9456dd3ae74324081f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18754236/preview-05.webp",
+          "alt": "HSF.BF.A.1 resource preview: 1a: write an explicit model: worked example",
+          "caption": "1a: write an explicit model: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18754236/preview-07.webp",
+          "alt": "HSF.BF.A.1 resource preview: 1a: calculation steps and recursive models: worked example",
+          "caption": "1a: calculation steps and recursive models: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18754236/preview-12.webp",
+          "alt": "HSF.BF.A.1 resource preview: 1a: write an explicit model: practice sample",
+          "caption": "1a: write an explicit model: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18754236/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18754262",
+      "code": "HSF.BF.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo9thGradeArithmeticGeometricSequencesWorksheetsFBFA218754262.pdf",
+        "sha256": "6f8502b4de70406bcfcf78722d59a0539c9e4cd4ce1a180b5e83d8433e947ed0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 99
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18754262/preview-05.webp",
+          "alt": "HSF.BF.A.2 resource preview: Find and represent arithmetic patterns: worked example",
+          "caption": "Find and represent arithmetic patterns: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18754262/preview-07.webp",
+          "alt": "HSF.BF.A.2 resource preview: Find and represent geometric patterns: worked example",
+          "caption": "Find and represent geometric patterns: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18754262/preview-12.webp",
+          "alt": "HSF.BF.A.2 resource preview: Find and represent arithmetic patterns: practice sample",
+          "caption": "Find and represent arithmetic patterns: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18754262/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18754324",
+      "code": "HSF.BF.B.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo9thGradeFunctionTransformationsWorksheetsEvenOddFunctionsFBFB318754324.pdf",
+        "sha256": "461034fbd4a18f83a1d32219de9eb28726d5aa7e5cb64786eee532a93c9a8d36",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 140
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18754324/preview-05.webp",
+          "alt": "HSF.BF.B.3 resource preview: Shift functions vertically: worked example",
+          "caption": "Shift functions vertically: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18754324/preview-07.webp",
+          "alt": "HSF.BF.B.3 resource preview: Shift functions vertically: guided practice",
+          "caption": "Shift functions vertically: guided practice",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18754324/preview-12.webp",
+          "alt": "HSF.BF.B.3 resource preview: Shift functions vertically: practice sample",
+          "caption": "Shift functions vertically: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18754324/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18754367",
+      "code": "HSF.LE.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo9thGradeLinearvsExponentialFunctionsWorksheetsGrowthDecayFLEA118754367.pdf",
+        "sha256": "67591856925a6a93e1a6bd98b3cd5daf4c2833ae35b9771740b10d609325e218",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 120
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18754367/preview-05.webp",
+          "alt": "HSF.LE.A.1 resource preview: 1a: equal differences in linear functions: worked example",
+          "caption": "1a: equal differences in linear functions: worked example",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18754367/preview-07.webp",
+          "alt": "HSF.LE.A.1 resource preview: 1a: equal differences in linear functions: guided practice",
+          "caption": "1a: equal differences in linear functions: guided practice",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18754367/preview-12.webp",
+          "alt": "HSF.LE.A.1 resource preview: 1a: equal differences in linear functions: practice sample",
+          "caption": "1a: equal differences in linear functions: practice sample",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        }
+      ],
+      "detailUrl": "/products/tpt-18754367/",
+      "topicPreviewUrl": null
     }
   ]
 }
