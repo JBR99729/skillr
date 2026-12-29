@@ -191,7 +191,7 @@ const articles = [
       ["How students can use SkillrHub", "Students can use the topic guide when they are stuck, complete practice questions, and then use tests to check whether they have actually retained the method or idea."],
       ["How teachers and tutors can use SkillrHub", "Teachers and tutors can use the year-subject hubs to find quick revision tasks, homework pathways or targeted remediation for a specific curriculum skill."],
     ],
-    ctas: [["Maths help", "/worksheets/year6/maths/"], ["English help", "/worksheets/year6/english/"], ["Science help", "/worksheets/year6/science/"], ["Dashboard", "/dashboard/"]],
+    ctas: [["Maths help", "/worksheets/year6/maths/"], ["English help", "/worksheets/year6/english/"], ["Science help", "/worksheets/year6/science/"], ["Parent dashboard", "https://app.skillrhub.com/"]],
     faqs: [
       ["Can SkillrHub help with homework?", "Yes. SkillrHub can help students review a topic, practise related questions and test understanding."],
       ["Does SkillrHub give homework answers?", "SkillrHub is designed to support learning and practice rather than simply giving students answers to copy."],
@@ -298,7 +298,7 @@ function renderArticle(article) {
   <!-- ADSENSE DISABLED PENDING APPROVAL: <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7734963540104771" crossorigin="anonymous"></script> -->
 </head>
 <body><div class="container article">
-<nav class="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/worksheets/">Worksheets</a><a href="/blogs/">Blogs</a><a href="/dashboard/">Dashboard</a><a href="/about.html">About</a></nav>
+<nav class="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/worksheets/">Worksheets</a><a href="/blogs/">Blogs</a><a href="https://app.skillrhub.com/">Parent dashboard</a><a href="/about.html">About</a></nav>
 <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blogs/">Blogs</a></li><li aria-current="page">${esc(article.title)}</li></ol></nav>
 <main><article>
 <header class="page-hero"><p class="eyebrow">${esc(article.eyebrow)}</p><h1>${esc(article.h1)}</h1><p><strong>${esc(article.intro)}</strong></p><p>Published ${today} • SkillrHub</p></header>

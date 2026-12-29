@@ -70,8 +70,8 @@ def nav(current: str = "Homeschool") -> str:
     return f"""<header class="site-header">
   <nav class="site-header__nav" aria-label="Main navigation">
     <a class="site-header__brand" href="/" aria-label="SkillrHub home"><img src="/icons/skillrhub-mark.svg" alt="" width="38" height="38"><strong>SkillrHub</strong> <span>F-10</span></a>
-    <div class="site-header__links"><a href="/learn/">Learn</a><a href="/teach/">Teach</a><a href="/products/">Products</a><a href="/homeschooling-australia/" aria-current="page">{esc(current)}</a><a href="/worksheets/">Worksheets</a><a href="/dashboard/">Dashboard</a></div>
-    <details class="site-header__menu"><summary>Menu</summary><div class="site-header__menu-panel"><a href="/learn/">Learn</a><a href="/teach/">Teach</a><a href="/products/">Products</a><a href="/homeschooling-australia/" aria-current="page">{esc(current)}</a><a href="/worksheets/">Worksheets</a><a href="/dashboard/">Dashboard</a><a href="/sitemap.html">Sitemap</a></div></details>
+    <div class="site-header__links"><a href="/learn/">Learn</a><a href="/teach/">Teach</a><a href="/products/">Products</a><a href="/homeschooling-australia/" aria-current="page">{esc(current)}</a><a href="/worksheets/">Worksheets</a><a href="https://app.skillrhub.com/">Parent dashboard</a></div>
+    <details class="site-header__menu"><summary>Menu</summary><div class="site-header__menu-panel"><a href="/learn/">Learn</a><a href="/teach/">Teach</a><a href="/products/">Products</a><a href="/homeschooling-australia/" aria-current="page">{esc(current)}</a><a href="/worksheets/">Worksheets</a><a href="https://app.skillrhub.com/">Parent dashboard</a><a href="/sitemap.html">Sitemap</a></div></details>
   </nav>
 </header>"""
 
