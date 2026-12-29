@@ -69,7 +69,7 @@ def wording(value):
         'Try a free TpT sample',
         'See free worksheet samples on TpT',
         'SkillrHub free TpT samples and paid worksheet packs',
-        'Browse 67 free SkillrHub resources on Teachers Pay Teachers: printable worksheets, teaching slides and matching topic guides. Complete paid worksheet packs are optional.',
+        'Browse free SkillrHub resources on Teachers Pay Teachers: printable worksheets, teaching slides and matching topic guides. Complete paid worksheet packs are optional.',
     }
     if html.unescape(value).strip() in PRODUCT_COPY | sample_copy:
         return value
@@ -180,6 +180,10 @@ def json_copy(obj):
 
 
 def transform(source, name):
+    # These hand-reviewed guides distinguish true free samples from paid packs.
+    # Preserve their editorial copy; do not rerun generic price-word substitutions.
+    if name == "blogs/index.html" or name in {'blogs/free-year-1-maths-worksheets-australia-printable-activity-sheets.html', 'blogs/free-maths-english-science-worksheets-for-indian-students-k-10.html', 'blogs/free-science-worksheets-and-practice-k-10.html', 'blogs/free-worksheets-for-indian-students-class-1-to-5.html', 'blogs/free-homeschool-worksheets-k-10-maths-english-science.html', 'blogs/free-english-worksheets-reading-writing-grammar-k-10.html', 'blogs/free-printable-worksheets-for-teachers-and-parents-k-10.html', 'blogs/free-student-progress-dashboard-track-learning-without-subscription.html', 'blogs/best-free-maths-worksheets-by-grade-k-10.html', 'blogs/free-year-8-english-worksheets-australia-practice-tests.html', 'blogs/free-year-1-year-2-science-worksheets-printable.html', 'blogs/free-k-10-worksheets-worldwide-australian-curriculum.html', 'blogs/one-tutoring-hour-vs-year-of-daily-practice.html', 'blogs/skillrhub-alternative-to-paid-worksheet-sites.html', 'blogs/free-year-4-fractions-equivalent-fractions-number-lines-australia.html'}:
+        return source
     is_sample = '/' + name in SAMPLE_ROUTES
     # Preserve real product names, prices, pack contents and sample claims.
     is_product = name.startswith('products/tpt-') or name.startswith('products/year-')
