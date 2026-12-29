@@ -38448,6 +38448,1115 @@
         "sourceSha256": "b5ea91b9b4ab8f5840dbeaf7ea7910121ecc30a6c978a35c6ad895d5dfbaf9f1",
         "verifiedAt": "2026-12-29"
       }
+    },
+    {
+      "productId": "18552884",
+      "code": "4.G.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_4G_A2_V1.0_Preview.pdf",
+        "sha256": "22de3cf1c2a28a4906da5b116b0e82ab7f3ccaa743ba68ef0ba0440facd5e33f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 179,
+        "sourceOrigin": "seller-owned Library original promotional PDF",
+        "nativeListingCoverSha256": "d1ef278fbe95fd608c36e430edb9116714232d743c72aa53e9ce47f41d9a9243"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18552884/preview-05.webp",
+          "alt": "4.G.A.2 resource preview: Worked model: classify by parallel side relationships",
+          "caption": "Worked model: classify by parallel side relationships",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18552884/preview-09.webp",
+          "alt": "4.G.A.2 resource preview: Practice classifying figures by angles",
+          "caption": "Practice classifying figures by angles",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18552884/preview-10.webp",
+          "alt": "4.G.A.2 resource preview: Practice identifying right triangles",
+          "caption": "Practice identifying right triangles",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18552884/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18593714",
+      "code": "6.RP.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeRatioWorksheetsRatioLanguageModels6RPA118593714.pdf",
+        "sha256": "9fba449eecb5eba8f110a2688d6720c2210d07e1d618ce010690bc2849b73182",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 125
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18593714/preview-05.webp",
+          "alt": "6.RP.A.1 resource preview: Use ordered ratio notation",
+          "caption": "Use ordered ratio notation",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18593714/preview-07.webp",
+          "alt": "6.RP.A.1 resource preview: Distinguish parts and the whole",
+          "caption": "Distinguish parts and the whole",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18593714/preview-08.webp",
+          "alt": "6.RP.A.1 resource preview: Describe ratios with models",
+          "caption": "Describe ratios with models",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18593714/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18593821",
+      "code": "6.RP.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeRatioRateWorksheetsPercentsConversions6RPA318593821.pdf",
+        "sha256": "087c0caf9915e639e17254d03a2e237497a219cade4008388d14008e33079982",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 11,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 104
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18593821/preview-05.webp",
+          "alt": "6.RP.A.3 resource preview: Complete and compare ratio tables and plots",
+          "caption": "Complete and compare ratio tables and plots",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18593821/preview-07.webp",
+          "alt": "6.RP.A.3 resource preview: Solve price and constant-speed problems",
+          "caption": "Solve price and constant-speed problems",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18593821/preview-08.webp",
+          "alt": "6.RP.A.3 resource preview: Find percent parts and wholes",
+          "caption": "Find percent parts and wholes",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18593821/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18596811",
+      "code": "6.NS.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeDividingFractionsWorksheetsModelsWordProblems6NSA118596811.pdf",
+        "sha256": "5637ff56566dcf8745cbed08363776ef0cd4af0f945ba16f56eadebdc7e7d7ea",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 105
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18596811/preview-05.webp",
+          "alt": "6.NS.A.1 resource preview: Interpret fraction division with models",
+          "caption": "Interpret fraction division with models",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18596811/preview-07.webp",
+          "alt": "6.NS.A.1 resource preview: Compute and check quotients",
+          "caption": "Compute and check quotients",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18596811/preview-08.webp",
+          "alt": "6.NS.A.1 resource preview: Solve contextual fraction division problems",
+          "caption": "Solve contextual fraction division problems",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18596811/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18596857",
+      "code": "6.NS.B.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeLongDivisionWorksheetsMultiDigitDivisors6NSB218596857.pdf",
+        "sha256": "7dabc9ec5aa302df2dd051435cd06266006e0c7cfa109998e74ff02c5f769b7d",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 231
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18596857/preview-05.webp",
+          "alt": "6.NS.B.2 resource preview: Regroup and choose quotient digits",
+          "caption": "Regroup and choose quotient digits",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18596857/preview-07.webp",
+          "alt": "6.NS.B.2 resource preview: Keep zero places and repair division errors",
+          "caption": "Keep zero places and repair division errors",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18596857/preview-08.webp",
+          "alt": "6.NS.B.2 resource preview: Interpret remainders in contexts",
+          "caption": "Interpret remainders in contexts",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18596857/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18605209",
+      "code": "6.NS.B.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeDecimalOperationsWorksheetsAllFourOperations6NSB318605209.pdf",
+        "sha256": "77319351593619884e7ecfe0a64a9793032e30b5ccb469102363b51968439711",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 11,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 236
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18605209/preview-05.webp",
+          "alt": "6.NS.B.3 resource preview: Align decimal places in addition",
+          "caption": "Align decimal places in addition",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18605209/preview-08.webp",
+          "alt": "6.NS.B.3 resource preview: Multiply decimals",
+          "caption": "Multiply decimals",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18605209/preview-09.webp",
+          "alt": "6.NS.B.3 resource preview: Divide decimals",
+          "caption": "Divide decimals",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18605209/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18605331",
+      "code": "6.NS.B.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeGCFLCMWorksheetsDistributiveProperty6NSB418605331.pdf",
+        "sha256": "fd72cdf76e51ca5be398f86dce7e1381ce1295605e988c6cba116fab907b6773",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 96
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18605331/preview-05.webp",
+          "alt": "6.NS.B.4 resource preview: Find and explain greatest common factors",
+          "caption": "Find and explain greatest common factors",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18605331/preview-07.webp",
+          "alt": "6.NS.B.4 resource preview: Find least common multiples",
+          "caption": "Find least common multiples",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18605331/preview-08.webp",
+          "alt": "6.NS.B.4 resource preview: Factor a sum completely",
+          "caption": "Factor a sum completely",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18605331/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18605414",
+      "code": "6.NS.C.5",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradePositiveandNegativeNumbersWorksheets6NSC518605414.pdf",
+        "sha256": "1e0c47b60f8fe2582dc8e398575905958bef81b3154ac376d84ffd5ceaef60d7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 78
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18605414/preview-05.webp",
+          "alt": "6.NS.C.5 resource preview: Interpret positive and negative temperatures",
+          "caption": "Interpret positive and negative temperatures",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18605414/preview-06.webp",
+          "alt": "6.NS.C.5 resource preview: Practise signed temperatures and directions",
+          "caption": "Practise signed temperatures and directions",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18605414/preview-08.webp",
+          "alt": "6.NS.C.5 resource preview: Use signed quantities for balances and changes",
+          "caption": "Use signed quantities for balances and changes",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18605414/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18605551",
+      "code": "6.NS.C.6",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeRationalNumbersWorksheetsNumberLinesGraphing6NSC618605551.pdf",
+        "sha256": "cc6191b3a35cd176798a35ce8c94fed4f0b577d53a40ffddc263b2f7a4fe02b4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 181
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18605551/preview-05.webp",
+          "alt": "6.NS.C.6 resource preview: Understand opposites and zero",
+          "caption": "Understand opposites and zero",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18605551/preview-06.webp",
+          "alt": "6.NS.C.6 resource preview: Practise opposites on number lines",
+          "caption": "Practise opposites on number lines",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18605551/preview-08.webp",
+          "alt": "6.NS.C.6 resource preview: Plot coordinates and reflect points",
+          "caption": "Plot coordinates and reflect points",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18605551/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18605679",
+      "code": "6.NS.C.7",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeRationalNumbersWorksheetsOrderingAbsoluteValue6NSC718605679.pdf",
+        "sha256": "8498e976742679a8c62839fc3580f10c3cf485d9ce963fa5c5f52708be52d0fc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 11,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 89
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18605679/preview-05.webp",
+          "alt": "6.NS.C.7 resource preview: Compare rational numbers by position",
+          "caption": "Compare rational numbers by position",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18605679/preview-08.webp",
+          "alt": "6.NS.C.7 resource preview: Interpret absolute value as distance",
+          "caption": "Interpret absolute value as distance",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/18605679/preview-09.webp",
+          "alt": "6.NS.C.7 resource preview: Distinguish signed order and magnitude",
+          "caption": "Distinguish signed order and magnitude",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18605679/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18605786",
+      "code": "6.NS.C.8",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeCoordinatePlaneWorksheetsGraphingDistance6NSC818605786.pdf",
+        "sha256": "7e30f3a39a1e899550c2131d15b43bce3189721058c646eb0240aec1809ceec0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 182
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18605786/preview-05.webp",
+          "alt": "6.NS.C.8 resource preview: Interpret signed map locations",
+          "caption": "Interpret signed map locations",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18605786/preview-06.webp",
+          "alt": "6.NS.C.8 resource preview: Graph coordinates in four quadrants",
+          "caption": "Graph coordinates in four quadrants",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18605786/preview-08.webp",
+          "alt": "6.NS.C.8 resource preview: Reason about routes and locations",
+          "caption": "Reason about routes and locations",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18605786/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18606386",
+      "code": "6.EE.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeExponentsWorksheetsNumericalExpressions6EEA118606386.pdf",
+        "sha256": "79a00088417e5d42bf074a5d3195b702b999ce336c26ae3466a14471b454ad6c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 129
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18606386/preview-06.webp",
+          "alt": "6.EE.A.1 resource preview: Write repeated multiplication as powers",
+          "caption": "Write repeated multiplication as powers",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18606386/preview-09.webp",
+          "alt": "6.EE.A.1 resource preview: Evaluate powers",
+          "caption": "Evaluate powers",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18606386/preview-10.webp",
+          "alt": "6.EE.A.1 resource preview: Evaluate longer numerical expressions",
+          "caption": "Evaluate longer numerical expressions",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18606386/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18606535",
+      "code": "6.EE.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeAlgebraicExpressionsWorksheetsWriteEvaluate6EEA218606535.pdf",
+        "sha256": "dcc6c7647301d81b9d7a227e8265e5baf9cac3e33644ffc710e68cddd1abeb57",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 129
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18606535/preview-06.webp",
+          "alt": "6.EE.A.2 resource preview: Write algebraic expressions from words",
+          "caption": "Write algebraic expressions from words",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18606535/preview-09.webp",
+          "alt": "6.EE.A.2 resource preview: Identify parts of expressions",
+          "caption": "Identify parts of expressions",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18606535/preview-10.webp",
+          "alt": "6.EE.A.2 resource preview: Substitute values and evaluate",
+          "caption": "Substitute values and evaluate",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18606535/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18606582",
+      "code": "6.EE.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeEquivalentExpressionsWorksheetsExpandFactor6EEA318606582.pdf",
+        "sha256": "7a49f6e83830d55283d6efdcc3bd1c1c98a7d231e062f859f3cd469b144dd8d8",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 129
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18606582/preview-06.webp",
+          "alt": "6.EE.A.3 resource preview: Expand a grouped product",
+          "caption": "Expand a grouped product",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18606582/preview-09.webp",
+          "alt": "6.EE.A.3 resource preview: Factor sums and differences",
+          "caption": "Factor sums and differences",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18606582/preview-10.webp",
+          "alt": "6.EE.A.3 resource preview: Reorder, regroup and combine terms",
+          "caption": "Reorder, regroup and combine terms",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18606582/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18606622",
+      "code": "6.EE.A.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeEquivalentExpressionsWorksheetsIdentifyJustify6EEA4TpT18606622.pdf",
+        "sha256": "2f45db74a0ea2014a27491abd1e8c552b1def1f7e0e36ced225615fa7e07595c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 129
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18606622/preview-06.webp",
+          "alt": "6.EE.A.4 resource preview: Recognize equivalent expression structure",
+          "caption": "Recognize equivalent expression structure",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18606622/preview-09.webp",
+          "alt": "6.EE.A.4 resource preview: Test inputs and find counterexamples",
+          "caption": "Test inputs and find counterexamples",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18606622/preview-10.webp",
+          "alt": "6.EE.A.4 resource preview: Justify equivalence for every value",
+          "caption": "Justify equivalence for every value",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18606622/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18606653",
+      "code": "6.EE.B.5",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeEquationsInequalitiesWorksheetsSubstitution6EEB518606653.pdf",
+        "sha256": "0e9bcf948cf2c20a765af09ea0c3ce5f4578d56edd00f29c1c080fd70681382d",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 129
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18606653/preview-06.webp",
+          "alt": "6.EE.B.5 resource preview: Test a value in an equation",
+          "caption": "Test a value in an equation",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18606653/preview-09.webp",
+          "alt": "6.EE.B.5 resource preview: Test a value in an inequality",
+          "caption": "Test a value in an inequality",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18606653/preview-10.webp",
+          "alt": "6.EE.B.5 resource preview: Find solutions in a given set",
+          "caption": "Find solutions in a given set",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18606653/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18606743",
+      "code": "6.EE.B.6",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeVariablesExpressionsWorksheetsWordProblems6EEB618606743.pdf",
+        "sha256": "c5b7f8cdb8b9459556b08c0b24ca4709cbfba31260d30702c71c0f586a30cb52",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 129
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18606743/preview-06.webp",
+          "alt": "6.EE.B.6 resource preview: Define variables and their values",
+          "caption": "Define variables and their values",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18606743/preview-09.webp",
+          "alt": "6.EE.B.6 resource preview: Write expressions for quantities",
+          "caption": "Write expressions for quantities",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18606743/preview-10.webp",
+          "alt": "6.EE.B.6 resource preview: Use expressions to reason",
+          "caption": "Use expressions to reason",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18606743/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18606787",
+      "code": "6.EE.B.7",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeOneStepEquationsWorksheetsWordProblems6EEB718606787.pdf",
+        "sha256": "8163d2ba2eddee1842ba61a51793aaabe70f237f8855e760fae74d6b09e7b713",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 129
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18606787/preview-06.webp",
+          "alt": "6.EE.B.7 resource preview: Solve addition equations",
+          "caption": "Solve addition equations",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18606787/preview-09.webp",
+          "alt": "6.EE.B.7 resource preview: Solve multiplication equations",
+          "caption": "Solve multiplication equations",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18606787/preview-10.webp",
+          "alt": "6.EE.B.7 resource preview: Model and solve practical problems",
+          "caption": "Model and solve practical problems",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18606787/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18606840",
+      "code": "6.EE.B.8",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeInequalitiesWorksheetsGraphingonNumberLines6EEB818606840.pdf",
+        "sha256": "58c1f40e47d1b4f342c787deefca1d09cc9a7a2410d3cbacee20f3a73870dc04",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 129
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18606840/preview-06.webp",
+          "alt": "6.EE.B.8 resource preview: Write strict inequalities",
+          "caption": "Write strict inequalities",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18606840/preview-09.webp",
+          "alt": "6.EE.B.8 resource preview: Read and draw number-line graphs",
+          "caption": "Read and draw number-line graphs",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18606840/preview-10.webp",
+          "alt": "6.EE.B.8 resource preview: Explain infinitely many solutions",
+          "caption": "Explain infinitely many solutions",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18606840/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18606892",
+      "code": "6.EE.C.9",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeDependentIndependentVariablesWorksheets6EEC918606892.pdf",
+        "sha256": "0e984c90f9e4339c1dcd03624a241c9e4eb516b9a67a779fc067fc01cfbb5cc0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 233
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18606892/preview-06.webp",
+          "alt": "6.EE.C.9 resource preview: Identify variables and write equations",
+          "caption": "Identify variables and write equations",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18606892/preview-09.webp",
+          "alt": "6.EE.C.9 resource preview: Analyze tables and rules",
+          "caption": "Analyze tables and rules",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18606892/preview-10.webp",
+          "alt": "6.EE.C.9 resource preview: Connect graphs, equations and tables",
+          "caption": "Connect graphs, equations and tables",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18606892/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18607427",
+      "code": "6.G.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeAreaWorksheetsTrianglesQuadrilateralsPolygons6GA118607427.pdf",
+        "sha256": "c02b6e2fa7876bd2d6c50126ad0d965cbd5838435ab57488b3fcde002fe16516",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 163
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18607427/preview-06.webp",
+          "alt": "6.G.A.1 resource preview: Find areas of triangles",
+          "caption": "Find areas of triangles",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18607427/preview-09.webp",
+          "alt": "6.G.A.1 resource preview: Find areas of special quadrilaterals",
+          "caption": "Find areas of special quadrilaterals",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18607427/preview-10.webp",
+          "alt": "6.G.A.1 resource preview: Find areas of composite polygons",
+          "caption": "Find areas of composite polygons",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18607427/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18607481",
+      "code": "6.G.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeVolumeWorksheetsRectangularPrismsFractionalEdges6GA218607481.pdf",
+        "sha256": "266ccf6783cf51dba54c1ed6934eab68f1fefaac4e5564dabd279e33c4c18734",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 144
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18607481/preview-06.webp",
+          "alt": "6.G.A.2 resource preview: Pack prisms with fractional cubes",
+          "caption": "Pack prisms with fractional cubes",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18607481/preview-09.webp",
+          "alt": "6.G.A.2 resource preview: Connect packing and volume formulas",
+          "caption": "Connect packing and volume formulas",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18607481/preview-10.webp",
+          "alt": "6.G.A.2 resource preview: Solve volume problems",
+          "caption": "Solve volume problems",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18607481/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18607606",
+      "code": "6.G.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeCoordinatePlaneWorksheetsPolygonsSideLengths6GA318607606.pdf",
+        "sha256": "c5b710f9747097129547059b4eab033e33e6ecf9a0edcda4dde777793428ec28",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 188
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18607606/preview-06.webp",
+          "alt": "6.G.A.3 resource preview: Draw polygons from coordinates",
+          "caption": "Draw polygons from coordinates",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18607606/preview-09.webp",
+          "alt": "6.G.A.3 resource preview: Find horizontal and vertical side lengths",
+          "caption": "Find horizontal and vertical side lengths",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18607606/preview-10.webp",
+          "alt": "6.G.A.3 resource preview: Apply coordinate measurements",
+          "caption": "Apply coordinate measurements",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18607606/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18607791",
+      "code": "6.G.A.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeNetsSurfaceAreaWorksheetsPrismsPyramids6GA418607791.pdf",
+        "sha256": "b31e22dad7c5f26fb60e27ce7d18af373e8e4ed642d373ba5341fa3ee60e1b7f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 173
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18607791/preview-06.webp",
+          "alt": "6.G.A.4 resource preview: Identify, complete and draw nets",
+          "caption": "Identify, complete and draw nets",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18607791/preview-09.webp",
+          "alt": "6.G.A.4 resource preview: Find surface area from rectangle faces",
+          "caption": "Find surface area from rectangle faces",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18607791/preview-10.webp",
+          "alt": "6.G.A.4 resource preview: Find surface area from triangles and rectangles",
+          "caption": "Find surface area from triangles and rectangles",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18607791/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18608269",
+      "code": "6.SP.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeStatisticalQuestionsWorksheetsDataVariability6SPA118608269.pdf",
+        "sha256": "9eb8f51aa7597e18b6f143c919f500058238c4f292e99b410f3cb5f283ca6d90",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 114
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18608269/preview-06.webp",
+          "alt": "6.SP.A.1 resource preview: Recognize statistical questions",
+          "caption": "Recognize statistical questions",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18608269/preview-09.webp",
+          "alt": "6.SP.A.1 resource preview: Identify data that can answer a question",
+          "caption": "Identify data that can answer a question",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18608269/preview-10.webp",
+          "alt": "6.SP.A.1 resource preview: Write and improve statistical questions",
+          "caption": "Write and improve statistical questions",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18608269/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18608355",
+      "code": "6.SP.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeDataDistributionWorksheetsCenterSpreadShape6SPA218608355.pdf",
+        "sha256": "2bc10a2c4e381edc14155613a7f2fed6431f75ad85a24acdc01381e5e855ff0f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 160
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18608355/preview-06.webp",
+          "alt": "6.SP.A.2 resource preview: Describe the center of a distribution",
+          "caption": "Describe the center of a distribution",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18608355/preview-09.webp",
+          "alt": "6.SP.A.2 resource preview: Describe and compare spread",
+          "caption": "Describe and compare spread",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18608355/preview-10.webp",
+          "alt": "6.SP.A.2 resource preview: Describe the overall shape",
+          "caption": "Describe the overall shape",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18608355/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18609275",
+      "code": "6.SP.B.5",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo6thGradeSummarizingDataWorksheetsMeanMedianIQRMAD6SPB518609275.pdf",
+        "sha256": "6d3055a07814e3e12ca5d60c22db8f7827eaf36ade67fcdec028b20175f48ec3",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 166
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18609275/preview-06.webp",
+          "alt": "6.SP.B.5 resource preview: Count and describe observations",
+          "caption": "Count and describe observations",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18609275/preview-09.webp",
+          "alt": "6.SP.B.5 resource preview: Find and explain the center",
+          "caption": "Find and explain the center",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/18609275/preview-10.webp",
+          "alt": "6.SP.B.5 resource preview: Measure spread with IQR and MAD",
+          "caption": "Measure spread with IQR and MAD",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18609275/",
+      "topicPreviewUrl": null
     }
   ]
 }
