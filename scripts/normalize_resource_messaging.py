@@ -68,6 +68,10 @@ def wording(value):
         'Free TpT samples',
         'Try a free TpT sample',
         'See free worksheet samples on TpT',
+        # Exact, hand-reviewed homepage copy for verified free PDF/TpT samples.
+        'Explore free Australian Curriculum topic guides, printable worksheet samples and online practice for Foundation to Year 10, with optional paid packs.',
+        'Free Australian Curriculum topic guides, printable worksheet samples and online practice for students, parents, teachers and homeschool families. Practise Maths, English and Science, then take a free topic assessment where available.',
+        'Free printable worksheets and homeschool practice ↓',
         'SkillrHub free TpT samples and paid worksheet packs',
         'Browse free SkillrHub resources on Teachers Pay Teachers: printable worksheets, teaching slides and matching topic guides. Complete paid worksheet packs are optional.',
     }
@@ -193,6 +197,10 @@ def transform(source, name):
     # These are real store listings, not generic claims about website access.
     # The owned sample block is built only from observed zero-price TpT listings.
     source = re.sub(r'<!-- free-tpt-samples:start -->[\s\S]*?<!-- free-tpt-samples:end -->', protect, source)
+    # Owner-reviewed homepage block links only to public sample PDFs, the
+    # observed-free TpT directories and the existing free app entry points.
+    if name == 'index.html':
+        source = re.sub(r'<!-- verified-home-free-resources:start -->[\s\S]*?<!-- verified-home-free-resources:end -->', protect, source)
     source = re.sub(r'<article\b[^>]*class=["\'][^"\']*\bproduct-card\b[^"\']*["\'][^>]*>[\s\S]*?</article>', protect, source, flags=re.I)
     source = re.sub(r'<a\b[^>]*href=["\']https://www\.teacherspayteachers\.com/[^"\']+["\'][^>]*>[\s\S]*?</a>', protect, source, flags=re.I)
     # A first-party detail link can identify an actual free marketplace sample.
