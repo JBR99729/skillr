@@ -5943,20 +5943,20 @@
         "sourcePage": 2
       },
       {
-        "src": "/assets/product-previews/17678987/preview-04.webp",
-        "alt": "AC9M1M02 teaching slides preview: Worked example: repeat one pop stick to measure length",
-        "caption": "Worked example: repeat one pop stick to measure length",
-        "width": 1200,
-        "height": 676,
-        "sourcePage": 4
-      },
-      {
         "src": "/assets/product-previews/17678987/preview-05.webp",
         "alt": "AC9M1M02 teaching slides preview: Measure distance with equal footsteps",
         "caption": "Measure distance with equal footsteps",
         "width": 1200,
         "height": 676,
         "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17678987/preview-06.webp",
+        "alt": "AC9M1M02 teaching slides preview: Hands-on activity: measure a desk with equal pop sticks",
+        "caption": "Hands-on activity: measure a desk with equal pop sticks",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 6
       }
     ]
   },
