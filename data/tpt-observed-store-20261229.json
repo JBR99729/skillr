@@ -1,13 +1,11 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-29",
-  "expectedCount": 1663,
+  "expectedCount": 1669,
   "pages": 1,
-  "source": "Prior reconciled inventory plus 13 exact active native newest listings; the storefront reported 1663 on 29 December 2026.",
+  "source": "Prior reconciled inventory minus one confirmed retired duplicate, plus seven exact active native newest listings; observed current storefront reported 1669 on 29 December 2026.",
   "priorSnapshot": "tpt-observed-store-20261228.json",
-  "duplicateListings": {
-    "18984422": "18984198"
-  },
+  "duplicateListings": {},
   "products": [
     {
       "productId": "19007909",
@@ -370,16 +368,12 @@
       "productId": "18984422",
       "title": "9th Grade Algebra 1 Slides | Interpreting Algebraic Expressions | HSA-SSE.A.1",
       "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Algebra-1-Slides-Interpreting-Algebraic-Expressions-HSA-SSEA1-18984422",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Algebra-1-Slides-Interpreting-Algebraic-Expressions-HSA-SSE-A-1-18984422-1798314029/original-18984422-1.jpg",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Algebra-1-Slides-Interpreting-Algebraic-Expressions-HSA-SSE-A-1-18984422-1798507153/original-18984422-1.jpg",
       "free": false,
       "isBundle": false,
       "description": "Use 74 Algebra 1 slides to interpret terms, factors and coefficients and explain what grouped parts of expressions represent.",
       "text": "9th Grade Algebra 1 Slides | Interpreting Algebraic Expressions | HSA-SSE.A.1\nUse 74 Algebra 1 slides to interpret terms, factors and coefficients and explain what grouped parts of expressions represent.",
-      "observedAt": "2026-12-28",
-      "duplicateMatch": {
-        "coverSha256": "320231305448578f100086cb094d1a82a25463f0c51f08ebb4e087e69d9f4076",
-        "descriptionSha256": "58b0c17bab6a69f374198f7709ee097dcb2b02868394d88ca81b9ddb29f64fe4"
-      }
+      "observedAt": "2026-12-29"
     },
     {
       "productId": "18984130",
@@ -391,21 +385,6 @@
       "description": "Use 98 teaching slides to check the one-output rule in ordered pairs, tables, mappings, rules and graphs.",
       "text": "8th Grade Functions Teaching Slides | Inputs, Outputs & Graphs | 8.F.A.1\nUse 98 teaching slides to check the one-output rule in ordered pairs, tables, mappings, rules and graphs.",
       "observedAt": "2026-12-27"
-    },
-    {
-      "productId": "18984198",
-      "title": "9th Grade Interpreting Expressions Slides | Algebra 1 | HSA-SSE.A.1",
-      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Interpreting-Expressions-Slides-Algebra-1-HSA-SSEA1-18984198",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/The-8-F-A-1-Copilot-prompt-passed-independent-review-and-is-ready-to-paste-into-18984198-1798333954/original-18984198-1.jpg",
-      "free": false,
-      "isBundle": false,
-      "description": "Use 74 Algebra 1 slides to interpret terms, factors and coefficients and explain what grouped parts of expressions represent.",
-      "text": "9th Grade Interpreting Expressions Slides | Algebra 1 | HSA-SSE.A.1\nUse 74 Algebra 1 slides to interpret terms, factors and coefficients and explain what grouped parts of expressions represent.",
-      "observedAt": "2026-12-27",
-      "duplicateMatch": {
-        "coverSha256": "320231305448578f100086cb094d1a82a25463f0c51f08ebb4e087e69d9f4076",
-        "descriptionSha256": "58b0c17bab6a69f374198f7709ee097dcb2b02868394d88ca81b9ddb29f64fe4"
-      }
     },
     {
       "productId": "18984185",
@@ -21170,9 +21149,90 @@
       "isBundle": false,
       "description": "Model relationships in two or more variables and graph linear, quadratic and exponential equations.",
       "text": "9th Grade Writing and Graphing Equations Teaching Slides | HSA-CED.A.2\nModel relationships in two or more variables and graph linear, quadratic and exponential equations."
+    },
+    {
+      "productId": "19022797",
+      "title": "8th Grade Volume Bundle | Cylinders, Cones & Spheres | 8.G.C.9",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Volume-Bundle-Cylinders-Cones-Spheres-8GC9-19022797",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Volume-Bundle-Cylinders-Cones-Spheres-8-G-C-9-19022797-1798511407/original-19022797-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach and practise finding volumes of cylinders, cones and spheres with matched teaching slides and printable practice.",
+      "text": "8th Grade Volume Bundle | Cylinders, Cones & Spheres | 8.G.C.9\nTeach and practise finding volumes of cylinders, cones and spheres with matched teaching slides and printable practice.",
+      "packCount": 2
+    },
+    {
+      "productId": "19022768",
+      "title": "8th Grade Volume Slides | Cylinders, Cones & Spheres | 8.G.C.9",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Volume-Slides-Cylinders-Cones-Spheres-8GC9-19022768",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Volume-Slides-Cylinders-Cones-Spheres-8-G-C-9-19022768-1798510902/original-19022768-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Explore and calculate volumes of cylinders, cones and spheres, including composite solids and contextual problems.",
+      "text": "8th Grade Volume Slides | Cylinders, Cones & Spheres | 8.G.C.9\nExplore and calculate volumes of cylinders, cones and spheres, including composite solids and contextual problems."
+    },
+    {
+      "productId": "19022722",
+      "title": "9th Grade Rearranging Formulas Bundle | Slides & Worksheets | HSA-CED.A.4",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Rearranging-Formulas-Bundle-Slides-Worksheets-HSA-CEDA4-19022722",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Rearranging-Formulas-Bundle-Slides-Worksheets-HSA-CED-A-4-19022722-1798510511/original-19022722-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach and practise rearranging formulas and solving literal equations with teaching slides and printable worksheets.",
+      "text": "9th Grade Rearranging Formulas Bundle | Slides & Worksheets | HSA-CED.A.4\nTeach and practise rearranging formulas and solving literal equations with teaching slides and printable worksheets.",
+      "packCount": 2
+    },
+    {
+      "productId": "19022695",
+      "title": "9th Grade Rearranging Formulas PowerPoint | Literal Equations | HSA-CED.A.4",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Rearranging-Formulas-PowerPoint-Literal-Equations-HSA-CEDA4-19022695",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Rearranging-Formulas-PowerPoint-Literal-Equations-HSA-CED-A-4-19022695-1798510130/original-19022695-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Rearrange formulas and solve literal equations step by step, using worked examples and guided practice.",
+      "text": "9th Grade Rearranging Formulas PowerPoint | Literal Equations | HSA-CED.A.4\nRearrange formulas and solve literal equations step by step, using worked examples and guided practice."
+    },
+    {
+      "productId": "19022284",
+      "title": "8th Grade Coordinate Plane Distance Bundle | Slides & Worksheets | 8.G.B.8",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Coordinate-Plane-Distance-Bundle-Slides-Worksheets-8GB8-19022284",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Coordinate-Plane-Distance-Bundle-Slides-Worksheets-8-G-B-8-19022284-1798506198/original-19022284-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Find distances between points using the Pythagorean theorem with matching teaching slides and printable practice.",
+      "text": "8th Grade Coordinate Plane Distance Bundle | Slides & Worksheets | 8.G.B.8\nFind distances between points using the Pythagorean theorem with matching teaching slides and printable practice.",
+      "packCount": 2
+    },
+    {
+      "productId": "19022243",
+      "title": "9th Grade Modeling Constraints Bundle | Slides & Worksheets | HSA-CED.A.3",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Modeling-Constraints-Bundle-Slides-Worksheets-HSA-CEDA3-19022243",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Modeling-Constraints-Bundle-Slides-Worksheets-HSA-CED-A-3-19022243-1798505853/original-19022243-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach equations and inequalities for modeling constraints with matching teaching slides and printable worksheets.",
+      "text": "9th Grade Modeling Constraints Bundle | Slides & Worksheets | HSA-CED.A.3\nTeach equations and inequalities for modeling constraints with matching teaching slides and printable worksheets.",
+      "packCount": 2
+    },
+    {
+      "productId": "19022215",
+      "title": "9th Grade Equations & Inequalities Worksheets | Constraints | HSA-CED.A.3",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-Inequalities-Worksheets-Constraints-HSA-CEDA3-19022215",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-Inequalities-Worksheets-Constraints-HSA-CED-A-3-19022215-1798505526/original-19022215-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Translate constraints into equations and inequalities, model feasible solutions, and justify results with printable practice.",
+      "text": "9th Grade Equations & Inequalities Worksheets | Constraints | HSA-CED.A.3\nTranslate constraints into equations and inequalities, model feasible solutions, and justify results with printable practice."
     }
   ],
-  "storefrontReportedCount": 1663,
+  "storefrontReportedCount": 1669,
   "previousSnapshot": "data/tpt-observed-store-20261227.json",
   "pendingReview": []
 }

@@ -1,11 +1,12 @@
 {
   "auditedAt": "2026-12-29",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1663,
+  "activeProductCount": 1669,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
-    "17593120"
+    "17593120",
+    "18984198"
   ],
   "products": [
     {
@@ -260,23 +261,15 @@
       "productId": "18984422",
       "title": "9th Grade Algebra 1 Slides | Interpreting Algebraic Expressions | HSA-SSE.A.1",
       "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Algebra-1-Slides-Interpreting-Algebraic-Expressions-HSA-SSEA1-18984422",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Algebra-1-Slides-Interpreting-Algebraic-Expressions-HSA-SSE-A-1-18984422-1798314029/original-18984422-1.jpg",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Algebra-1-Slides-Interpreting-Algebraic-Expressions-HSA-SSE-A-1-18984422-1798507153/original-18984422-1.jpg",
       "free": false,
-      "observedAt": "2026-12-28"
+      "observedAt": "2026-12-29"
     },
     {
       "productId": "18984130",
       "title": "8th Grade Functions Teaching Slides | Inputs, Outputs & Graphs | 8.F.A.1",
       "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Functions-Teaching-Slides-Inputs-Outputs-Graphs-8FA1-18984130",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Functions-Teaching-Slides-Inputs-Outputs-Graphs-8-F-A-1-18984130-1798333839/original-18984130-1.jpg",
-      "free": false,
-      "observedAt": "2026-12-27"
-    },
-    {
-      "productId": "18984198",
-      "title": "9th Grade Interpreting Expressions Slides | Algebra 1 | HSA-SSE.A.1",
-      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Interpreting-Expressions-Slides-Algebra-1-HSA-SSEA1-18984198",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/The-8-F-A-1-Copilot-prompt-passed-independent-review-and-is-ready-to-paste-into-18984198-1798333954/original-18984198-1.jpg",
       "free": false,
       "observedAt": "2026-12-27"
     },
@@ -13309,6 +13302,62 @@
       "title": "9th Grade Writing and Graphing Equations Teaching Slides | HSA-CED.A.2",
       "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Writing-and-Graphing-Equations-Teaching-Slides-HSA-CEDA2-19021395",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Writing-and-Graphing-Equations-Teaching-Slides-HSA-CED-A-2-19021395-1798500197/original-19021395-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19022797",
+      "title": "8th Grade Volume Bundle | Cylinders, Cones & Spheres | 8.G.C.9",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Volume-Bundle-Cylinders-Cones-Spheres-8GC9-19022797",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Volume-Bundle-Cylinders-Cones-Spheres-8-G-C-9-19022797-1798511407/original-19022797-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19022768",
+      "title": "8th Grade Volume Slides | Cylinders, Cones & Spheres | 8.G.C.9",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Volume-Slides-Cylinders-Cones-Spheres-8GC9-19022768",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Volume-Slides-Cylinders-Cones-Spheres-8-G-C-9-19022768-1798510902/original-19022768-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19022722",
+      "title": "9th Grade Rearranging Formulas Bundle | Slides & Worksheets | HSA-CED.A.4",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Rearranging-Formulas-Bundle-Slides-Worksheets-HSA-CEDA4-19022722",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Rearranging-Formulas-Bundle-Slides-Worksheets-HSA-CED-A-4-19022722-1798510511/original-19022722-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19022695",
+      "title": "9th Grade Rearranging Formulas PowerPoint | Literal Equations | HSA-CED.A.4",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Rearranging-Formulas-PowerPoint-Literal-Equations-HSA-CEDA4-19022695",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Rearranging-Formulas-PowerPoint-Literal-Equations-HSA-CED-A-4-19022695-1798510130/original-19022695-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19022284",
+      "title": "8th Grade Coordinate Plane Distance Bundle | Slides & Worksheets | 8.G.B.8",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Coordinate-Plane-Distance-Bundle-Slides-Worksheets-8GB8-19022284",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Coordinate-Plane-Distance-Bundle-Slides-Worksheets-8-G-B-8-19022284-1798506198/original-19022284-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19022243",
+      "title": "9th Grade Modeling Constraints Bundle | Slides & Worksheets | HSA-CED.A.3",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Modeling-Constraints-Bundle-Slides-Worksheets-HSA-CEDA3-19022243",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Modeling-Constraints-Bundle-Slides-Worksheets-HSA-CED-A-3-19022243-1798505853/original-19022243-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19022215",
+      "title": "9th Grade Equations & Inequalities Worksheets | Constraints | HSA-CED.A.3",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-Inequalities-Worksheets-Constraints-HSA-CEDA3-19022215",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-Inequalities-Worksheets-Constraints-HSA-CED-A-3-19022215-1798505526/original-19022215-1.jpg",
       "free": false,
       "observedAt": "2026-12-29"
     }
