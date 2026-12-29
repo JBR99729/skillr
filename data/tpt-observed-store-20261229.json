@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-29",
-  "expectedCount": 1650,
+  "expectedCount": 1663,
   "pages": 1,
-  "source": "Previous verified inventory with seller-confirmed retirement and ten exact active native newest listings; storefront reported 1650 on 29 December 2026.",
+  "source": "Prior reconciled inventory plus 13 exact active native newest listings; the storefront reported 1663 on 29 December 2026.",
   "priorSnapshot": "tpt-observed-store-20261228.json",
   "duplicateListings": {
     "18984422": "18984198"
@@ -21025,9 +21025,154 @@
       "description": "Teach and practice one-variable modeling, equations, inequalities and interpreting solutions.",
       "text": "9th Grade Equations & Inequalities Bundle | Slides & Worksheets | HSA-CED.A.1\nTeach and practice one-variable modeling, equations, inequalities and interpreting solutions.",
       "packCount": 2
+    },
+    {
+      "productId": "19022147",
+      "title": "8th Grade Coordinate Plane Distance Slides | Pythagorean Theorem | 8.G.B.8",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Coordinate-Plane-Distance-Slides-Pythagorean-Theorem-8GB8-19022147",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Coordinate-Plane-Distance-Slides-Pythagorean-Theorem-8-G-B-8-19022147-1798504908/original-19022147-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Find the distance between two points with coordinate gaps and the Pythagorean theorem.",
+      "text": "8th Grade Coordinate Plane Distance Slides | Pythagorean Theorem | 8.G.B.8\nFind the distance between two points with coordinate gaps and the Pythagorean theorem."
+    },
+    {
+      "productId": "19022057",
+      "title": "9th Grade Equations & Inequalities Slides | Modeling Constraints | HSA-CED.A.3",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-Inequalities-Slides-Modeling-Constraints-HSA-CEDA3-19022057",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-Inequalities-Slides-Modeling-Constraints-HSA-CED-A-3-19022057-1798504088/original-19022057-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Turn real-world limits into equations and inequalities, graph constraints, and interpret feasible solutions.",
+      "text": "9th Grade Equations & Inequalities Slides | Modeling Constraints | HSA-CED.A.3\nTurn real-world limits into equations and inequalities, graph constraints, and interpret feasible solutions."
+    },
+    {
+      "productId": "19021950",
+      "title": "FREE 6th Grade Rational Numbers Review | Back to School | 6.NS.C.6",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-6th-Grade-Rational-Numbers-Review-Back-to-School-6NSC6-19021950",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-6th-Grade-Rational-Numbers-Review-Back-to-School-6-NS-C-6-19021950-1798503448/original-19021950-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Free four-page Grade 6 math review on rational numbers, number lines and coordinates, with 9 selected practice questions and an answer key. Useful for a quick review at the start of school or throughout the year.",
+      "text": "FREE 6th Grade Rational Numbers Review | Back to School | 6.NS.C.6\nFree four-page Grade 6 math review on rational numbers, number lines and coordinates, with 9 selected practice questions and an answer key. Useful for a quick review at the start of school or throughout the year."
+    },
+    {
+      "productId": "19021944",
+      "title": "FREE 5th Grade Place Value Worksheets | Back to School | 5.NBT.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-5th-Grade-Place-Value-Worksheets-Back-to-School-5NBTA1-19021944",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-5th-Grade-Place-Value-Worksheets-Back-to-School-5-NBT-A-1-19021944-1798503480/original-19021944-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Free four-page Grade 5 math review on place value: ten times and one tenth, with 10 selected practice questions and an answer key. Useful for a quick review at the start of school or throughout the year.",
+      "text": "FREE 5th Grade Place Value Worksheets | Back to School | 5.NBT.A.1\nFree four-page Grade 5 math review on place value: ten times and one tenth, with 10 selected practice questions and an answer key. Useful for a quick review at the start of school or throughout the year."
+    },
+    {
+      "productId": "19021933",
+      "title": "FREE 4th Grade Place Value Worksheets | Back to School | 4.NBT.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-4th-Grade-Place-Value-Worksheets-Back-to-School-4NBTA1-19021933",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-4th-Grade-Place-Value-Worksheets-Back-to-School-4-NBT-A-1-19021933-1798503511/original-19021933-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Free four-page Grade 4 math review on place value: ten times the value, with 6 selected practice questions and an answer key. Useful for a quick review at the start of school or throughout the year.",
+      "text": "FREE 4th Grade Place Value Worksheets | Back to School | 4.NBT.A.1\nFree four-page Grade 4 math review on place value: ten times the value, with 6 selected practice questions and an answer key. Useful for a quick review at the start of school or throughout the year."
+    },
+    {
+      "productId": "19021927",
+      "title": "FREE 3rd Grade Equal Groups & Multiplication | Back to School | 3.OA.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-3rd-Grade-Equal-Groups-Multiplication-Back-to-School-3OAA1-19021927",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-3rd-Grade-Equal-Groups-Multiplication-Back-to-School-3-OA-A-1-19021927-1798503537/original-19021927-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Free four-page Grade 3 math review on equal groups and multiplication, with 10 selected practice questions and an answer key. Useful for a quick review at the start of school or throughout the year.",
+      "text": "FREE 3rd Grade Equal Groups & Multiplication | Back to School | 3.OA.A.1\nFree four-page Grade 3 math review on equal groups and multiplication, with 10 selected practice questions and an answer key. Useful for a quick review at the start of school or throughout the year."
+    },
+    {
+      "productId": "19021922",
+      "title": "FREE 2nd Grade Addition & Subtraction to 20 | Back to School | 2.OA.B.2",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-2nd-Grade-Addition-Subtraction-to-20-Back-to-School-2OAB2-19021922",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-2nd-Grade-Addition-Subtraction-to-20-Back-to-School-2-OA-B-2-19021922-1798503556/original-19021922-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Free four-page Grade 2 math review on addition and subtraction within 20, with 6 selected practice questions and an answer key. Useful for a quick review at the start of school or throughout the year.",
+      "text": "FREE 2nd Grade Addition & Subtraction to 20 | Back to School | 2.OA.B.2\nFree four-page Grade 2 math review on addition and subtraction within 20, with 6 selected practice questions and an answer key. Useful for a quick review at the start of school or throughout the year."
+    },
+    {
+      "productId": "19021907",
+      "title": "FREE 1st Grade Numbers to 120 Worksheets | Back to School | 1.NBT.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-1st-Grade-Numbers-to-120-Worksheets-Back-to-School-1NBTA1-19021907",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-1st-Grade-Numbers-to-120-Worksheets-Back-to-School-1-NBT-A-1-19021907-1798503584/original-19021907-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Free four-page Grade 1 math review on numbers to 120, with 10 selected practice questions and an answer key. Useful for a quick review at the start of school or throughout the year.",
+      "text": "FREE 1st Grade Numbers to 120 Worksheets | Back to School | 1.NBT.A.1\nFree four-page Grade 1 math review on numbers to 120, with 10 selected practice questions and an answer key. Useful for a quick review at the start of school or throughout the year."
+    },
+    {
+      "productId": "19021888",
+      "title": "FREE Kindergarten Back to School Math Review | Counting to 100 | K.CC.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Kindergarten-Back-to-School-Math-Review-Counting-to-100-KCCA1-19021888",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Kindergarten-Back-to-School-Math-Review-Counting-to-100-K-CC-A-1-19021888-1798503425/original-19021888-1.jpg",
+      "free": true,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Free four-page Kindergarten math review on counting to 100, with 10 selected practice questions and an answer key. Useful for a quick review at the start of school or throughout the year.",
+      "text": "FREE Kindergarten Back to School Math Review | Counting to 100 | K.CC.A.1\nFree four-page Kindergarten math review on counting to 100, with 10 selected practice questions and an answer key. Useful for a quick review at the start of school or throughout the year."
+    },
+    {
+      "productId": "19021539",
+      "title": "9th Grade Writing & Graphing Equations Bundle | HSA-CED.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Writing-Graphing-Equations-Bundle-HSA-CEDA2-19021539",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Writing-Graphing-Equations-Bundle-HSA-CED-A-2-19021539-1798501082/original-19021539-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach equations and graphing relationships with matched teaching slides and printable practice.",
+      "text": "9th Grade Writing & Graphing Equations Bundle | HSA-CED.A.2\nTeach equations and graphing relationships with matched teaching slides and printable practice.",
+      "packCount": 2
+    },
+    {
+      "productId": "19021538",
+      "title": "8th Grade Pythagorean Theorem Bundle | 2D & 3D Applications | 8.G.B.7",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-Bundle-2D-3D-Applications-8GB7-19021538",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Pythagorean-Theorem-Bundle-2D-3D-Applications-8-G-B-7-19021538-1798501128/original-19021538-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": true,
+      "description": "Teach and practise finding unknown lengths in two- and three-dimensional figures with matching slides and worksheets.",
+      "text": "8th Grade Pythagorean Theorem Bundle | 2D & 3D Applications | 8.G.B.7\nTeach and practise finding unknown lengths in two- and three-dimensional figures with matching slides and worksheets.",
+      "packCount": 2
+    },
+    {
+      "productId": "19021451",
+      "title": "8th Grade Pythagorean Theorem PowerPoint | 2D & 3D Applications | 8.G.B.7",
+      "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-PowerPoint-2D-3D-Applications-8GB7-19021451",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Pythagorean-Theorem-PowerPoint-2D-3D-Applications-8-G-B-7-19021451-1798500548/original-19021451-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Apply the Pythagorean theorem to find unknown lengths in right triangles, plane figures and rectangular prisms.",
+      "text": "8th Grade Pythagorean Theorem PowerPoint | 2D & 3D Applications | 8.G.B.7\nApply the Pythagorean theorem to find unknown lengths in right triangles, plane figures and rectangular prisms."
+    },
+    {
+      "productId": "19021395",
+      "title": "9th Grade Writing and Graphing Equations Teaching Slides | HSA-CED.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Writing-and-Graphing-Equations-Teaching-Slides-HSA-CEDA2-19021395",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Writing-and-Graphing-Equations-Teaching-Slides-HSA-CED-A-2-19021395-1798500197/original-19021395-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-29",
+      "isBundle": false,
+      "description": "Model relationships in two or more variables and graph linear, quadratic and exponential equations.",
+      "text": "9th Grade Writing and Graphing Equations Teaching Slides | HSA-CED.A.2\nModel relationships in two or more variables and graph linear, quadratic and exponential equations."
     }
   ],
-  "storefrontReportedCount": 1650,
+  "storefrontReportedCount": 1663,
   "previousSnapshot": "data/tpt-observed-store-20261227.json",
   "pendingReview": []
 }

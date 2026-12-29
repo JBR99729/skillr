@@ -35758,6 +35758,1340 @@
         "sourceSha256": "85510f8b20f3c921372118d762e4fe56536c8b0718012efa4cd6f917503f63c1",
         "verifiedAt": "2026-12-29"
       }
+    },
+    {
+      "productId": "19021395",
+      "code": "HSA.CED.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo9thGradeWritingandGraphingEquationsTeachingSlidesHSACEDA219021395.pdf",
+        "sha256": "482e259d1885c201bfd9ecaca81c83c72b7012b375d593b6d773e9bf486fc896",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 113
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19021395/preview-02.webp",
+          "alt": "HSA.CED.A.2 resource preview: Think first about a cooling sensor model",
+          "caption": "Think first about a cooling sensor model",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19021395/preview-03.webp",
+          "alt": "HSA.CED.A.2 resource preview: Explain why a quadratic area graph peaks",
+          "caption": "Explain why a quadratic area graph peaks",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19021395/preview-06.webp",
+          "alt": "HSA.CED.A.2 resource preview: Build a line from two calibration readings",
+          "caption": "Build a line from two calibration readings",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-19021395/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19021451",
+      "code": "8.G.B.7",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo8thGradePythagoreanTheoremPowerPoint2D3DApplications8GB719021451.pdf",
+        "sha256": "c90d13eec4288e71c2f037889bd2d3c594501a09f38fc481b1d433b8891a3280",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19021451/preview-02.webp",
+          "alt": "8.G.B.7 resource preview: Find a brace between two mounts",
+          "caption": "Find a brace between two mounts",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19021451/preview-03.webp",
+          "alt": "8.G.B.7 resource preview: Link two right triangles inside a box",
+          "caption": "Link two right triangles inside a box",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19021451/preview-04.webp",
+          "alt": "8.G.B.7 resource preview: Find a space diagonal with decimals",
+          "caption": "Find a space diagonal with decimals",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-19021451/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19022057",
+      "code": "HSA.CED.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo9thGradeEquationsInequalitiesSlidesModelingConstraintsHSACEDA319022057.pdf",
+        "sha256": "b5ea91b9b4ab8f5840dbeaf7ea7910121ecc30a6c978a35c6ad895d5dfbaf9f1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 117
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19022057/preview-02.webp",
+          "alt": "HSA.CED.A.3 resource preview: Turn instructions into two algebraic constraints",
+          "caption": "Turn instructions into two algebraic constraints",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19022057/preview-04.webp",
+          "alt": "HSA.CED.A.3 resource preview: Determine which choices satisfy both rules",
+          "caption": "Determine which choices satisfy both rules",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/19022057/preview-06.webp",
+          "alt": "HSA.CED.A.3 resource preview: Graph a minimum concentration constraint",
+          "caption": "Graph a minimum concentration constraint",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-19022057/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19022147",
+      "code": "8.G.B.8",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo8thGradeCoordinatePlaneDistanceSlidesPythagoreanTheorem8GB819022147.pdf",
+        "sha256": "6cdafa9ac4f59fa2be389c59a17ac85c0c0c1b1125a35a022421e1c0b2981a52",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 86
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19022147/preview-02.webp",
+          "alt": "8.G.B.8 resource preview: Find an exact diagonal length on a coordinate grid",
+          "caption": "Find an exact diagonal length on a coordinate grid",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19022147/preview-03.webp",
+          "alt": "8.G.B.8 resource preview: Draw a second right triangle using the same gaps",
+          "caption": "Draw a second right triangle using the same gaps",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19022147/preview-04.webp",
+          "alt": "8.G.B.8 resource preview: Choose a rectangle corner for a guided problem",
+          "caption": "Choose a rectangle corner for a guided problem",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-19022147/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18527138",
+      "code": "4.OA.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradeMultiStepWordProblemsRemaindersEstimation4OAA318527138.pdf",
+        "sha256": "8983bd3ec765863e8f333f9392e7c451b8947dc02b60f15ef79eeabcf341a53b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 120
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18527138/preview-05.webp",
+          "alt": "4.OA.A.3 resource preview: Plan connected addition and subtraction steps",
+          "caption": "Plan connected addition and subtraction steps",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18527138/preview-06.webp",
+          "alt": "4.OA.A.3 resource preview: Plan and solve a connected-step problem",
+          "caption": "Plan and solve a connected-step problem",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18527138/preview-09.webp",
+          "alt": "4.OA.A.3 resource preview: Interpret remainders in word problems",
+          "caption": "Interpret remainders in word problems",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18527138/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18527191",
+      "code": "4.OA.B.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradeFactorsMultiplesWorksheetsPrimeCompositeNumbers4OAB418527191.pdf",
+        "sha256": "223f7770851fd4513a9bc977003970fae9610c3e537208490327d81a9cedc3a3",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 123
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18527191/preview-05.webp",
+          "alt": "4.OA.B.4 resource preview: Use an array to find a factor pair",
+          "caption": "Use an array to find a factor pair",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18527191/preview-06.webp",
+          "alt": "4.OA.B.4 resource preview: Write a factor pair from an array",
+          "caption": "Write a factor pair from an array",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18527191/preview-09.webp",
+          "alt": "4.OA.B.4 resource preview: Connect factors and multiples",
+          "caption": "Connect factors and multiples",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18527191/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18527214",
+      "code": "4.OA.C.5",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradeNumberPatternsWorksheetsGenerateAnalyzePatterns4OAC518527214.pdf",
+        "sha256": "7a60bebab24a445c620890fd4a95d5b0df6a1956cc12267aa6b99328befab0d4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 121
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18527214/preview-05.webp",
+          "alt": "4.OA.C.5 resource preview: Generate a sequence using an addition rule",
+          "caption": "Generate a sequence using an addition rule",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18527214/preview-06.webp",
+          "alt": "4.OA.C.5 resource preview: Follow a rule and write sequence terms",
+          "caption": "Follow a rule and write sequence terms",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18527214/preview-09.webp",
+          "alt": "4.OA.C.5 resource preview: Follow a multiplication rule",
+          "caption": "Follow a multiplication rule",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18527214/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18547104",
+      "code": "4.NBT.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradePlaceValueWorksheetsTenTimestheValue4NBTA118547104.pdf",
+        "sha256": "75cf6bcb81b1af4437fab3ac29d4dfd7b1ac2badec6f4bd081f59daeb2dca1cb",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 120
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18547104/preview-05.webp",
+          "alt": "4.NBT.A.1 resource preview: Trade adjacent place-value units",
+          "caption": "Trade adjacent place-value units",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18547104/preview-06.webp",
+          "alt": "4.NBT.A.1 resource preview: Trade hundreds for thousands",
+          "caption": "Trade hundreds for thousands",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18547104/preview-09.webp",
+          "alt": "4.NBT.A.1 resource preview: Compare the value of repeated digits",
+          "caption": "Compare the value of repeated digits",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18547104/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18547165",
+      "code": "4.NBT.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradePlaceValueWorksheetsReadWriteCompareNumbers4NBTA218547165.pdf",
+        "sha256": "621de98e71ed6875190d54a75aee1eceb3189d786fdc82fa7bb16142cbbe0e84",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 122
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18547165/preview-05.webp",
+          "alt": "4.NBT.A.2 resource preview: Read and write number names",
+          "caption": "Read and write number names",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18547165/preview-06.webp",
+          "alt": "4.NBT.A.2 resource preview: Write a whole-number name",
+          "caption": "Write a whole-number name",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18547165/preview-09.webp",
+          "alt": "4.NBT.A.2 resource preview: Connect numerals and expanded form",
+          "caption": "Connect numerals and expanded form",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18547165/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18547236",
+      "code": "4.NBT.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradeRoundingWorksheetsRoundWholeNumberstoAnyPlace4NBTA318547236.pdf",
+        "sha256": "de594c42872dc55ddb6fdcc5da4168e0c93618155a4bedeba87db672882c16a5",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 123
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18547236/preview-05.webp",
+          "alt": "4.NBT.A.3 resource preview: Round to the nearest hundred on a number line",
+          "caption": "Round to the nearest hundred on a number line",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18547236/preview-06.webp",
+          "alt": "4.NBT.A.3 resource preview: Round to the nearest thousand",
+          "caption": "Round to the nearest thousand",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18547236/preview-09.webp",
+          "alt": "4.NBT.A.3 resource preview: Round whole numbers to target places",
+          "caption": "Round whole numbers to target places",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18547236/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18547391",
+      "code": "4.NBT.B.5",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradeMultiplicationWorksheetsAreaModelsPartialProducts4NBTB518547391.pdf",
+        "sha256": "ba76caa1a7ce8071e7a7f882ac093da3b962b0c306a39d96241e08ceb30a3512",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 132
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18547391/preview-05.webp",
+          "alt": "4.NBT.B.5 resource preview: Partition and multiply by one digit",
+          "caption": "Partition and multiply by one digit",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18547391/preview-06.webp",
+          "alt": "4.NBT.B.5 resource preview: Use place-value partial products",
+          "caption": "Use place-value partial products",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18547391/preview-09.webp",
+          "alt": "4.NBT.B.5 resource preview: Multiply a four-digit number using an area model",
+          "caption": "Multiply a four-digit number using an area model",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18547391/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18547465",
+      "code": "4.NBT.B.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradeAdditionSubtractionWorksheetsRegrouping4NBTB418547465.pdf",
+        "sha256": "8fcd9310e260e8dba052d90923d04439f8ffbae62c93237d07c5442cf3e3ad16",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 167
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18547465/preview-05.webp",
+          "alt": "4.NBT.B.4 resource preview: Add using the standard algorithm",
+          "caption": "Add using the standard algorithm",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18547465/preview-06.webp",
+          "alt": "4.NBT.B.4 resource preview: Practise the standard addition algorithm",
+          "caption": "Practise the standard addition algorithm",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18547465/preview-09.webp",
+          "alt": "4.NBT.B.4 resource preview: Subtract with regrouping",
+          "caption": "Subtract with regrouping",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18547465/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18547536",
+      "code": "4.NBT.B.6",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradeDivisionWorksheetsPartialQuotientsAreaModels4NBTB618547536.pdf",
+        "sha256": "31861a6e7cadaa6ce18c24da8ba9abadd6aea1e25923821798e7c868e999eb50",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 135
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18547536/preview-05.webp",
+          "alt": "4.NBT.B.6 resource preview: Model exact division with place value",
+          "caption": "Model exact division with place value",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18547536/preview-06.webp",
+          "alt": "4.NBT.B.6 resource preview: Use a place-value partition or partial quotients",
+          "caption": "Use a place-value partition or partial quotients",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18547536/preview-09.webp",
+          "alt": "4.NBT.B.6 resource preview: Work with partial quotients and remainders",
+          "caption": "Work with partial quotients and remainders",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18547536/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18550073",
+      "code": "4.NF.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoEquivalentFractionsWorksheets4thGradeModelsPractice4NFA118550073.pdf",
+        "sha256": "be0e5d3a7b67020bac53d1ee95001d64bbd32a152db924460dabac90e3843fd0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 127
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18550073/preview-05.webp",
+          "alt": "4.NF.A.1 resource preview: Show equivalent fractions with area models",
+          "caption": "Show equivalent fractions with area models",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18550073/preview-06.webp",
+          "alt": "4.NF.A.1 resource preview: Split equal parts and write an equivalent fraction",
+          "caption": "Split equal parts and write an equivalent fraction",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18550073/preview-09.webp",
+          "alt": "4.NF.A.1 resource preview: Generate equivalent fraction names",
+          "caption": "Generate equivalent fraction names",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18550073/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18550122",
+      "code": "4.NF.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoComparingFractionsWorksheets4thGradeModelsBenchmarks4NFA218550122.pdf",
+        "sha256": "ae1147b727d0764716359d11628882a2ad5547c8a7ff3cef5abe7cd8ae838b39",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 122
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18550122/preview-05.webp",
+          "alt": "4.NF.A.2 resource preview: Compare fractions using common denominators",
+          "caption": "Compare fractions using common denominators",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18550122/preview-06.webp",
+          "alt": "4.NF.A.2 resource preview: Compare fractions using bars",
+          "caption": "Compare fractions using bars",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18550122/preview-09.webp",
+          "alt": "4.NF.A.2 resource preview: Compare using common numerators",
+          "caption": "Compare using common numerators",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18550122/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18550171",
+      "code": "4.NF.B.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoAddingSubtractingFractionsWorksheets4thGradeMixedNumbers4NFB318550171.pdf",
+        "sha256": "d7b00a2d964bb648e007002fcc5d3a05fc3ad1f4d3e3603b9df40e405b91fe81",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 103
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18550171/preview-05.webp",
+          "alt": "4.NF.B.3 resource preview: Compose and decompose equal fractional parts",
+          "caption": "Compose and decompose equal fractional parts",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18550171/preview-06.webp",
+          "alt": "4.NF.B.3 resource preview: Write a fraction as a sum of two fractions",
+          "caption": "Write a fraction as a sum of two fractions",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18550171/preview-09.webp",
+          "alt": "4.NF.B.3 resource preview: Add and subtract mixed numbers",
+          "caption": "Add and subtract mixed numbers",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18550171/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18550263",
+      "code": "4.NF.B.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoMultiplyFractionsbyWholeNumbersWorksheets4thGradeModels4NFB418550263.pdf",
+        "sha256": "143c98d322010910ffbb60ad858f9bc98cf74153522337807f65e93fc805f7c4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 123
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18550263/preview-05.webp",
+          "alt": "4.NF.B.4 resource preview: Build fractions from unit-fraction multiples",
+          "caption": "Build fractions from unit-fraction multiples",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18550263/preview-06.webp",
+          "alt": "4.NF.B.4 resource preview: Write a fraction as a multiple of a unit fraction",
+          "caption": "Write a fraction as a multiple of a unit fraction",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18550263/preview-09.webp",
+          "alt": "4.NF.B.4 resource preview: Multiply fractional amounts by whole numbers",
+          "caption": "Multiply fractional amounts by whole numbers",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18550263/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18550328",
+      "code": "4.NF.C.5",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoTenthsHundredthsFractionsWorksheets4thGradeAddRename4NFC518550328.pdf",
+        "sha256": "8a074720af943ef2a50ea6cca0e1c372c2391c46cb4193f3ec480e2e5d4a3bd1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 111
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18550328/preview-05.webp",
+          "alt": "4.NF.C.5 resource preview: Rename tenths as hundredths",
+          "caption": "Rename tenths as hundredths",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18550328/preview-06.webp",
+          "alt": "4.NF.C.5 resource preview: Draw a grid to show equivalent fractions",
+          "caption": "Draw a grid to show equivalent fractions",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18550328/preview-09.webp",
+          "alt": "4.NF.C.5 resource preview: Add tenths and hundredths",
+          "caption": "Add tenths and hundredths",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18550328/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18550404",
+      "code": "4.NF.C.6",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoFractionstoDecimalsWorksheets4thGradeTenthsHundredths4NFC618550404.pdf",
+        "sha256": "8a24a642475b4dae7dfdcb95821036c19d0394e935064ed3d9771d36916532f7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 118
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18550404/preview-05.webp",
+          "alt": "4.NF.C.6 resource preview: Translate fractions and decimals with a strip",
+          "caption": "Translate fractions and decimals with a strip",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18550404/preview-06.webp",
+          "alt": "4.NF.C.6 resource preview: Write a fraction in decimal notation",
+          "caption": "Write a fraction in decimal notation",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18550404/preview-09.webp",
+          "alt": "4.NF.C.6 resource preview: Use a grid to explain decimal representations",
+          "caption": "Use a grid to explain decimal representations",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18550404/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18550455",
+      "code": "4.NF.C.7",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoComparingDecimalsWorksheets4thGradeTenthsHundredths4NFC718550455.pdf",
+        "sha256": "3234e254327b789f9799ba7c5cab764e015ed548e8922ec368c49b7000d3e38b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 132
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18550455/preview-05.webp",
+          "alt": "4.NF.C.7 resource preview: Compare corresponding decimal place values",
+          "caption": "Compare corresponding decimal place values",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18550455/preview-06.webp",
+          "alt": "4.NF.C.7 resource preview: Compare decimals using place-value tables",
+          "caption": "Compare decimals using place-value tables",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18550455/preview-09.webp",
+          "alt": "4.NF.C.7 resource preview: Compare equivalent units and models",
+          "caption": "Compare equivalent units and models",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18550455/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18552030",
+      "code": "4.MD.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradeMeasurementConversionWorksheetsMetricCustomary4MDA118552030.pdf",
+        "sha256": "770426fff1e32a825314735f719abdf27bc48b8c22124ede6b125f2435524353",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 93
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18552030/preview-05.webp",
+          "alt": "4.MD.A.1 resource preview: Convert meters to centimeters",
+          "caption": "Convert meters to centimeters",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18552030/preview-06.webp",
+          "alt": "4.MD.A.1 resource preview: Represent meters as groups of centimeters",
+          "caption": "Represent meters as groups of centimeters",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18552030/preview-09.webp",
+          "alt": "4.MD.A.1 resource preview: Convert metric mass and liquid volume",
+          "caption": "Convert metric mass and liquid volume",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18552030/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18552060",
+      "code": "4.MD.A.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradeMeasurementWordProblemsWorksheetsTimeMoneyUnits4MDA218552060.pdf",
+        "sha256": "8de4dd84bf1a258abd462d60de47ea3d8bf3d33f1fda3d88a9b9de4ff71953a6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 94
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18552060/preview-05.webp",
+          "alt": "4.MD.A.2 resource preview: Solve a distance problem using common units",
+          "caption": "Solve a distance problem using common units",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18552060/preview-06.webp",
+          "alt": "4.MD.A.2 resource preview: Convert and add distances",
+          "caption": "Convert and add distances",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18552060/preview-09.webp",
+          "alt": "4.MD.A.2 resource preview: Solve time-interval problems",
+          "caption": "Solve time-interval problems",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18552060/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18552108",
+      "code": "4.MD.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradeAreaandPerimeterWorksheetsMissingSidesRectangles4MDA318552108.pdf",
+        "sha256": "a61f448ecf4088b83483aba66917f9f104ddc4bb6d78ed6cca007355581fc0f7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 105
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18552108/preview-05.webp",
+          "alt": "4.MD.A.3 resource preview: Apply the rectangle area formula",
+          "caption": "Apply the rectangle area formula",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18552108/preview-06.webp",
+          "alt": "4.MD.A.3 resource preview: Calculate the area of a rectangle",
+          "caption": "Calculate the area of a rectangle",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18552108/preview-09.webp",
+          "alt": "4.MD.A.3 resource preview: Apply rectangle perimeter formulas",
+          "caption": "Apply rectangle perimeter formulas",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18552108/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18552147",
+      "code": "4.MD.B.4",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradeFractionLinePlotWorksheetsMeasurementWordProblems4MDB418552147.pdf",
+        "sha256": "e6d5196e63ae0dc1f1bec15aa8620051ad4cc540d832663d4af4899b97f92c24",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 133
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18552147/preview-05.webp",
+          "alt": "4.MD.B.4 resource preview: Read a fractional measurement line plot",
+          "caption": "Read a fractional measurement line plot",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18552147/preview-06.webp",
+          "alt": "4.MD.B.4 resource preview: Plot fractional measurement values",
+          "caption": "Plot fractional measurement values",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18552147/preview-09.webp",
+          "alt": "4.MD.B.4 resource preview: Make and check fractional line plots",
+          "caption": "Make and check fractional line plots",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18552147/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18552216",
+      "code": "4.MD.C.5",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradeAnglesandDegreesWorksheetsRaysVerticesTurns4MDC518552216.pdf",
+        "sha256": "2d2fa87c30905f713b578ec93674881d3ae6b0681fb2e3f4423084f782306294",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 124
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18552216/preview-05.webp",
+          "alt": "4.MD.C.5 resource preview: Identify rays and the vertex of an angle",
+          "caption": "Identify rays and the vertex of an angle",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18552216/preview-06.webp",
+          "alt": "4.MD.C.5 resource preview: Draw and label two rays sharing an endpoint",
+          "caption": "Draw and label two rays sharing an endpoint",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18552216/preview-09.webp",
+          "alt": "4.MD.C.5 resource preview: Relate a circle turn to degrees",
+          "caption": "Relate a circle turn to degrees",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18552216/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18552265",
+      "code": "4.MD.C.6",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradeMeasuringAnglesWorksheetsProtractorsDrawingAngles4MDC618552265.pdf",
+        "sha256": "e32911fc73869b29a181d401f5eec37463362659f6fd2769bb8f8274d2cf3f94",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 166
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18552265/preview-05.webp",
+          "alt": "4.MD.C.6 resource preview: Read aligned protractor scales correctly",
+          "caption": "Read aligned protractor scales correctly",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18552265/preview-06.webp",
+          "alt": "4.MD.C.6 resource preview: Sketch a specified angle",
+          "caption": "Sketch a specified angle",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18552265/preview-09.webp",
+          "alt": "4.MD.C.6 resource preview: Measure an angle using a protractor",
+          "caption": "Measure an angle using a protractor",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18552265/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18552311",
+      "code": "4.MD.C.7",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo4thGradeAdditiveAnglesWorksheetsMissingAnglesEquations4MDC718552311.pdf",
+        "sha256": "90eb002929e03cb82bf1b8ef2642cc9d14cab95c0f2133cdddab116b98e20d78",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 175
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18552311/preview-05.webp",
+          "alt": "4.MD.C.7 resource preview: Compose angles from non-overlapping parts",
+          "caption": "Compose angles from non-overlapping parts",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18552311/preview-06.webp",
+          "alt": "4.MD.C.7 resource preview: Write an addition equation for a whole angle",
+          "caption": "Write an addition equation for a whole angle",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18552311/preview-09.webp",
+          "alt": "4.MD.C.7 resource preview: Find a missing angle part",
+          "caption": "Find a missing angle part",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18552311/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18552856",
+      "code": "4.G.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoLinesRaysAnglesWorksheets4thGradeGeometry4GA118552856.pdf",
+        "sha256": "90a6f8991e06236a0de579a619659141c62fbf72d40268f857689f1c88a64b0e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 144
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18552856/preview-05.webp",
+          "alt": "4.G.A.1 resource preview: Draw points and a line segment",
+          "caption": "Draw points and a line segment",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18552856/preview-06.webp",
+          "alt": "4.G.A.1 resource preview: Draw a line segment between two named points",
+          "caption": "Draw a line segment between two named points",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18552856/preview-09.webp",
+          "alt": "4.G.A.1 resource preview: Draw acute and obtuse angles",
+          "caption": "Draw acute and obtuse angles",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18552856/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18552941",
+      "code": "4.G.A.3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoLinesofSymmetryWorksheets4thGradeGeometry4GA318552941.pdf",
+        "sha256": "8b9f470386195127f2e59985c9893859d34fdc1c5bd55db47116da4356b527a0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 14,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 227
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18552941/preview-05.webp",
+          "alt": "4.G.A.3 resource preview: Explain whether a fold makes matching parts",
+          "caption": "Explain whether a fold makes matching parts",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18552941/preview-06.webp",
+          "alt": "4.G.A.3 resource preview: Check a proposed line of symmetry",
+          "caption": "Check a proposed line of symmetry",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18552941/preview-09.webp",
+          "alt": "4.G.A.3 resource preview: Draw all lines of symmetry in a marked figure",
+          "caption": "Draw all lines of symmetry in a marked figure",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18552941/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "17867818",
+      "code": "AC9M1ST02",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demoYear1MathsPictographsDataDisplays6DayWorksheetsTestAC9M1ST0217867818.pdf",
+        "sha256": "76957f763a607fa4f0b181d8a69d0f8ebe9d61fed634d09a79f695bcb9bd4b39",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 58
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17867818/preview-05.webp",
+          "alt": "AC9M1ST02 resource preview: Picture vocabulary for data, frequency and pictographs",
+          "caption": "Picture vocabulary for data, frequency and pictographs",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/17867818/preview-08.webp",
+          "alt": "AC9M1ST02 resource preview: Make one-to-one displays",
+          "caption": "Make one-to-one displays",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/17867818/preview-09.webp",
+          "alt": "AC9M1ST02 resource preview: Organise lists, tallies and pictographs",
+          "caption": "Organise lists, tallies and pictographs",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/year-1-pictographs-data-displays/",
+      "topicPreviewUrl": "/year1/maths/ac9m1st02-representing-and-comparing-data/"
+    },
+    {
+      "productId": "19021539",
+      "code": "HSA.CED.A.2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo9thGradeWritingandGraphingEquationsTeachingSlidesHSACEDA219021395.pdf",
+        "sha256": "482e259d1885c201bfd9ecaca81c83c72b7012b375d593b6d773e9bf486fc896",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 113
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19021395/preview-02.webp",
+          "alt": "Included resource: HSA.CED.A.2 resource preview: Think first about a cooling sensor model",
+          "caption": "Included resource: Think first about a cooling sensor model",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19021395/preview-03.webp",
+          "alt": "Included resource: HSA.CED.A.2 resource preview: Explain why a quadratic area graph peaks",
+          "caption": "Included resource: Explain why a quadratic area graph peaks",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19021395/preview-06.webp",
+          "alt": "Included resource: HSA.CED.A.2 resource preview: Build a line from two calibration readings",
+          "caption": "Included resource: Build a line from two calibration readings",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-19021539/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19021539",
+        "productId": "19021395",
+        "title": "9th Grade Writing and Graphing Equations Teaching Slides | HSA-CED.A.2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Writing-Graphing-Equations-Bundle-HSA-CEDA2-19021539",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Writing-and-Graphing-Equations-Teaching-Slides-HSA-CEDA2-19021395",
+        "nativePreviewRoute": "/Preview/9th-Grade-Writing-and-Graphing-Equations-Teaching-Slides-HSA-CED-A-2-19021395",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "482e259d1885c201bfd9ecaca81c83c72b7012b375d593b6d773e9bf486fc896",
+        "verifiedAt": "2026-12-29"
+      }
+    },
+    {
+      "productId": "19021538",
+      "code": "8.G.B.7",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo8thGradePythagoreanTheoremPowerPoint2D3DApplications8GB719021451.pdf",
+        "sha256": "c90d13eec4288e71c2f037889bd2d3c594501a09f38fc481b1d433b8891a3280",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "reviewedAt": "2026-12-29",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19021451/preview-02.webp",
+          "alt": "Included resource: 8.G.B.7 resource preview: Find a brace between two mounts",
+          "caption": "Included resource: Find a brace between two mounts",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19021451/preview-03.webp",
+          "alt": "Included resource: 8.G.B.7 resource preview: Link two right triangles inside a box",
+          "caption": "Included resource: Link two right triangles inside a box",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19021451/preview-04.webp",
+          "alt": "Included resource: 8.G.B.7 resource preview: Find a space diagonal with decimals",
+          "caption": "Included resource: Find a space diagonal with decimals",
+          "width": 1200,
+          "height": 976,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-19021538/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19021538",
+        "productId": "19021451",
+        "title": "8th Grade Pythagorean Theorem PowerPoint | 2D & 3D Applications | 8.G.B.7",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-Bundle-2D-3D-Applications-8GB7-19021538",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Pythagorean-Theorem-PowerPoint-2D-3D-Applications-8GB7-19021451",
+        "nativePreviewRoute": "/Preview/8th-Grade-Pythagorean-Theorem-PowerPoint-2D-3D-Applications-8-G-B-7-19021451",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "c90d13eec4288e71c2f037889bd2d3c594501a09f38fc481b1d433b8891a3280",
+        "verifiedAt": "2026-12-29"
+      }
     }
   ]
 }

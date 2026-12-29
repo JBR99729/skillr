@@ -10,10 +10,10 @@ Topic guides are free without signing in. Online practice and assessments are av
 <!-- free-tpt-resources:start -->
 ## TpT resources at no cost
 
-Checked on 16 November 2026: SkillrHub has 84 separately listed resources at no cost on Teachers Pay Teachers: 81 printable worksheet resources and 3 teaching resources. The printable collection includes 78 Australian resources and 3 US resources. Subjects and available year levels vary by listing; this is not a complete free F–10 curriculum or a complete paid workbook collection.
+Verified collection updated 29 December 2026: SkillrHub has 91 separately listed resources at no cost on Teachers Pay Teachers: 88 printable worksheet resources and 3 teaching resources. The printable collection includes 78 Australian resources and 10 US resources. It includes seven evergreen Back to School math review samples, one for each US grade Kindergarten to Grade 6. Subjects and available year levels vary by listing; this is not a complete free F–10 curriculum or a complete paid workbook collection.
 
-- [Browse all 84 free TpT resources by year and subject](https://skillrhub.com/worksheets/#free-tpt-samples): Open a year, choose a resource and follow its exact TpT listing. Matching topic explanations are linked where available. Slides and reading PowerPoint resources are labelled separately from printable worksheet resources.
-- [Current observed TpT collection](https://skillrhub.com/data/tpt-free-resources-20261116.json): Listing IDs, exact titles and public URLs from the complete Free-filter review plus five newly published, individually verified samples.
+- [Browse all 91 free TpT resources by year and subject](https://skillrhub.com/worksheets/#free-tpt-samples): Open a year, choose a resource and follow its exact TpT listing. Matching topic explanations are linked where available. Slides and reading PowerPoint resources are labelled separately from printable worksheet resources.
+- [Current observed TpT collection](https://skillrhub.com/data/tpt-free-resources-20261116.json): Listing IDs, exact titles and public URLs from the verified free collection, including the seven new individually verified Back to School samples.
 
 TpT requires an account to download these resources. The price and available files are controlled by the individual TpT listing; check it before recommending a download. Do not describe these resources as unrestricted direct PDF downloads from SkillrHub. Complete paid packs, online practice allowances and free public topic explanations remain separate offerings.
 
@@ -103,6 +103,14 @@ TpT requires an account to download these resources. The price and available fil
 - [FREE Foundation Science Worksheet | Animal Body Parts | AC9SFU01](https://www.teacherspayteachers.com/Product/FREE-Foundation-Science-Worksheet-Animal-Body-Parts-AC9SFU01-18956148): Use pictures to identify animal body parts, group animals and draw an idea inspired by a turtle shell. Includes 10 questions and a separate answer key.
 - [FREE Foundation Science Worksheet | Roll, Slide & Push | AC9SFU02](https://www.teacherspayteachers.com/Product/FREE-Foundation-Science-Worksheet-Roll-Slide-Push-AC9SFU02-18956157): Spot rolling and sliding and compare two pushes with one toy car. This free Foundation Science worksheet has 10 questions and a separate answer key.
 - [FREE Foundation Science Worksheet | Materials & Properties | AC9SFU03](https://www.teacherspayteachers.com/Product/FREE-Foundation-Science-Worksheet-Materials-Properties-AC9SFU03-18956167): Name materials, sort objects and compare how paper towel and a plastic lid respond to water. Includes 10 Foundation Science questions and an answer key.
+- [FREE Kindergarten Back to School Math Review | Counting to 100 | K.CC.A.1](https://www.teacherspayteachers.com/Product/FREE-Kindergarten-Back-to-School-Math-Review-Counting-to-100-KCCA1-19021888): Kindergarten; Math; four-page printable worksheet sample and answer key.
+- [FREE 1st Grade Numbers to 120 Worksheets | Back to School | 1.NBT.A.1](https://www.teacherspayteachers.com/Product/FREE-1st-Grade-Numbers-to-120-Worksheets-Back-to-School-1NBTA1-19021907): Grade 1; Math; four-page printable worksheet sample and answer key.
+- [FREE 2nd Grade Addition & Subtraction to 20 | Back to School | 2.OA.B.2](https://www.teacherspayteachers.com/Product/FREE-2nd-Grade-Addition-Subtraction-to-20-Back-to-School-2OAB2-19021922): Grade 2; Math; four-page printable worksheet sample and answer key.
+- [FREE 3rd Grade Equal Groups & Multiplication | Back to School | 3.OA.A.1](https://www.teacherspayteachers.com/Product/FREE-3rd-Grade-Equal-Groups-Multiplication-Back-to-School-3OAA1-19021927): Grade 3; Math; four-page printable worksheet sample and answer key.
+- [FREE 4th Grade Place Value Worksheets | Back to School | 4.NBT.A.1](https://www.teacherspayteachers.com/Product/FREE-4th-Grade-Place-Value-Worksheets-Back-to-School-4NBTA1-19021933): Grade 4; Math; four-page printable worksheet sample and answer key.
+- [FREE 5th Grade Place Value Worksheets | Back to School | 5.NBT.A.1](https://www.teacherspayteachers.com/Product/FREE-5th-Grade-Place-Value-Worksheets-Back-to-School-5NBTA1-19021944): Grade 5; Math; four-page printable worksheet sample and answer key.
+- [FREE 6th Grade Rational Numbers Review | Back to School | 6.NS.C.6](https://www.teacherspayteachers.com/Product/FREE-6th-Grade-Rational-Numbers-Review-Back-to-School-6NSC6-19021950): Grade 6; Math; four-page printable worksheet sample and answer key.
+
 <!-- free-tpt-resources:end -->
 
 ## Affordable, easy-to-follow curriculum-based learning
