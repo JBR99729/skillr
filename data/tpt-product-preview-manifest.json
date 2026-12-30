@@ -64041,6 +64041,2640 @@
         "sourceSha256": "78d9a5eec5f177aa2cff86d29ad0eaee2ba6f11134734551fa8dedd7ebea1020",
         "verifiedAt": "2026-12-31"
       }
+    },
+    {
+      "productId": "18547777",
+      "code": "2.NBT.B.8",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeAddSubtract10or10086MentalMathSlides2NBTB818547777.pdf",
+        "sha256": "2faf52280c1b40d2a0347011ba234cfa2e70b4e6e99b5fc6e42682e98125f590",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 86
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18547777/preview-02.webp",
+          "alt": "2.NBT.B.8 teaching slides preview: Worked models: add 10 across a hundred",
+          "caption": "Worked models: add 10 across a hundred",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18547777/preview-03.webp",
+          "alt": "2.NBT.B.8 teaching slides preview: Worked models: add 100 to reach 1,000",
+          "caption": "Worked models: add 100 to reach 1,000",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18547777/preview-04.webp",
+          "alt": "2.NBT.B.8 teaching slides preview: Guided model: find the starting number",
+          "caption": "Guided model: find the starting number",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18547777/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18546812",
+      "code": "2.NBT.B.7",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeAddSubtractWithin1000RegroupingSlides2NBTB718546812.pdf",
+        "sha256": "660cc6df9590d983d17e42f4b5bfe6abf9f506ad7948b0a9da34001781f94431",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 101
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18546812/preview-02.webp",
+          "alt": "2.NBT.B.7 teaching slides preview: Worked models: add with place-value exchanges",
+          "caption": "Worked models: add with place-value exchanges",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18546812/preview-03.webp",
+          "alt": "2.NBT.B.7 teaching slides preview: Worked examples: subtract through an empty place",
+          "caption": "Worked examples: subtract through an empty place",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18546812/preview-04.webp",
+          "alt": "2.NBT.B.7 teaching slides preview: Guided model: find and check a difference",
+          "caption": "Guided model: find and check a difference",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18546812/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18539530",
+      "code": "2.NBT.B.6",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeAdditionAddUptoFourTwoDigitNumbers2NBTB618539530.pdf",
+        "sha256": "55ef4e31dd61cef975d7a32e2f93672b352d3a55d74e0070ab9a9d72f6ba905c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 99
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18539530/preview-02.webp",
+          "alt": "2.NBT.B.6 teaching slides preview: Worked models: combine tens and ones",
+          "caption": "Worked models: combine tens and ones",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18539530/preview-03.webp",
+          "alt": "2.NBT.B.6 teaching slides preview: Worked examples: find useful pairs",
+          "caption": "Worked examples: find useful pairs",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18539530/preview-04.webp",
+          "alt": "2.NBT.B.6 teaching slides preview: Guided model: choose quantities and check the total",
+          "caption": "Guided model: choose quantities and check the total",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18539530/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18539305",
+      "code": "2.NBT.B.5",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeAddSubtractWithin10093TeachingSlides2NBTB518539305.pdf",
+        "sha256": "6d1f5256eb4a19ce1aed70521dfb5a96697f0104d030dd6094637a70b4c609f7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 93
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18539305/preview-02.webp",
+          "alt": "2.NBT.B.5 teaching slides preview: Worked models: add using place value and make a ten",
+          "caption": "Worked models: add using place value and make a ten",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18539305/preview-03.webp",
+          "alt": "2.NBT.B.5 teaching slides preview: Worked models: subtract and work with a nearby ten",
+          "caption": "Worked models: subtract and work with a nearby ten",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18539305/preview-04.webp",
+          "alt": "2.NBT.B.5 teaching slides preview: Guided model: find a difference and check it",
+          "caption": "Guided model: find a difference and check it",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18539305/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18538087",
+      "code": "2.NBT.A.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoCompareThreeDigitNumbers2ndGrade76TeachingSlides2NBTA418538087.pdf",
+        "sha256": "b6eb96fd638f511bf5db9fee079c80b9dc91849ca9fdba78afa8370f4bfdca21",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 76
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18538087/preview-02.webp",
+          "alt": "2.NBT.A.4 teaching slides preview: Worked examples: compare using place value",
+          "caption": "Worked examples: compare using place value",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18538087/preview-03.webp",
+          "alt": "2.NBT.A.4 teaching slides preview: Worked models: read and write comparison symbols",
+          "caption": "Worked models: read and write comparison symbols",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18538087/preview-04.webp",
+          "alt": "2.NBT.A.4 teaching slides preview: Guided model: explain and check a comparison",
+          "caption": "Guided model: explain and check a comparison",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18538087/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18537264",
+      "code": "2.NBT.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoNumberFormsto10002ndGradePlaceValue86Slides2NBTA318537264.pdf",
+        "sha256": "243583a82e18ec9ffcf2be6a83eda0836cccabb5d3fe24b0c51edeae3f72ddbf",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 86
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18537264/preview-02.webp",
+          "alt": "2.NBT.A.3 teaching slides preview: Worked examples: write numbers with digits",
+          "caption": "Worked examples: write numbers with digits",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18537264/preview-03.webp",
+          "alt": "2.NBT.A.3 teaching slides preview: Worked models: read and write number names",
+          "caption": "Worked models: read and write number names",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18537264/preview-04.webp",
+          "alt": "2.NBT.A.3 teaching slides preview: Guided model: work with expanded form",
+          "caption": "Guided model: work with expanded form",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18537264/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18535555",
+      "code": "2.NBT.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeCountingto1000SkipCounting75TeachingSlides2NBTA218535555.pdf",
+        "sha256": "c5818f68c4bae2e68038ac5da3b4634cde852d7b12a89f20f2bb88a9f01a72a0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 75
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18535555/preview-02.webp",
+          "alt": "2.NBT.A.2 teaching slides preview: Worked examples: count on by ones",
+          "caption": "Worked examples: count on by ones",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18535555/preview-03.webp",
+          "alt": "2.NBT.A.2 teaching slides preview: Worked examples: skip-count by fives and tens",
+          "caption": "Worked examples: skip-count by fives and tens",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18535555/preview-04.webp",
+          "alt": "2.NBT.A.2 teaching slides preview: Worked models: hundreds and student reasoning",
+          "caption": "Worked models: hundreds and student reasoning",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18535555/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18526081",
+      "code": "2.NBT.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradePlaceValueHundredsTensandOnes2NBTA167Slides18526081.pdf",
+        "sha256": "c4d65b8245f25df49d77607f36f323b32d789dad2386039c5d98b4556b5652c6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 67
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18526081/preview-04.webp",
+          "alt": "2.NBT.A.1 teaching slides preview: Visual model: ten rods line up as a flat",
+          "caption": "Visual model: ten rods line up as a flat",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18526081/preview-05.webp",
+          "alt": "2.NBT.A.1 teaching slides preview: Worked example: make a hundred",
+          "caption": "Worked example: make a hundred",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18526081/preview-10.webp",
+          "alt": "2.NBT.A.1 teaching slides preview: Worked example: trace each digit",
+          "caption": "Worked example: trace each digit",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18526081/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18525705",
+      "code": "2.OA.C.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeArraysRepeatedAddition2OAC468TeachingSlides18525705.pdf",
+        "sha256": "a5c62593368face02adb953e01d9817a63aedf3bcb8412d3be93b75c18e198eb",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 68
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18525705/preview-03.webp",
+          "alt": "2.OA.C.4 teaching slides preview: Visual model: from equal groups to arrays",
+          "caption": "Visual model: from equal groups to arrays",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18525705/preview-04.webp",
+          "alt": "2.OA.C.4 teaching slides preview: Worked example: one row and one column",
+          "caption": "Worked example: one row and one column",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18525705/preview-06.webp",
+          "alt": "2.OA.C.4 teaching slides preview: Worked example: count tile counters by rows",
+          "caption": "Worked example: count tile counters by rows",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18525705/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18525380",
+      "code": "2.OA.C.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoGrade2OddEvenNumbersTeachingSlides2OAC3142Slides18525380.pdf",
+        "sha256": "68aea1dcbc131a8deef918e35b47674874ca4e2c52c9bc7dc118f1de9cf8075c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 17,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 142,
+        "resourceCountSource": "native-listing-description-and-preview-cover"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18525380/preview-03.webp",
+          "alt": "2.OA.C.3 teaching slides preview: Visual strategy: move counters into pairs",
+          "caption": "Visual strategy: move counters into pairs",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18525380/preview-07.webp",
+          "alt": "2.OA.C.3 teaching slides preview: Visual model: count by twos to 20",
+          "caption": "Visual model: count by twos to 20",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18525380/preview-13.webp",
+          "alt": "2.OA.C.3 teaching slides preview: Worked example: connect groups to a doubles equation",
+          "caption": "Worked example: connect groups to a doubles equation",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 13
+        }
+      ],
+      "detailUrl": "/products/tpt-18525380/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18524943",
+      "code": "2.OA.B.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeAdditionSubtractionWithin20109TeachingSlides2OAB218524943.pdf",
+        "sha256": "11faffdf1bab8160a816a28c02cb43e1902569954f5e713f6f3a54d2a10cc4a5",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 109
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18524943/preview-04.webp",
+          "alt": "2.OA.B.2 teaching slides preview: Worked example: count on from the larger addend",
+          "caption": "Worked example: count on from the larger addend",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18524943/preview-07.webp",
+          "alt": "2.OA.B.2 teaching slides preview: Worked model: use nearby doubles",
+          "caption": "Worked model: use nearby doubles",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18524943/preview-08.webp",
+          "alt": "2.OA.B.2 teaching slides preview: Visual model: make ten to add",
+          "caption": "Visual model: make ten to add",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18524943/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18523845",
+      "code": "2.OA.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeAdditionSubtractionWordProblems100TeachingSlides2OAA118523845.pdf",
+        "sha256": "b7f22970a9a6eeea633a6fb421be8106a80eb3929540d1453549e219b9fd16b4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18523845/preview-04.webp",
+          "alt": "2.OA.A.1 teaching slides preview: Worked example: join tens and ones",
+          "caption": "Worked example: join tens and ones",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18523845/preview-10.webp",
+          "alt": "2.OA.A.1 teaching slides preview: Worked example: count up to find the gap",
+          "caption": "Worked example: count up to find the gap",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 10
+        },
+        {
+          "src": "/assets/product-previews/18523845/preview-11.webp",
+          "alt": "2.OA.A.1 teaching slides preview: Worked example: join two parts first",
+          "caption": "Worked example: join two parts first",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18523845/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18501482",
+      "code": "1.OA.D.8",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo1stGradeMissingNumbersinEquations95TeachingSlides1OAD818501482.pdf",
+        "sha256": "d1e49b706530096e9d80f4711bd57a8f6ef45ee22f6e6d26ce678b51e59e6615",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 95
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18501482/preview-02.webp",
+          "alt": "1.OA.D.8 teaching slides preview: Teaching model: join parts to find the whole",
+          "caption": "Teaching model: join parts to find the whole",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18501482/preview-05.webp",
+          "alt": "1.OA.D.8 teaching slides preview: Teaching model: why counting on finds the gap",
+          "caption": "Teaching model: why counting on finds the gap",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18501482/preview-07.webp",
+          "alt": "1.OA.D.8 teaching slides preview: Teaching model: why helper subtraction works",
+          "caption": "Teaching model: why helper subtraction works",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18501482/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18500784",
+      "code": "1.OA.D.7",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo1stGradeEqualSignTrueorFalseEquations87TeachingSlides1OAD718500784.pdf",
+        "sha256": "08b90ca7d9e08f71c45761a3fb80e59fe19272f7cac6f470538f3495130e38f5",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 87
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18500784/preview-02.webp",
+          "alt": "1.OA.D.7 teaching slides preview: Teaching model: equal means the same value",
+          "caption": "Teaching model: equal means the same value",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18500784/preview-05.webp",
+          "alt": "1.OA.D.7 teaching slides preview: Worked example: compare two addition expressions",
+          "caption": "Worked example: compare two addition expressions",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18500784/preview-09.webp",
+          "alt": "1.OA.D.7 teaching slides preview: Worked model: repair a false equation",
+          "caption": "Worked model: repair a false equation",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18500784/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18499743",
+      "code": "1.OA.C.6",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo1stGradeAdditionSubtractionWithin2097TeachingSlides1OAC618499743.pdf",
+        "sha256": "a13ece3ff675955a90528924145cc0cf8d98c39f5b05f295485c7bde607d0093",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 97
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18499743/preview-03.webp",
+          "alt": "1.OA.C.6 teaching slides preview: Teaching model: make ten",
+          "caption": "Teaching model: make ten",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18499743/preview-04.webp",
+          "alt": "1.OA.C.6 teaching slides preview: Worked example: move part of a number",
+          "caption": "Worked example: move part of a number",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18499743/preview-07.webp",
+          "alt": "1.OA.C.6 teaching slides preview: Worked example: reach ten first when subtracting",
+          "caption": "Worked example: reach ten first when subtracting",
+          "width": 1200,
+          "height": 813,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18499743/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18487230",
+      "code": "1.OA.C.5",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo1stGradeCountingOnBack86TeachingSlides1OAC518487230.pdf",
+        "sha256": "58d07716f3eb13308e69a32b8947a1a36def3a7ff9d52d7ea285cf90215d62d0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 86
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18487230/preview-02.webp",
+          "alt": "1.OA.C.5 teaching slides preview: Worked example: connect counters, jumps and total",
+          "caption": "Worked example: connect counters, jumps and total",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18487230/preview-03.webp",
+          "alt": "1.OA.C.5 teaching slides preview: Worked example: count back to zero",
+          "caption": "Worked example: count back to zero",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18487230/preview-05.webp",
+          "alt": "1.OA.C.5 teaching slides preview: Worked example: count back through ten",
+          "caption": "Worked example: count back through ten",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18487230/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18486626",
+      "code": "1.OA.B.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo1stGradeSubtractionasMissingAddends85TeachingSlides1OAB418486626.pdf",
+        "sha256": "d1de718f2404d39817e0b85410b50f14188d2c3e08213848f4e2dcdc27ab2fad",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 85
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18486626/preview-02.webp",
+          "alt": "1.OA.B.4 teaching slides preview: Worked example: identify whole and known part",
+          "caption": "Worked example: identify whole and known part",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18486626/preview-05.webp",
+          "alt": "1.OA.B.4 teaching slides preview: Teaching model: why counting on works",
+          "caption": "Teaching model: why counting on works",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18486626/preview-06.webp",
+          "alt": "1.OA.B.4 teaching slides preview: Worked example: count on through ten",
+          "caption": "Worked example: count on through ten",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18486626/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18191316",
+      "code": "1.OA.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo1stGradeAdditionSubtractionWordProblemsWithin20Slides1OAA118191316.pdf",
+        "sha256": "e9add45b066d39587f96f8224118c09353e8fb0679f66a924ce045fb2055e750",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 91
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18191316/preview-03.webp",
+          "alt": "1.OA.A.1 teaching slides preview: Teaching model: add to a starting group",
+          "caption": "Teaching model: add to a starting group",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18191316/preview-05.webp",
+          "alt": "1.OA.A.1 teaching slides preview: Worked example: take from",
+          "caption": "Worked example: take from",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18191316/preview-06.webp",
+          "alt": "1.OA.A.1 teaching slides preview: Worked model: compare two splits of a whole",
+          "caption": "Worked model: compare two splits of a whole",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18191316/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18190859",
+      "code": "1.G.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo1stGradeHalvesandFourthsTeachingSlidesEqualShares1GA318190859.pdf",
+        "sha256": "e83bee7cabfa64e3f679bf395b92b8b824cae7a45425e72d76d2ebcb1f9e8390",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18190859/preview-03.webp",
+          "alt": "1.G.A.3 teaching slides preview: Visual model: name a half",
+          "caption": "Visual model: name a half",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18190859/preview-05.webp",
+          "alt": "1.G.A.3 teaching slides preview: Worked model: two ways to make halves",
+          "caption": "Worked model: two ways to make halves",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18190859/preview-06.webp",
+          "alt": "1.G.A.3 teaching slides preview: Visual model: compare equal shares",
+          "caption": "Visual model: compare equal shares",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18190859/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18190562",
+      "code": "1.G.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo1stGradeComposingShapesTeachingSlides2D3DGeometry1GA218190562.pdf",
+        "sha256": "719a11329bf6b77c4d61c3c158c72d65a1e2e5d013166cdd6e3f77155a2a6096",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 96
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18190562/preview-03.webp",
+          "alt": "1.G.A.2 teaching slides preview: Teaching model: trace the outside",
+          "caption": "Teaching model: trace the outside",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18190562/preview-05.webp",
+          "alt": "1.G.A.2 teaching slides preview: Teaching model: same units, new outside",
+          "caption": "Teaching model: same units, new outside",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18190562/preview-07.webp",
+          "alt": "1.G.A.2 teaching slides preview: Worked example: build with solids",
+          "caption": "Worked example: build with solids",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18190562/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18189516",
+      "code": "1.G.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo1stGradeShapeAttributesTeachingSlides2DGeometry1GA118189516.pdf",
+        "sha256": "a53c6234007a9192fba8726dd82d4f5356d371afd02adcb048389deac5ce20b2",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18189516/preview-03.webp",
+          "alt": "1.G.A.1 teaching slides preview: Teaching model: defining and non-defining attributes",
+          "caption": "Teaching model: defining and non-defining attributes",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18189516/preview-04.webp",
+          "alt": "1.G.A.1 teaching slides preview: Teaching model: a square is also a rectangle",
+          "caption": "Teaching model: a square is also a rectangle",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18189516/preview-05.webp",
+          "alt": "1.G.A.1 teaching slides preview: Worked model: check each defining feature",
+          "caption": "Worked model: check each defining feature",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18189516/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18179192",
+      "code": "1.MD.C.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo1stGradeGraphingDataMathSlidesPictureGraphs1MDC418179192.pdf",
+        "sha256": "f7b67315acc6e20e9a5747d89a4a72296b389749866bb593c3e090100a30e686",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 97
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18179192/preview-03.webp",
+          "alt": "1.MD.C.4 teaching slides preview: Worked example: sort cards into shape groups",
+          "caption": "Worked example: sort cards into shape groups",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18179192/preview-04.webp",
+          "alt": "1.MD.C.4 teaching slides preview: Worked model: add rows of data",
+          "caption": "Worked model: add rows of data",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18179192/preview-05.webp",
+          "alt": "1.MD.C.4 teaching slides preview: Worked model: changing graph direction preserves counts",
+          "caption": "Worked model: changing graph direction preserves counts",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18179192/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18178153",
+      "code": "1.MD.B.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoTellingTimetotheHourHalfHour1stGradeMathSlides1MDB318178153.pdf",
+        "sha256": "712a844670327a73946717f7d36bfeb3223f36f802d730dcf2033bb3e45691c2",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 96
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18178153/preview-03.webp",
+          "alt": "1.MD.B.3 teaching slides preview: Teaching model: the short hand shows the hour",
+          "caption": "Teaching model: the short hand shows the hour",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18178153/preview-04.webp",
+          "alt": "1.MD.B.3 teaching slides preview: Worked example: say and write the time",
+          "caption": "Worked example: say and write the time",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18178153/preview-05.webp",
+          "alt": "1.MD.B.3 teaching slides preview: Teaching model: both hands move to half past",
+          "caption": "Teaching model: both hands move to half past",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18178153/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18177811",
+      "code": "1.MD.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoNonstandardMeasurementGrade1MathSlidesEqualUnits1MDA218177811.pdf",
+        "sha256": "7cd2854c456c16ff5a9c93fbc0d2b03fd965593b4c122fd2197edbd29506314f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 110
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18177811/preview-03.webp",
+          "alt": "1.MD.A.2 teaching slides preview: Teaching model: measure end-to-end",
+          "caption": "Teaching model: measure end-to-end",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18177811/preview-04.webp",
+          "alt": "1.MD.A.2 teaching slides preview: Worked example: stop at the other endpoint",
+          "caption": "Worked example: stop at the other endpoint",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18177811/preview-06.webp",
+          "alt": "1.MD.A.2 teaching slides preview: Worked example: count spaces, not marks",
+          "caption": "Worked example: count spaces, not marks",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18177811/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18177252",
+      "code": "1.NBT.C.6",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoSubtractMultiplesof10Slides1stGradeMath1NBTC677Slides18177252.pdf",
+        "sha256": "2d7d8769215782b3215a72a54ad3be3398d9b4708bd29796341e298c3e6a0640",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 77,
+        "resourceCountSource": "native-listing-description-and-preview-cover"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18177252/preview-03.webp",
+          "alt": "1.NBT.C.6 teaching slides preview: Teaching model: one ten equals ten ones",
+          "caption": "Teaching model: one ten equals ten ones",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18177252/preview-04.webp",
+          "alt": "1.NBT.C.6 teaching slides preview: Worked example: remove tens and write the difference",
+          "caption": "Worked example: remove tens and write the difference",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18177252/preview-05.webp",
+          "alt": "1.NBT.C.6 teaching slides preview: Worked example: connect jumps to one jump",
+          "caption": "Worked example: connect jumps to one jump",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18177252/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18176084",
+      "code": "1.NBT.C.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoAddingWithin100Slides1stGradeMathRegrouping1NBTC418176084.pdf",
+        "sha256": "7e032fc69425a50909f374e5be6950bf0e2f618019fb40a424eae47584b7233b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 92
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18176084/preview-03.webp",
+          "alt": "1.NBT.C.4 teaching slides preview: Teaching model: one ten is ten ones",
+          "caption": "Teaching model: one ten is ten ones",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18176084/preview-04.webp",
+          "alt": "1.NBT.C.4 teaching slides preview: Worked example: trade 10 ones for a ten",
+          "caption": "Worked example: trade 10 ones for a ten",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18176084/preview-05.webp",
+          "alt": "1.NBT.C.4 teaching slides preview: Worked example: jump to the next ten",
+          "caption": "Worked example: jump to the next ten",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18176084/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18162886",
+      "code": "1.NBT.B.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demoComparingTwoDigitNumbersSlides1stGradeMathPowerPoint1NBTB318162886.pdf",
+        "sha256": "401ae6e747032a4756e3951929606c1bb787d3eba8138e02853349bc6ea71bf7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 7,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 64
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18162886/preview-03.webp",
+          "alt": "1.NBT.B.3 teaching slides preview: Teaching model: compare different numbers of tens",
+          "caption": "Teaching model: compare different numbers of tens",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18162886/preview-04.webp",
+          "alt": "1.NBT.B.3 teaching slides preview: Teaching model: equal quantities in different arrangements",
+          "caption": "Teaching model: equal quantities in different arrangements",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18162886/preview-06.webp",
+          "alt": "1.NBT.B.3 teaching slides preview: Worked example: compare ones when tens match",
+          "caption": "Worked example: compare ones when tens match",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18162886/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18595382",
+      "code": "2.NBT.B.5",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeAddSubtractWithin10093TeachingSlides2NBTB518539305.pdf",
+        "sha256": "6d1f5256eb4a19ce1aed70521dfb5a96697f0104d030dd6094637a70b4c609f7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 93
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18539305/preview-02.webp",
+          "alt": "Included resource: 2.NBT.B.5 teaching slides preview: Worked models: add using place value and make a ten",
+          "caption": "Included resource: Worked models: add using place value and make a ten",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18539305/preview-03.webp",
+          "alt": "Included resource: 2.NBT.B.5 teaching slides preview: Worked models: subtract and work with a nearby ten",
+          "caption": "Included resource: Worked models: subtract and work with a nearby ten",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18539305/preview-04.webp",
+          "alt": "Included resource: 2.NBT.B.5 teaching slides preview: Guided model: find a difference and check it",
+          "caption": "Included resource: Guided model: find a difference and check it",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18595382/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18595382",
+        "productId": "18539305",
+        "title": "2nd Grade Add & Subtract Within 100 Teaching Slides | 2.NBT.B.5",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Math-Term-2-Bundle-Computation-Odd-Even-and-Arrays-18595382",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Add-Subtract-Within-100-Teaching-Slides-2NBTB5-18539305",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Add-Subtract-Within-100-93-Teaching-Slides-2-NBT-B-5-18539305",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "6d1f5256eb4a19ce1aed70521dfb5a96697f0104d030dd6094637a70b4c609f7",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18595381",
+      "code": "2.OA.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeAdditionSubtractionWordProblems100TeachingSlides2OAA118523845.pdf",
+        "sha256": "b7f22970a9a6eeea633a6fb421be8106a80eb3929540d1453549e219b9fd16b4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18523845/preview-04.webp",
+          "alt": "Included resource: 2.OA.A.1 teaching slides preview: Worked example: join tens and ones",
+          "caption": "Included resource: Worked example: join tens and ones",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18523845/preview-10.webp",
+          "alt": "Included resource: 2.OA.A.1 teaching slides preview: Worked example: count up to find the gap",
+          "caption": "Included resource: Worked example: count up to find the gap",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 10
+        },
+        {
+          "src": "/assets/product-previews/18523845/preview-11.webp",
+          "alt": "Included resource: 2.OA.A.1 teaching slides preview: Worked example: join two parts first",
+          "caption": "Included resource: Worked example: join two parts first",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18595381/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18595381",
+        "productId": "18523845",
+        "title": "2nd Grade Addition & Subtraction Word Problems Teaching Slides | 2.OA.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Math-Term-1-Bundle-Place-Value-Addition-and-Subtraction-18595381",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Addition-Subtraction-Word-Problems-Teaching-Slides-2OAA1-18523845",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Addition-Subtraction-Word-Problems-100-Teaching-Slides-2-OA-A-1-18523845",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "b7f22970a9a6eeea633a6fb421be8106a80eb3929540d1453549e219b9fd16b4",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18547827",
+      "code": "2.NBT.B.8",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeAddSubtract10or10086MentalMathSlides2NBTB818547777.pdf",
+        "sha256": "2faf52280c1b40d2a0347011ba234cfa2e70b4e6e99b5fc6e42682e98125f590",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 86
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18547777/preview-02.webp",
+          "alt": "Included resource: 2.NBT.B.8 teaching slides preview: Worked models: add 10 across a hundred",
+          "caption": "Included resource: Worked models: add 10 across a hundred",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18547777/preview-03.webp",
+          "alt": "Included resource: 2.NBT.B.8 teaching slides preview: Worked models: add 100 to reach 1,000",
+          "caption": "Included resource: Worked models: add 100 to reach 1,000",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18547777/preview-04.webp",
+          "alt": "Included resource: 2.NBT.B.8 teaching slides preview: Guided model: find the starting number",
+          "caption": "Included resource: Guided model: find the starting number",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18547827/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18547827",
+        "productId": "18547777",
+        "title": "2nd Grade Add & Subtract 10 or 100 Mental Math Slides | 2.NBT.B.8",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Add-Subtract-10-or-100-Bundle-Slides-Worksheets-2NBTB8-18547827",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Add-Subtract-10-or-100-Mental-Math-Slides-2NBTB8-18547777",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Add-Subtract-10-or-100-86-Mental-Math-Slides-2-NBT-B-8-18547777",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "2faf52280c1b40d2a0347011ba234cfa2e70b4e6e99b5fc6e42682e98125f590",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18546926",
+      "code": "2.NBT.B.7",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeAddSubtractWithin1000RegroupingSlides2NBTB718546812.pdf",
+        "sha256": "660cc6df9590d983d17e42f4b5bfe6abf9f506ad7948b0a9da34001781f94431",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 101
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18546812/preview-02.webp",
+          "alt": "Included resource: 2.NBT.B.7 teaching slides preview: Worked models: add with place-value exchanges",
+          "caption": "Included resource: Worked models: add with place-value exchanges",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18546812/preview-03.webp",
+          "alt": "Included resource: 2.NBT.B.7 teaching slides preview: Worked examples: subtract through an empty place",
+          "caption": "Included resource: Worked examples: subtract through an empty place",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18546812/preview-04.webp",
+          "alt": "Included resource: 2.NBT.B.7 teaching slides preview: Guided model: find and check a difference",
+          "caption": "Included resource: Guided model: find and check a difference",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18546926/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18546926",
+        "productId": "18546812",
+        "title": "2nd Grade Add & Subtract Within 1,000 Slides | Regrouping | 2.NBT.B.7",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Add-Subtract-Within-1000-Bundle-Slides-Worksheets-2NBTB7-18546926",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Add-Subtract-Within-1000-Slides-Regrouping-2NBTB7-18546812",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Add-Subtract-Within-1-000-Regrouping-Slides-2-NBT-B-7-18546812",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "660cc6df9590d983d17e42f4b5bfe6abf9f506ad7948b0a9da34001781f94431",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18539371",
+      "code": "2.NBT.B.5",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeAddSubtractWithin10093TeachingSlides2NBTB518539305.pdf",
+        "sha256": "6d1f5256eb4a19ce1aed70521dfb5a96697f0104d030dd6094637a70b4c609f7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 93
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18539305/preview-02.webp",
+          "alt": "Included resource: 2.NBT.B.5 teaching slides preview: Worked models: add using place value and make a ten",
+          "caption": "Included resource: Worked models: add using place value and make a ten",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18539305/preview-03.webp",
+          "alt": "Included resource: 2.NBT.B.5 teaching slides preview: Worked models: subtract and work with a nearby ten",
+          "caption": "Included resource: Worked models: subtract and work with a nearby ten",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18539305/preview-04.webp",
+          "alt": "Included resource: 2.NBT.B.5 teaching slides preview: Guided model: find a difference and check it",
+          "caption": "Included resource: Guided model: find a difference and check it",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18539371/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18539371",
+        "productId": "18539305",
+        "title": "2nd Grade Add & Subtract Within 100 Teaching Slides | 2.NBT.B.5",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Add-Subtract-Within-100-Bundle-Slides-Worksheets-2NBTB5-18539371",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Add-Subtract-Within-100-Teaching-Slides-2NBTB5-18539305",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Add-Subtract-Within-100-93-Teaching-Slides-2-NBT-B-5-18539305",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "6d1f5256eb4a19ce1aed70521dfb5a96697f0104d030dd6094637a70b4c609f7",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18538122",
+      "code": "2.NBT.A.4",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoCompareThreeDigitNumbers2ndGrade76TeachingSlides2NBTA418538087.pdf",
+        "sha256": "b6eb96fd638f511bf5db9fee079c80b9dc91849ca9fdba78afa8370f4bfdca21",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 76
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18538087/preview-02.webp",
+          "alt": "Included resource: 2.NBT.A.4 teaching slides preview: Worked examples: compare using place value",
+          "caption": "Included resource: Worked examples: compare using place value",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18538087/preview-03.webp",
+          "alt": "Included resource: 2.NBT.A.4 teaching slides preview: Worked models: read and write comparison symbols",
+          "caption": "Included resource: Worked models: read and write comparison symbols",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18538087/preview-04.webp",
+          "alt": "Included resource: 2.NBT.A.4 teaching slides preview: Guided model: explain and check a comparison",
+          "caption": "Included resource: Guided model: explain and check a comparison",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18538122/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18538122",
+        "productId": "18538087",
+        "title": "2nd Grade Compare Three-Digit Numbers Teaching Slides | 2.NBT.A.4",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Comparing-3-Digit-Numbers-Bundle-Slides-Worksheets-2NBTA4-18538122",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Compare-Three-Digit-Numbers-Teaching-Slides-2NBTA4-18538087",
+        "nativePreviewRoute": "/Preview/Compare-Three-Digit-Numbers-2nd-Grade-76-Teaching-Slides-2-NBT-A-4-18538087",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "b6eb96fd638f511bf5db9fee079c80b9dc91849ca9fdba78afa8370f4bfdca21",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18537603",
+      "code": "2.NBT.A.3",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoNumberFormsto10002ndGradePlaceValue86Slides2NBTA318537264.pdf",
+        "sha256": "243583a82e18ec9ffcf2be6a83eda0836cccabb5d3fe24b0c51edeae3f72ddbf",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 86
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18537264/preview-02.webp",
+          "alt": "Included resource: 2.NBT.A.3 teaching slides preview: Worked examples: write numbers with digits",
+          "caption": "Included resource: Worked examples: write numbers with digits",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18537264/preview-03.webp",
+          "alt": "Included resource: 2.NBT.A.3 teaching slides preview: Worked models: read and write number names",
+          "caption": "Included resource: Worked models: read and write number names",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18537264/preview-04.webp",
+          "alt": "Included resource: 2.NBT.A.3 teaching slides preview: Guided model: work with expanded form",
+          "caption": "Included resource: Guided model: work with expanded form",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18537603/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18537603",
+        "productId": "18537264",
+        "title": "2nd Grade Place Value Slides | Number Forms to 1,000 | 2.NBT.A.3",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Number-Forms-Bundle-Slides-Worksheets-2NBTA3-18537603",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Place-Value-Slides-Number-Forms-to-1000-2NBTA3-18537264",
+        "nativePreviewRoute": "/Preview/Number-Forms-to-1-000-2nd-Grade-Place-Value-86-Slides-2-NBT-A-3-18537264",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "243583a82e18ec9ffcf2be6a83eda0836cccabb5d3fe24b0c51edeae3f72ddbf",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18535737",
+      "code": "2.NBT.A.2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeCountingto1000SkipCounting75TeachingSlides2NBTA218535555.pdf",
+        "sha256": "c5818f68c4bae2e68038ac5da3b4634cde852d7b12a89f20f2bb88a9f01a72a0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 75
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18535555/preview-02.webp",
+          "alt": "Included resource: 2.NBT.A.2 teaching slides preview: Worked examples: count on by ones",
+          "caption": "Included resource: Worked examples: count on by ones",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18535555/preview-03.webp",
+          "alt": "Included resource: 2.NBT.A.2 teaching slides preview: Worked examples: skip-count by fives and tens",
+          "caption": "Included resource: Worked examples: skip-count by fives and tens",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18535555/preview-04.webp",
+          "alt": "Included resource: 2.NBT.A.2 teaching slides preview: Worked models: hundreds and student reasoning",
+          "caption": "Included resource: Worked models: hundreds and student reasoning",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18535737/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18535737",
+        "productId": "18535555",
+        "title": "2nd Grade Counting to 1,000 & Skip-Counting Teaching Slides | 2.NBT.A.2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Counting-Skip-Counting-Bundle-Slides-Worksheets-2NBTA2-18535737",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Counting-to-1000-Skip-Counting-Teaching-Slides-2NBTA2-18535555",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Counting-to-1-000-Skip-Counting-75-Teaching-Slides-2-NBT-A-2-18535555",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "c5818f68c4bae2e68038ac5da3b4634cde852d7b12a89f20f2bb88a9f01a72a0",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18525752",
+      "code": "2.OA.C.4",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeArraysRepeatedAddition2OAC468TeachingSlides18525705.pdf",
+        "sha256": "a5c62593368face02adb953e01d9817a63aedf3bcb8412d3be93b75c18e198eb",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 15,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 68
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18525705/preview-03.webp",
+          "alt": "Included resource: 2.OA.C.4 teaching slides preview: Visual model: from equal groups to arrays",
+          "caption": "Included resource: Visual model: from equal groups to arrays",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18525705/preview-04.webp",
+          "alt": "Included resource: 2.OA.C.4 teaching slides preview: Worked example: one row and one column",
+          "caption": "Included resource: Worked example: one row and one column",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18525705/preview-06.webp",
+          "alt": "Included resource: 2.OA.C.4 teaching slides preview: Worked example: count tile counters by rows",
+          "caption": "Included resource: Worked example: count tile counters by rows",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18525752/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18525752",
+        "productId": "18525705",
+        "title": "2nd Grade Arrays & Repeated Addition Teaching Slides | 2.OA.C.4",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Arrays-Repeated-Addition-Bundle-Slides-Worksheets-2OAC4-18525752",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Arrays-Repeated-Addition-Teaching-Slides-2OAC4-18525705",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Arrays-Repeated-Addition-2-OA-C-4-68-Teaching-Slides-18525705",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "a5c62593368face02adb953e01d9817a63aedf3bcb8412d3be93b75c18e198eb",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18525443",
+      "code": "2.OA.C.3",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoGrade2OddEvenNumbersTeachingSlides2OAC3142Slides18525380.pdf",
+        "sha256": "68aea1dcbc131a8deef918e35b47674874ca4e2c52c9bc7dc118f1de9cf8075c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 17,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 142,
+        "resourceCountSource": "native-listing-description-and-preview-cover"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18525380/preview-03.webp",
+          "alt": "Included resource: 2.OA.C.3 teaching slides preview: Visual strategy: move counters into pairs",
+          "caption": "Included resource: Visual strategy: move counters into pairs",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18525380/preview-07.webp",
+          "alt": "Included resource: 2.OA.C.3 teaching slides preview: Visual model: count by twos to 20",
+          "caption": "Included resource: Visual model: count by twos to 20",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18525380/preview-13.webp",
+          "alt": "Included resource: 2.OA.C.3 teaching slides preview: Worked example: connect groups to a doubles equation",
+          "caption": "Included resource: Worked example: connect groups to a doubles equation",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 13
+        }
+      ],
+      "detailUrl": "/products/tpt-18525443/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18525443",
+        "productId": "18525380",
+        "title": "2nd Grade Odd & Even Numbers Teaching Slides | 2.OA.C.3",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Odd-Even-Numbers-Bundle-Slides-Worksheets-Test-2OAC3-18525443",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Odd-Even-Numbers-Teaching-Slides-2OAC3-18525380",
+        "nativePreviewRoute": "/Preview/Grade-2-Odd-Even-Numbers-Teaching-Slides-2-OA-C-3-142-Slides-18525380",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "68aea1dcbc131a8deef918e35b47674874ca4e2c52c9bc7dc118f1de9cf8075c",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18525154",
+      "code": "2.OA.B.2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeAdditionSubtractionWithin20109TeachingSlides2OAB218524943.pdf",
+        "sha256": "11faffdf1bab8160a816a28c02cb43e1902569954f5e713f6f3a54d2a10cc4a5",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 109
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18524943/preview-04.webp",
+          "alt": "Included resource: 2.OA.B.2 teaching slides preview: Worked example: count on from the larger addend",
+          "caption": "Included resource: Worked example: count on from the larger addend",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18524943/preview-07.webp",
+          "alt": "Included resource: 2.OA.B.2 teaching slides preview: Worked model: use nearby doubles",
+          "caption": "Included resource: Worked model: use nearby doubles",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/18524943/preview-08.webp",
+          "alt": "Included resource: 2.OA.B.2 teaching slides preview: Visual model: make ten to add",
+          "caption": "Included resource: Visual model: make ten to add",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18525154/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18525154",
+        "productId": "18524943",
+        "title": "2nd Grade Addition & Subtraction Within 20 Teaching Slides | 2.OA.B.2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Add-Subtract-Within-20-Bundle-Slides-Worksheets-2OAB2-18525154",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Addition-Subtraction-Within-20-Teaching-Slides-2OAB2-18524943",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Addition-Subtraction-Within-20-109-Teaching-Slides-2-OA-B-2-18524943",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "11faffdf1bab8160a816a28c02cb43e1902569954f5e713f6f3a54d2a10cc4a5",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18524085",
+      "code": "2.OA.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeAdditionSubtractionWordProblems100TeachingSlides2OAA118523845.pdf",
+        "sha256": "b7f22970a9a6eeea633a6fb421be8106a80eb3929540d1453549e219b9fd16b4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18523845/preview-04.webp",
+          "alt": "Included resource: 2.OA.A.1 teaching slides preview: Worked example: join tens and ones",
+          "caption": "Included resource: Worked example: join tens and ones",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18523845/preview-10.webp",
+          "alt": "Included resource: 2.OA.A.1 teaching slides preview: Worked example: count up to find the gap",
+          "caption": "Included resource: Worked example: count up to find the gap",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 10
+        },
+        {
+          "src": "/assets/product-previews/18523845/preview-11.webp",
+          "alt": "Included resource: 2.OA.A.1 teaching slides preview: Worked example: join two parts first",
+          "caption": "Included resource: Worked example: join two parts first",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18524085/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18524085",
+        "productId": "18523845",
+        "title": "2nd Grade Addition & Subtraction Word Problems Teaching Slides | 2.OA.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Word-Problems-Bundle-Slides-Worksheets-Test-2OAA1-18524085",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Addition-Subtraction-Word-Problems-Teaching-Slides-2OAA1-18523845",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Addition-Subtraction-Word-Problems-100-Teaching-Slides-2-OA-A-1-18523845",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "b7f22970a9a6eeea633a6fb421be8106a80eb3929540d1453549e219b9fd16b4",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18502566",
+      "code": "1.MD.C.4",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo1stGradeGraphingDataMathSlidesPictureGraphs1MDC418179192.pdf",
+        "sha256": "f7b67315acc6e20e9a5747d89a4a72296b389749866bb593c3e090100a30e686",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 97
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18179192/preview-03.webp",
+          "alt": "Included resource: 1.MD.C.4 teaching slides preview: Worked example: sort cards into shape groups",
+          "caption": "Included resource: Worked example: sort cards into shape groups",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18179192/preview-04.webp",
+          "alt": "Included resource: 1.MD.C.4 teaching slides preview: Worked model: add rows of data",
+          "caption": "Included resource: Worked model: add rows of data",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18179192/preview-05.webp",
+          "alt": "Included resource: 1.MD.C.4 teaching slides preview: Worked model: changing graph direction preserves counts",
+          "caption": "Included resource: Worked model: changing graph direction preserves counts",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18502566/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18502566",
+        "productId": "18179192",
+        "title": "1st Grade Graphing & Data Math Slides | Picture Graphs | 1.MD.C.4",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Math-Term-4-Bundle-Time-Data-Shapes-Equal-Shares-18502566",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Graphing-Data-Math-Slides-Picture-Graphs-1MDC4-18179192",
+        "nativePreviewRoute": "/Preview/1st-Grade-Graphing-Data-Math-Slides-Picture-Graphs-1-MD-C-4-18179192",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "f7b67315acc6e20e9a5747d89a4a72296b389749866bb593c3e090100a30e686",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18502558",
+      "code": "1.MD.A.2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoNonstandardMeasurementGrade1MathSlidesEqualUnits1MDA218177811.pdf",
+        "sha256": "7cd2854c456c16ff5a9c93fbc0d2b03fd965593b4c122fd2197edbd29506314f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 110
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18177811/preview-03.webp",
+          "alt": "Included resource: 1.MD.A.2 teaching slides preview: Teaching model: measure end-to-end",
+          "caption": "Included resource: Teaching model: measure end-to-end",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18177811/preview-04.webp",
+          "alt": "Included resource: 1.MD.A.2 teaching slides preview: Worked example: stop at the other endpoint",
+          "caption": "Included resource: Worked example: stop at the other endpoint",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18177811/preview-06.webp",
+          "alt": "Included resource: 1.MD.A.2 teaching slides preview: Worked example: count spaces, not marks",
+          "caption": "Included resource: Worked example: count spaces, not marks",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18502558/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18502558",
+        "productId": "18177811",
+        "title": "1st Grade Nonstandard Measurement Slides | Equal Units | 1.MD.A.2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Math-Term-3-Bundle-Two-Digit-Numbers-Measurement-18502558",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Nonstandard-Measurement-Slides-Equal-Units-1MDA2-18177811",
+        "nativePreviewRoute": "/Preview/Nonstandard-Measurement-Grade-1-Math-Slides-Equal-Units-1-MD-A-2-18177811",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "7cd2854c456c16ff5a9c93fbc0d2b03fd965593b4c122fd2197edbd29506314f",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18502553",
+      "code": "1.OA.D.7",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo1stGradeEqualSignTrueorFalseEquations87TeachingSlides1OAD718500784.pdf",
+        "sha256": "08b90ca7d9e08f71c45761a3fb80e59fe19272f7cac6f470538f3495130e38f5",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 87
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18500784/preview-02.webp",
+          "alt": "Included resource: 1.OA.D.7 teaching slides preview: Teaching model: equal means the same value",
+          "caption": "Included resource: Teaching model: equal means the same value",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18500784/preview-05.webp",
+          "alt": "Included resource: 1.OA.D.7 teaching slides preview: Worked example: compare two addition expressions",
+          "caption": "Included resource: Worked example: compare two addition expressions",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18500784/preview-09.webp",
+          "alt": "Included resource: 1.OA.D.7 teaching slides preview: Worked model: repair a false equation",
+          "caption": "Included resource: Worked model: repair a false equation",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18502553/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18502553",
+        "productId": "18500784",
+        "title": "1st Grade Equal Sign & True or False Equations Teaching Slides | 1.OA.D.7",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Math-Term-2-Bundle-Addition-Subtraction-Equations-18502553",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Equal-Sign-True-or-False-Equations-Teaching-Slides-1OAD7-18500784",
+        "nativePreviewRoute": "/Preview/1st-Grade-Equal-Sign-True-or-False-Equations-87-Teaching-Slides-1-OA-D-7-18500784",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "08b90ca7d9e08f71c45761a3fb80e59fe19272f7cac6f470538f3495130e38f5",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18501677",
+      "code": "1.OA.D.8",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo1stGradeMissingNumbersinEquations95TeachingSlides1OAD818501482.pdf",
+        "sha256": "d1e49b706530096e9d80f4711bd57a8f6ef45ee22f6e6d26ce678b51e59e6615",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 95
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18501482/preview-02.webp",
+          "alt": "Included resource: 1.OA.D.8 teaching slides preview: Teaching model: join parts to find the whole",
+          "caption": "Included resource: Teaching model: join parts to find the whole",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18501482/preview-05.webp",
+          "alt": "Included resource: 1.OA.D.8 teaching slides preview: Teaching model: why counting on finds the gap",
+          "caption": "Included resource: Teaching model: why counting on finds the gap",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18501482/preview-07.webp",
+          "alt": "Included resource: 1.OA.D.8 teaching slides preview: Teaching model: why helper subtraction works",
+          "caption": "Included resource: Teaching model: why helper subtraction works",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18501677/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18501677",
+        "productId": "18501482",
+        "title": "1st Grade Missing Numbers in Equations Teaching Slides | 1.OA.D.8",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Missing-Numbers-Bundle-Slides-Worksheets-1OAD8-18501677",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Missing-Numbers-in-Equations-Teaching-Slides-1OAD8-18501482",
+        "nativePreviewRoute": "/Preview/1st-Grade-Missing-Numbers-in-Equations-95-Teaching-Slides-1-OA-D-8-18501482",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "d1e49b706530096e9d80f4711bd57a8f6ef45ee22f6e6d26ce678b51e59e6615",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18500859",
+      "code": "1.OA.D.7",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo1stGradeEqualSignTrueorFalseEquations87TeachingSlides1OAD718500784.pdf",
+        "sha256": "08b90ca7d9e08f71c45761a3fb80e59fe19272f7cac6f470538f3495130e38f5",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 87
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18500784/preview-02.webp",
+          "alt": "Included resource: 1.OA.D.7 teaching slides preview: Teaching model: equal means the same value",
+          "caption": "Included resource: Teaching model: equal means the same value",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18500784/preview-05.webp",
+          "alt": "Included resource: 1.OA.D.7 teaching slides preview: Worked example: compare two addition expressions",
+          "caption": "Included resource: Worked example: compare two addition expressions",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18500784/preview-09.webp",
+          "alt": "Included resource: 1.OA.D.7 teaching slides preview: Worked model: repair a false equation",
+          "caption": "Included resource: Worked model: repair a false equation",
+          "width": 1200,
+          "height": 780,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18500859/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18500859",
+        "productId": "18500784",
+        "title": "1st Grade Equal Sign & True or False Equations Teaching Slides | 1.OA.D.7",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Equal-Sign-Bundle-Slides-Worksheets-1OAD7-18500859",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Equal-Sign-True-or-False-Equations-Teaching-Slides-1OAD7-18500784",
+        "nativePreviewRoute": "/Preview/1st-Grade-Equal-Sign-True-or-False-Equations-87-Teaching-Slides-1-OA-D-7-18500784",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "08b90ca7d9e08f71c45761a3fb80e59fe19272f7cac6f470538f3495130e38f5",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18487287",
+      "code": "1.OA.C.5",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo1stGradeCountingOnBack86TeachingSlides1OAC518487230.pdf",
+        "sha256": "58d07716f3eb13308e69a32b8947a1a36def3a7ff9d52d7ea285cf90215d62d0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 86
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18487230/preview-02.webp",
+          "alt": "Included resource: 1.OA.C.5 teaching slides preview: Worked example: connect counters, jumps and total",
+          "caption": "Included resource: Worked example: connect counters, jumps and total",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18487230/preview-03.webp",
+          "alt": "Included resource: 1.OA.C.5 teaching slides preview: Worked example: count back to zero",
+          "caption": "Included resource: Worked example: count back to zero",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18487230/preview-05.webp",
+          "alt": "Included resource: 1.OA.C.5 teaching slides preview: Worked example: count back through ten",
+          "caption": "Included resource: Worked example: count back through ten",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18487287/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18487287",
+        "productId": "18487230",
+        "title": "1st Grade Counting On & Back Teaching Slides | 1.OA.C.5",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Counting-On-Back-Bundle-Slides-Worksheets-1OAC5-18487287",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Counting-On-Back-Teaching-Slides-1OAC5-18487230",
+        "nativePreviewRoute": "/Preview/1st-Grade-Counting-On-Back-86-Teaching-Slides-1-OA-C-5-18487230",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "58d07716f3eb13308e69a32b8947a1a36def3a7ff9d52d7ea285cf90215d62d0",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18191587",
+      "code": "1.MD.C.4",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo1stGradeGraphingDataMathSlidesPictureGraphs1MDC418179192.pdf",
+        "sha256": "f7b67315acc6e20e9a5747d89a4a72296b389749866bb593c3e090100a30e686",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 97
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18179192/preview-03.webp",
+          "alt": "Included resource: 1.MD.C.4 teaching slides preview: Worked example: sort cards into shape groups",
+          "caption": "Included resource: Worked example: sort cards into shape groups",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18179192/preview-04.webp",
+          "alt": "Included resource: 1.MD.C.4 teaching slides preview: Worked model: add rows of data",
+          "caption": "Included resource: Worked model: add rows of data",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18179192/preview-05.webp",
+          "alt": "Included resource: 1.MD.C.4 teaching slides preview: Worked model: changing graph direction preserves counts",
+          "caption": "Included resource: Worked model: changing graph direction preserves counts",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18191587/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18191587",
+        "productId": "18179192",
+        "title": "1st Grade Graphing & Data Math Slides | Picture Graphs | 1.MD.C.4",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Graphing-Data-Grade-1-Bundle-1MDC4-18191587",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Graphing-Data-Math-Slides-Picture-Graphs-1MDC4-18179192",
+        "nativePreviewRoute": "/Preview/1st-Grade-Graphing-Data-Math-Slides-Picture-Graphs-1-MD-C-4-18179192",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "f7b67315acc6e20e9a5747d89a4a72296b389749866bb593c3e090100a30e686",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18191569",
+      "code": "1.MD.B.3",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoTellingTimetotheHourHalfHour1stGradeMathSlides1MDB318178153.pdf",
+        "sha256": "712a844670327a73946717f7d36bfeb3223f36f802d730dcf2033bb3e45691c2",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 96
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18178153/preview-03.webp",
+          "alt": "Included resource: 1.MD.B.3 teaching slides preview: Teaching model: the short hand shows the hour",
+          "caption": "Included resource: Teaching model: the short hand shows the hour",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18178153/preview-04.webp",
+          "alt": "Included resource: 1.MD.B.3 teaching slides preview: Worked example: say and write the time",
+          "caption": "Included resource: Worked example: say and write the time",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18178153/preview-05.webp",
+          "alt": "Included resource: 1.MD.B.3 teaching slides preview: Teaching model: both hands move to half past",
+          "caption": "Included resource: Teaching model: both hands move to half past",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18191569/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18191569",
+        "productId": "18178153",
+        "title": "1st Grade Telling Time Slides | Hour & Half Hour | 1.MD.B.3",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Telling-Time-to-Hour-Half-Hour-Grade-1-Bundle-1MDB3-18191569",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Telling-Time-Slides-Hour-Half-Hour-1MDB3-18178153",
+        "nativePreviewRoute": "/Preview/Telling-Time-to-the-Hour-Half-Hour-1st-Grade-Math-Slides-1-MD-B-3-18178153",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "712a844670327a73946717f7d36bfeb3223f36f802d730dcf2033bb3e45691c2",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18191562",
+      "code": "1.G.A.3",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo1stGradeHalvesandFourthsTeachingSlidesEqualShares1GA318190859.pdf",
+        "sha256": "e83bee7cabfa64e3f679bf395b92b8b824cae7a45425e72d76d2ebcb1f9e8390",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18190859/preview-03.webp",
+          "alt": "Included resource: 1.G.A.3 teaching slides preview: Visual model: name a half",
+          "caption": "Included resource: Visual model: name a half",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18190859/preview-05.webp",
+          "alt": "Included resource: 1.G.A.3 teaching slides preview: Worked model: two ways to make halves",
+          "caption": "Included resource: Worked model: two ways to make halves",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18190859/preview-06.webp",
+          "alt": "Included resource: 1.G.A.3 teaching slides preview: Visual model: compare equal shares",
+          "caption": "Included resource: Visual model: compare equal shares",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18191562/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18191562",
+        "productId": "18190859",
+        "title": "1st Grade Halves and Fourths Teaching Slides | Equal Shares | 1.G.A.3",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Halves-and-Fourths-Grade-1-Bundle-1GA3-18191562",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Halves-and-Fourths-Teaching-Slides-Equal-Shares-1GA3-18190859",
+        "nativePreviewRoute": "/Preview/1st-Grade-Halves-and-Fourths-Teaching-Slides-Equal-Shares-1-G-A-3-18190859",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "e83bee7cabfa64e3f679bf395b92b8b824cae7a45425e72d76d2ebcb1f9e8390",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18191553",
+      "code": "1.G.A.2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo1stGradeComposingShapesTeachingSlides2D3DGeometry1GA218190562.pdf",
+        "sha256": "719a11329bf6b77c4d61c3c158c72d65a1e2e5d013166cdd6e3f77155a2a6096",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 96
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18190562/preview-03.webp",
+          "alt": "Included resource: 1.G.A.2 teaching slides preview: Teaching model: trace the outside",
+          "caption": "Included resource: Teaching model: trace the outside",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18190562/preview-05.webp",
+          "alt": "Included resource: 1.G.A.2 teaching slides preview: Teaching model: same units, new outside",
+          "caption": "Included resource: Teaching model: same units, new outside",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18190562/preview-07.webp",
+          "alt": "Included resource: 1.G.A.2 teaching slides preview: Worked example: build with solids",
+          "caption": "Included resource: Worked example: build with solids",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18191553/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18191553",
+        "productId": "18190562",
+        "title": "1st Grade Composing Shapes Teaching Slides | 2D & 3D Geometry | 1.G.A.2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Composing-2D-3D-Shapes-Grade-1-Bundle-1GA2-18191553",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Composing-Shapes-Teaching-Slides-2D-3D-Geometry-1GA2-18190562",
+        "nativePreviewRoute": "/Preview/1st-Grade-Composing-Shapes-Teaching-Slides-2D-3D-Geometry-1-G-A-2-18190562",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "719a11329bf6b77c4d61c3c158c72d65a1e2e5d013166cdd6e3f77155a2a6096",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18191542",
+      "code": "1.G.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo1stGradeShapeAttributesWorksheets1GA175Questions18177606.pdf",
+        "sha256": "aa330fa220d9c54811a3d55527c8d42a26d010bb8f981e12ce017ebb9ae1828a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 55
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18177606/preview-02.webp",
+          "alt": "Included resource: 1.G.A.1 resource preview: Worked examples: identify shapes from their defining attributes",
+          "caption": "Included resource: Worked examples: identify shapes from their defining attributes",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18177606/preview-03.webp",
+          "alt": "Included resource: 1.G.A.1 resource preview: Compare shape attributes and identify non-defining features",
+          "caption": "Included resource: Compare shape attributes and identify non-defining features",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18177606/preview-04.webp",
+          "alt": "Included resource: 1.G.A.1 resource preview: Draw and build shapes with the specified attributes",
+          "caption": "Included resource: Draw and build shapes with the specified attributes",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18191542/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18191542",
+        "productId": "18177606",
+        "title": "1st Grade Shape Attributes Worksheets | 1.G.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Shape-Attributes-Grade-1-Bundle-1GA1-18191542",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Shape-Attributes-Worksheets-1GA1-18177606",
+        "nativePreviewRoute": "/Preview/1st-Grade-Shape-Attributes-Worksheets-1-G-A-1-75-Questions-18177606",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "aa330fa220d9c54811a3d55527c8d42a26d010bb8f981e12ce017ebb9ae1828a",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18191529",
+      "code": "1.OA.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo1stGradeAdditionSubtractionWordProblemWorksheets1OAA1601518161939.pdf",
+        "sha256": "79e95ee1ea3f6abfb767bf57fad9fcbcdffccde601bef0c242f5e509eb418b05",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 7,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 41
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18161939/preview-02-worked.webp",
+          "alt": "Included resource: 1.OA.A.1 resource preview: Worked story model: join groups to find a total",
+          "caption": "Included resource: Worked story model: join groups to find a total (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 480,
+          "sourcePage": 2,
+          "sourcePanel": "worked",
+          "sourceCropRect": [
+            42,
+            216,
+            570,
+            401
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18161939/preview-02-guided.webp",
+          "alt": "Included resource: 1.OA.A.1 resource preview: Guided try: find the missing change",
+          "caption": "Included resource: Guided try: find the missing change (sample panel from preview page 2)",
+          "width": 1201,
+          "height": 359,
+          "sourcePage": 2,
+          "sourcePanel": "guided",
+          "sourceCropRect": [
+            42,
+            416,
+            570,
+            548
+          ]
+        },
+        {
+          "src": "/assets/product-previews/18161939/preview-03.webp",
+          "alt": "Included resource: 1.OA.A.1 resource preview: Practise addition and subtraction with bar models",
+          "caption": "Included resource: Practise addition and subtraction with bar models",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        }
+      ],
+      "detailUrl": "/products/tpt-18191529/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18191529",
+        "productId": "18161939",
+        "title": "1st Grade Addition & Subtraction Word Problem Worksheets | 1.OA.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Addition-Subtraction-Word-Problems-Grade-1-Bundle-1OAA1-18191529",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Addition-Subtraction-Word-Problem-Worksheets-1OAA1-18161939",
+        "nativePreviewRoute": "/Preview/1st-Grade-Addition-Subtraction-Word-Problem-Worksheets-1-OA-A-1-60-15-18161939",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "79e95ee1ea3f6abfb767bf57fad9fcbcdffccde601bef0c242f5e509eb418b05",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18178051",
+      "code": "1.MD.A.2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoNonstandardMeasurementGrade1MathSlidesEqualUnits1MDA218177811.pdf",
+        "sha256": "7cd2854c456c16ff5a9c93fbc0d2b03fd965593b4c122fd2197edbd29506314f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 110
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18177811/preview-03.webp",
+          "alt": "Included resource: 1.MD.A.2 teaching slides preview: Teaching model: measure end-to-end",
+          "caption": "Included resource: Teaching model: measure end-to-end",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18177811/preview-04.webp",
+          "alt": "Included resource: 1.MD.A.2 teaching slides preview: Worked example: stop at the other endpoint",
+          "caption": "Included resource: Worked example: stop at the other endpoint",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18177811/preview-06.webp",
+          "alt": "Included resource: 1.MD.A.2 teaching slides preview: Worked example: count spaces, not marks",
+          "caption": "Included resource: Worked example: count spaces, not marks",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18178051/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18178051",
+        "productId": "18177811",
+        "title": "1st Grade Nonstandard Measurement Slides | Equal Units | 1.MD.A.2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Nonstandard-Measurement-Bundle-Grade-1-Slides-Worksheets-1MDA2-18178051",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Nonstandard-Measurement-Slides-Equal-Units-1MDA2-18177811",
+        "nativePreviewRoute": "/Preview/Nonstandard-Measurement-Grade-1-Math-Slides-Equal-Units-1-MD-A-2-18177811",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "7cd2854c456c16ff5a9c93fbc0d2b03fd965593b4c122fd2197edbd29506314f",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18178024",
+      "code": "1.NBT.C.6",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoSubtractMultiplesof10Slides1stGradeMath1NBTC677Slides18177252.pdf",
+        "sha256": "2d7d8769215782b3215a72a54ad3be3398d9b4708bd29796341e298c3e6a0640",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 77,
+        "resourceCountSource": "native-listing-description-and-preview-cover"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18177252/preview-03.webp",
+          "alt": "Included resource: 1.NBT.C.6 teaching slides preview: Teaching model: one ten equals ten ones",
+          "caption": "Included resource: Teaching model: one ten equals ten ones",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18177252/preview-04.webp",
+          "alt": "Included resource: 1.NBT.C.6 teaching slides preview: Worked example: remove tens and write the difference",
+          "caption": "Included resource: Worked example: remove tens and write the difference",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18177252/preview-05.webp",
+          "alt": "Included resource: 1.NBT.C.6 teaching slides preview: Worked example: connect jumps to one jump",
+          "caption": "Included resource: Worked example: connect jumps to one jump",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18178024/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18178024",
+        "productId": "18177252",
+        "title": "1st Grade Subtract Multiples of 10 Slides | 1.NBT.C.6",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Subtracting-Multiples-of-10-Bundle-Grade-1-Slides-Worksheets-1NBTC6-18178024",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Subtract-Multiples-of-10-Slides-1NBTC6-18177252",
+        "nativePreviewRoute": "/Preview/Subtract-Multiples-of-10-Slides-1st-Grade-Math-1-NBT-C-6-77-Slides-18177252",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "2d7d8769215782b3215a72a54ad3be3398d9b4708bd29796341e298c3e6a0640",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18178003",
+      "code": "1.NBT.C.4",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoAddingWithin100Slides1stGradeMathRegrouping1NBTC418176084.pdf",
+        "sha256": "7e032fc69425a50909f374e5be6950bf0e2f618019fb40a424eae47584b7233b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 92
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18176084/preview-03.webp",
+          "alt": "Included resource: 1.NBT.C.4 teaching slides preview: Teaching model: one ten is ten ones",
+          "caption": "Included resource: Teaching model: one ten is ten ones",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18176084/preview-04.webp",
+          "alt": "Included resource: 1.NBT.C.4 teaching slides preview: Worked example: trade 10 ones for a ten",
+          "caption": "Included resource: Worked example: trade 10 ones for a ten",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18176084/preview-05.webp",
+          "alt": "Included resource: 1.NBT.C.4 teaching slides preview: Worked example: jump to the next ten",
+          "caption": "Included resource: Worked example: jump to the next ten",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18178003/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18178003",
+        "productId": "18176084",
+        "title": "1st Grade Adding Within 100 Slides | Regrouping | 1.NBT.C.4",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Adding-Within-100-Bundle-Grade-1-Slides-Worksheets-1NBTC4-18178003",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Adding-Within-100-Slides-Regrouping-1NBTC4-18176084",
+        "nativePreviewRoute": "/Preview/Adding-Within-100-Slides-1st-Grade-Math-Regrouping-1-NBT-C-4-18176084",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "7e032fc69425a50909f374e5be6950bf0e2f618019fb40a424eae47584b7233b",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18171321",
+      "code": "1.NBT.B.3",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoComparingTwoDigitNumbersSlides1stGradeMathPowerPoint1NBTB318162886.pdf",
+        "sha256": "401ae6e747032a4756e3951929606c1bb787d3eba8138e02853349bc6ea71bf7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 7,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 64
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18162886/preview-03.webp",
+          "alt": "Included resource: 1.NBT.B.3 teaching slides preview: Teaching model: compare different numbers of tens",
+          "caption": "Included resource: Teaching model: compare different numbers of tens",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18162886/preview-04.webp",
+          "alt": "Included resource: 1.NBT.B.3 teaching slides preview: Teaching model: equal quantities in different arrangements",
+          "caption": "Included resource: Teaching model: equal quantities in different arrangements",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18162886/preview-06.webp",
+          "alt": "Included resource: 1.NBT.B.3 teaching slides preview: Worked example: compare ones when tens match",
+          "caption": "Included resource: Worked example: compare ones when tens match",
+          "width": 1200,
+          "height": 1200,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18171321/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18171321",
+        "productId": "18162886",
+        "title": "1st Grade Comparing Two-Digit Numbers Slides | 1.NBT.B.3",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Comparing-Two-Digit-Numbers-Bundle-1st-Grade-Slides-Worksheets-1NBTB3-18171321",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Comparing-Two-Digit-Numbers-Slides-1NBTB3-18162886",
+        "nativePreviewRoute": "/Preview/Comparing-Two-Digit-Numbers-Slides-1st-Grade-Math-PowerPoint-1-NBT-B-3-18162886",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "401ae6e747032a4756e3951929606c1bb787d3eba8138e02853349bc6ea71bf7",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18068796",
+      "code": "K.CC.C.6",
+      "format": "bundle",
+      "source": {
+        "fileName": "Current TpT preview for 18046725.pdf",
+        "sha256": "00a788982a1b21137a124bd8ea36adbd33be3bdab8fa4b19227b3bde0e707780",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 12,
+        "reviewedAt": "2026-12-28",
+        "resourcePageCount": 53,
+        "sellerProductId": "18046725"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18046725/preview-02.webp",
+          "alt": "Included resource: K.CC.C.6 worksheet preview: Compare groups by matching one-to-one",
+          "caption": "Included resource: Compare groups by matching one-to-one",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18046725/preview-03.webp",
+          "alt": "Included resource: K.CC.C.6 worksheet preview: Practice matching and comparing groups",
+          "caption": "Included resource: Practice matching and comparing groups",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18046725/preview-10.webp",
+          "alt": "Included resource: K.CC.C.6 worksheet preview: Practice comparing groups by counting",
+          "caption": "Included resource: Practice comparing groups by counting",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-18068796/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18068796",
+        "productId": "18046725",
+        "title": "Kindergarten Comparing Groups Within 10 Worksheets | K.CC.C.6",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Comparing-Groups-Numbers-Worksheets-Bundle-KCCC67-18068796",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Comparing-Groups-Within-10-Worksheets-KCCC6-18046725",
+        "nativePreviewRoute": "/Preview/Kindergarten-Comparing-Groups-Within-10-Worksheets-K-CC-C-6-18046725",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "00a788982a1b21137a124bd8ea36adbd33be3bdab8fa4b19227b3bde0e707780",
+        "verifiedAt": "2026-12-31"
+      }
     }
   ]
 }
