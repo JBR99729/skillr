@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-30",
-  "expectedCount": 1691,
+  "expectedCount": 1698,
   "pages": 1,
-  "source": "Prior reconciled inventory plus eleven exact active native listings identified by the current 30 December Most Recent storefront; storefront reported 1691.",
+  "source": "Prior reconciled inventory plus eighteen exact active native listings identified by the current 30 December Most Recent storefront; storefront reported 1698.",
   "priorSnapshot": "tpt-observed-store-20261229.json",
   "duplicateListings": {},
   "products": [
@@ -21479,9 +21479,86 @@
       "isBundle": false,
       "description": "Observe, test, record and sort everyday materials by their properties with 49 illustrated teaching slides and a class investigation.",
       "text": "2nd Grade Properties of Materials PowerPoint Slides | NGSS 2-PS1-1\nObserve, test, record and sort everyday materials by their properties with 49 illustrated teaching slides and a class investigation."
+    },
+    {
+      "productId": "19036439",
+      "title": "9th Grade Systems of Equations Slides | Why Elimination Works | HSA-REI.C.5",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Systems-of-Equations-Slides-Why-Elimination-Works-HSA-REIC5-19036439",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Systems-of-Equations-Slides-Why-Elimination-Works-HSA-REI-C-5-19036439-1798584826/original-19036439-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": false,
+      "description": "Explain why elimination works with 83 Algebra I teaching slides, reversible equation replacements, worked models and guided practice.",
+      "text": "9th Grade Systems of Equations Slides | Why Elimination Works | HSA-REI.C.5\nExplain why elimination works with 83 Algebra I teaching slides, reversible equation replacements, worked models and guided practice."
+    },
+    {
+      "productId": "19037124",
+      "title": "9th Grade Equivalent Systems Bundle | Why Elimination Works | HSA-REI.C.5",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Equivalent-Systems-Bundle-Why-Elimination-Works-HSA-REIC5-19037124",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equivalent-Systems-Bundle-Why-Elimination-Works-HSA-REI-C-5-19037124-1798591202/original-19037124-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": true,
+      "description": "Teach why elimination works with 83 PowerPoint slides and 83 printable pages of worked models, practice and assessment.",
+      "text": "9th Grade Equivalent Systems Bundle | Why Elimination Works | HSA-REI.C.5\nTeach why elimination works with 83 PowerPoint slides and 83 printable pages of worked models, practice and assessment."
+    },
+    {
+      "productId": "19036992",
+      "title": "2nd Grade Choosing Materials for a Job Science Slides | 2-PS1-2",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Choosing-Materials-for-a-Job-Science-Slides-2-PS1-2-19036992",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Choosing-Materials-for-a-Job-Science-Slides-2-PS1-2-19036992-1798589737/original-19036992-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": false,
+      "description": "Read test results and choose materials for a job with 93 teaching slides, worked examples and a hands-on investigation.",
+      "text": "2nd Grade Choosing Materials for a Job Science Slides | 2-PS1-2\nRead test results and choose materials for a job with 93 teaching slides, worked examples and a hands-on investigation."
+    },
+    {
+      "productId": "19037069",
+      "title": "2nd Grade Materials Testing Worksheets | Choosing Materials for a Job | 2-PS1-2",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Materials-Testing-Worksheets-Choosing-Materials-for-a-Job-2-PS1-2-19037069",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Materials-Testing-Worksheets-Choosing-Materials-for-a-Job-2-PS1-2-19037069-1798591502/original-19037069-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": false,
+      "description": "Compare material test results and choose materials for a job with 29 printable pages, guided practice and an investigation.",
+      "text": "2nd Grade Materials Testing Worksheets | Choosing Materials for a Job | 2-PS1-2\nCompare material test results and choose materials for a job with 29 printable pages, guided practice and an investigation."
+    },
+    {
+      "productId": "19037103",
+      "title": "2nd Grade Choosing Materials for a Job Bundle | Slides & Worksheets | 2-PS1-2",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Choosing-Materials-for-a-Job-Bundle-Slides-Worksheets-2-PS1-2-19037103",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Choosing-Materials-for-a-Job-Bundle-Slides-Worksheets-2-PS1-2-19037103-1798591147/original-19037103-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": true,
+      "description": "Pair 93 science teaching slides and 29 printable worksheet pages to compare material-test results and choose materials for a job.",
+      "text": "2nd Grade Choosing Materials for a Job Bundle | Slides & Worksheets | 2-PS1-2\nPair 93 science teaching slides and 29 printable worksheet pages to compare material-test results and choose materials for a job."
+    },
+    {
+      "productId": "19036493",
+      "title": "2nd Grade Properties of Materials Worksheets | 2-PS1-1",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Properties-of-Materials-Worksheets-2-PS1-1-19036493",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Properties-of-Materials-Worksheets-2-PS1-1-19036493-1798585197/original-19036493-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": false,
+      "description": "Observe, test, record and sort material properties using 29 printable science pages, teacher guidance and a class investigation.",
+      "text": "2nd Grade Properties of Materials Worksheets | 2-PS1-1\nObserve, test, record and sort material properties using 29 printable science pages, teacher guidance and a class investigation."
+    },
+    {
+      "productId": "19036527",
+      "title": "2nd Grade Properties of Materials Bundle | Slides & Worksheets | 2-PS1-1",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Properties-of-Materials-Bundle-Slides-Worksheets-2-PS1-1-19036527",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Properties-of-Materials-Bundle-Slides-Worksheets-2-PS1-1-19036527-1798585597/original-19036527-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": true,
+      "description": "Teach, practise and investigate material properties with 49 teaching slides and 29 printable pages aligned to NGSS 2-PS1-1.",
+      "text": "2nd Grade Properties of Materials Bundle | Slides & Worksheets | 2-PS1-1\nTeach, practise and investigate material properties with 49 teaching slides and 29 printable pages aligned to NGSS 2-PS1-1."
     }
   ],
-  "storefrontReportedCount": 1691,
+  "storefrontReportedCount": 1698,
   "previousSnapshot": "data/tpt-observed-store-20261229.json",
   "pendingReview": []
 }
