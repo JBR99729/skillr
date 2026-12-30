@@ -23839,12 +23839,60 @@
     ],
     "usGrade": "1",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 81,
+      "pages": 41
     },
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Grade 1 Tens and Ones Bundle | SkillrHub",
-    "metaDescription": "Grade 1. Build place-value understanding with matching teaching and printable practice."
+    "metaDescription": "Grade 1. Build place-value understanding with matching teaching and printable practice.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18171324",
+      "productId": "18162602",
+      "title": "1st Grade Tens and Ones Teaching Slides | Place Value | 1.NBT.B.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Tens-and-Ones-Bundle-1st-Grade-Place-Value-Slides-Worksheets-1NBTB2-18171324",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Tens-and-Ones-Teaching-Slides-Place-Value-1NBTB2-18162602",
+      "nativePreviewRoute": "/Preview/Tens-and-Ones-Teaching-Slides-1st-Grade-Place-Value-PowerPoint-1-NBT-B-2-18162602",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "66191cad397c5eff8db5c4e6249eeb8b75515bd5221a90c76b0b08b540de0c9f",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoTensandOnesTeachingSlides1stGradePlaceValuePowerPoint1NBTB218162602.pdf",
+      "sha256": "66191cad397c5eff8db5c4e6249eeb8b75515bd5221a90c76b0b08b540de0c9f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 81
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18162602/preview-03.webp",
+        "alt": "Included resource: 1.NBT.B.2 teaching slides preview: Worked model: twelve as one ten and two ones",
+        "caption": "Included resource: Worked model: twelve as one ten and two ones",
+        "width": 1200,
+        "height": 1200,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18162602/preview-04.webp",
+        "alt": "Included resource: 1.NBT.B.2 teaching slides preview: Visual model: eight complete tens",
+        "caption": "Included resource: Visual model: eight complete tens",
+        "width": 1200,
+        "height": 1200,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18162602/preview-05.webp",
+        "alt": "Included resource: 1.NBT.B.2 teaching slides preview: Guided task: read a tens-and-ones model",
+        "caption": "Included resource: Guided task: read a tens-and-ones model",
+        "width": 1200,
+        "height": 1200,
+        "sourcePage": 5
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18171324/"
   },
   {
     "id": "tpt-18171321",
@@ -23957,9 +24005,9 @@
     "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Compare-Numbers-1-10-Slides-Worksheets-K-CC-C-7-18069145-1793843936/original-18069145-1.jpg",
     "currency": "USD",
     "available": true,
-    "resourceType": "teaching-slides",
+    "resourceType": "bundle",
     "free": false,
-    "isBundle": false,
+    "isBundle": true,
     "hasSlides": true,
     "hasPrintables": true,
     "market": "us",
@@ -23971,13 +24019,13 @@
     "verifiedListingFacts": {
       "pages": 46,
       "practiceQuestions": 60,
-      "testQuestions": 15,
-      "fileFormat": "PDF"
+      "testQuestions": 15
     },
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Kindergarten Compare Numbers 1–10 Slides | K.CC.C.7 | SkillrHub",
-    "metaDescription": "Help Kindergarten learners compare written numbers from 1 to 10 with clear teaching slides (K.CC.C.7)."
+    "metaDescription": "Help Kindergarten learners compare written numbers from 1 to 10 with clear teaching slides (K.CC.C.7).",
+    "packCount": 2
   },
   {
     "id": "tpt-18068796",
@@ -24273,7 +24321,42 @@
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides",
     "seoTitle": "1st Grade Tens and Ones Slides | 1.NBT.B.2 | SkillrHub",
-    "metaDescription": "Teaching slides (1.NBT.B.2). Help first graders understand what the digits in a two-digit number represent."
+    "metaDescription": "Teaching slides (1.NBT.B.2). Help first graders understand what the digits in a two-digit number represent.",
+    "previewSource": {
+      "fileName": "demoTensandOnesTeachingSlides1stGradePlaceValuePowerPoint1NBTB218162602.pdf",
+      "sha256": "66191cad397c5eff8db5c4e6249eeb8b75515bd5221a90c76b0b08b540de0c9f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 81
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18162602/preview-03.webp",
+        "alt": "1.NBT.B.2 teaching slides preview: Worked model: twelve as one ten and two ones",
+        "caption": "Worked model: twelve as one ten and two ones",
+        "width": 1200,
+        "height": 1200,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18162602/preview-04.webp",
+        "alt": "1.NBT.B.2 teaching slides preview: Visual model: eight complete tens",
+        "caption": "Visual model: eight complete tens",
+        "width": 1200,
+        "height": 1200,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18162602/preview-05.webp",
+        "alt": "1.NBT.B.2 teaching slides preview: Guided task: read a tens-and-ones model",
+        "caption": "Guided task: read a tens-and-ones model",
+        "width": 1200,
+        "height": 1200,
+        "sourcePage": 5
+      }
+    ],
+    "previewUrl": "/products/tpt-18162602/"
   },
   {
     "id": "tpt-18161979",
@@ -24314,7 +24397,42 @@
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides",
     "seoTitle": "1st Grade Counting to 120 Slides | 1.NBT.A.1 | SkillrHub",
-    "metaDescription": "Teaching slides (1.NBT.A.1). Help first graders count to 120, read and write numerals, and connect written numbers to quantities."
+    "metaDescription": "Teaching slides (1.NBT.A.1). Help first graders count to 120, read and write numerals, and connect written numbers to quantities.",
+    "previewSource": {
+      "fileName": "demoNumbersto120TeachingSlides1stGradeMathPowerPoint1NBTA118161979.pdf",
+      "sha256": "098a100b9a9951ba48b5ba7930849a7def612e1a47193785f1adac338755e6ff",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 72
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18161979/preview-03.webp",
+        "alt": "1.NBT.A.1 teaching slides preview: Visual model: one hundred eight",
+        "caption": "Visual model: one hundred eight",
+        "width": 1200,
+        "height": 1200,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18161979/preview-04.webp",
+        "alt": "1.NBT.A.1 teaching slides preview: Worked example: count across one hundred",
+        "caption": "Worked example: count across one hundred",
+        "width": 1200,
+        "height": 1200,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18161979/preview-05.webp",
+        "alt": "1.NBT.A.1 teaching slides preview: Guided task: find missing chart numerals",
+        "caption": "Guided task: find missing chart numerals",
+        "width": 1200,
+        "height": 1200,
+        "sourcePage": 5
+      }
+    ],
+    "previewUrl": "/products/tpt-18161979/"
   },
   {
     "id": "tpt-17991414",
@@ -24421,9 +24539,9 @@
     "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Decomposing-Numbers-Slides-Worksheets-K-OA-A-3-18069970-1793685186/original-18069970-1.jpg",
     "currency": "USD",
     "available": true,
-    "resourceType": "teaching-slides",
+    "resourceType": "bundle",
     "free": false,
-    "isBundle": false,
+    "isBundle": true,
     "hasSlides": true,
     "hasPrintables": true,
     "market": "us",
@@ -24439,7 +24557,54 @@
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Kindergarten Decomposing Numbers Slides | K.OA.A.3 | SkillrHub",
-    "metaDescription": "Teaching slides (K.OA.A.3). Help kindergarten learners decompose numbers within 10 into two parts in more than one way."
+    "metaDescription": "Teaching slides (K.OA.A.3). Help kindergarten learners decompose numbers within 10 into two parts in more than one way.",
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18069970",
+      "productId": "18069450",
+      "title": "Kindergarten Decomposing Numbers Within 10 Slides | K.OA.A.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Decomposing-Numbers-Slides-Worksheets-KOAA3-18069970",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Decomposing-Numbers-Within-10-Slides-KOAA3-18069450",
+      "nativePreviewRoute": "/Preview/Decomposing-Numbers-Within-10-Slides-Kindergarten-Math-K-OA-A-3-18069450",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "233127d34bbfbbfe37ec1619b6c99c70328cf3c4f6e2a64f87b4a59de117ef99",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoDecomposingNumbersWithin10SlidesKindergartenMathKOAA318069450.pdf",
+      "sha256": "233127d34bbfbbfe37ec1619b6c99c70328cf3c4f6e2a64f87b4a59de117ef99",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 57
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18069450/preview-02.webp",
+        "alt": "Included resource: K.OA.A.3 teaching slides preview: Worked model: read unequal parts",
+        "caption": "Included resource: Worked model: read unequal parts",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18069450/preview-05.webp",
+        "alt": "Included resource: K.OA.A.3 teaching slides preview: Visual model: change parts while keeping the whole",
+        "caption": "Included resource: Visual model: change parts while keeping the whole",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18069450/preview-06.webp",
+        "alt": "Included resource: K.OA.A.3 teaching slides preview: Worked model: two drawings of the same whole",
+        "caption": "Included resource: Worked model: two drawings of the same whole",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "previewUrl": "/products/tpt-18069970/"
   },
   {
     "id": "tpt-18069001",
@@ -24461,9 +24626,9 @@
     "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Count-Objects-to-20-Slides-Worksheets-K-CC-B-5-18069001-1793685452/original-18069001-1.jpg",
     "currency": "USD",
     "available": true,
-    "resourceType": "teaching-slides",
+    "resourceType": "bundle",
     "free": false,
-    "isBundle": false,
+    "isBundle": true,
     "hasSlides": true,
     "hasPrintables": true,
     "market": "us",
@@ -24472,11 +24637,62 @@
       "K.CC.B.5"
     ],
     "usGrade": "K",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 54,
+      "pages": 48
+    },
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Kindergarten Count Objects to 20 Slides | K.CC.B.5 | SkillrHub",
-    "metaDescription": "Teach Kindergarten counting with clear display slides, then move into matching printable practice and assessment (K.CC.B.5)."
+    "metaDescription": "Teach Kindergarten counting with clear display slides, then move into matching printable practice and assessment (K.CC.B.5).",
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18069001",
+      "productId": "18046394",
+      "title": "Kindergarten Counting to 20 Slides | Count Objects & Make Groups | K.CC.B.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Count-Objects-to-20-Slides-Worksheets-KCCB5-18069001",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Counting-to-20-Slides-Count-Objects-Make-Groups-KCCB5-18046394",
+      "nativePreviewRoute": "/Preview/Kindergarten-Counting-to-20-Teaching-Slides-Count-Objects-Make-Groups-K-CC-B-5-18046394",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "7029b9921c762cb67b4e75b69b93fab6246fdbbc334d3880a6c77cfba40ec5fd",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoKindergartenCountingto20TeachingSlidesCountObjectsMakeGroupsKCCB518046394.pdf",
+      "sha256": "7029b9921c762cb67b4e75b69b93fab6246fdbbc334d3880a6c77cfba40ec5fd",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-28",
+      "resourceSlideCount": 54,
+      "sellerProductId": "18046394"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18046394/preview-02.webp",
+        "alt": "Included resource: K.CC.B.5 teaching slides preview: Count a line of twenty from the other end",
+        "caption": "Included resource: Count a line of twenty from the other end",
+        "width": 1200,
+        "height": 900,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18046394/preview-05.webp",
+        "alt": "Included resource: K.CC.B.5 teaching slides preview: Count a circle of twenty buttons",
+        "caption": "Included resource: Count a circle of twenty buttons",
+        "width": 1200,
+        "height": 900,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18046394/preview-06.webp",
+        "alt": "Included resource: K.CC.B.5 teaching slides preview: Make fourteen dots across two frames",
+        "caption": "Included resource: Make fourteen dots across two frames",
+        "width": 1200,
+        "height": 900,
+        "sourcePage": 6
+      }
+    ],
+    "previewUrl": "/products/tpt-18069001/"
   },
   {
     "id": "tpt-18069404",
@@ -24499,9 +24715,9 @@
     "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Word-Problems-Within-10-Slides-Worksheets-K-OA-A-2-18069404-1793685263/original-18069404-1.jpg",
     "currency": "USD",
     "available": true,
-    "resourceType": "teaching-slides",
+    "resourceType": "bundle",
     "free": false,
-    "isBundle": false,
+    "isBundle": true,
     "hasSlides": true,
     "hasPrintables": true,
     "market": "us",
@@ -24511,12 +24727,60 @@
     ],
     "usGrade": "K",
     "verifiedListingFacts": {
-      "pages": 64
+      "pages": 64,
+      "slides": 57
     },
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Kindergarten Word Problems Within 10 Slides | K.OA.A.2 | SkillrHub",
-    "metaDescription": "Kindergarten Word Problems Within 10 Teaching Slides (Common Core K.OA.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "Kindergarten Word Problems Within 10 Teaching Slides (Common Core K.OA.A.2). Preview contents and view the current price on TpT.",
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18069404",
+      "productId": "18069335",
+      "title": "Kindergarten Addition & Subtraction Word Problem Slides | K.OA.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Word-Problems-Within-10-Slides-Worksheets-KOAA2-18069404",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Addition-Subtraction-Word-Problem-Slides-KOAA2-18069335",
+      "nativePreviewRoute": "/Preview/Addition-Subtraction-Word-Problems-Slides-Kindergarten-Math-K-OA-A-2-18069335",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "e1c5e9aee473e7169b79a2c3064a7c9f429c711347f91d18e5723ffa520950c1",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoAdditionSubtractionWordProblemsSlidesKindergartenMathKOAA218069335.pdf",
+      "sha256": "e1c5e9aee473e7169b79a2c3064a7c9f429c711347f91d18e5723ffa520950c1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 57
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18069335/preview-02.webp",
+        "alt": "Included resource: K.OA.A.2 teaching slides preview: Worked model: joining a group",
+        "caption": "Included resource: Worked model: joining a group",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18069335/preview-05.webp",
+        "alt": "Included resource: K.OA.A.2 teaching slides preview: Visual model: putting groups together to make ten",
+        "caption": "Included resource: Visual model: putting groups together to make ten",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18069335/preview-06.webp",
+        "alt": "Included resource: K.OA.A.2 teaching slides preview: Guided task: represent subtraction with counters",
+        "caption": "Included resource: Guided task: represent subtraction with counters",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "previewUrl": "/products/tpt-18069404/"
   },
   {
     "id": "tpt-18069267",
@@ -24538,9 +24802,9 @@
     "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Addition-Subtraction-Slides-Worksheets-K-OA-A-1-18069267-1793685328/original-18069267-1.jpg",
     "currency": "USD",
     "available": true,
-    "resourceType": "teaching-slides",
+    "resourceType": "bundle",
     "free": false,
-    "isBundle": false,
+    "isBundle": true,
     "hasSlides": true,
     "hasPrintables": true,
     "market": "us",
@@ -24550,12 +24814,61 @@
     ],
     "usGrade": "K",
     "verifiedListingFacts": {
-      "pages": 63
+      "pages": 63,
+      "slides": 63
     },
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Kindergarten Addition & Subtraction Slides | K.OA.A.1 | SkillrHub",
-    "metaDescription": "Help Kindergarten learners understand addition and subtraction through clear teaching slides, hands-on models and matching printable practice (K.OA.A.1)."
+    "metaDescription": "Help Kindergarten learners understand addition and subtraction through clear teaching slides, hands-on models and matching printable practice (K.OA.A.1).",
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18069267",
+      "productId": "18069249",
+      "title": "Kindergarten Addition & Subtraction Models Teaching Slides | K.OA.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Addition-Subtraction-Slides-Worksheets-KOAA1-18069267",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Addition-Subtraction-Models-Teaching-Slides-KOAA1-18069249",
+      "nativePreviewRoute": "/Preview/Addition-Subtraction-Models-Teaching-Slides-Kindergarten-K-OA-A-1-18069249",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "d3a0a7595bf0d10a9a6ed58d2fa6f041ac00324c7a194c10d0ca89206d99704c",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoAdditionSubtractionModelsTeachingSlidesKindergartenKOAA118069249.pdf",
+      "sha256": "d3a0a7595bf0d10a9a6ed58d2fa6f041ac00324c7a194c10d0ca89206d99704c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 63,
+      "resourceCountSource": "native-listing-description-and-preview-cover"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18069249/preview-02.webp",
+        "alt": "Included resource: K.OA.A.1 teaching slides preview: Worked model: put equal parts together",
+        "caption": "Included resource: Worked model: put equal parts together",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18069249/preview-05.webp",
+        "alt": "Included resource: K.OA.A.1 teaching slides preview: Worked model: read a subtraction picture",
+        "caption": "Included resource: Worked model: read a subtraction picture",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18069249/preview-09.webp",
+        "alt": "Included resource: K.OA.A.1 teaching slides preview: Visual model: the result can come first",
+        "caption": "Included resource: Visual model: the result can come first",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 9
+      }
+    ],
+    "previewUrl": "/products/tpt-18069267/"
   },
   {
     "id": "tpt-18069063",
@@ -24578,9 +24891,9 @@
     "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Compare-Groups-Within-10-Slides-Worksheets-K-CC-C-6-18069063-1793841445/original-18069063-1.jpg",
     "currency": "USD",
     "available": true,
-    "resourceType": "teaching-slides",
+    "resourceType": "bundle",
     "free": false,
-    "isBundle": false,
+    "isBundle": true,
     "hasSlides": true,
     "hasPrintables": true,
     "market": "us",
@@ -24595,7 +24908,8 @@
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Kindergarten Compare Groups Within 10 Slides | K.CC.C.6 | SkillrHub",
-    "metaDescription": "Help Kindergarten learners compare groups within 10 with clear teaching slides (K.CC.C.6)."
+    "metaDescription": "Help Kindergarten learners compare groups within 10 with clear teaching slides (K.CC.C.6).",
+    "packCount": 2
   },
   {
     "id": "tpt-18068998",
@@ -24618,9 +24932,9 @@
     "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Counting-One-More-Slides-Worksheets-K-CC-B-4-18068998-1793685480/original-18068998-1.jpg",
     "currency": "USD",
     "available": true,
-    "resourceType": "teaching-slides",
+    "resourceType": "bundle",
     "free": false,
-    "isBundle": false,
+    "isBundle": true,
     "hasSlides": true,
     "hasPrintables": true,
     "market": "us",
@@ -24629,11 +24943,62 @@
       "K.CC.B.4"
     ],
     "usGrade": "K",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 54,
+      "pages": 49
+    },
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Kindergarten Counting & One More Slides | K.CC.B.4 | SkillrHub",
-    "metaDescription": "Teach Kindergarten counting with clear display slides, then move into matching printable practice and assessment (K.CC.B.4)."
+    "metaDescription": "Teach Kindergarten counting with clear display slides, then move into matching printable practice and assessment (K.CC.B.4).",
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18068998",
+      "productId": "18039580",
+      "title": "Kindergarten Counting & Cardinality Teaching Slides | K.CC.B.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Counting-One-More-Slides-Worksheets-KCCB4-18068998",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Counting-Cardinality-Teaching-Slides-KCCB4-18039580",
+      "nativePreviewRoute": "/Preview/Counting-and-Cardinality-Kindergarten-Math-Teaching-Slides-K-CC-B-4-18039580",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "f1d93eea2b35f9ee8e5bf82bafc0dcb3d3cf7831a5bf44a88bc3e8f92208fd64",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "Current TpT preview for 18039580.pdf",
+      "sha256": "f1d93eea2b35f9ee8e5bf82bafc0dcb3d3cf7831a5bf44a88bc3e8f92208fd64",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-28",
+      "resourceSlideCount": 54,
+      "sellerProductId": "18039580"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18039580/preview-02.webp",
+        "alt": "Included resource: K.CC.B.4 teaching slides preview: Count thirteen objects and tell the whole-group total",
+        "caption": "Included resource: Count thirteen objects and tell the whole-group total",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18039580/preview-03.webp",
+        "alt": "Included resource: K.CC.B.4 teaching slides preview: Try counting the same five apples arranged differently",
+        "caption": "Included resource: Try counting the same five apples arranged differently",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18039580/preview-05.webp",
+        "alt": "Included resource: K.CC.B.4 teaching slides preview: Fill a ten-frame with one more dot",
+        "caption": "Included resource: Fill a ten-frame with one more dot",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "previewUrl": "/products/tpt-18068998/"
   },
   {
     "id": "tpt-18068994",
@@ -24655,9 +25020,9 @@
     "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Number-Writing-0-20-Slides-Worksheets-K-CC-A-3-18068994-1793685562/original-18068994-1.jpg",
     "currency": "USD",
     "available": true,
-    "resourceType": "teaching-slides",
+    "resourceType": "bundle",
     "free": false,
-    "isBundle": false,
+    "isBundle": true,
     "hasSlides": true,
     "hasPrintables": true,
     "market": "us",
@@ -24670,7 +25035,8 @@
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Kindergarten Number Writing 0–20 Slides | K.CC.A.3 | SkillrHub",
-    "metaDescription": "Teach Kindergarten counting with clear display slides, then move into matching printable practice and assessment (K.CC.A.3)."
+    "metaDescription": "Teach Kindergarten counting with clear display slides, then move into matching printable practice and assessment (K.CC.A.3).",
+    "packCount": 2
   },
   {
     "id": "tpt-18068989",
@@ -24704,11 +25070,61 @@
       "K.CC.A.2"
     ],
     "usGrade": "K",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 54,
+      "pages": 42
+    },
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Kindergarten Counting Forward Bundle | K.CC.A.2 | SkillrHub",
-    "metaDescription": "Teach Kindergarten counting with clear display slides, then move into matching printable practice and assessment (K.CC.A.2)."
+    "metaDescription": "Teach Kindergarten counting with clear display slides, then move into matching printable practice and assessment (K.CC.A.2).",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18068989",
+      "productId": "18039522",
+      "title": "Kindergarten Counting Forward from Any Number Slides | K.CC.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Counting-Forward-Slides-Worksheets-Bundle-KCCA2-18068989",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Counting-Forward-from-Any-Number-Slides-KCCA2-18039522",
+      "nativePreviewRoute": "/Preview/Counting-Forward-from-Any-Number-Kindergarten-Math-Slides-K-CC-A-2-18039522",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "e75069a37165cad237aee126b79260e735c70864cb9c1e05a3f45c0f1fe35cd9",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoCountingForwardfromAnyNumberKindergartenMathSlidesKCCA218039522.pdf",
+      "sha256": "e75069a37165cad237aee126b79260e735c70864cb9c1e05a3f45c0f1fe35cd9",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 54
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18039522/preview-02.webp",
+        "alt": "Included resource: K.CC.A.2 teaching slides preview: Worked example: count across a ten",
+        "caption": "Included resource: Worked example: count across a ten",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18039522/preview-03.webp",
+        "alt": "Included resource: K.CC.A.2 teaching slides preview: Guided task: continue counting from 28",
+        "caption": "Included resource: Guided task: continue counting from 28",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18039522/preview-05.webp",
+        "alt": "Included resource: K.CC.A.2 teaching slides preview: Worked model: find a starting point on the chart",
+        "caption": "Included resource: Worked model: find a starting point on the chart",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18068989/"
   },
   {
     "id": "tpt-18068981",
@@ -24741,11 +25157,61 @@
       "K.CC.A.1"
     ],
     "usGrade": "K",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "slides": 58,
+      "pages": 49
+    },
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Kindergarten Counting to 100 Bundle | K.CC.A.1 | SkillrHub",
-    "metaDescription": "Teach Kindergarten counting with clear display slides, then move into matching printable practice and assessment (K.CC.A.1)."
+    "metaDescription": "Teach Kindergarten counting with clear display slides, then move into matching printable practice and assessment (K.CC.A.1).",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18068981",
+      "productId": "18039503",
+      "title": "Kindergarten Counting to 100 by Ones & Tens Slides | K.CC.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Counting-to-100-Slides-Worksheets-Bundle-KCCA1-18068981",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Counting-to-100-by-Ones-Tens-Slides-KCCA1-18039503",
+      "nativePreviewRoute": "/Preview/Counting-to-100-by-Ones-and-Tens-Kindergarten-Math-Slides-K-CC-A-1-18039503",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "b19cec33ee640de9fcf97954f3bbaf990c7508fe27d64be738b288be890f4c8b",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoCountingto100byOnesandTensKindergartenMathSlidesKCCA118039503.pdf",
+      "sha256": "b19cec33ee640de9fcf97954f3bbaf990c7508fe27d64be738b288be890f4c8b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 58
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18039503/preview-02.webp",
+        "alt": "Included resource: K.CC.A.1 teaching slides preview: Worked model: count two full ten-frames",
+        "caption": "Included resource: Worked model: count two full ten-frames",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18039503/preview-03.webp",
+        "alt": "Included resource: K.CC.A.1 teaching slides preview: Guided task: count groups of ten",
+        "caption": "Included resource: Guided task: count groups of ten",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18039503/preview-05.webp",
+        "alt": "Included resource: K.CC.A.1 teaching slides preview: Worked example: cross from 59 to 60",
+        "caption": "Included resource: Worked example: cross from 59 to 60",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18068981/"
   },
   {
     "id": "tpt-18069478",
@@ -25898,7 +26364,42 @@
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides",
     "seoTitle": "Kindergarten Addition & Subtraction Word Problem Slides | SkillrHub",
-    "metaDescription": "Kindergarten. This 57-slide teaching presentation supports K.OA.A.2 with joining, combining and taking-away situations."
+    "metaDescription": "Kindergarten. This 57-slide teaching presentation supports K.OA.A.2 with joining, combining and taking-away situations.",
+    "previewSource": {
+      "fileName": "demoAdditionSubtractionWordProblemsSlidesKindergartenMathKOAA218069335.pdf",
+      "sha256": "e1c5e9aee473e7169b79a2c3064a7c9f429c711347f91d18e5723ffa520950c1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 57
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18069335/preview-02.webp",
+        "alt": "K.OA.A.2 teaching slides preview: Worked model: joining a group",
+        "caption": "Worked model: joining a group",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18069335/preview-05.webp",
+        "alt": "K.OA.A.2 teaching slides preview: Visual model: putting groups together to make ten",
+        "caption": "Visual model: putting groups together to make ten",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18069335/preview-06.webp",
+        "alt": "K.OA.A.2 teaching slides preview: Guided task: represent subtraction with counters",
+        "caption": "Guided task: represent subtraction with counters",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "previewUrl": "/products/tpt-18069335/"
   },
   {
     "id": "tpt-18069249",
@@ -25938,7 +26439,43 @@
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides",
     "seoTitle": "Kindergarten Addition & Subtraction Models Slides | SkillrHub",
-    "metaDescription": "Teaching slides (K.OA.A.1). Help kindergarten learners understand addition and subtraction."
+    "metaDescription": "Teaching slides (K.OA.A.1). Help kindergarten learners understand addition and subtraction.",
+    "previewSource": {
+      "fileName": "demoAdditionSubtractionModelsTeachingSlidesKindergartenKOAA118069249.pdf",
+      "sha256": "d3a0a7595bf0d10a9a6ed58d2fa6f041ac00324c7a194c10d0ca89206d99704c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 63,
+      "resourceCountSource": "native-listing-description-and-preview-cover"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18069249/preview-02.webp",
+        "alt": "K.OA.A.1 teaching slides preview: Worked model: put equal parts together",
+        "caption": "Worked model: put equal parts together",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18069249/preview-05.webp",
+        "alt": "K.OA.A.1 teaching slides preview: Worked model: read a subtraction picture",
+        "caption": "Worked model: read a subtraction picture",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18069249/preview-09.webp",
+        "alt": "K.OA.A.1 teaching slides preview: Visual model: the result can come first",
+        "caption": "Visual model: the result can come first",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 9
+      }
+    ],
+    "previewUrl": "/products/tpt-18069249/"
   },
   {
     "id": "tpt-18068530",
@@ -25978,7 +26515,42 @@
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Printable worksheets",
     "seoTitle": "Kindergarten Compose Shapes Worksheets | K.G.B.6 | SkillrHub",
-    "metaDescription": "Worksheets (K.G.B.6). Help kindergarten students combine smaller shapes to make larger shapes."
+    "metaDescription": "Worksheets (K.G.B.6). Help kindergarten students combine smaller shapes to make larger shapes.",
+    "previewSource": {
+      "fileName": "demoComposeShapesWorksheetsKindergartenGeometryKGB618068530.pdf",
+      "sha256": "6b4910a3148ed95b03a160e93e66ac2be1f6b4e0edd1fe7ad487ff967897bc66",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 70
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18068530/preview-02.webp",
+        "alt": "K.G.B.6 resource preview: Worked models: combine squares",
+        "caption": "Worked models: combine squares",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18068530/preview-03.webp",
+        "alt": "K.G.B.6 resource preview: Practice: join pairs of triangles",
+        "caption": "Practice: join pairs of triangles",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18068530/preview-08.webp",
+        "alt": "K.G.B.6 resource preview: Worked models: use mixed pattern pieces",
+        "caption": "Worked models: use mixed pattern pieces",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 8
+      }
+    ],
+    "previewUrl": "/products/tpt-18068530/"
   },
   {
     "id": "tpt-18067937",
@@ -26019,7 +26591,42 @@
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Printable worksheets",
     "seoTitle": "Kindergarten 2D & 3D Shape Comparison Worksheets | SkillrHub",
-    "metaDescription": "Worksheets (K.G.B.4). Help kindergarten students compare 2D and 3D shapes using sides, corners, equal lengths, flat faces and curved surfaces."
+    "metaDescription": "Worksheets (K.G.B.4). Help kindergarten students compare 2D and 3D shapes using sides, corners, equal lengths, flat faces and curved surfaces.",
+    "previewSource": {
+      "fileName": "demo2D3DShapeComparisonWorksheetsKindergartenGeometryKGB418067937.pdf",
+      "sha256": "dfc8aa08846adbe7ff1b3cabed435e604f5ed641a3fbdd566c545f0e9ad09148",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 68
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18067937/preview-02.webp",
+        "alt": "K.G.B.4 resource preview: Worked models: compare corners and sides",
+        "caption": "Worked models: compare corners and sides",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18067937/preview-03.webp",
+        "alt": "K.G.B.4 resource preview: Practice: compare straight sides",
+        "caption": "Practice: compare straight sides",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18067937/preview-07.webp",
+        "alt": "K.G.B.4 resource preview: Worked models: faces and cone tips",
+        "caption": "Worked models: faces and cone tips",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 7
+      }
+    ],
+    "previewUrl": "/products/tpt-18067937/"
   },
   {
     "id": "tpt-18069450",
@@ -26059,7 +26666,42 @@
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides",
     "seoTitle": "Kindergarten Decomposing Numbers Within 10 Slides | SkillrHub",
-    "metaDescription": "Teaching slides (K.OA.A.3). Help kindergarten learners understand how the same whole can split into different pairs of parts."
+    "metaDescription": "Teaching slides (K.OA.A.3). Help kindergarten learners understand how the same whole can split into different pairs of parts.",
+    "previewSource": {
+      "fileName": "demoDecomposingNumbersWithin10SlidesKindergartenMathKOAA318069450.pdf",
+      "sha256": "233127d34bbfbbfe37ec1619b6c99c70328cf3c4f6e2a64f87b4a59de117ef99",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 57
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18069450/preview-02.webp",
+        "alt": "K.OA.A.3 teaching slides preview: Worked model: read unequal parts",
+        "caption": "Worked model: read unequal parts",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18069450/preview-05.webp",
+        "alt": "K.OA.A.3 teaching slides preview: Visual model: change parts while keeping the whole",
+        "caption": "Visual model: change parts while keeping the whole",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18069450/preview-06.webp",
+        "alt": "K.OA.A.3 teaching slides preview: Worked model: two drawings of the same whole",
+        "caption": "Worked model: two drawings of the same whole",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "previewUrl": "/products/tpt-18069450/"
   },
   {
     "id": "tpt-18068194",
@@ -26100,7 +26742,42 @@
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Printable worksheets",
     "seoTitle": "Kindergarten Build and Draw Shapes Worksheets | K.G.B.5 | SkillrHub",
-    "metaDescription": "Worksheets. Help kindergarten students draw 2D shapes, plan flat models and build 3D shape models with this structured K.G.B.5 resource."
+    "metaDescription": "Worksheets. Help kindergarten students draw 2D shapes, plan flat models and build 3D shape models with this structured K.G.B.5 resource.",
+    "previewSource": {
+      "fileName": "demoBuildandDrawShapesWorksheetsKindergartenGeometryKGB518068194.pdf",
+      "sha256": "1d9a37f8f7ac76bed1862640fe738d97e5a966ee21afcda8b2a2a86a19ae4210",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 68
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18068194/preview-02.webp",
+        "alt": "K.G.B.5 resource preview: Worked models: plan and build flat shapes",
+        "caption": "Worked models: plan and build flat shapes",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18068194/preview-03.webp",
+        "alt": "K.G.B.5 resource preview: Practice: connect the dots and finish shapes",
+        "caption": "Practice: connect the dots and finish shapes",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18068194/preview-07.webp",
+        "alt": "K.G.B.5 resource preview: Worked models: draw shapes from dots",
+        "caption": "Worked models: draw shapes from dots",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 7
+      }
+    ],
+    "previewUrl": "/products/tpt-18068194/"
   },
   {
     "id": "tpt-18067726",
@@ -26142,7 +26819,42 @@
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Printable worksheets",
     "seoTitle": "Kindergarten Flat & Solid Shapes Worksheets | K.G.A.3 | SkillrHub",
-    "metaDescription": "Worksheets (K.G.A.3). Help kindergarten learners distinguish flat 2D shapes from solid 3D shapes."
+    "metaDescription": "Worksheets (K.G.A.3). Help kindergarten learners distinguish flat 2D shapes from solid 3D shapes.",
+    "previewSource": {
+      "fileName": "demoKindergartenFlatSolidShapesWorksheets2Dand3DShapesKGA318067726.pdf",
+      "sha256": "cb0fb78b666fddc581cb1f79b03fb96466acd29e333939ff37453484fc59cb7a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 68
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18067726/preview-02.webp",
+        "alt": "K.G.A.3 resource preview: Worked models: flat outlines and solid shapes",
+        "caption": "Worked models: flat outlines and solid shapes",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18067726/preview-03.webp",
+        "alt": "K.G.A.3 resource preview: Practice: identify flat and solid shapes",
+        "caption": "Practice: identify flat and solid shapes",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18067726/preview-07.webp",
+        "alt": "K.G.A.3 resource preview: Worked models: check a shape group",
+        "caption": "Worked models: check a shape group",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 7
+      }
+    ],
+    "previewUrl": "/products/tpt-18067726/"
   },
   {
     "id": "tpt-18062061",
@@ -26534,7 +27246,42 @@
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides",
     "seoTitle": "Kindergarten Counting Forward from Any Number Slides | SkillrHub",
-    "metaDescription": "Teaching slides (K.CC.A.2). Help kindergarten learners count forward from a given number without always restarting at 1."
+    "metaDescription": "Teaching slides (K.CC.A.2). Help kindergarten learners count forward from a given number without always restarting at 1.",
+    "previewSource": {
+      "fileName": "demoCountingForwardfromAnyNumberKindergartenMathSlidesKCCA218039522.pdf",
+      "sha256": "e75069a37165cad237aee126b79260e735c70864cb9c1e05a3f45c0f1fe35cd9",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 54
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18039522/preview-02.webp",
+        "alt": "K.CC.A.2 teaching slides preview: Worked example: count across a ten",
+        "caption": "Worked example: count across a ten",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18039522/preview-03.webp",
+        "alt": "K.CC.A.2 teaching slides preview: Guided task: continue counting from 28",
+        "caption": "Guided task: continue counting from 28",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18039522/preview-05.webp",
+        "alt": "K.CC.A.2 teaching slides preview: Worked model: find a starting point on the chart",
+        "caption": "Worked model: find a starting point on the chart",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "previewUrl": "/products/tpt-18039522/"
   },
   {
     "id": "tpt-18060279",
@@ -26856,7 +27603,42 @@
     "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
     "format": "Teaching slides",
     "seoTitle": "Kindergarten Counting to 100 by Ones & Tens Slides | SkillrHub",
-    "metaDescription": "Kindergarten teaching slides (K.CC.A.1). Teach counting to 100 by ones and by tens with clear visual models and spoken practice."
+    "metaDescription": "Kindergarten teaching slides (K.CC.A.1). Teach counting to 100 by ones and by tens with clear visual models and spoken practice.",
+    "previewSource": {
+      "fileName": "demoCountingto100byOnesandTensKindergartenMathSlidesKCCA118039503.pdf",
+      "sha256": "b19cec33ee640de9fcf97954f3bbaf990c7508fe27d64be738b288be890f4c8b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 58
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18039503/preview-02.webp",
+        "alt": "K.CC.A.1 teaching slides preview: Worked model: count two full ten-frames",
+        "caption": "Worked model: count two full ten-frames",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18039503/preview-03.webp",
+        "alt": "K.CC.A.1 teaching slides preview: Guided task: count groups of ten",
+        "caption": "Guided task: count groups of ten",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18039503/preview-05.webp",
+        "alt": "K.CC.A.1 teaching slides preview: Worked example: cross from 59 to 60",
+        "caption": "Worked example: cross from 59 to 60",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "previewUrl": "/products/tpt-18039503/"
   },
   {
     "id": "tpt-18039263",
@@ -57686,7 +58468,53 @@
     "seoTitle": "1st Grade Math Term 1 Bundle | SkillrHub",
     "metaDescription": "1st Grade Math Term 1 Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT.",
     "packCount": 10,
-    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed."
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18502547",
+      "productId": "18161979",
+      "title": "1st Grade Counting to 120 Teaching Slides | 1.NBT.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Math-Term-1-Bundle-Counting-Place-Value-AddSubtract-18502547",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Counting-to-120-Teaching-Slides-1NBTA1-18161979",
+      "nativePreviewRoute": "/Preview/Numbers-to-120-Teaching-Slides-1st-Grade-Math-PowerPoint-1-NBT-A-1-18161979",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "098a100b9a9951ba48b5ba7930849a7def612e1a47193785f1adac338755e6ff",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoNumbersto120TeachingSlides1stGradeMathPowerPoint1NBTA118161979.pdf",
+      "sha256": "098a100b9a9951ba48b5ba7930849a7def612e1a47193785f1adac338755e6ff",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 72
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18161979/preview-03.webp",
+        "alt": "Included resource: 1.NBT.A.1 teaching slides preview: Visual model: one hundred eight",
+        "caption": "Included resource: Visual model: one hundred eight",
+        "width": 1200,
+        "height": 1200,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18161979/preview-04.webp",
+        "alt": "Included resource: 1.NBT.A.1 teaching slides preview: Worked example: count across one hundred",
+        "caption": "Included resource: Worked example: count across one hundred",
+        "width": 1200,
+        "height": 1200,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18161979/preview-05.webp",
+        "alt": "Included resource: 1.NBT.A.1 teaching slides preview: Guided task: find missing chart numerals",
+        "caption": "Included resource: Guided task: find missing chart numerals",
+        "width": 1200,
+        "height": 1200,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {}
   },
   {
     "id": "tpt-18502566",
@@ -63796,7 +64624,56 @@
     "seoTitle": "1st Grade Numbers to 120 Bundle | 1.NBT.A.1 | SkillrHub",
     "metaDescription": "1st Grade Numbers to 120 Bundle — Slides & Worksheets (Common Core 1.NBT.A.1). Preview contents and view the current price on TpT.",
     "packCount": 2,
-    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed."
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18502318",
+      "productId": "18161979",
+      "title": "1st Grade Counting to 120 Teaching Slides | 1.NBT.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Numbers-to-120-Bundle-Slides-Worksheets-Test-1NBTA1-18502318",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Counting-to-120-Teaching-Slides-1NBTA1-18161979",
+      "nativePreviewRoute": "/Preview/Numbers-to-120-Teaching-Slides-1st-Grade-Math-PowerPoint-1-NBT-A-1-18161979",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "098a100b9a9951ba48b5ba7930849a7def612e1a47193785f1adac338755e6ff",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoNumbersto120TeachingSlides1stGradeMathPowerPoint1NBTA118161979.pdf",
+      "sha256": "098a100b9a9951ba48b5ba7930849a7def612e1a47193785f1adac338755e6ff",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 72
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18161979/preview-03.webp",
+        "alt": "Included resource: 1.NBT.A.1 teaching slides preview: Visual model: one hundred eight",
+        "caption": "Included resource: Visual model: one hundred eight",
+        "width": 1200,
+        "height": 1200,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18161979/preview-04.webp",
+        "alt": "Included resource: 1.NBT.A.1 teaching slides preview: Worked example: count across one hundred",
+        "caption": "Included resource: Worked example: count across one hundred",
+        "width": 1200,
+        "height": 1200,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18161979/preview-05.webp",
+        "alt": "Included resource: 1.NBT.A.1 teaching slides preview: Guided task: find missing chart numerals",
+        "caption": "Included resource: Guided task: find missing chart numerals",
+        "width": 1200,
+        "height": 1200,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 72,
+      "pages": 42
+    }
   },
   {
     "id": "tpt-18605331",
@@ -94263,7 +95140,41 @@
       "pages": 15
     },
     "seoTitle": "Kindergarten Pushes and Pulls Worksheets | K-PS2-1 | SkillrHub",
-    "metaDescription": "Kindergarten worksheets (NGSS K-PS2-1). The pack follows SkillrHub’s Teach → Practice → Assessment sequence."
+    "metaDescription": "Kindergarten worksheets (NGSS K-PS2-1). The pack follows SkillrHub’s Teach → Practice → Assessment sequence.",
+    "previewSource": {
+      "fileName": "demoKindergartenPushesandPullsWorksheetsForceandMotionNGSSKPS2118813201.pdf",
+      "sha256": "73ceef9afe2c095a21a58d456dcf60c9a90782c0bc61309cb47e8b115e49f764",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 15
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18813201/preview-02.webp",
+        "alt": "K-PS2-1 resource preview: Picture vocabulary: push, pull and motion",
+        "caption": "Picture vocabulary: push, pull and motion",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18813201/preview-03.webp",
+        "alt": "K-PS2-1 resource preview: Teaching model: examine a push or pull",
+        "caption": "Teaching model: examine a push or pull",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18813201/preview-04.webp",
+        "alt": "K-PS2-1 resource preview: Practice: compare the strength of pushes",
+        "caption": "Practice: compare the strength of pushes",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18831161",
@@ -94388,7 +95299,41 @@
       "pages": 20
     },
     "seoTitle": "Kindergarten Weather Forecasts & Severe… Worksheets | SkillrHub",
-    "metaDescription": "20-page Kindergarten science worksheet pack for NGSS K-ESS3-2. Read simple forecasts and warnings and explain how people prepare for severe weather."
+    "metaDescription": "20-page Kindergarten science worksheet pack for NGSS K-ESS3-2. Read simple forecasts and warnings and explain how people prepare for severe weather.",
+    "previewSource": {
+      "fileName": "demoKindergartenWeatherForecastsSevereWeatherWorksheetsNGSSKESS3218831140.pdf",
+      "sha256": "a7eb9454c1e96378c6d132b46ea9e712fe1e112a9d6d51bf9eb7852f72b99541",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 20
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18831140/preview-04.webp",
+        "alt": "K-ESS3-2 resource preview: Picture vocabulary: weather forecasts and response",
+        "caption": "Picture vocabulary: weather forecasts and response",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18831140/preview-05.webp",
+        "alt": "K-ESS3-2 resource preview: Teaching example: prepare for severe weather",
+        "caption": "Teaching example: prepare for severe weather",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18831140/preview-06.webp",
+        "alt": "K-ESS3-2 resource preview: Guided practice: use the forecast to choose an action",
+        "caption": "Guided practice: use the forecast to choose an action",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 6
+      }
+    ]
   },
   {
     "id": "tpt-18831031",
@@ -94666,7 +95611,41 @@
       "pages": 15
     },
     "seoTitle": "Kindergarten Living Things Change Places… Worksheets | SkillrHub",
-    "metaDescription": "Kindergarten worksheets. The activities support NGSS K-ESS2-2 by helping students use picture evidence to explain how a change helps meet a need."
+    "metaDescription": "Kindergarten worksheets. The activities support NGSS K-ESS2-2 by helping students use picture evidence to explain how a change helps meet a need.",
+    "previewSource": {
+      "fileName": "demoKindergartenLivingThingsChangePlacesScienceWorksheetsNGSSKESS2218828668.pdf",
+      "sha256": "b369f46a34d17dcc08dcc4cf6dd47ac02764a6dcb2a956f70e8cafe1f1eedf86",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 15
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18828668/preview-05.webp",
+        "alt": "K-ESS2-2 resource preview: Picture vocabulary: living things and places",
+        "caption": "Picture vocabulary: living things and places",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18828668/preview-06.webp",
+        "alt": "K-ESS2-2 resource preview: Practice: compare plants and roots",
+        "caption": "Practice: compare plants and roots",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18828668/preview-07.webp",
+        "alt": "K-ESS2-2 resource preview: Practice: describe how a garden changes",
+        "caption": "Practice: describe how a garden changes",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-18828559",
@@ -94870,7 +95849,41 @@
       "pages": 15
     },
     "seoTitle": "Kindergarten What Living Things Need Science Worksheets | SkillrHub",
-    "metaDescription": "Kindergarten What Living Things Need Science Worksheets (NGSS K-LS1-1). Preview contents and view the current price on TpT."
+    "metaDescription": "Kindergarten What Living Things Need Science Worksheets (NGSS K-LS1-1). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoKindergartenWhatLivingThingsNeedScienceWorksheetsNGSSKLS1118828125.pdf",
+      "sha256": "e532a40e8f18c27f6ddb84b25ec9cf78a6861644e7029f0b7605620b13eb2a38",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 15
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18828125/preview-05.webp",
+        "alt": "K-LS1-1 resource preview: Picture vocabulary: what living things need",
+        "caption": "Picture vocabulary: what living things need",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18828125/preview-06.webp",
+        "alt": "K-LS1-1 resource preview: Practice: look at leaf clues",
+        "caption": "Practice: look at leaf clues",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18828125/preview-07.webp",
+        "alt": "K-LS1-1 resource preview: Activity: record water observations",
+        "caption": "Activity: record water observations",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-18828059",
@@ -95075,7 +96088,41 @@
       "pages": 15
     },
     "seoTitle": "Kindergarten Build a Sunshade STEM Worksheets | K-PS3-2 | SkillrHub",
-    "metaDescription": "Kindergarten Build a Sunshade STEM Worksheets (NGSS K-PS3-2). Preview contents and view the current price on TpT."
+    "metaDescription": "Kindergarten Build a Sunshade STEM Worksheets (NGSS K-PS3-2). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoKindergartenBuildaSunshadeSTEMWorksheetsSunlightShadeNGSSKPS3218827460.pdf",
+      "sha256": "b4747cda797aad36cb53a744908236ae0ca3b2775c7b5d47a78336a0cd33007a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 15
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18827460/preview-05.webp",
+        "alt": "K-PS3-2 resource preview: Picture vocabulary: sunlight and shade",
+        "caption": "Picture vocabulary: sunlight and shade",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18827460/preview-06.webp",
+        "alt": "K-PS3-2 resource preview: Practice: find shade",
+        "caption": "Practice: find shade",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18827460/preview-07.webp",
+        "alt": "K-PS3-2 resource preview: Investigation: test a sunshade",
+        "caption": "Investigation: test a sunshade",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-18827276",
@@ -95279,7 +96326,42 @@
       "pages": 15
     },
     "seoTitle": "Kindergarten Sunlight and Shade Worksheets | K-PS3-1 | SkillrHub",
-    "metaDescription": "This 15-page kindergarten science workbook helps students answer those questions by looking for shade, comparing warmth records, and pointing to evidence."
+    "metaDescription": "This 15-page kindergarten science workbook helps students answer those questions by looking for shade, comparing warmth records, and pointing to evidence.",
+    "previewSource": {
+      "fileName": "demoKindergartenSunlightandShadeWorksheetsEarthsSurfaceNGSSKPS3118826327.pdf",
+      "sha256": "bae0a44acbcfe688721cd7d4dd89c44b4a0fdaee4e426a1ff8d3015013d62bea",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 15,
+      "resourceCountSource": "native-listing-description-and-preview-cover"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18826327/preview-05.webp",
+        "alt": "K-PS3-1 resource preview: Picture vocabulary: sun and shade",
+        "caption": "Picture vocabulary: sun and shade",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18826327/preview-06.webp",
+        "alt": "K-PS3-1 resource preview: Practice: identify shade",
+        "caption": "Practice: identify shade",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18826327/preview-07.webp",
+        "alt": "K-PS3-1 resource preview: Investigation: draw and record observations",
+        "caption": "Investigation: draw and record observations",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-18826240",
@@ -95484,7 +96566,41 @@
       "pages": 15
     },
     "seoTitle": "Kindergarten Pushes and Pulls Science Worksheets | SkillrHub",
-    "metaDescription": "15-page Kindergarten science workbook for NGSS K-PS2-2. Use pictures and observations to explain how pushes and pulls change speed or direction."
+    "metaDescription": "15-page Kindergarten science workbook for NGSS K-PS2-2. Use pictures and observations to explain how pushes and pulls change speed or direction.",
+    "previewSource": {
+      "fileName": "demoKindergartenPushesandPullsScienceWorksheetsForcesandMotionKPS2218825687.pdf",
+      "sha256": "ca714b9c39d7b069dec767c44c04ba607c94547fca8a267bb478fed03fd9fb0f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 15
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18825687/preview-05.webp",
+        "alt": "K-PS2-2 resource preview: Teaching model: four observation steps",
+        "caption": "Teaching model: four observation steps",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18825687/preview-06.webp",
+        "alt": "K-PS2-2 resource preview: Practice: follow a path",
+        "caption": "Practice: follow a path",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18825687/preview-07.webp",
+        "alt": "K-PS2-2 resource preview: Worked model: compare how far objects move",
+        "caption": "Worked model: compare how far objects move",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-18800971",
@@ -109991,7 +111107,44 @@
     "usGrade": "K",
     "description": "Kindergarten 17-page printable worksheet pack for practice with weather patterns. Topics include local weather. Covers NGSS K-ESS2-1.",
     "metaDescription": "Kindergarten 17-page printable worksheet pack for practice with weather patterns. Topics include local weather. Covers NGSS K-ESS2-1.",
-    "seoTitle": "Kindergarten Weather Patterns Worksheets | K-ESS2-1 | SkillrHub"
+    "seoTitle": "Kindergarten Weather Patterns Worksheets | K-ESS2-1 | SkillrHub",
+    "previewSource": {
+      "fileName": "demoKindergartenWeatherPatternsWorksheetsLocalWeatherNGSSKESS2118842109.pdf",
+      "sha256": "b7c08f50c724f0633bc9f9e93270142933d6a8e72ea6cd510c0a03c11d66ece1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 5,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 17
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18842109/preview-01.webp",
+        "alt": "K-ESS2-1 resource preview: Resource overview: teacher guide and weather learning sequence",
+        "caption": "Resource overview: teacher guide and weather learning sequence",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 1
+      },
+      {
+        "src": "/assets/product-previews/18842109/preview-03.webp",
+        "alt": "K-ESS2-1 resource preview: Picture vocabulary: local weather",
+        "caption": "Picture vocabulary: local weather",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18842109/preview-04.webp",
+        "alt": "K-ESS2-1 resource preview: Practice: compare daily weather observations",
+        "caption": "Practice: compare daily weather observations",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 17
+    }
   },
   {
     "id": "tpt-18842042",
