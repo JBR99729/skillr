@@ -996,7 +996,52 @@
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {},
     "seoTitle": "Foundation Maths Full Year & Tests Bundle | SkillrHub",
-    "metaDescription": "Foundation Maths Full Year Worksheets & Tests Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Maths Full Year Worksheets & Tests Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17957743",
+      "productId": "17943670",
+      "title": "Foundation Maths Numbers to 20 Worksheets & Test | Prep | AC9MFN01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Full-Year-Worksheets-Tests-Bundle-All-12-AC-v9-Codes-17957743",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Numbers-to-20-Worksheets-Test-Prep-AC9MFN01-17943670",
+      "nativePreviewRoute": "/Preview/Foundation-Maths-Numbers-to-20-Worksheets-Test-AC9MFN01-Prep-17943670",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "19990c21e5e2387c4b94f4038ba511ac499fa9abffa3fbde2963d37e21ab8c46",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoFoundationMathsNumbersto20WorksheetsTestAC9MFN01Prep17943670.pdf",
+      "sha256": "19990c21e5e2387c4b94f4038ba511ac499fa9abffa3fbde2963d37e21ab8c46",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 58
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17943670/preview-05.webp",
+        "alt": "Included resource: AC9MFN01 resource preview: Learn number order and ten-frame representations",
+        "caption": "Included resource: Learn number order and ten-frame representations",
+        "width": 1200,
+        "height": 1699,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17943670/preview-06.webp",
+        "alt": "Included resource: AC9MFN01 resource preview: Practise vocabulary for number order and counting",
+        "caption": "Included resource: Practise vocabulary for number order and counting",
+        "width": 1200,
+        "height": 1699,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17943670/preview-07.webp",
+        "alt": "Included resource: AC9MFN01 resource preview: Practice: recognise the number zero in a collection",
+        "caption": "Included resource: Practice: recognise the number zero in a collection",
+        "width": 1200,
+        "height": 1699,
+        "sourcePage": 7
+      }
+    ]
   },
   {
     "id": "tpt-17957722",
@@ -1053,7 +1098,52 @@
       "testQuestions": 45
     },
     "seoTitle": "Foundation Maths Unit 4 Bundle | SkillrHub",
-    "metaDescription": "Foundation Maths Unit 4 Worksheets Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Maths Unit 4 Worksheets Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17957722",
+      "productId": "17955316",
+      "title": "Foundation Days & Time Worksheets | AC9MFM02",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Unit-4-Worksheets-Bundle-Days-Time-Position-Data-17957722",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Days-Time-Worksheets-AC9MFM02-17955316",
+      "nativePreviewRoute": "/Preview/Foundation-Days-Time-Worksheets-AC9MFM02-40-Practice-15-Test-17955316",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "ed7208c6bc5f2d64d39bae13e2527375dd2b34fee0dca47e5c9709153969166d",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoFoundationDaysTimeWorksheetsAC9MFM0240Practice15Test17955316.pdf",
+      "sha256": "ed7208c6bc5f2d64d39bae13e2527375dd2b34fee0dca47e5c9709153969166d",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 62
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17955316/preview-05.webp",
+        "alt": "Included resource: AC9MFM02 resource preview: Learn the parts of a day and event order",
+        "caption": "Included resource: Learn the parts of a day and event order",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17955316/preview-08.webp",
+        "alt": "Included resource: AC9MFM02 resource preview: Practice: name yesterday and tomorrow",
+        "caption": "Included resource: Practice: name yesterday and tomorrow",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17955316/preview-10.webp",
+        "alt": "Included resource: AC9MFM02 resource preview: Practice: use a weekly plan to identify events",
+        "caption": "Included resource: Practice: use a weekly plan to identify events",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 10
+      }
+    ]
   },
   {
     "id": "tpt-17957691",
@@ -1109,7 +1199,52 @@
       "testQuestions": 45
     },
     "seoTitle": "Foundation Maths Unit 3 Bundle | SkillrHub",
-    "metaDescription": "Foundation Maths Unit 3 Worksheets Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Maths Unit 3 Worksheets Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17957691",
+      "productId": "17946861",
+      "title": "Kindergarten Addition & Subtraction to 10 Worksheets | Foundation Maths AC9MFN05",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Unit-3-Worksheets-Bundle-Operations-Sharing-Measurement-17957691",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Addition-Subtraction-to-10-Worksheets-Foundation-Maths-AC9MFN05-17946861",
+      "nativePreviewRoute": "/Preview/Kindergarten-Addition-Subtraction-to-10-Worksheets-Foundation-Maths-AC9MFN05-17946861",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "cb670aaf8146b4e298bed450480e2c0677873cb561ced814c86891a5ef70642e",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoKindergartenAdditionSubtractionto10WorksheetsFoundationMathsAC9MFN0517946861.pdf",
+      "sha256": "cb670aaf8146b4e298bed450480e2c0677873cb561ced814c86891a5ef70642e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 11,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 47
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17946861/preview-05.webp",
+        "alt": "Included resource: AC9MFN05 resource preview: Learn the concepts of count, add and whole",
+        "caption": "Included resource: Learn the concepts of count, add and whole",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17946861/preview-08.webp",
+        "alt": "Included resource: AC9MFN05 resource preview: Practice: add more counters",
+        "caption": "Included resource: Practice: add more counters",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17946861/preview-09.webp",
+        "alt": "Included resource: AC9MFN05 resource preview: Practice: take counters away",
+        "caption": "Included resource: Practice: take counters away",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-17957665",
@@ -1165,7 +1300,52 @@
       "testQuestions": 45
     },
     "seoTitle": "Foundation Maths Unit 2 Bundle | SkillrHub",
-    "metaDescription": "Foundation Maths Unit 2 Worksheets Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Maths Unit 2 Worksheets Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17957665",
+      "productId": "17946589",
+      "title": "Foundation Counting & Comparing to 20 Worksheets | AC9MFN03",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Unit-2-Worksheets-Bundle-Counting-Parts-2D-Shapes-17957665",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Counting-Comparing-to-20-Worksheets-AC9MFN03-17946589",
+      "nativePreviewRoute": "/Preview/Counting-Comparing-to-20-Worksheets-Foundation-Maths-AC9MFN03-17946589",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "807a3cc9d9c3484780112ea134dfc2def3b1b40717d43abe4935e27d1aab713a",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoCountingComparingto20WorksheetsFoundationMathsAC9MFN0317946589.pdf",
+      "sha256": "807a3cc9d9c3484780112ea134dfc2def3b1b40717d43abe4935e27d1aab713a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 49
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17946589/preview-05.webp",
+        "alt": "Included resource: AC9MFN03 resource preview: Learn cardinality and one-to-one matching",
+        "caption": "Included resource: Learn cardinality and one-to-one matching",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17946589/preview-08.webp",
+        "alt": "Included resource: AC9MFN03 resource preview: Practice: match two groups one to one",
+        "caption": "Included resource: Practice: match two groups one to one",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17946589/preview-09.webp",
+        "alt": "Included resource: AC9MFN03 resource preview: Practice: compare two collections of counters",
+        "caption": "Included resource: Practice: compare two collections of counters",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "tpt-17957150",
@@ -3170,7 +3350,52 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Number Bundle | AC9M1N01 | SkillrHub",
-    "metaDescription": "Year 1 Maths Number Worksheets Bundle (AC9M1N01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Number Worksheets Bundle (AC9M1N01). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17870089",
+      "productId": "17864634",
+      "title": "Year 1 Maths: Numbers to 120 6-Day Worksheets & Test | AC9M1N01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Number-Worksheets-Bundle-AC9M1N01N06-VIC-VC2M1N01N06-17870089",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Numbers-to-120-6-Day-Worksheets-Test-AC9M1N01-17864634",
+      "nativePreviewRoute": "/Preview/Year-1-Numbers-to-120-Worksheets-Test-Australian-Curriculum-AC9M1N01-17864634",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "17357cb49da8894255c0282b4004dd061abaac327836cba92ebbd105ab9f44d2",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoYear1Numbersto120WorksheetsTestAustralianCurriculumAC9M1N0117864634.pdf",
+      "sha256": "17357cb49da8894255c0282b4004dd061abaac327836cba92ebbd105ab9f44d2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 40
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17864634/preview-05.webp",
+        "alt": "Included resource: AC9M1N01 resource preview: Picture vocabulary: numerals, number names and place value",
+        "caption": "Included resource: Picture vocabulary: numerals, number names and place value",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17864634/preview-07.webp",
+        "alt": "Included resource: AC9M1N01 resource preview: Read and write numbers to 120",
+        "caption": "Included resource: Read and write numbers to 120",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17864634/preview-08.webp",
+        "alt": "Included resource: AC9M1N01 resource preview: Count collections in tens",
+        "caption": "Included resource: Count collections in tens",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "year-1-maths-algebra-worksheet-bundle",
@@ -3275,7 +3500,52 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Measurement Bundle | AC9M1M01 | SkillrHub",
-    "metaDescription": "Year 1 Maths Measurement Bundle (AC9M1M01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Measurement Bundle (AC9M1M01). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17870135",
+      "productId": "17866956",
+      "title": "Year 1 Maths Comparing Measures Worksheets | AC9M1M01 | VIC VC2M1M01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Measurement-Bundle-AC9M1M01M03-VIC-VC2M1M01M03-17870135",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Comparing-Measures-Worksheets-AC9M1M01-VIC-VC2M1M01-17866956",
+      "nativePreviewRoute": "/Preview/Year-1-Maths-Comparing-Measurements-6-Day-Worksheets-Test-AC9M1M01-17866956",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "98b8d5fecf23720d27f62abf3add682a79ff7a52f307279ade112d2c8947c9ca",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoYear1MathsComparingMeasurements6DayWorksheetsTestAC9M1M0117866956.pdf",
+      "sha256": "98b8d5fecf23720d27f62abf3add682a79ff7a52f307279ade112d2c8947c9ca",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 44
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17866956/preview-05.webp",
+        "alt": "Included resource: AC9M1M01 resource preview: Vocabulary for comparing measures fairly",
+        "caption": "Included resource: Vocabulary for comparing measures fairly",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17866956/preview-07.webp",
+        "alt": "Included resource: AC9M1M01 resource preview: Use a common starting point",
+        "caption": "Included resource: Use a common starting point",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17866956/preview-09.webp",
+        "alt": "Included resource: AC9M1M01 resource preview: Compare and order mass with balances",
+        "caption": "Included resource: Compare and order mass with balances",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "year-1-maths-space-worksheet-bundle",
@@ -3328,7 +3598,52 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Space Bundle | AC9M1SP01 | SkillrHub",
-    "metaDescription": "Year 1 Maths Space Worksheets Bundle (AC9M1SP01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Space Worksheets Bundle (AC9M1SP01). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17870145",
+      "productId": "17867400",
+      "title": "Year 1 Maths Shapes & Objects Worksheets | AC9M1SP01 | VIC VC2M1SP01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Space-Worksheets-Bundle-AC9M1SP01SP02-VIC-VC2M1SP01SP02-17870145",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Shapes-Objects-Worksheets-AC9M1SP01-VIC-VC2M1SP01-17867400",
+      "nativePreviewRoute": "/Preview/Year-1-Maths-Shapes-Objects-6-Day-Worksheets-Test-AC9M1SP01-17867400",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "69a5716dfbe80484a6fc616bd94725d64f5f89dae2e5dd072351276a49ad9079",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoYear1MathsShapesObjects6DayWorksheetsTestAC9M1SP0117867400.pdf",
+      "sha256": "69a5716dfbe80484a6fc616bd94725d64f5f89dae2e5dd072351276a49ad9079",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 47
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17867400/preview-05.webp",
+        "alt": "Included resource: AC9M1SP01 resource preview: Picture vocabulary for two-dimensional shapes",
+        "caption": "Included resource: Picture vocabulary for two-dimensional shapes",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17867400/preview-07.webp",
+        "alt": "Included resource: AC9M1SP01 resource preview: Recognise shapes by their features",
+        "caption": "Included resource: Recognise shapes by their features",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17867400/preview-09.webp",
+        "alt": "Included resource: AC9M1SP01 resource preview: Compare and sort shapes by a rule",
+        "caption": "Included resource: Compare and sort shapes by a rule",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "year-1-maths-statistics-worksheet-bundle",
@@ -3380,7 +3695,52 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Statistics Bundle | AC9M1ST01 | SkillrHub",
-    "metaDescription": "Year 1 Maths Statistics Bundle (AC9M1ST01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Statistics Bundle (AC9M1ST01). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17870161",
+      "productId": "17867745",
+      "title": "Year 1 Maths Collecting Data Worksheets | AC9M1ST01 | VIC VC2M1ST01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Statistics-Bundle-AC9M1ST01ST02-VIC-VC2M1ST01ST02-17870161",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Collecting-Data-Worksheets-AC9M1ST01-VIC-VC2M1ST01-17867745",
+      "nativePreviewRoute": "/Preview/Year-1-Maths-Collecting-Recording-Data-6-Day-Worksheets-Test-AC9M1ST01-17867745",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "ee3d8b69c94ade66dcd7b641231a7c8e1e3169cc09695b0e733e36740a6764c1",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoYear1MathsCollectingRecordingData6DayWorksheetsTestAC9M1ST0117867745.pdf",
+      "sha256": "ee3d8b69c94ade66dcd7b641231a7c8e1e3169cc09695b0e733e36740a6764c1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 60
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17867745/preview-05.webp",
+        "alt": "Included resource: AC9M1ST01 resource preview: Data, question, response, category and survey vocabulary",
+        "caption": "Included resource: Data, question, response, category and survey vocabulary",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17867745/preview-08.webp",
+        "alt": "Included resource: AC9M1ST01 resource preview: Collect and record responses in a table",
+        "caption": "Included resource: Collect and record responses in a table",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17867745/preview-09.webp",
+        "alt": "Included resource: AC9M1ST01 resource preview: Organise results using lists and tally marks",
+        "caption": "Included resource: Organise results using lists and tally marks",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "year-1-maths-full-year-worksheet-bundle",
@@ -3447,7 +3807,52 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Full Year & Tests Bundle | SkillrHub",
-    "metaDescription": "Year 1 Maths Full Year Worksheets & Tests Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Full Year Worksheets & Tests Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17870172",
+      "productId": "17864634",
+      "title": "Year 1 Maths: Numbers to 120 6-Day Worksheets & Test | AC9M1N01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Full-Year-Worksheets-Tests-Bundle-AC-v9-VIC-20-17870172",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Numbers-to-120-6-Day-Worksheets-Test-AC9M1N01-17864634",
+      "nativePreviewRoute": "/Preview/Year-1-Numbers-to-120-Worksheets-Test-Australian-Curriculum-AC9M1N01-17864634",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "17357cb49da8894255c0282b4004dd061abaac327836cba92ebbd105ab9f44d2",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoYear1Numbersto120WorksheetsTestAustralianCurriculumAC9M1N0117864634.pdf",
+      "sha256": "17357cb49da8894255c0282b4004dd061abaac327836cba92ebbd105ab9f44d2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 40
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17864634/preview-05.webp",
+        "alt": "Included resource: AC9M1N01 resource preview: Picture vocabulary: numerals, number names and place value",
+        "caption": "Included resource: Picture vocabulary: numerals, number names and place value",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17864634/preview-07.webp",
+        "alt": "Included resource: AC9M1N01 resource preview: Read and write numbers to 120",
+        "caption": "Included resource: Read and write numbers to 120",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17864634/preview-08.webp",
+        "alt": "Included resource: AC9M1N01 resource preview: Count collections in tens",
+        "caption": "Included resource: Count collections in tens",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "year-1-maths-term-1-worksheet-bundle",
@@ -3505,7 +3910,52 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Term 1 Bundle | SkillrHub",
-    "metaDescription": "Year 1 Maths Term 1 Worksheets Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Term 1 Worksheets Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17870186",
+      "productId": "17864634",
+      "title": "Year 1 Maths: Numbers to 120 6-Day Worksheets & Test | AC9M1N01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Term-1-Worksheets-Bundle-Numbers-Patterns-Shapes-AC-v9-VIC-17870186",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Numbers-to-120-6-Day-Worksheets-Test-AC9M1N01-17864634",
+      "nativePreviewRoute": "/Preview/Year-1-Numbers-to-120-Worksheets-Test-Australian-Curriculum-AC9M1N01-17864634",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "17357cb49da8894255c0282b4004dd061abaac327836cba92ebbd105ab9f44d2",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoYear1Numbersto120WorksheetsTestAustralianCurriculumAC9M1N0117864634.pdf",
+      "sha256": "17357cb49da8894255c0282b4004dd061abaac327836cba92ebbd105ab9f44d2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 40
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17864634/preview-05.webp",
+        "alt": "Included resource: AC9M1N01 resource preview: Picture vocabulary: numerals, number names and place value",
+        "caption": "Included resource: Picture vocabulary: numerals, number names and place value",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17864634/preview-07.webp",
+        "alt": "Included resource: AC9M1N01 resource preview: Read and write numbers to 120",
+        "caption": "Included resource: Read and write numbers to 120",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17864634/preview-08.webp",
+        "alt": "Included resource: AC9M1N01 resource preview: Count collections in tens",
+        "caption": "Included resource: Count collections in tens",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "year-1-maths-term-2-worksheet-bundle",
@@ -3562,7 +4012,52 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Term 2 Bundle | SkillrHub",
-    "metaDescription": "Year 1 Maths Term 2 Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Term 2 Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17870205",
+      "productId": "17865133",
+      "title": "Year 1 Maths: Equal Groups & Skip Counting 5-Day Worksheets & Test | AC9M1N03",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Term-2-Bundle-Counting-Calculations-Measurement-AC-v9-VIC-17870205",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Equal-Groups-Skip-Counting-5-Day-Worksheets-Test-AC9M1N03-17865133",
+      "nativePreviewRoute": "/Preview/Year-1-Maths-Equal-Groups-Skip-Counting-5-Day-Worksheets-Test-AC9M1N03-17865133",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "cbf97a8010799960752fb7513d072e4c4a1f67de9312857e40f43844a5027f95",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoYear1MathsEqualGroupsSkipCounting5DayWorksheetsTestAC9M1N0317865133.pdf",
+      "sha256": "cbf97a8010799960752fb7513d072e4c4a1f67de9312857e40f43844a5027f95",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 40
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17865133/preview-05.webp",
+        "alt": "Included resource: AC9M1N03 resource preview: Picture vocabulary for equal groups and skip counting",
+        "caption": "Included resource: Picture vocabulary for equal groups and skip counting",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17865133/preview-07.webp",
+        "alt": "Included resource: AC9M1N03 resource preview: Identify equal groups of counters",
+        "caption": "Included resource: Identify equal groups of counters",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17865133/preview-08.webp",
+        "alt": "Included resource: AC9M1N03 resource preview: Count in fives and tens",
+        "caption": "Included resource: Count in fives and tens",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "year-1-maths-term-3-worksheet-bundle",
@@ -3620,7 +4115,52 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Term 3 Bundle | SkillrHub",
-    "metaDescription": "Year 1 Maths Term 3 Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Term 3 Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17870215",
+      "productId": "17865530",
+      "title": "Year 1 Maths: Word Problems & Money 6-Day Worksheets & Test | AC9M1N05",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Term-3-Bundle-Problems-Sharing-Length-Directions-AC-v9VIC-17870215",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Word-Problems-Money-6-Day-Worksheets-Test-AC9M1N05-17865530",
+      "nativePreviewRoute": "/Preview/Year-1-Maths-Word-Problems-Money-6-Day-Worksheets-Test-AC9M1N05-17865530",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "cb37b272366e49deeaf845fe462a1878153e1cc6da177007ce91624362f1baab",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoYear1MathsWordProblemsMoney6DayWorksheetsTestAC9M1N0517865530.pdf",
+      "sha256": "cb37b272366e49deeaf845fe462a1878153e1cc6da177007ce91624362f1baab",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 46
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17865530/preview-05.webp",
+        "alt": "Included resource: AC9M1N05 resource preview: Vocabulary for addition and subtraction stories",
+        "caption": "Included resource: Vocabulary for addition and subtraction stories",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17865530/preview-07.webp",
+        "alt": "Included resource: AC9M1N05 resource preview: Model joining collections in word problems",
+        "caption": "Included resource: Model joining collections in word problems",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17865530/preview-08.webp",
+        "alt": "Included resource: AC9M1N05 resource preview: Work with money in dollars",
+        "caption": "Included resource: Work with money in dollars",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      }
+    ]
   },
   {
     "id": "year-1-maths-term-4-worksheet-bundle",
@@ -3677,7 +4217,52 @@
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 Maths Term 4 Bundle | SkillrHub",
-    "metaDescription": "Year 1 Maths Term 4 Worksheets Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Maths Term 4 Worksheets Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17870226",
+      "productId": "17867276",
+      "title": "Year 1 Maths Time & Duration Worksheets | AC9M1M03 | VIC VC2M1M03",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Term-4-Worksheets-Bundle-Time-Data-Pictographs-AC-v9-VIC-17870226",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Time-Duration-Worksheets-AC9M1M03-VIC-VC2M1M03-17867276",
+      "nativePreviewRoute": "/Preview/Year-1-Maths-Time-Duration-6-Day-Worksheets-Test-AC9M1M03-17867276",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "f5c201ac7370e52d6291d9ead78b530bc3e32c3a7bf01ebb3e0ec337dbf62dad",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoYear1MathsTimeDuration6DayWorksheetsTestAC9M1M0317867276.pdf",
+      "sha256": "f5c201ac7370e52d6291d9ead78b530bc3e32c3a7bf01ebb3e0ec337dbf62dad",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 42
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17867276/preview-05.webp",
+        "alt": "Included resource: AC9M1M03 resource preview: Before, after, sequence, day, week and month",
+        "caption": "Included resource: Before, after, sequence, day, week and month",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17867276/preview-08.webp",
+        "alt": "Included resource: AC9M1M03 resource preview: Use a calendar to find dates",
+        "caption": "Included resource: Use a calendar to find dates",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/17867276/preview-09.webp",
+        "alt": "Included resource: AC9M1M03 resource preview: Compare how long events last",
+        "caption": "Included resource: Compare how long events last",
+        "width": 1200,
+        "height": 1756,
+        "sourcePage": 9
+      }
+    ]
   },
   {
     "id": "year-5-decimals-teaching-worksheet-pack",
@@ -31078,11 +31663,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 16,
+      "pages": 40
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 1 Numbers to 120 Bundle | AC9M1N01 | SkillrHub",
-    "metaDescription": "Year 1 Numbers to 120 Bundle — Slides & Worksheets (AC9M1N01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Numbers to 120 Bundle — Slides & Worksheets (AC9M1N01). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186574",
+      "productId": "17669357",
+      "title": "Year 1 Numbers to 120 | Maths Lesson Slides & Worksheets | AC9M1N01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Numbers-to-120-Bundle-Slides-Worksheets-AC9M1N01-18186574",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Numbers-to-120-Maths-Lesson-Slides-Worksheets-AC9M1N01-17669357",
+      "nativePreviewRoute": "/Preview/Numbers-to-120-Year-1-Maths-Lesson-Slides-Worksheets-AC9M1N01-17669357",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "0a9a7e6c4bf54c19b11ed588a92163d8acfff3f809e55dbf13304ca020d54852",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoNumbersto120Year1MathsLessonSlidesWorksheetsAC9M1N0117669357.pdf",
+      "sha256": "0a9a7e6c4bf54c19b11ed588a92163d8acfff3f809e55dbf13304ca020d54852",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 16
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17669357/preview-03.webp",
+        "alt": "Included resource: AC9M1N01 teaching slides preview: One more and one less on a number line",
+        "caption": "Included resource: One more and one less on a number line",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17669357/preview-04.webp",
+        "alt": "Included resource: AC9M1N01 teaching slides preview: Worked example: the number after 99",
+        "caption": "Included resource: Worked example: the number after 99",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17669357/preview-05.webp",
+        "alt": "Included resource: AC9M1N01 teaching slides preview: Read the last three rows of a 120 chart",
+        "caption": "Included resource: Read the last three rows of a 120 chart",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 5
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186574/"
   },
   {
     "id": "tpt-18186564",
@@ -31191,11 +31824,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 25,
+      "pages": 38
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 1 Number Partitioning Bundle | AC9M1N02 | SkillrHub",
-    "metaDescription": "Year 1 Number Partitioning Bundle — Slides & Worksheets (AC9M1N02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Number Partitioning Bundle — Slides & Worksheets (AC9M1N02). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186563",
+      "productId": "17669472",
+      "title": "Year 1 Number Partitioning & Place Value | Slides & Worksheets | AC9M1N02",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Number-Partitioning-Bundle-Slides-Worksheets-AC9M1N02-18186563",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Number-Partitioning-Place-Value-Slides-Worksheets-AC9M1N02-17669472",
+      "nativePreviewRoute": "/Preview/Number-Partitioning-Year-1-Maths-Lesson-Slides-Worksheets-AC9M1N02-17669472",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "6dbf4e5f10f81101614f4810a659660ca03c656f5e8de3bd899a31561f9003a6",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoNumberPartitioningYear1MathsLessonSlidesWorksheetsAC9M1N0217669472.pdf",
+      "sha256": "6dbf4e5f10f81101614f4810a659660ca03c656f5e8de3bd899a31561f9003a6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 25
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17669472/preview-03.webp",
+        "alt": "Included resource: AC9M1N02 teaching slides preview: Number bonds for 8 and 10",
+        "caption": "Included resource: Number bonds for 8 and 10",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17669472/preview-05.webp",
+        "alt": "Included resource: AC9M1N02 teaching slides preview: Zero ones in 50",
+        "caption": "Included resource: Zero ones in 50",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17669472/preview-06.webp",
+        "alt": "Included resource: AC9M1N02 teaching slides preview: Partition 46 in two ways",
+        "caption": "Included resource: Partition 46 in two ways",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 6
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186563/"
   },
   {
     "id": "tpt-18186519",
@@ -31231,11 +31912,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 27,
+      "pages": 40
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 1 Equal Groups & Skip Counting Bundle | AC9M1N03 | SkillrHub",
-    "metaDescription": "Year 1 Equal Groups & Skip Counting Bundle — Slides & Worksheets (AC9M1N03). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Equal Groups & Skip Counting Bundle — Slides & Worksheets (AC9M1N03). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186519",
+      "productId": "17669505",
+      "title": "Year 1 Equal Groups & Skip Counting | Slides & Worksheets | AC9M1N03",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Equal-Groups-Skip-Counting-Bundle-Slides-Worksheets-AC9M1N03-18186519",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Equal-Groups-Skip-Counting-Slides-Worksheets-AC9M1N03-17669505",
+      "nativePreviewRoute": "/Preview/Equal-Groups-Skip-Counting-Year-1-Maths-Lesson-Slides-Worksheets-AC9M1N03-17669505",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "e55766207ed4d589e01022dad10c53d42955400ed414fe5c675e31a39cbd8245",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoEqualGroupsSkipCountingYear1MathsLessonSlidesWorksheetsAC9M1N0317669505.pdf",
+      "sha256": "e55766207ed4d589e01022dad10c53d42955400ed414fe5c675e31a39cbd8245",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 11,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 27
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17669505/preview-03.webp",
+        "alt": "Included resource: AC9M1N03 teaching slides preview: Share 12 counters into three equal groups",
+        "caption": "Included resource: Share 12 counters into three equal groups",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17669505/preview-04.webp",
+        "alt": "Included resource: AC9M1N03 teaching slides preview: Worked example: six groups of two",
+        "caption": "Included resource: Worked example: six groups of two",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17669505/preview-07.webp",
+        "alt": "Included resource: AC9M1N03 teaching slides preview: Guided example: count five groups of five",
+        "caption": "Included resource: Guided example: count five groups of five",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 7
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186519/"
   },
   {
     "id": "tpt-18186493",
@@ -31269,11 +31998,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 28,
+      "pages": 46
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 1 Addition & Subtraction to 20 Bundle | AC9M1N04 | SkillrHub",
-    "metaDescription": "Year 1 Addition & Subtraction to 20 Bundle — Slides & Worksheets (AC9M1N04). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Addition & Subtraction to 20 Bundle — Slides & Worksheets (AC9M1N04). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186493",
+      "productId": "17669944",
+      "title": "Year 1 Addition & Subtraction to 20 | Slides & Worksheets | AC9M1N04",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Addition-Subtraction-to-20-Bundle-Slides-Worksheets-AC9M1N04-18186493",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Addition-Subtraction-to-20-Slides-Worksheets-AC9M1N04-17669944",
+      "nativePreviewRoute": "/Preview/Addition-Subtraction-to-20-Year-1-Maths-Lesson-Slides-Worksheets-AC9M1N04-17669944",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "d63f6ba45be77403028b5f78d39813e578b37c6801466994808128ebee67e719",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoAdditionSubtractionto20Year1MathsLessonSlidesWorksheetsAC9M1N0417669944.pdf",
+      "sha256": "d63f6ba45be77403028b5f78d39813e578b37c6801466994808128ebee67e719",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 28
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17669944/preview-06.webp",
+        "alt": "Included resource: AC9M1N04 teaching slides preview: Worked example: make ten to add 8 + 5",
+        "caption": "Included resource: Worked example: make ten to add 8 + 5",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17669944/preview-07.webp",
+        "alt": "Included resource: AC9M1N04 teaching slides preview: Worked example: bridge back through ten to subtract 6 from 15",
+        "caption": "Included resource: Worked example: bridge back through ten to subtract 6 from 15",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17669944/preview-08.webp",
+        "alt": "Included resource: AC9M1N04 teaching slides preview: Guided practice: use make-ten for 7 + 6",
+        "caption": "Included resource: Guided practice: use make-ten for 7 + 6",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 8
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186493/"
   },
   {
     "id": "tpt-18186488",
@@ -31308,11 +32085,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 27,
+      "pages": 46
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 1 Word Problems & Money Bundle | AC9M1N05 | SkillrHub",
-    "metaDescription": "Year 1 Word Problems & Money Bundle — Slides & Worksheets (AC9M1N05). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Word Problems & Money Bundle — Slides & Worksheets (AC9M1N05). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186488",
+      "productId": "17670474",
+      "title": "Year 1 Addition & Subtraction Word Problems + Money Slides | AC9M1N05",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Word-Problems-Money-Bundle-Slides-Worksheets-AC9M1N05-18186488",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Addition-Subtraction-Word-Problems-Money-Slides-AC9M1N05-17670474",
+      "nativePreviewRoute": "/Preview/Year-1-Addition-Subtraction-Problem-Solving-Money-Lesson-Slides-AC9M1N05-17670474",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "63a65ede01af048f4b0dc814e4271106507dd7ee1819049870755ec425cb7bf6",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoYear1AdditionSubtractionProblemSolvingMoneyLessonSlidesAC9M1N0517670474.pdf",
+      "sha256": "63a65ede01af048f4b0dc814e4271106507dd7ee1819049870755ec425cb7bf6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 5,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 27
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17670474/preview-02.webp",
+        "alt": "Included resource: AC9M1N05 teaching slides preview: Worked example: turn a shell story into an addition sentence",
+        "caption": "Included resource: Worked example: turn a shell story into an addition sentence",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17670474/preview-03.webp",
+        "alt": "Included resource: AC9M1N05 teaching slides preview: Worked example: compare sticker totals with a bar model",
+        "caption": "Included resource: Worked example: compare sticker totals with a bar model",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17670474/preview-04.webp",
+        "alt": "Included resource: AC9M1N05 teaching slides preview: Worked example: add two prices in dollars",
+        "caption": "Included resource: Worked example: add two prices in dollars",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 4
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186488/"
   },
   {
     "id": "tpt-18186477",
@@ -31347,11 +32172,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 30,
+      "pages": 43
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 1 Equal Sharing & Grouping Bundle | AC9M1N06 | SkillrHub",
-    "metaDescription": "Year 1 Equal Sharing & Grouping Bundle — Slides & Worksheets (AC9M1N06). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Equal Sharing & Grouping Bundle — Slides & Worksheets (AC9M1N06). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186477",
+      "productId": "17676629",
+      "title": "Year 1 Equal Sharing & Grouping | Lesson Slides & Worksheets | AC9M1N06",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Equal-Sharing-Grouping-Bundle-Slides-Worksheets-AC9M1N06-18186477",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Equal-Sharing-Grouping-Lesson-Slides-Worksheets-AC9M1N06-17676629",
+      "nativePreviewRoute": "/Preview/Year-1-Equal-Sharing-Grouping-Lesson-Slides-Worksheets-AC9M1N06-17676629",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "07430dc74e0a79a9b8fb7ae2b2b70973a57a24a827ed2e6b2280d1290a5ba90e",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoYear1EqualSharingGroupingLessonSlidesWorksheetsAC9M1N0617676629.pdf",
+      "sha256": "07430dc74e0a79a9b8fb7ae2b2b70973a57a24a827ed2e6b2280d1290a5ba90e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 5,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 30
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17676629/preview-02.webp",
+        "alt": "Included resource: AC9M1N06 teaching slides preview: Worked example: share six counters equally between two children",
+        "caption": "Included resource: Worked example: share six counters equally between two children",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17676629/preview-03.webp",
+        "alt": "Included resource: AC9M1N06 teaching slides preview: Worked example: three groups of four counters",
+        "caption": "Included resource: Worked example: three groups of four counters",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17676629/preview-04.webp",
+        "alt": "Included resource: AC9M1N06 teaching slides preview: Worked example: share twelve apples among three baskets",
+        "caption": "Included resource: Worked example: share twelve apples among three baskets",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186477/"
   },
   {
     "id": "tpt-18186467",
@@ -31385,11 +32258,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 36,
+      "pages": 48
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 1 Repeating Patterns Bundle | AC9M1A02 | SkillrHub",
-    "metaDescription": "Year 1 Repeating Patterns Bundle — Slides & Worksheets (AC9M1A02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Repeating Patterns Bundle — Slides & Worksheets (AC9M1A02). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186467",
+      "productId": "17677514",
+      "title": "Year 1 Repeating Patterns | Maths Lesson Slides | AC9M1A02",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Repeating-Patterns-Bundle-Slides-Worksheets-AC9M1A02-18186467",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Repeating-Patterns-Maths-Lesson-Slides-AC9M1A02-17677514",
+      "nativePreviewRoute": "/Preview/Repeating-Patterns-Year-1-Maths-Lesson-Slides-Homeschool-Pack-AC9M1A02-17677514",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "ba33477d225b0afe3b7c2ad139fc362abf59b54c40ec0df1e007ef3b107100ab",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoRepeatingPatternsYear1MathsLessonSlidesHomeschoolPackAC9M1A0217677514.pdf",
+      "sha256": "ba33477d225b0afe3b7c2ad139fc362abf59b54c40ec0df1e007ef3b107100ab",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 36
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17677514/preview-02.webp",
+        "alt": "Included resource: AC9M1A02 teaching slides preview: Recognise an AB pattern",
+        "caption": "Included resource: Recognise an AB pattern",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17677514/preview-03.webp",
+        "alt": "Included resource: AC9M1A02 teaching slides preview: Identify the smallest repeating unit",
+        "caption": "Included resource: Identify the smallest repeating unit",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17677514/preview-04.webp",
+        "alt": "Included resource: AC9M1A02 teaching slides preview: Repair a repeating pattern mistake",
+        "caption": "Included resource: Repair a repeating pattern mistake",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 4
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186467/"
   },
   {
     "id": "tpt-18186448",
@@ -31423,11 +32344,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 40,
+      "pages": 44
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 1 Comparing Measures Bundle | AC9M1M01 | SkillrHub",
-    "metaDescription": "Year 1 Comparing Measures Bundle — Slides & Worksheets (AC9M1M01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Comparing Measures Bundle — Slides & Worksheets (AC9M1M01). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186448",
+      "productId": "17678407",
+      "title": "Year 1 Measurement Comparisons | Maths Lesson Slides | AC9M1M01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Comparing-Measures-Bundle-Slides-Worksheets-AC9M1M01-18186448",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Measurement-Comparisons-Maths-Lesson-Slides-AC9M1M01-17678407",
+      "nativePreviewRoute": "/Preview/Comparing-Measurements-Year-1-Maths-Lesson-Slides-Home-Learning-Guide-AC9M1M01-17678407",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "cbdce6d228cc0d24332f32842dc2e3f73175e7c6eddf59a9df59f105bc49425f",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoComparingMeasurementsYear1MathsLessonSlidesHomeLearningGuideAC9M1M0117678407.pdf",
+      "sha256": "cbdce6d228cc0d24332f32842dc2e3f73175e7c6eddf59a9df59f105bc49425f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 40
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17678407/preview-02.webp",
+        "alt": "Included resource: AC9M1M01 teaching slides preview: Compare lengths using the same starting line",
+        "caption": "Included resource: Compare lengths using the same starting line",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17678407/preview-04.webp",
+        "alt": "Included resource: AC9M1M01 teaching slides preview: Compare mass with a balance",
+        "caption": "Included resource: Compare mass with a balance",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17678407/preview-06.webp",
+        "alt": "Included resource: AC9M1M01 teaching slides preview: Compare how long activities take",
+        "caption": "Included resource: Compare how long activities take",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 6
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186448/"
   },
   {
     "id": "tpt-18186437",
@@ -31461,11 +32430,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 45,
+      "pages": 42
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 1 Length Measurement Bundle | AC9M1M02 | SkillrHub",
-    "metaDescription": "Year 1 Length Measurement Bundle — Slides & Worksheets (AC9M1M02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Length Measurement Bundle — Slides & Worksheets (AC9M1M02). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186437",
+      "productId": "17678987",
+      "title": "Year 1 Length Measurement | Informal Units Lesson Slides | AC9M1M02",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Length-Measurement-Bundle-Slides-Worksheets-AC9M1M02-18186437",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Length-Measurement-Informal-Units-Lesson-Slides-AC9M1M02-17678987",
+      "nativePreviewRoute": "/Preview/Measuring-Length-with-Informal-Units-Year-1-Maths-Lesson-Slides-Home-AC9M1M02-17678987",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "be7650e70f841f92d466a8fbcf0b7bf6e2f16179083dee3135d5745fb7c973fd",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoMeasuringLengthwithInformalUnitsYear1MathsLessonSlidesHomeAC9M1M0217678987.pdf",
+      "sha256": "be7650e70f841f92d466a8fbcf0b7bf6e2f16179083dee3135d5745fb7c973fd",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 45
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17678987/preview-02.webp",
+        "alt": "Included resource: AC9M1M02 teaching slides preview: Why informal units must be equal",
+        "caption": "Included resource: Why informal units must be equal",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17678987/preview-05.webp",
+        "alt": "Included resource: AC9M1M02 teaching slides preview: Measure distance with equal footsteps",
+        "caption": "Included resource: Measure distance with equal footsteps",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17678987/preview-06.webp",
+        "alt": "Included resource: AC9M1M02 teaching slides preview: Hands-on activity: measure a desk with equal pop sticks",
+        "caption": "Included resource: Hands-on activity: measure a desk with equal pop sticks",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 6
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186437/"
   },
   {
     "id": "tpt-18186431",
@@ -31499,11 +32516,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 41,
+      "pages": 42
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 1 Time & Duration Bundle | AC9M1M03 | SkillrHub",
-    "metaDescription": "Year 1 Time & Duration Bundle — Slides & Worksheets (AC9M1M03). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Time & Duration Bundle — Slides & Worksheets (AC9M1M03). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186431",
+      "productId": "17679159",
+      "title": "Year 1 Time & Duration | Maths Lesson Slides & Activities | AC9M1M03",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Time-Duration-Bundle-Slides-Worksheets-AC9M1M03-18186431",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Time-Duration-Maths-Lesson-Slides-Activities-AC9M1M03-17679159",
+      "nativePreviewRoute": "/Preview/Time-Duration-Event-Sequences-Year-1-Maths-Lesson-Slides-Home-Learning-AC9M1M03-17679159",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "6445287f5fd1ca5df086ee3d4a1388c477a7a19a17cf887fa95c4230cd026bf4",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoTimeDurationEventSequencesYear1MathsLessonSlidesHomeLearningAC9M1M0317679159.pdf",
+      "sha256": "6445287f5fd1ca5df086ee3d4a1388c477a7a19a17cf887fa95c4230cd026bf4",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 41
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17679159/preview-02.webp",
+        "alt": "Included resource: AC9M1M03 teaching slides preview: Worked example: sequence events in a day",
+        "caption": "Included resource: Worked example: sequence events in a day",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17679159/preview-03.webp",
+        "alt": "Included resource: AC9M1M03 teaching slides preview: Days of the week form a repeating cycle",
+        "caption": "Included resource: Days of the week form a repeating cycle",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17679159/preview-05.webp",
+        "alt": "Included resource: AC9M1M03 teaching slides preview: Use a clock hand to understand one hour",
+        "caption": "Included resource: Use a clock hand to understand one hour",
+        "width": 1200,
+        "height": 676,
+        "sourcePage": 5
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186431/"
   },
   {
     "id": "tpt-18186421",
@@ -31575,11 +32640,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 151,
+      "pages": 49
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 1 Position & Directions Bundle | AC9M1SP02 | SkillrHub",
-    "metaDescription": "Year 1 Position & Directions Bundle — Slides & Worksheets (AC9M1SP02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Position & Directions Bundle — Slides & Worksheets (AC9M1SP02). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186414",
+      "productId": "17710509",
+      "title": "Year 1 Position & Direction | Maths Lesson Slides & Practice | AC9M1SP02",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Position-Directions-Bundle-Slides-Worksheets-AC9M1SP02-18186414",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Position-Direction-Maths-Lesson-Slides-Practice-AC9M1SP02-17710509",
+      "nativePreviewRoute": "/Preview/Give-Follow-Directions-Year-1-Maths-Lesson-Slides-Practice-Test-AC9M1SP02-17710509",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "afbfea5c620ff32881355d246826354d378a8e72b8c9fe420889dc9dea3cbc4f",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoGiveFollowDirectionsYear1MathsLessonSlidesPracticeTestAC9M1SP0217710509.pdf",
+      "sha256": "afbfea5c620ff32881355d246826354d378a8e72b8c9fe420889dc9dea3cbc4f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 151
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17710509/preview-05.webp",
+        "alt": "Included resource: AC9M1SP02 teaching slides preview: Worked example: follow a route to the library",
+        "caption": "Included resource: Worked example: follow a route to the library",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17710509/preview-06.webp",
+        "alt": "Included resource: AC9M1SP02 teaching slides preview: Worked example: give directions to the sandpit",
+        "caption": "Included resource: Worked example: give directions to the sandpit",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17710509/preview-08.webp",
+        "alt": "Included resource: AC9M1SP02 teaching slides preview: Practice: choose the correct position word",
+        "caption": "Included resource: Practice: choose the correct position word",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 8
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186414/"
   },
   {
     "id": "tpt-18186405",
@@ -31613,11 +32726,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 83,
+      "pages": 43
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Year 1 Collecting Data Bundle | AC9M1ST01 | SkillrHub",
-    "metaDescription": "Year 1 Collecting Data Bundle — Slides & Worksheets (AC9M1ST01). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Collecting Data Bundle — Slides & Worksheets (AC9M1ST01). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186405",
+      "productId": "17710715",
+      "title": "Year 1 Data Collection | Maths Lesson Slides & Activities | AC9M1ST01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Collecting-Data-Bundle-Slides-Worksheets-AC9M1ST01-18186405",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Data-Collection-Maths-Lesson-Slides-Activities-AC9M1ST01-17710715",
+      "nativePreviewRoute": "/Preview/Collecting-Recording-Data-Year-1-Maths-Lesson-Slides-AC9M1ST01-17710715",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "bf9dbc19f5ca31d6e4213e53accacd7752bb5f674f450b21fb00de11e57faad9",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoCollectingRecordingDataYear1MathsLessonSlidesAC9M1ST0117710715.pdf",
+      "sha256": "bf9dbc19f5ca31d6e4213e53accacd7752bb5f674f450b21fb00de11e57faad9",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 83
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17710715/preview-02.webp",
+        "alt": "Included resource: AC9M1ST01 teaching slides preview: Collect data to answer a question",
+        "caption": "Included resource: Collect data to answer a question",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17710715/preview-04.webp",
+        "alt": "Included resource: AC9M1ST01 teaching slides preview: Record class survey responses",
+        "caption": "Included resource: Record class survey responses",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17710715/preview-08.webp",
+        "alt": "Included resource: AC9M1ST01 teaching slides preview: Worked example: tally playground favourites",
+        "caption": "Included resource: Worked example: tally playground favourites",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 8
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186405/"
   },
   {
     "id": "tpt-18186400",
@@ -31688,11 +32849,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 102,
+      "pages": 44
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Foundation Subitising to 5 Bundle | AC9MFN02 | SkillrHub",
-    "metaDescription": "Foundation Subitising to 5 Bundle — Slides & Worksheets (AC9MFN02). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Subitising to 5 Bundle — Slides & Worksheets (AC9MFN02). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186389",
+      "productId": "17802766",
+      "title": "Foundation Subitising 0–5 Slides | AC9MFN02",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Subitising-to-5-Bundle-Slides-Worksheets-AC9MFN02-18186389",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Subitising-05-Slides-AC9MFN02-17802766",
+      "nativePreviewRoute": "/Preview/Foundation-Subitising-0-5-Slides-AC9MFN02-Australian-Curriculum-v9-17802766",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "ba792da635534de2db7eb147169780c305fccb0bb6c772d73e407819d9c91fbf",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoFoundationSubitising05SlidesAC9MFN02AustralianCurriculumv917802766.pdf",
+      "sha256": "ba792da635534de2db7eb147169780c305fccb0bb6c772d73e407819d9c91fbf",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 102
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17802766/preview-02.webp",
+        "alt": "Included resource: AC9MFN02 teaching slides preview: Recognise zero to three at a glance",
+        "caption": "Included resource: Recognise zero to three at a glance",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17802766/preview-06.webp",
+        "alt": "Included resource: AC9MFN02 teaching slides preview: Recognise four in different arrangements",
+        "caption": "Included resource: Recognise four in different arrangements",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17802766/preview-07.webp",
+        "alt": "Included resource: AC9MFN02 teaching slides preview: Show three with different representations",
+        "caption": "Included resource: Show three with different representations",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 7
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186389/"
   },
   {
     "id": "tpt-18186382",
@@ -31726,11 +32935,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 101,
+      "pages": 58
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Foundation Numbers to 20 Bundle | AC9MFN01 | SkillrHub",
-    "metaDescription": "Foundation Numbers to 20 Bundle — Slides & Worksheets (AC9MFN01). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Numbers to 20 Bundle — Slides & Worksheets (AC9MFN01). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186382",
+      "productId": "17802130",
+      "title": "Foundation Numbers 0–20 Slides | AC9MFN01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Numbers-to-20-Bundle-Slides-Worksheets-AC9MFN01-18186382",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Numbers-020-Slides-AC9MFN01-17802130",
+      "nativePreviewRoute": "/Preview/Foundation-Numbers-0-20-Slides-AC9MFN01-Australian-Curriculum-v9-17802130",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "3d9f99b48766519e5b979818aecd49573e0b19b0e4195f84b2e8415ab8b572ea",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoFoundationNumbers020SlidesAC9MFN01AustralianCurriculumv917802130.pdf",
+      "sha256": "3d9f99b48766519e5b979818aecd49573e0b19b0e4195f84b2e8415ab8b572ea",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 101
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17802130/preview-04.webp",
+        "alt": "Included resource: AC9MFN01 teaching slides preview: Match the numeral seven to a ten-frame",
+        "caption": "Included resource: Match the numeral seven to a ten-frame",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17802130/preview-06.webp",
+        "alt": "Included resource: AC9MFN01 teaching slides preview: Represent seventeen to twenty with ten-frames",
+        "caption": "Included resource: Represent seventeen to twenty with ten-frames",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17802130/preview-08.webp",
+        "alt": "Included resource: AC9MFN01 teaching slides preview: Read numbers in order from zero to twenty",
+        "caption": "Included resource: Read numbers in order from zero to twenty",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 8
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186382/"
   },
   {
     "id": "tpt-18186358",
@@ -31765,11 +33022,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 104,
+      "pages": 49
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Foundation Counting & Comparing to 20 Bundle | AC9MFN03 | SkillrHub",
-    "metaDescription": "Foundation Counting & Comparing to 20 Bundle — Slides & Worksheets (AC9MFN03). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Counting & Comparing to 20 Bundle — Slides & Worksheets (AC9MFN03). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186358",
+      "productId": "17803594",
+      "title": "Foundation Counting & Comparing to 20 | AC9MFN03",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Counting-Comparing-to-20-Bundle-Slides-Worksheets-AC9MFN03-18186358",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Counting-Comparing-to-20-AC9MFN03-17803594",
+      "nativePreviewRoute": "/Preview/Foundation-Counting-Comparing-to-20-AC9MFN03-Australian-Curriculum-v9-17803594",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "461aade6745dca72472faa0fbef4766258013e1530e0cf43d514a4bf32219657",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoFoundationCountingComparingto20AC9MFN03AustralianCurriculumv917803594.pdf",
+      "sha256": "461aade6745dca72472faa0fbef4766258013e1530e0cf43d514a4bf32219657",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 104
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17803594/preview-02.webp",
+        "alt": "Included resource: AC9MFN03 teaching slides preview: Touch each counter once when counting",
+        "caption": "Included resource: Touch each counter once when counting",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17803594/preview-05.webp",
+        "alt": "Included resource: AC9MFN03 teaching slides preview: Practice: compare collections using number rather than width",
+        "caption": "Included resource: Practice: compare collections using number rather than width",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17803594/preview-06.webp",
+        "alt": "Included resource: AC9MFN03 teaching slides preview: Use ten-frames to represent fourteen",
+        "caption": "Included resource: Use ten-frames to represent fourteen",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186358/"
   },
   {
     "id": "tpt-18186351",
@@ -31804,11 +33109,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 104,
+      "pages": 55
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Foundation Parts & Wholes to 10 Bundle | AC9MFN04 | SkillrHub",
-    "metaDescription": "Foundation Parts & Wholes to 10 Bundle — Slides & Worksheets (AC9MFN04). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Parts & Wholes to 10 Bundle — Slides & Worksheets (AC9MFN04). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186351",
+      "productId": "17803723",
+      "title": "Foundation Parts and Wholes to 10 | AC9MFN04",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Parts-Wholes-to-10-Bundle-Slides-Worksheets-AC9MFN04-18186351",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Parts-and-Wholes-to-10-AC9MFN04-17803723",
+      "nativePreviewRoute": "/Preview/Foundation-Parts-and-Wholes-to-10-AC9MFN04-Australian-Curriculum-v9-17803723",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "e1a7aa6c8d66462228ca620573ee18826e7567c9d859881e8582e184ebde7cb6",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoFoundationPartsandWholesto10AC9MFN04AustralianCurriculumv917803723.pdf",
+      "sha256": "e1a7aa6c8d66462228ca620573ee18826e7567c9d859881e8582e184ebde7cb6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 104
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17803723/preview-03.webp",
+        "alt": "Included resource: AC9MFN04 teaching slides preview: Practice: compare two ways to split four",
+        "caption": "Included resource: Practice: compare two ways to split four",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17803723/preview-05.webp",
+        "alt": "Included resource: AC9MFN04 teaching slides preview: Practice: identify the whole in a ten-frame",
+        "caption": "Included resource: Practice: identify the whole in a ten-frame",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17803723/preview-06.webp",
+        "alt": "Included resource: AC9MFN04 teaching slides preview: Practice: complete a five-frame",
+        "caption": "Included resource: Practice: complete a five-frame",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186351/"
   },
   {
     "id": "tpt-18186343",
@@ -31844,11 +33197,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 102,
+      "pages": 47
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Foundation Joining & Taking Away Bundle | AC9MFN05 | SkillrHub",
-    "metaDescription": "Foundation Joining & Taking Away Bundle — Slides & Worksheets (AC9MFN05). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Joining & Taking Away Bundle — Slides & Worksheets (AC9MFN05). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186343",
+      "productId": "17804195",
+      "title": "Foundation Joining and Taking Away | AC9MFN05",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Joining-Taking-Away-Bundle-Slides-Worksheets-AC9MFN05-18186343",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Joining-and-Taking-Away-AC9MFN05-17804195",
+      "nativePreviewRoute": "/Preview/Foundation-Joining-and-Taking-Away-AC9MFN05-Australian-Curriculum-v9-17804195",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "b253d1fa6b37f5d80313128fa3e1c0d13be24b6b59ef1f33623c26c321fd969a",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoFoundationJoiningandTakingAwayAC9MFN05AustralianCurriculumv917804195.pdf",
+      "sha256": "b253d1fa6b37f5d80313128fa3e1c0d13be24b6b59ef1f33623c26c321fd969a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 102
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17804195/preview-04.webp",
+        "alt": "Included resource: AC9MFN05 teaching slides preview: Practice: join one counter to a group of four",
+        "caption": "Included resource: Practice: join one counter to a group of four",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17804195/preview-07.webp",
+        "alt": "Included resource: AC9MFN05 teaching slides preview: Guided example: take two away on a number line",
+        "caption": "Included resource: Guided example: take two away on a number line",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17804195/preview-08.webp",
+        "alt": "Included resource: AC9MFN05 teaching slides preview: Practice: choose the frame that matches a joining story",
+        "caption": "Included resource: Practice: choose the frame that matches a joining story",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 8
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186343/"
   },
   {
     "id": "tpt-18186335",
@@ -31923,11 +33324,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 103,
+      "pages": 41
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Foundation Repeating Patterns Bundle | AC9MFA01 | SkillrHub",
-    "metaDescription": "Foundation Repeating Patterns Bundle — Slides & Worksheets (AC9MFA01). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Repeating Patterns Bundle — Slides & Worksheets (AC9MFA01). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186326",
+      "productId": "17810632",
+      "title": "Foundation Repeating Patterns Slides | AC9MFA01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Repeating-Patterns-Bundle-Slides-Worksheets-AC9MFA01-18186326",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Repeating-Patterns-Slides-AC9MFA01-17810632",
+      "nativePreviewRoute": "/Preview/Foundation-Repeating-Patterns-Slides-AC9MFA01-Australian-Curriculum-v9-17810632",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "345eb394cdac77e92e4ac6e7ed4d50f9bc72595c1e1746da1e2d8131d787118a",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoFoundationRepeatingPatternsSlidesAC9MFA01AustralianCurriculumv917810632.pdf",
+      "sha256": "345eb394cdac77e92e4ac6e7ed4d50f9bc72595c1e1746da1e2d8131d787118a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 103
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17810632/preview-02.webp",
+        "alt": "Included resource: AC9MFA01 teaching slides preview: Practice: identify the repeating part",
+        "caption": "Included resource: Practice: identify the repeating part",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17810632/preview-05.webp",
+        "alt": "Included resource: AC9MFA01 teaching slides preview: Practice: recognise a longer repeating unit",
+        "caption": "Included resource: Practice: recognise a longer repeating unit",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17810632/preview-07.webp",
+        "alt": "Included resource: AC9MFA01 teaching slides preview: Practice: repair a broken pattern",
+        "caption": "Included resource: Practice: repair a broken pattern",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 7
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186326/"
   },
   {
     "id": "tpt-18186317",
@@ -31962,11 +33411,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 103,
+      "pages": 54
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Foundation Measurement Comparisons Bundle | AC9MFM01 | SkillrHub",
-    "metaDescription": "Foundation Measurement Comparisons Bundle — Slides & Worksheets (AC9MFM01). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Measurement Comparisons Bundle — Slides & Worksheets (AC9MFM01). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186317",
+      "productId": "17804874",
+      "title": "Foundation Measurement Comparisons | AC9MFM01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Measurement-Comparisons-Bundle-Slides-Worksheets-AC9MFM01-18186317",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Measurement-Comparisons-AC9MFM01-17804874",
+      "nativePreviewRoute": "/Preview/Foundation-Measurement-Comparisons-AC9MFM01-Australian-Curriculum-v9-17804874",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "3aae21fa848ac47cd5399edbfb820b22b50eb04a8f256886674313a2bfecbbb3",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoFoundationMeasurementComparisonsAC9MFM01AustralianCurriculumv917804874.pdf",
+      "sha256": "3aae21fa848ac47cd5399edbfb820b22b50eb04a8f256886674313a2bfecbbb3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 103
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17804874/preview-03.webp",
+        "alt": "Included resource: AC9MFM01 teaching slides preview: Practice: compare two ribbons from a common starting line",
+        "caption": "Included resource: Practice: compare two ribbons from a common starting line",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17804874/preview-04.webp",
+        "alt": "Included resource: AC9MFM01 teaching slides preview: Practice: compare capacity using a cup and pot",
+        "caption": "Included resource: Practice: compare capacity using a cup and pot",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17804874/preview-06.webp",
+        "alt": "Included resource: AC9MFM01 teaching slides preview: Practice: compare the duration of two sand timers",
+        "caption": "Included resource: Practice: compare the duration of two sand timers",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186317/"
   },
   {
     "id": "tpt-18186318",
@@ -32076,11 +33573,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 103,
+      "pages": 62
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Foundation Days & Times Bundle | AC9MFM02 | SkillrHub",
-    "metaDescription": "Foundation Days & Times Bundle — Slides & Worksheets (AC9MFM02). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Days & Times Bundle — Slides & Worksheets (AC9MFM02). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186309",
+      "productId": "17811456",
+      "title": "Foundation Days and Times Slides | AC9MFM02",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Days-Times-Bundle-Slides-Worksheets-AC9MFM02-18186309",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Days-and-Times-Slides-AC9MFM02-17811456",
+      "nativePreviewRoute": "/Preview/Foundation-Days-and-Times-Slides-AC9MFM02-Australian-Curriculum-v9-17811456",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "a71018db1d8d37f84ecca9dcb6ef3e3378a9670c5856d172e0c2eda82985efac",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoFoundationDaysandTimesSlidesAC9MFM02AustralianCurriculumv917811456.pdf",
+      "sha256": "a71018db1d8d37f84ecca9dcb6ef3e3378a9670c5856d172e0c2eda82985efac",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 103
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17811456/preview-02.webp",
+        "alt": "Included resource: AC9MFM02 teaching slides preview: Practice: identify the time of day for getting up",
+        "caption": "Included resource: Practice: identify the time of day for getting up",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17811456/preview-03.webp",
+        "alt": "Included resource: AC9MFM02 teaching slides preview: Practice: put school-day events in order",
+        "caption": "Included resource: Practice: put school-day events in order",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17811456/preview-05.webp",
+        "alt": "Included resource: AC9MFM02 teaching slides preview: Practice: name yesterday when today is Monday",
+        "caption": "Included resource: Practice: name yesterday when today is Monday",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186309/"
   },
   {
     "id": "tpt-18186302",
@@ -32115,11 +33660,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 103,
+      "pages": 76
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Foundation Familiar Shapes Bundle | AC9MFSP01 | SkillrHub",
-    "metaDescription": "Foundation Familiar Shapes Bundle — Slides & Worksheets (AC9MFSP01). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Familiar Shapes Bundle — Slides & Worksheets (AC9MFSP01). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186302",
+      "productId": "17811158",
+      "title": "Foundation Familiar Shapes Slides | AC9MFSP01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Familiar-Shapes-Bundle-Slides-Worksheets-AC9MFSP01-18186302",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Familiar-Shapes-Slides-AC9MFSP01-17811158",
+      "nativePreviewRoute": "/Preview/Foundation-Familiar-Shapes-Slides-AC9MFSP01-Australian-Curriculum-v9-17811158",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "98f744fc8e2b27559dd823cbae6dc5180495956bef855b0648f90bd5162bc92e",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoFoundationFamiliarShapesSlidesAC9MFSP01AustralianCurriculumv917811158.pdf",
+      "sha256": "98f744fc8e2b27559dd823cbae6dc5180495956bef855b0648f90bd5162bc92e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 103
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17811158/preview-02.webp",
+        "alt": "Included resource: AC9MFSP01 teaching slides preview: Practice: recognise a square after rotation",
+        "caption": "Included resource: Practice: recognise a square after rotation",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17811158/preview-03.webp",
+        "alt": "Included resource: AC9MFSP01 teaching slides preview: Practice: sort shapes by curved parts",
+        "caption": "Included resource: Practice: sort shapes by curved parts",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17811158/preview-06.webp",
+        "alt": "Included resource: AC9MFSP01 teaching slides preview: Practice: choose a shape made with three straight sticks",
+        "caption": "Included resource: Practice: choose a shape made with three straight sticks",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186302/"
   },
   {
     "id": "tpt-18186293",
@@ -32154,11 +33747,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 103,
+      "pages": 61
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Foundation Position & Location Bundle | AC9MFSP02 | SkillrHub",
-    "metaDescription": "Foundation Position & Location Bundle — Slides & Worksheets (AC9MFSP02). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Position & Location Bundle — Slides & Worksheets (AC9MFSP02). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186293",
+      "productId": "17811759",
+      "title": "Foundation Position & Directions | AC9MFSP02",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Position-Location-Bundle-Slides-Worksheets-AC9MFSP02-18186293",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Position-Directions-AC9MFSP02-17811759",
+      "nativePreviewRoute": "/Preview/Foundation-Position-Directions-AC9MFSP02-Australian-Curriculum-v9-17811759",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "d72b953004e4c970ab6967b7183bec25d4051a8571c12f7721068b3406eaced8",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoFoundationPositionDirectionsAC9MFSP02AustralianCurriculumv917811759.pdf",
+      "sha256": "d72b953004e4c970ab6967b7183bec25d4051a8571c12f7721068b3406eaced8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 103
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17811759/preview-02.webp",
+        "alt": "Included resource: AC9MFSP02 teaching slides preview: Practice: describe the toy in relation to the table",
+        "caption": "Included resource: Practice: describe the toy in relation to the table",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/17811759/preview-04.webp",
+        "alt": "Included resource: AC9MFSP02 teaching slides preview: Model forward, back and turn directions",
+        "caption": "Included resource: Model forward, back and turn directions",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17811759/preview-06.webp",
+        "alt": "Included resource: AC9MFSP02 teaching slides preview: Guided practice: explain where to place a toy beside a bag",
+        "caption": "Included resource: Guided practice: explain where to place a toy beside a bag",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186293/"
   },
   {
     "id": "tpt-18186287",
@@ -32193,11 +33834,59 @@
     "market": "au",
     "tptObservedAt": "2026-12-14",
     "verifiedListingFacts": {
-      "fileFormat": "PDF"
+      "slides": 103,
+      "pages": 67
     },
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "Foundation Data & Sorting Bundle | AC9MFST01 | SkillrHub",
-    "metaDescription": "Foundation Data & Sorting Bundle — Slides & Worksheets (AC9MFST01). Preview contents and view the current price on TpT."
+    "metaDescription": "Foundation Data & Sorting Bundle — Slides & Worksheets (AC9MFST01). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18186287",
+      "productId": "17812026",
+      "title": "Foundation Data Sorting Slides | AC9MFST01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Data-Sorting-Bundle-Slides-Worksheets-AC9MFST01-18186287",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Data-Sorting-Slides-AC9MFST01-17812026",
+      "nativePreviewRoute": "/Preview/Foundation-Data-Sorting-Slides-AC9MFST01-Australian-Curriculum-v9-17812026",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "894a5e0dea90a260f4a0d1defc6b13caa9442859d4d1325bbfee98c97feefa61",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoFoundationDataSortingSlidesAC9MFST01AustralianCurriculumv917812026.pdf",
+      "sha256": "894a5e0dea90a260f4a0d1defc6b13caa9442859d4d1325bbfee98c97feefa61",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 103
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17812026/preview-04.webp",
+        "alt": "Included resource: AC9MFST01 teaching slides preview: Practice: sort fruit choices into rows",
+        "caption": "Included resource: Practice: sort fruit choices into rows",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17812026/preview-05.webp",
+        "alt": "Included resource: AC9MFST01 teaching slides preview: Practice: compare the number of large and small balls",
+        "caption": "Included resource: Practice: compare the number of large and small balls",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17812026/preview-07.webp",
+        "alt": "Included resource: AC9MFST01 teaching slides preview: Practice: repair a sorting mistake",
+        "caption": "Included resource: Practice: repair a sorting mistake",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 7
+      }
+    ],
+    "packCount": 2,
+    "previewUrl": "/products/tpt-18186287/"
   },
   {
     "id": "tpt-18186274",
@@ -43362,7 +45051,9 @@
       "AC9M4N09",
       "AC9M4ST01",
       "AC9M4ST02",
-      "AC9M4ST03"
+      "AC9M4ST03",
+      "AC9M4P01",
+      "AC9M4P02"
     ],
     "description": "6 Australian Year 4 maths worksheet packs. This suggested Term 4 collection connects number patterns and algorithms, data displays, statistical investigations, likelihood and repeated chance experiments. Preview full contents and the current price on Teachers Pay Teachers.",
     "url": "/products/tpt-18369589/",
@@ -109190,6 +110881,76 @@
     "verifiedListingFacts": {
       "slides": 32,
       "pages": 15
+    }
+  },
+  {
+    "id": "tpt-19036348",
+    "title": "2nd Grade Properties of Materials PowerPoint Slides | NGSS 2-PS1-1",
+    "url": "/products/tpt-19036348/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Properties-of-Materials-PowerPoint-Slides-NGSS-2-PS1-1-19036348",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Properties-of-Materials-PowerPoint-Slides-NGSS-2-PS1-1-19036348-1798584041/original-19036348-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-PS1-1"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Observe, test, record and sort everyday materials by their properties with 49 illustrated teaching slides and a class investigation.",
+    "seoTitle": "Grade 2 Properties of Materials Slides | NGSS 2-PS1-1 | SkillrHub",
+    "metaDescription": "Observe, test, record and sort everyday materials by their properties with 49 illustrated teaching slides and a class investigation.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "materials",
+      "ngss",
+      "properties"
+    ],
+    "listingConfirmedAt": "2026-12-30",
+    "tptObservedAt": "2026-12-30",
+    "previewSource": {
+      "fileName": "demo2ndGradePropertiesofMaterialsPowerPointSlidesNGSS2PS1119036348.pdf",
+      "sha256": "7c40dc2898d9c88bbf819182f8c0ef81759a63e16a529a518cfe6bb3fc18d9ee",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 49
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19036348/preview-03.webp",
+        "alt": "2-PS1-1 teaching slides preview: Worked model: describe a silicone coaster using observed properties",
+        "caption": "Worked model: describe a silicone coaster using observed properties",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19036348/preview-05.webp",
+        "alt": "2-PS1-1 teaching slides preview: Worked model: sort the same samples using a different rule",
+        "caption": "Worked model: sort the same samples using a different rule",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/19036348/preview-07.webp",
+        "alt": "2-PS1-1 teaching slides preview: Class investigation: plan a fair material-property test",
+        "caption": "Class investigation: plan a fair material-property test",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 7
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 49
     }
   }
 ]

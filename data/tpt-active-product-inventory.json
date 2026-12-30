@@ -1,7 +1,7 @@
 {
   "auditedAt": "2026-12-30",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1690,
+  "activeProductCount": 1691,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
@@ -13526,6 +13526,14 @@
       "title": "Kindergarten Habitats Bundle | Teaching Slides & Worksheets | NGSS K-ESS3-1",
       "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Habitats-Bundle-Teaching-Slides-Worksheets-NGSS-K-ESS3-1-19034849",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Habitats-Bundle-Teaching-Slides-Worksheets-NGSS-K-ESS3-1-19034849-1798575172/original-19034849-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19036348",
+      "title": "2nd Grade Properties of Materials PowerPoint Slides | NGSS 2-PS1-1",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Properties-of-Materials-PowerPoint-Slides-NGSS-2-PS1-1-19036348",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Properties-of-Materials-PowerPoint-Slides-NGSS-2-PS1-1-19036348-1798584041/original-19036348-1.jpg",
       "free": false,
       "observedAt": "2026-12-30"
     }
