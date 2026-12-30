@@ -66669,7 +66669,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "3rd Grade Equal Shares & Unit Fractions Bundle | 3.G.A.2 | SkillrHub",
-    "metaDescription": "3rd Grade Equal Shares & Unit Fractions Bundle — Slides & Worksheets (Common Core 3.G.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Equal Shares & Unit Fractions Bundle — Slides & Worksheets (Common Core 3.G.A.2). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18649485",
+      "productId": "18649427",
+      "title": "3rd Grade Equal Shares and Unit Fractions Slides | 3.G.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Equal-Shares-Unit-Fractions-Bundle-3GA2-18649485",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Equal-Shares-and-Unit-Fractions-Slides-3GA2-18649427",
+      "nativePreviewRoute": "/Preview/3rd-Grade-Equal-Shares-and-Unit-Fractions-Slides-3-G-A-2-18649427",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "56c434a346dc09e9f2341e0692fdc0a0da67dcc84eccc6aeb15dd08e23ba579e",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradeEqualSharesandUnitFractionsSlides3GA218649427.pdf",
+      "sha256": "56c434a346dc09e9f2341e0692fdc0a0da67dcc84eccc6aeb15dd08e23ba579e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 76
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18649427/preview-04.webp",
+        "alt": "Included resource: 3.G.A.2 teaching slides preview: Visual model: read a unit fraction",
+        "caption": "Included resource: Visual model: read a unit fraction",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18649427/preview-05.webp",
+        "alt": "Included resource: 3.G.A.2 teaching slides preview: Worked model: compare pieces with different shapes",
+        "caption": "Included resource: Worked model: compare pieces with different shapes",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18649427/preview-06.webp",
+        "alt": "Included resource: 3.G.A.2 teaching slides preview: Worked model: make halves of circles",
+        "caption": "Included resource: Worked model: make halves of circles",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 76,
+      "pages": 189
+    }
   },
   {
     "id": "tpt-18646872",
@@ -66707,7 +66756,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "3rd Grade Perimeter Bundle | 3.MD.D.8 | SkillrHub",
-    "metaDescription": "3rd Grade Perimeter Bundle — Slides & Worksheets (Common Core 3.MD.D.8). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Perimeter Bundle — Slides & Worksheets (Common Core 3.MD.D.8). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18646872",
+      "productId": "18646826",
+      "title": "3rd Grade Perimeter and Area Teaching Slides | 3.MD.D.8",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Perimeter-Bundle-Missing-Sides-Area-3MDD8-18646872",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Perimeter-and-Area-Teaching-Slides-3MDD8-18646826",
+      "nativePreviewRoute": "/Preview/3rd-Grade-Perimeter-and-Area-Teaching-Slides-3-MD-D-8-18646826",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "59771e5cdb06ebbbb4c835dda2264c79812f5f9c92a876b84bb270484b9284be",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradePerimeterandAreaTeachingSlides3MDD818646826.pdf",
+      "sha256": "59771e5cdb06ebbbb4c835dda2264c79812f5f9c92a876b84bb270484b9284be",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18646826/preview-04.webp",
+        "alt": "Included resource: 3.MD.D.8 teaching slides preview: Teacher model: trace the outside boundary",
+        "caption": "Included resource: Teacher model: trace the outside boundary",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18646826/preview-05.webp",
+        "alt": "Included resource: 3.MD.D.8 teaching slides preview: Worked example: solve a real-world perimeter problem",
+        "caption": "Included resource: Worked example: solve a real-world perimeter problem",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18646826/preview-06.webp",
+        "alt": "Included resource: 3.MD.D.8 teaching slides preview: Worked model: find equal missing sides",
+        "caption": "Included resource: Worked model: find equal missing sides",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97,
+      "pages": 139
+    }
   },
   {
     "id": "tpt-18645640",
@@ -66744,7 +66842,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "3rd Grade Area Bundle | 3.MD.C.7 | SkillrHub",
-    "metaDescription": "3rd Grade Area Bundle — Slides & Worksheets (Common Core 3.MD.C.7). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Area Bundle — Slides & Worksheets (Common Core 3.MD.C.7). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18645640",
+      "productId": "18645607",
+      "title": "3rd Grade Area Teaching Slides | Multiply and Add | 3.MD.C.7",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Area-Bundle-Multiplication-Addition-3MDC7-18645640",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Area-Teaching-Slides-Multiply-and-Add-3MDC7-18645607",
+      "nativePreviewRoute": "/Preview/3rd-Grade-Area-Teaching-Slides-Multiply-and-Add-3-MD-C-7-18645607",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "370d74b07eb2cca363f12237c6caa271b0823c31e9b96e6f3aa786768590f9c2",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradeAreaTeachingSlidesMultiplyandAdd3MDC718645607.pdf",
+      "sha256": "370d74b07eb2cca363f12237c6caa271b0823c31e9b96e6f3aa786768590f9c2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18645607/preview-02.webp",
+        "alt": "Included resource: 3.MD.C.7 teaching slides preview: Guided model: connect tiles and multiplication",
+        "caption": "Included resource: Guided model: connect tiles and multiplication",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18645607/preview-03.webp",
+        "alt": "Included resource: 3.MD.C.7 teaching slides preview: Guided model: split a rectangle",
+        "caption": "Included resource: Guided model: split a rectangle",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18645607/preview-04.webp",
+        "alt": "Included resource: 3.MD.C.7 teaching slides preview: Guided model: add areas of rectangles",
+        "caption": "Included resource: Guided model: add areas of rectangles",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97,
+      "pages": 155
+    }
   },
   {
     "id": "tpt-18640127",
@@ -66782,7 +66929,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "3rd Grade Area Bundle | 3.MD.C.6 | SkillrHub",
-    "metaDescription": "3rd Grade Area Bundle — Slides & Worksheets (Common Core 3.MD.C.6). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Area Bundle — Slides & Worksheets (Common Core 3.MD.C.6). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18640127",
+      "productId": "18640077",
+      "title": "3rd Grade Area Teaching Slides | Counting Unit Squares | 3.MD.C.6",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Area-Bundle-Counting-Unit-Squares-3MDC6-18640127",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Area-Teaching-Slides-Counting-Unit-Squares-3MDC6-18640077",
+      "nativePreviewRoute": "/Preview/3rd-Grade-Area-Teaching-Slides-Counting-Unit-Squares-3-MD-C-6-18640077",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "cc8682e04c7cac4c74345c2e262e2546458ea9ff4a16df0384cfb243f76b84f4",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradeAreaTeachingSlidesCountingUnitSquares3MDC618640077.pdf",
+      "sha256": "cc8682e04c7cac4c74345c2e262e2546458ea9ff4a16df0384cfb243f76b84f4",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18640077/preview-02.webp",
+        "alt": "Included resource: 3.MD.C.6 teaching slides preview: Guided model: count only the target surface",
+        "caption": "Included resource: Guided model: count only the target surface",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18640077/preview-03.webp",
+        "alt": "Included resource: 3.MD.C.6 teaching slides preview: Guided model: complete a square cover",
+        "caption": "Included resource: Guided model: complete a square cover",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18640077/preview-04.webp",
+        "alt": "Included resource: 3.MD.C.6 teaching slides preview: Guided model: compare area records",
+        "caption": "Included resource: Guided model: compare area records",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97,
+      "pages": 126
+    }
   },
   {
     "id": "tpt-18639151",
@@ -66820,7 +67016,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "3rd Grade Measuring Length & Line Plots Bundle | 3.MD.B.4 | SkillrHub",
-    "metaDescription": "3rd Grade Measuring Length & Line Plots Bundle — Slides & Worksheets (Common Core 3.MD.B.4). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Measuring Length & Line Plots Bundle — Slides & Worksheets (Common Core 3.MD.B.4). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18639151",
+      "productId": "18639123",
+      "title": "3rd Grade Measuring Lengths and Line Plots Teaching Slides | 3.MD.B.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Measuring-Length-Line-Plots-Bundle-3MDB4-18639151",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Measuring-Lengths-and-Line-Plots-Teaching-Slides-3MDB4-18639123",
+      "nativePreviewRoute": "/Preview/3rd-Grade-Measuring-Lengths-and-Line-Plots-Teaching-Slides-3-MD-B-4-18639123",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "efb0d7e533c4d3919874e153e191a941176522fea59aed90fe1ce01fa3dca5af",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradeMeasuringLengthsandLinePlotsTeachingSlides3MDB418639123.pdf",
+      "sha256": "efb0d7e533c4d3919874e153e191a941176522fea59aed90fe1ce01fa3dca5af",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18639123/preview-02.webp",
+        "alt": "Included resource: 3.MD.B.4 teaching slides preview: Guided model: read inch ruler marks",
+        "caption": "Included resource: Guided model: read inch ruler marks",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18639123/preview-03.webp",
+        "alt": "Included resource: 3.MD.B.4 teaching slides preview: Guided model: measure and record lengths",
+        "caption": "Included resource: Guided model: measure and record lengths",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18639123/preview-04.webp",
+        "alt": "Included resource: 3.MD.B.4 teaching slides preview: Guided model: make a line plot",
+        "caption": "Included resource: Guided model: make a line plot",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97,
+      "pages": 166
+    }
   },
   {
     "id": "tpt-18635440",
@@ -66858,7 +67103,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "3rd Grade Scaled Picture & Bar Graphs Bundle | 3.MD.B.3 | SkillrHub",
-    "metaDescription": "3rd Grade Scaled Picture & Bar Graphs Bundle — Slides & Worksheets (Common Core 3.MD.B.3). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Scaled Picture & Bar Graphs Bundle — Slides & Worksheets (Common Core 3.MD.B.3). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18635440",
+      "productId": "18635370",
+      "title": "3rd Grade Scaled Picture Graphs and Bar Graphs Slides | 3.MD.B.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Scaled-Picture-Bar-Graphs-Bundle-3MDB3-18635440",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Scaled-Picture-Graphs-and-Bar-Graphs-Slides-3MDB3-18635370",
+      "nativePreviewRoute": "/Preview/3rd-Grade-Scaled-Picture-Graphs-and-Bar-Graphs-Slides-3-MD-B-3-18635370",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "d3cc3eadfa62e2fd92e5cb0e634cf455bb26478712b34498f6e3a11b6e44cd32",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradeScaledPictureGraphsandBarGraphsSlides3MDB318635370.pdf",
+      "sha256": "d3cc3eadfa62e2fd92e5cb0e634cf455bb26478712b34498f6e3a11b6e44cd32",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "resourceSlideCount": 96,
+      "reviewedAt": "2026-12-29"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18635370/preview-02.webp",
+        "alt": "Included resource: 3.MD.B.3 resource preview: Draw a scaled picture graph",
+        "caption": "Included resource: Draw a scaled picture graph",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18635370/preview-03.webp",
+        "alt": "Included resource: 3.MD.B.3 resource preview: Draw a scaled bar graph",
+        "caption": "Included resource: Draw a scaled bar graph",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18635370/preview-04.webp",
+        "alt": "Included resource: 3.MD.B.3 resource preview: Compare counts in two steps",
+        "caption": "Included resource: Compare counts in two steps",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 96,
+      "pages": 175
+    }
   },
   {
     "id": "tpt-18624072",
@@ -66895,7 +67189,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "3rd Grade Liquid Volume & Mass Bundle | 3.MD.A.2 | SkillrHub",
-    "metaDescription": "3rd Grade Liquid Volume & Mass Bundle — Slides & Worksheets (Common Core 3.MD.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Liquid Volume & Mass Bundle — Slides & Worksheets (Common Core 3.MD.A.2). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18624072",
+      "productId": "18624012",
+      "title": "3rd Grade Mass and Liquid Volume Teaching Slides | 3.MD.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Liquid-Volume-Mass-Bundle-3MDA2-18624072",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Mass-and-Liquid-Volume-Teaching-Slides-3MDA2-18624012",
+      "nativePreviewRoute": "/Preview/3rd-Grade-Mass-and-Liquid-Volume-Teaching-Slides-3-MD-A-2-18624012",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "52fc664164da5b6c7e46a178ca128314d135b86913f625e5b91d1b5add70e4a8",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradeMassandLiquidVolumeTeachingSlides3MDA218624012.pdf",
+      "sha256": "52fc664164da5b6c7e46a178ca128314d135b86913f625e5b91d1b5add70e4a8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 103
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18624012/preview-02.webp",
+        "alt": "Included resource: 3.MD.A.2 teaching slides preview: Guided model: read liquid volume in liters",
+        "caption": "Included resource: Guided model: read liquid volume in liters",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18624012/preview-03.webp",
+        "alt": "Included resource: 3.MD.A.2 teaching slides preview: Guided model: read mass in grams",
+        "caption": "Included resource: Guided model: read mass in grams",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18624012/preview-04.webp",
+        "alt": "Included resource: 3.MD.A.2 teaching slides preview: Guided model: solve a one-step problem",
+        "caption": "Included resource: Guided model: solve a one-step problem",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 103,
+      "pages": 149
+    }
   },
   {
     "id": "tpt-18623521",
@@ -67288,7 +67631,44 @@
     "subjectLabel": "Math",
     "format": "Teaching slides",
     "seoTitle": "4th Grade Multiplicative Comparison Word Problem Slides | SkillrHub",
-    "metaDescription": "4th Grade Multiplicative Comparison Word Problem Slides (Common Core 4.OA.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "4th Grade Multiplicative Comparison Word Problem Slides (Common Core 4.OA.A.2). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo4thGradeMultiplicativeComparisonWordProblemSlides4OAA218650091.pdf",
+      "sha256": "cbe9cc2cc1859f645e267d3bcb9b017f7df56c12fde6db0689f461a958de8bce",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18650091/preview-04.webp",
+        "alt": "4.OA.A.2 teaching slides preview: Worked model: identify what is missing",
+        "caption": "Worked model: identify what is missing",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18650091/preview-05.webp",
+        "alt": "4.OA.A.2 teaching slides preview: Worked example: find the compared amount",
+        "caption": "Worked example: find the compared amount",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18650091/preview-06.webp",
+        "alt": "4.OA.A.2 teaching slides preview: Worked model: divide to find the starting amount",
+        "caption": "Worked model: divide to find the starting amount",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97
+    }
   },
   {
     "id": "tpt-18649801",
@@ -67323,7 +67703,44 @@
     "subjectLabel": "Math",
     "format": "Teaching slides",
     "seoTitle": "4th Grade Multiplicative Comparison Slides | 4.OA.A.1 | SkillrHub",
-    "metaDescription": "4th Grade Multiplicative Comparison Slides (Common Core 4.OA.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "4th Grade Multiplicative Comparison Slides (Common Core 4.OA.A.1). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo4thGradeMultiplicativeComparisonSlides4OAA118649801.pdf",
+      "sha256": "1e449b89205e28b80992399513df379ae7f7279849c58906f90d659e8014dd7a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 98
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18649801/preview-04.webp",
+        "alt": "4.OA.A.1 teaching slides preview: Visual model: meet comparison vocabulary",
+        "caption": "Visual model: meet comparison vocabulary",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18649801/preview-05.webp",
+        "alt": "4.OA.A.1 teaching slides preview: Worked example: read an equation as a comparison",
+        "caption": "Worked example: read an equation as a comparison",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18649801/preview-07.webp",
+        "alt": "4.OA.A.1 teaching slides preview: Worked model: write an equation from bar models",
+        "caption": "Worked model: write an equation from bar models",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 7
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 98
+    }
   },
   {
     "id": "tpt-18649427",
@@ -67361,7 +67778,44 @@
     "subjectLabel": "Math",
     "format": "Teaching slides",
     "seoTitle": "3rd Grade Equal Shares and Unit Fractions Slides | SkillrHub",
-    "metaDescription": "3rd Grade Equal Shares and Unit Fractions Slides (Common Core 3.G.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Equal Shares and Unit Fractions Slides (Common Core 3.G.A.2). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo3rdGradeEqualSharesandUnitFractionsSlides3GA218649427.pdf",
+      "sha256": "56c434a346dc09e9f2341e0692fdc0a0da67dcc84eccc6aeb15dd08e23ba579e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 76
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18649427/preview-04.webp",
+        "alt": "3.G.A.2 teaching slides preview: Visual model: read a unit fraction",
+        "caption": "Visual model: read a unit fraction",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18649427/preview-05.webp",
+        "alt": "3.G.A.2 teaching slides preview: Worked model: compare pieces with different shapes",
+        "caption": "Worked model: compare pieces with different shapes",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18649427/preview-06.webp",
+        "alt": "3.G.A.2 teaching slides preview: Worked model: make halves of circles",
+        "caption": "Worked model: make halves of circles",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 76
+    }
   },
   {
     "id": "tpt-18646826",
@@ -67398,7 +67852,44 @@
     "subjectLabel": "Math",
     "format": "Teaching slides",
     "seoTitle": "3rd Grade Perimeter and Area Slides | 3.MD.D.8 | SkillrHub",
-    "metaDescription": "3rd Grade Perimeter and Area Teaching Slides (Common Core 3.MD.D.8). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Perimeter and Area Teaching Slides (Common Core 3.MD.D.8). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo3rdGradePerimeterandAreaTeachingSlides3MDD818646826.pdf",
+      "sha256": "59771e5cdb06ebbbb4c835dda2264c79812f5f9c92a876b84bb270484b9284be",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18646826/preview-04.webp",
+        "alt": "3.MD.D.8 teaching slides preview: Teacher model: trace the outside boundary",
+        "caption": "Teacher model: trace the outside boundary",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18646826/preview-05.webp",
+        "alt": "3.MD.D.8 teaching slides preview: Worked example: solve a real-world perimeter problem",
+        "caption": "Worked example: solve a real-world perimeter problem",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18646826/preview-06.webp",
+        "alt": "3.MD.D.8 teaching slides preview: Worked model: find equal missing sides",
+        "caption": "Worked model: find equal missing sides",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97
+    }
   },
   {
     "id": "tpt-18645607",
@@ -67436,7 +67927,44 @@
     "subjectLabel": "Math",
     "format": "Teaching slides",
     "seoTitle": "3rd Grade Area Slides | 3.MD.C.7 | SkillrHub",
-    "metaDescription": "3rd Grade Area Teaching Slides (Common Core 3.MD.C.7). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Area Teaching Slides (Common Core 3.MD.C.7). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo3rdGradeAreaTeachingSlidesMultiplyandAdd3MDC718645607.pdf",
+      "sha256": "370d74b07eb2cca363f12237c6caa271b0823c31e9b96e6f3aa786768590f9c2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18645607/preview-02.webp",
+        "alt": "3.MD.C.7 teaching slides preview: Guided model: connect tiles and multiplication",
+        "caption": "Guided model: connect tiles and multiplication",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18645607/preview-03.webp",
+        "alt": "3.MD.C.7 teaching slides preview: Guided model: split a rectangle",
+        "caption": "Guided model: split a rectangle",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18645607/preview-04.webp",
+        "alt": "3.MD.C.7 teaching slides preview: Guided model: add areas of rectangles",
+        "caption": "Guided model: add areas of rectangles",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97
+    }
   },
   {
     "id": "tpt-18640077",
@@ -67474,7 +68002,44 @@
     "subjectLabel": "Math",
     "format": "Teaching slides",
     "seoTitle": "3rd Grade Area Slides | 3.MD.C.6 | SkillrHub",
-    "metaDescription": "3rd Grade Area Teaching Slides (Common Core 3.MD.C.6). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Area Teaching Slides (Common Core 3.MD.C.6). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo3rdGradeAreaTeachingSlidesCountingUnitSquares3MDC618640077.pdf",
+      "sha256": "cc8682e04c7cac4c74345c2e262e2546458ea9ff4a16df0384cfb243f76b84f4",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18640077/preview-02.webp",
+        "alt": "3.MD.C.6 teaching slides preview: Guided model: count only the target surface",
+        "caption": "Guided model: count only the target surface",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18640077/preview-03.webp",
+        "alt": "3.MD.C.6 teaching slides preview: Guided model: complete a square cover",
+        "caption": "Guided model: complete a square cover",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18640077/preview-04.webp",
+        "alt": "3.MD.C.6 teaching slides preview: Guided model: compare area records",
+        "caption": "Guided model: compare area records",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97
+    }
   },
   {
     "id": "tpt-18639123",
@@ -67513,7 +68078,44 @@
     "subjectLabel": "Math",
     "format": "Teaching slides",
     "seoTitle": "3rd Grade Measuring Lengths and Line Plots Slides | SkillrHub",
-    "metaDescription": "3rd Grade Measuring Lengths and Line Plots Teaching Slides (Common Core 3.MD.B.4). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Measuring Lengths and Line Plots Teaching Slides (Common Core 3.MD.B.4). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo3rdGradeMeasuringLengthsandLinePlotsTeachingSlides3MDB418639123.pdf",
+      "sha256": "efb0d7e533c4d3919874e153e191a941176522fea59aed90fe1ce01fa3dca5af",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18639123/preview-02.webp",
+        "alt": "3.MD.B.4 teaching slides preview: Guided model: read inch ruler marks",
+        "caption": "Guided model: read inch ruler marks",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18639123/preview-03.webp",
+        "alt": "3.MD.B.4 teaching slides preview: Guided model: measure and record lengths",
+        "caption": "Guided model: measure and record lengths",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18639123/preview-04.webp",
+        "alt": "3.MD.B.4 teaching slides preview: Guided model: make a line plot",
+        "caption": "Guided model: make a line plot",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97
+    }
   },
   {
     "id": "tpt-18635370",
@@ -67626,7 +68228,44 @@
     "subjectLabel": "Math",
     "format": "Teaching slides",
     "seoTitle": "3rd Grade Mass and Liquid Volume Slides | 3.MD.A.2 | SkillrHub",
-    "metaDescription": "3rd Grade Mass and Liquid Volume Teaching Slides (Common Core 3.MD.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Mass and Liquid Volume Teaching Slides (Common Core 3.MD.A.2). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo3rdGradeMassandLiquidVolumeTeachingSlides3MDA218624012.pdf",
+      "sha256": "52fc664164da5b6c7e46a178ca128314d135b86913f625e5b91d1b5add70e4a8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 103
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18624012/preview-02.webp",
+        "alt": "3.MD.A.2 teaching slides preview: Guided model: read liquid volume in liters",
+        "caption": "Guided model: read liquid volume in liters",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18624012/preview-03.webp",
+        "alt": "3.MD.A.2 teaching slides preview: Guided model: read mass in grams",
+        "caption": "Guided model: read mass in grams",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18624012/preview-04.webp",
+        "alt": "3.MD.A.2 teaching slides preview: Guided model: solve a one-step problem",
+        "caption": "Guided model: solve a one-step problem",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 103
+    }
   },
   {
     "id": "tpt-18623489",
@@ -67775,7 +68414,44 @@
     "subjectLabel": "Math",
     "format": "Teaching slides",
     "seoTitle": "3rd Grade Area Slides | SkillrHub",
-    "metaDescription": "3rd Grade Area Teaching Slides (Common Core math). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Area Teaching Slides (Common Core math). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo3rdGradeAreaTeachingSlidesUnitSquares3MDC518639656.pdf",
+      "sha256": "869b4aea71d44d6377076f781965a273290a34eb585f3866e04689558509cf66",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 96
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18639656/preview-02.webp",
+        "alt": "3.MD.C.5 teaching slides preview: Guided model: identify a unit square",
+        "caption": "Guided model: identify a unit square",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18639656/preview-03.webp",
+        "alt": "3.MD.C.5 teaching slides preview: Guided model: count area in unit squares",
+        "caption": "Guided model: count area in unit squares",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18639656/preview-04.webp",
+        "alt": "3.MD.C.5 teaching slides preview: Guided model: repair a tile cover",
+        "caption": "Guided model: repair a tile cover",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 96
+    }
   },
   {
     "id": "tpt-18620929",
@@ -70864,7 +71540,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "4th Grade Multiplicative Comparison Bundle | 4.OA.A.2 | SkillrHub",
-    "metaDescription": "4th Grade Multiplicative Comparison Bundle — Slides & Worksheets (Common Core 4.OA.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "4th Grade Multiplicative Comparison Bundle — Slides & Worksheets (Common Core 4.OA.A.2). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18683020",
+      "productId": "18650091",
+      "title": "4th Grade Multiplicative Comparison Word Problem Slides | 4.OA.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Multiplicative-Comparison-Bundle-Word-Problems-4OAA2-18683020",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Multiplicative-Comparison-Word-Problem-Slides-4OAA2-18650091",
+      "nativePreviewRoute": "/Preview/4th-Grade-Multiplicative-Comparison-Word-Problem-Slides-4-OA-A-2-18650091",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "cbe9cc2cc1859f645e267d3bcb9b017f7df56c12fde6db0689f461a958de8bce",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo4thGradeMultiplicativeComparisonWordProblemSlides4OAA218650091.pdf",
+      "sha256": "cbe9cc2cc1859f645e267d3bcb9b017f7df56c12fde6db0689f461a958de8bce",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18650091/preview-04.webp",
+        "alt": "Included resource: 4.OA.A.2 teaching slides preview: Worked model: identify what is missing",
+        "caption": "Included resource: Worked model: identify what is missing",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18650091/preview-05.webp",
+        "alt": "Included resource: 4.OA.A.2 teaching slides preview: Worked example: find the compared amount",
+        "caption": "Included resource: Worked example: find the compared amount",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18650091/preview-06.webp",
+        "alt": "Included resource: 4.OA.A.2 teaching slides preview: Worked model: divide to find the starting amount",
+        "caption": "Included resource: Worked model: divide to find the starting amount",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97,
+      "pages": 124
+    }
   },
   {
     "id": "tpt-18682929",
@@ -71355,7 +72080,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "4th Grade Multistep Word Problems Bundle | 4.OA.A.3 | SkillrHub",
-    "metaDescription": "4th Grade Multistep Word Problems Bundle — Slides & Worksheets (Common Core 4.OA.A.3). Preview contents and view the current price on TpT."
+    "metaDescription": "4th Grade Multistep Word Problems Bundle — Slides & Worksheets (Common Core 4.OA.A.3). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18681867",
+      "productId": "18681116",
+      "title": "4th Grade Multistep Word Problem Slides | Remainders & Estimation | 4.OA.A.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Multistep-Word-Problems-Bundle-Remainders-Estimation-4OAA3-18681867",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Multistep-Word-Problem-Slides-Remainders-Estimation-4OAA3-18681116",
+      "nativePreviewRoute": "/Preview/4th-Grade-Multistep-Word-Problem-Slides-Remainders-Estimation-4-OA-A-3-18681116",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "260e187f415e50bc68e8690ed7dd95846056cb33f8bab501494a2245cdf32c2b",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo4thGradeMultistepWordProblemSlidesRemaindersEstimation4OAA318681116.pdf",
+      "sha256": "260e187f415e50bc68e8690ed7dd95846056cb33f8bab501494a2245cdf32c2b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18681116/preview-04.webp",
+        "alt": "Included resource: 4.OA.A.3 teaching slides preview: Worked model: add then subtract",
+        "caption": "Included resource: Worked model: add then subtract",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18681116/preview-05.webp",
+        "alt": "Included resource: 4.OA.A.3 teaching slides preview: Worked example: combine amounts and share",
+        "caption": "Included resource: Worked example: combine amounts and share",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18681116/preview-06.webp",
+        "alt": "Included resource: 4.OA.A.3 teaching slides preview: Worked model: decide whether another van is needed",
+        "caption": "Included resource: Worked model: decide whether another van is needed",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97,
+      "pages": 120
+    }
   },
   {
     "id": "tpt-18681696",
@@ -71973,7 +72747,44 @@
     "subjectLabel": "Math",
     "format": "Teaching slides",
     "seoTitle": "4th Grade Multistep Word Problem Slides | 4.OA.A.3 | SkillrHub",
-    "metaDescription": "4th Grade Multistep Word Problem Slides (Common Core 4.OA.A.3). Preview contents and view the current price on TpT."
+    "metaDescription": "4th Grade Multistep Word Problem Slides (Common Core 4.OA.A.3). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo4thGradeMultistepWordProblemSlidesRemaindersEstimation4OAA318681116.pdf",
+      "sha256": "260e187f415e50bc68e8690ed7dd95846056cb33f8bab501494a2245cdf32c2b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18681116/preview-04.webp",
+        "alt": "4.OA.A.3 teaching slides preview: Worked model: add then subtract",
+        "caption": "Worked model: add then subtract",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18681116/preview-05.webp",
+        "alt": "4.OA.A.3 teaching slides preview: Worked example: combine amounts and share",
+        "caption": "Worked example: combine amounts and share",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18681116/preview-06.webp",
+        "alt": "4.OA.A.3 teaching slides preview: Worked model: decide whether another van is needed",
+        "caption": "Worked model: decide whether another van is needed",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97
+    }
   },
   {
     "id": "tpt-18649833",
@@ -72009,7 +72820,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "4th Grade Multiplicative Comparison Bundle | 4.OA.A.1 | SkillrHub",
-    "metaDescription": "4th Grade Multiplicative Comparison Bundle — Slides & Worksheets (Common Core 4.OA.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "4th Grade Multiplicative Comparison Bundle — Slides & Worksheets (Common Core 4.OA.A.1). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18649833",
+      "productId": "18649801",
+      "title": "4th Grade Multiplicative Comparison Slides | 4.OA.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Multiplicative-Comparison-Bundle-4OAA1-18649833",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Multiplicative-Comparison-Slides-4OAA1-18649801",
+      "nativePreviewRoute": "/Preview/4th-Grade-Multiplicative-Comparison-Slides-4-OA-A-1-18649801",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "1e449b89205e28b80992399513df379ae7f7279849c58906f90d659e8014dd7a",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo4thGradeMultiplicativeComparisonSlides4OAA118649801.pdf",
+      "sha256": "1e449b89205e28b80992399513df379ae7f7279849c58906f90d659e8014dd7a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 98
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18649801/preview-04.webp",
+        "alt": "Included resource: 4.OA.A.1 teaching slides preview: Visual model: meet comparison vocabulary",
+        "caption": "Included resource: Visual model: meet comparison vocabulary",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18649801/preview-05.webp",
+        "alt": "Included resource: 4.OA.A.1 teaching slides preview: Worked example: read an equation as a comparison",
+        "caption": "Included resource: Worked example: read an equation as a comparison",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18649801/preview-07.webp",
+        "alt": "Included resource: 4.OA.A.1 teaching slides preview: Worked model: write an equation from bar models",
+        "caption": "Included resource: Worked model: write an equation from bar models",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 7
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 98,
+      "pages": 118
+    }
   },
   {
     "id": "tpt-18622302",
@@ -77650,7 +78510,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "5th Grade Dividing Unit Fractions Bundle | 5.NF.B.7 | SkillrHub",
-    "metaDescription": "5th Grade Dividing Unit Fractions Bundle — Slides & Worksheets (Common Core 5.NF.B.7). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Dividing Unit Fractions Bundle — Slides & Worksheets (Common Core 5.NF.B.7). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18727978",
+      "productId": "18727944",
+      "title": "5th Grade Dividing Unit Fractions PowerPoint | Word Problems | 5.NF.B.7",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Dividing-Unit-Fractions-Bundle-Word-Problems-5NFB7-18727978",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Dividing-Unit-Fractions-PowerPoint-Word-Problems-5NFB7-18727944",
+      "nativePreviewRoute": "/Preview/5th-Grade-Dividing-Unit-Fractions-PowerPoint-Word-Problems-5-NF-B-7-18727944",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "32d89b577b10e46e2a10f39d71d9ddc515d1f755d81c7cd18ae7b85dd4c1363b",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeDividingUnitFractionsPowerPointWordProblems5NFB718727944.pdf",
+      "sha256": "32d89b577b10e46e2a10f39d71d9ddc515d1f755d81c7cd18ae7b85dd4c1363b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 66
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18727944/preview-02.webp",
+        "alt": "Included resource: 5.NF.B.7 teaching slides preview: Worked example: find the size of one share",
+        "caption": "Included resource: Worked example: find the size of one share",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18727944/preview-03.webp",
+        "alt": "Included resource: 5.NF.B.7 teaching slides preview: Worked model: count groups of a given size",
+        "caption": "Included resource: Worked model: count groups of a given size",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18727944/preview-04.webp",
+        "alt": "Included resource: 5.NF.B.7 teaching slides preview: Visual explanation: count intervals between ticks",
+        "caption": "Included resource: Visual explanation: count intervals between ticks",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 66,
+      "pages": 93
+    }
   },
   {
     "id": "tpt-18727944",
@@ -77688,7 +78597,44 @@
     "subjectLabel": "Math",
     "format": "Teaching slides",
     "seoTitle": "5th Grade Dividing Unit Fractions Slides | 5.NF.B.7 | SkillrHub",
-    "metaDescription": "66 Grade 5 PowerPoint slides for 5.NF.B.7. Model dividing unit fractions with tape diagrams, fraction grids, number lines and word problems."
+    "metaDescription": "66 Grade 5 PowerPoint slides for 5.NF.B.7. Model dividing unit fractions with tape diagrams, fraction grids, number lines and word problems.",
+    "previewSource": {
+      "fileName": "demo5thGradeDividingUnitFractionsPowerPointWordProblems5NFB718727944.pdf",
+      "sha256": "32d89b577b10e46e2a10f39d71d9ddc515d1f755d81c7cd18ae7b85dd4c1363b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 66
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18727944/preview-02.webp",
+        "alt": "5.NF.B.7 teaching slides preview: Worked example: find the size of one share",
+        "caption": "Worked example: find the size of one share",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18727944/preview-03.webp",
+        "alt": "5.NF.B.7 teaching slides preview: Worked model: count groups of a given size",
+        "caption": "Worked model: count groups of a given size",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18727944/preview-04.webp",
+        "alt": "5.NF.B.7 teaching slides preview: Visual explanation: count intervals between ticks",
+        "caption": "Visual explanation: count intervals between ticks",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 66
+    }
   },
   {
     "id": "tpt-18727792",
@@ -77726,7 +78672,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "5th Grade Fraction Multiplication Word Problems Bundle | SkillrHub",
-    "metaDescription": "5th Grade Fraction Multiplication Word Problems Bundle — Slides & Worksheets (Common Core 5.NF.B.6). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Fraction Multiplication Word Problems Bundle — Slides & Worksheets (Common Core 5.NF.B.6). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18727792",
+      "productId": "18727753",
+      "title": "5th Grade Fraction Multiplication Word Problems PowerPoint | 5.NF.B.6",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Fraction-Multiplication-Word-Problems-Bundle-5NFB6-18727792",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Fraction-Multiplication-Word-Problems-PowerPoint-5NFB6-18727753",
+      "nativePreviewRoute": "/Preview/5th-Grade-Fraction-Multiplication-Word-Problems-PowerPoint-5-NF-B-6-18727753",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "79b4bc8670345c922f77cf26e3b4e1bc0d2485ee62c08464c78166d4985c2f65",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeFractionMultiplicationWordProblemsPowerPoint5NFB618727753.pdf",
+      "sha256": "79b4bc8670345c922f77cf26e3b4e1bc0d2485ee62c08464c78166d4985c2f65",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 91
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18727753/preview-02.webp",
+        "alt": "Included resource: 5.NF.B.6 teaching slides preview: Worked model: find a fraction of a measured amount",
+        "caption": "Included resource: Worked model: find a fraction of a measured amount",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18727753/preview-03.webp",
+        "alt": "Included resource: 5.NF.B.6 teaching slides preview: Worked example: scale a partial batch",
+        "caption": "Included resource: Worked example: scale a partial batch",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18727753/preview-05.webp",
+        "alt": "Included resource: 5.NF.B.6 teaching slides preview: Worked example: explain square units",
+        "caption": "Included resource: Worked example: explain square units",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 91,
+      "pages": 87
+    }
   },
   {
     "id": "tpt-18727753",
@@ -77763,7 +78758,44 @@
     "subjectLabel": "Math",
     "format": "Teaching slides",
     "seoTitle": "5th Grade Fraction Multiplication Word Problems Slides | SkillrHub",
-    "metaDescription": "This 91-slide Grade 5 PowerPoint helps students solve real-world fraction and mixed-number multiplication problems (5.NF.B.6)."
+    "metaDescription": "This 91-slide Grade 5 PowerPoint helps students solve real-world fraction and mixed-number multiplication problems (5.NF.B.6).",
+    "previewSource": {
+      "fileName": "demo5thGradeFractionMultiplicationWordProblemsPowerPoint5NFB618727753.pdf",
+      "sha256": "79b4bc8670345c922f77cf26e3b4e1bc0d2485ee62c08464c78166d4985c2f65",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 91
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18727753/preview-02.webp",
+        "alt": "5.NF.B.6 teaching slides preview: Worked model: find a fraction of a measured amount",
+        "caption": "Worked model: find a fraction of a measured amount",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18727753/preview-03.webp",
+        "alt": "5.NF.B.6 teaching slides preview: Worked example: scale a partial batch",
+        "caption": "Worked example: scale a partial batch",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18727753/preview-05.webp",
+        "alt": "5.NF.B.6 teaching slides preview: Worked example: explain square units",
+        "caption": "Worked example: explain square units",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 91
+    }
   },
   {
     "id": "tpt-18727554",
@@ -77800,7 +78832,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "5th Grade Multiplication as Scaling Bundle | 5.NF.B.5 | SkillrHub",
-    "metaDescription": "5th Grade Multiplication as Scaling Bundle — Slides & Worksheets (Common Core 5.NF.B.5). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Multiplication as Scaling Bundle — Slides & Worksheets (Common Core 5.NF.B.5). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18727554",
+      "productId": "18727486",
+      "title": "5th Grade Multiplication as Scaling PowerPoint | 5.NF.B.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Multiplication-as-Scaling-Bundle-Fractions-5NFB5-18727554",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Multiplication-as-Scaling-PowerPoint-5NFB5-18727486",
+      "nativePreviewRoute": "/Preview/5th-Grade-Multiplication-as-Scaling-PowerPoint-5-NF-B-5-18727486",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "063eb795771d5a5081a5c87280b7f8b83cd723daf24deea9283d167b777aba92",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeMultiplicationasScalingPowerPoint5NFB518727486.pdf",
+      "sha256": "063eb795771d5a5081a5c87280b7f8b83cd723daf24deea9283d167b777aba92",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 78
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18727486/preview-02.webp",
+        "alt": "Included resource: 5.NF.B.5 teaching slides preview: Worked example: order products with a common start",
+        "caption": "Included resource: Worked example: order products with a common start",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18727486/preview-03.webp",
+        "alt": "Included resource: 5.NF.B.5 teaching slides preview: Visual model: show what a scale factor does",
+        "caption": "Included resource: Visual model: show what a scale factor does",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18727486/preview-05.webp",
+        "alt": "Included resource: 5.NF.B.5 teaching slides preview: Worked example: explain equivalent fractions",
+        "caption": "Included resource: Worked example: explain equivalent fractions",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 78,
+      "pages": 89
+    }
   },
   {
     "id": "tpt-18727486",
@@ -77835,7 +78916,44 @@
     "subjectLabel": "Math",
     "format": "Teaching slides",
     "seoTitle": "5th Grade Multiplication as Scaling Slides | 5.NF.B.5 | SkillrHub",
-    "metaDescription": "5th Grade Multiplication as Scaling PowerPoint (Common Core 5.NF.B.5). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Multiplication as Scaling PowerPoint (Common Core 5.NF.B.5). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo5thGradeMultiplicationasScalingPowerPoint5NFB518727486.pdf",
+      "sha256": "063eb795771d5a5081a5c87280b7f8b83cd723daf24deea9283d167b777aba92",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 78
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18727486/preview-02.webp",
+        "alt": "5.NF.B.5 teaching slides preview: Worked example: order products with a common start",
+        "caption": "Worked example: order products with a common start",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18727486/preview-03.webp",
+        "alt": "5.NF.B.5 teaching slides preview: Visual model: show what a scale factor does",
+        "caption": "Visual model: show what a scale factor does",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18727486/preview-05.webp",
+        "alt": "5.NF.B.5 teaching slides preview: Worked example: explain equivalent fractions",
+        "caption": "Worked example: explain equivalent fractions",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 78
+    }
   },
   {
     "id": "tpt-18726996",
@@ -78104,7 +79222,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "5th Grade Multiplying Fractions Bundle | 5.NF.B.4 | SkillrHub",
-    "metaDescription": "5th Grade Multiplying Fractions Bundle — Slides & Worksheets (Common Core 5.NF.B.4). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Multiplying Fractions Bundle — Slides & Worksheets (Common Core 5.NF.B.4). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18726933",
+      "productId": "18726903",
+      "title": "5th Grade Multiplying Fractions Teaching Slides | Area Models | 5.NF.B.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Multiplying-Fractions-Bundle-Area-Models-5NFB4-18726933",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Multiplying-Fractions-Teaching-Slides-Area-Models-5NFB4-18726903",
+      "nativePreviewRoute": "/Preview/5th-Grade-Multiplying-Fractions-Teaching-Slides-Area-Models-5-NF-B-4-18726903",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "e34f98d8715b76d32558d66330c55c0accff94468c75eb521832d9e8043aaddb",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeMultiplyingFractionsTeachingSlidesAreaModels5NFB418726903.pdf",
+      "sha256": "e34f98d8715b76d32558d66330c55c0accff94468c75eb521832d9e8043aaddb",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 92
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18726903/preview-02.webp",
+        "alt": "Included resource: 5.NF.B.4 teaching slides preview: Worked model: find a fraction of a whole amount",
+        "caption": "Included resource: Worked model: find a fraction of a whole amount",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18726903/preview-03.webp",
+        "alt": "Included resource: 5.NF.B.4 teaching slides preview: Worked model: find a fraction of a fraction",
+        "caption": "Included resource: Worked model: find a fraction of a fraction",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18726903/preview-04.webp",
+        "alt": "Included resource: 5.NF.B.4 teaching slides preview: Worked model: read an overlap model",
+        "caption": "Included resource: Worked model: read an overlap model",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 92,
+      "pages": 107
+    }
   },
   {
     "id": "tpt-18726920",
@@ -78218,7 +79385,44 @@
     "subjectLabel": "Math",
     "format": "Teaching slides",
     "seoTitle": "5th Grade Multiplying Fractions Slides | 5.NF.B.4 | SkillrHub",
-    "metaDescription": "5th Grade Multiplying Fractions Teaching Slides (Common Core 5.NF.B.4). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Multiplying Fractions Teaching Slides (Common Core 5.NF.B.4). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo5thGradeMultiplyingFractionsTeachingSlidesAreaModels5NFB418726903.pdf",
+      "sha256": "e34f98d8715b76d32558d66330c55c0accff94468c75eb521832d9e8043aaddb",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 92
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18726903/preview-02.webp",
+        "alt": "5.NF.B.4 teaching slides preview: Worked model: find a fraction of a whole amount",
+        "caption": "Worked model: find a fraction of a whole amount",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18726903/preview-03.webp",
+        "alt": "5.NF.B.4 teaching slides preview: Worked model: find a fraction of a fraction",
+        "caption": "Worked model: find a fraction of a fraction",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18726903/preview-04.webp",
+        "alt": "5.NF.B.4 teaching slides preview: Worked model: read an overlap model",
+        "caption": "Worked model: read an overlap model",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 92
+    }
   },
   {
     "id": "tpt-18726893",
@@ -79200,7 +80404,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "5th Grade Multi-Digit Division Bundle | 5.NBT.B.6 | SkillrHub",
-    "metaDescription": "5th Grade Multi-Digit Division Bundle — Slides & Worksheets (Common Core 5.NBT.B.6). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Multi-Digit Division Bundle — Slides & Worksheets (Common Core 5.NBT.B.6). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18724240",
+      "productId": "18724181",
+      "title": "5th Grade Multi-Digit Division Slides | 2-Digit Divisors | 5.NBT.B.6",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Multi-Digit-Division-Bundle-2-Digit-Divisors-5NBTB6-18724240",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Multi-Digit-Division-Slides-2-Digit-Divisors-5NBTB6-18724181",
+      "nativePreviewRoute": "/Preview/5th-Grade-Multi-Digit-Division-Slides-2-Digit-Divisors-5-NBT-B-6-18724181",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "fcb3dd738953fc5b84d58239e19fd05a4d908afd84805af9c5c8f8a468ea1cd7",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeMultiDigitDivisionSlides2DigitDivisors5NBTB618724181.pdf",
+      "sha256": "fcb3dd738953fc5b84d58239e19fd05a4d908afd84805af9c5c8f8a468ea1cd7",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 91
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18724181/preview-02.webp",
+        "alt": "Included resource: 5.NBT.B.6 teaching slides preview: Worked model: divide with an array",
+        "caption": "Included resource: Worked model: divide with an array",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18724181/preview-03.webp",
+        "alt": "Included resource: 5.NBT.B.6 teaching slides preview: Worked model: divide with an area model",
+        "caption": "Included resource: Worked model: divide with an area model",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18724181/preview-05.webp",
+        "alt": "Included resource: 5.NBT.B.6 teaching slides preview: Worked example: record division by place value",
+        "caption": "Included resource: Worked example: record division by place value",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 91,
+      "pages": 137
+    }
   },
   {
     "id": "tpt-18724217",
@@ -79315,7 +80568,44 @@
     "subjectLabel": "Math",
     "format": "Teaching slides",
     "seoTitle": "5th Grade Multi-Digit Division Slides | 5.NBT.B.6 | SkillrHub",
-    "metaDescription": "5th Grade Multi-Digit Division Slides (Common Core 5.NBT.B.6). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Multi-Digit Division Slides (Common Core 5.NBT.B.6). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo5thGradeMultiDigitDivisionSlides2DigitDivisors5NBTB618724181.pdf",
+      "sha256": "fcb3dd738953fc5b84d58239e19fd05a4d908afd84805af9c5c8f8a468ea1cd7",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 91
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18724181/preview-02.webp",
+        "alt": "5.NBT.B.6 teaching slides preview: Worked model: divide with an array",
+        "caption": "Worked model: divide with an array",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18724181/preview-03.webp",
+        "alt": "5.NBT.B.6 teaching slides preview: Worked model: divide with an area model",
+        "caption": "Worked model: divide with an area model",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18724181/preview-05.webp",
+        "alt": "5.NBT.B.6 teaching slides preview: Worked example: record division by place value",
+        "caption": "Worked example: record division by place value",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 91
+    }
   },
   {
     "id": "tpt-18724035",
@@ -83398,7 +84688,53 @@
     "usGrade": "5",
     "packCount": 14,
     "seoTitle": "5th Grade Math Term 2 Bundle | SkillrHub",
-    "metaDescription": "5th Grade Math Term 2 Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Math Term 2 Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18800980",
+      "productId": "18727944",
+      "title": "5th Grade Dividing Unit Fractions PowerPoint | Word Problems | 5.NF.B.7",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Math-Term-2-Bundle-Fractions-Mixed-Numbers-18800980",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Dividing-Unit-Fractions-PowerPoint-Word-Problems-5NFB7-18727944",
+      "nativePreviewRoute": "/Preview/5th-Grade-Dividing-Unit-Fractions-PowerPoint-Word-Problems-5-NF-B-7-18727944",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "32d89b577b10e46e2a10f39d71d9ddc515d1f755d81c7cd18ae7b85dd4c1363b",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeDividingUnitFractionsPowerPointWordProblems5NFB718727944.pdf",
+      "sha256": "32d89b577b10e46e2a10f39d71d9ddc515d1f755d81c7cd18ae7b85dd4c1363b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 66
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18727944/preview-02.webp",
+        "alt": "Included resource: 5.NF.B.7 teaching slides preview: Worked example: find the size of one share",
+        "caption": "Included resource: Worked example: find the size of one share",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18727944/preview-03.webp",
+        "alt": "Included resource: 5.NF.B.7 teaching slides preview: Worked model: count groups of a given size",
+        "caption": "Included resource: Worked model: count groups of a given size",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18727944/preview-04.webp",
+        "alt": "Included resource: 5.NF.B.7 teaching slides preview: Visual explanation: count intervals between ticks",
+        "caption": "Included resource: Visual explanation: count intervals between ticks",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {}
   },
   {
     "id": "tpt-18800922",
@@ -83441,7 +84777,53 @@
     "usGrade": "5",
     "packCount": 10,
     "seoTitle": "5th Grade Math Term 3 Bundle | SkillrHub",
-    "metaDescription": "5th Grade Math Term 3 Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Math Term 3 Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18800922",
+      "productId": "18795532",
+      "title": "5th Grade Volume Teaching Slides | Prisms & Composite Solids | 5.MD.C.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Math-Term-3-Bundle-Measurement-Line-Plots-Volume-18800922",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Volume-Teaching-Slides-Prisms-Composite-Solids-5MDC5-18795532",
+      "nativePreviewRoute": "/Preview/5th-Grade-Volume-Teaching-Slides-Prisms-Composite-Solids-5-MD-C-5-18795532",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "af291dfe7594db4f877a1337ac702f21004b8e65d61fb231ad12501953e0c17a",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeVolumeTeachingSlidesPrismsCompositeSolids5MDC518795532.pdf",
+      "sha256": "af291dfe7594db4f877a1337ac702f21004b8e65d61fb231ad12501953e0c17a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 75
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18795532/preview-02.webp",
+        "alt": "Included resource: 5.MD.C.5 teaching slides preview: Worked examples: build volume with unit cubes",
+        "caption": "Included resource: Worked examples: build volume with unit cubes",
+        "width": 1200,
+        "height": 1550,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18795532/preview-03.webp",
+        "alt": "Included resource: 5.MD.C.5 teaching slides preview: Worked models: find volume from edge lengths",
+        "caption": "Included resource: Worked models: find volume from edge lengths",
+        "width": 1200,
+        "height": 1550,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18795532/preview-05.webp",
+        "alt": "Included resource: 5.MD.C.5 teaching slides preview: Worked models: find composite volume",
+        "caption": "Included resource: Worked models: find composite volume",
+        "width": 1200,
+        "height": 1550,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {}
   },
   {
     "id": "tpt-18800928",
@@ -83483,7 +84865,53 @@
     "usGrade": "5",
     "packCount": 8,
     "seoTitle": "5th Grade Math Term 4 Bundle | SkillrHub",
-    "metaDescription": "5th Grade Math Term 4 Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Math Term 4 Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18800928",
+      "productId": "18800875",
+      "title": "5th Grade Classifying 2D Shapes Teaching Slides | Shape Hierarchy | 5.G.B.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Math-Term-4-Bundle-Coordinate-Plane-Shape-Classification-18800928",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Classifying-2D-Shapes-Teaching-Slides-Shape-Hierarchy-5GB4-18800875",
+      "nativePreviewRoute": "/Preview/5th-Grade-Classifying-2D-Shapes-Teaching-Slides-Shape-Hierarchy-5-G-B-4-18800875",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "0573a27187346cf721ce06c88f7aa1d6ac963370a8c503e27c21f685410960d3",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeClassifying2DShapesTeachingSlidesShapeHierarchy5GB418800875.pdf",
+      "sha256": "0573a27187346cf721ce06c88f7aa1d6ac963370a8c503e27c21f685410960d3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 95
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18800875/preview-02.webp",
+        "alt": "Included resource: 5.G.B.4 teaching slides preview: Teacher models: interpret hierarchy arrows",
+        "caption": "Included resource: Teacher models: interpret hierarchy arrows",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18800875/preview-03.webp",
+        "alt": "Included resource: 5.G.B.4 teaching slides preview: Worked examples: follow both paths in a hierarchy",
+        "caption": "Included resource: Worked examples: follow both paths in a hierarchy",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18800875/preview-04.webp",
+        "alt": "Included resource: 5.G.B.4 teaching slides preview: Worked examples: complete a shape hierarchy",
+        "caption": "Included resource: Worked examples: complete a shape hierarchy",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {}
   },
   {
     "id": "tpt-18800895",
@@ -83520,7 +84948,56 @@
     "usGrade": "5",
     "packCount": 2,
     "seoTitle": "5th Grade Shape Hierarchy Bundle | 5.G.B.4 | SkillrHub",
-    "metaDescription": "5th Grade Shape Hierarchy Bundle — Slides & Worksheets (Common Core 5.G.B.4). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Shape Hierarchy Bundle — Slides & Worksheets (Common Core 5.G.B.4). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18800895",
+      "productId": "18800875",
+      "title": "5th Grade Classifying 2D Shapes Teaching Slides | Shape Hierarchy | 5.G.B.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Shape-Hierarchy-Bundle-Classifying-2D-Shapes-5GB4-18800895",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Classifying-2D-Shapes-Teaching-Slides-Shape-Hierarchy-5GB4-18800875",
+      "nativePreviewRoute": "/Preview/5th-Grade-Classifying-2D-Shapes-Teaching-Slides-Shape-Hierarchy-5-G-B-4-18800875",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "0573a27187346cf721ce06c88f7aa1d6ac963370a8c503e27c21f685410960d3",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeClassifying2DShapesTeachingSlidesShapeHierarchy5GB418800875.pdf",
+      "sha256": "0573a27187346cf721ce06c88f7aa1d6ac963370a8c503e27c21f685410960d3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 95
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18800875/preview-02.webp",
+        "alt": "Included resource: 5.G.B.4 teaching slides preview: Teacher models: interpret hierarchy arrows",
+        "caption": "Included resource: Teacher models: interpret hierarchy arrows",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18800875/preview-03.webp",
+        "alt": "Included resource: 5.G.B.4 teaching slides preview: Worked examples: follow both paths in a hierarchy",
+        "caption": "Included resource: Worked examples: follow both paths in a hierarchy",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18800875/preview-04.webp",
+        "alt": "Included resource: 5.G.B.4 teaching slides preview: Worked examples: complete a shape hierarchy",
+        "caption": "Included resource: Worked examples: complete a shape hierarchy",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 95,
+      "pages": 205
+    }
   },
   {
     "id": "tpt-18798229",
@@ -83558,7 +85035,56 @@
     "usGrade": "5",
     "packCount": 2,
     "seoTitle": "5th Grade Coordinate Plane Bundle | 5.G.A.2 | SkillrHub",
-    "metaDescription": "5th Grade Coordinate Plane Bundle — Slides & Worksheets (Common Core 5.G.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Coordinate Plane Bundle — Slides & Worksheets (Common Core 5.G.A.2). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18798229",
+      "productId": "18798199",
+      "title": "5th Grade Coordinate Plane Word Problems | Teaching Slides | 5.G.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Coordinate-Plane-Bundle-Graphing-Word-Problems-5GA2-18798229",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Coordinate-Plane-Word-Problems-Teaching-Slides-5GA2-18798199",
+      "nativePreviewRoute": "/Preview/5th-Grade-Coordinate-Plane-Word-Problems-Teaching-Slides-5-G-A-2-18798199",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "ca92645b59e611d803756e18cd73ce4adb90063adebfeaadba18137d3170bc05",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeCoordinatePlaneWordProblemsTeachingSlides5GA218798199.pdf",
+      "sha256": "ca92645b59e611d803756e18cd73ce4adb90063adebfeaadba18137d3170bc05",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18798199/preview-02.webp",
+        "alt": "Included resource: 5.G.A.2 teaching slides preview: Worked models: map a place on a coordinate plane",
+        "caption": "Included resource: Worked models: map a place on a coordinate plane",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18798199/preview-03.webp",
+        "alt": "Included resource: 5.G.A.2 teaching slides preview: Worked models: turn a table row into a point",
+        "caption": "Included resource: Worked models: turn a table row into a point",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18798199/preview-04.webp",
+        "alt": "Included resource: 5.G.A.2 teaching slides preview: Worked examples: read and compare plotted data",
+        "caption": "Included resource: Worked examples: read and compare plotted data",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97,
+      "pages": 191
+    }
   },
   {
     "id": "tpt-18797417",
@@ -83596,7 +85122,56 @@
     "usGrade": "5",
     "packCount": 2,
     "seoTitle": "5th Grade Coordinate Plane Bundle | 5.G.A.1 | SkillrHub",
-    "metaDescription": "5th Grade Coordinate Plane Bundle — Slides & Worksheets (Common Core 5.G.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Coordinate Plane Bundle — Slides & Worksheets (Common Core 5.G.A.1). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18797417",
+      "productId": "18797396",
+      "title": "5th Grade Coordinate Plane Teaching Slides | Ordered Pairs | 5.G.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Coordinate-Plane-Bundle-Plotting-Ordered-Pairs-5GA1-18797417",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Coordinate-Plane-Teaching-Slides-Ordered-Pairs-5GA1-18797396",
+      "nativePreviewRoute": "/Preview/5th-Grade-Coordinate-Plane-Teaching-Slides-Ordered-Pairs-5-G-A-1-18797396",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "3e18c27e74fa75717fe34c14222c996fa9d900dc59f4bda6a8ffe76a5cb311ce",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeCoordinatePlaneTeachingSlidesOrderedPairs5GA118797396.pdf",
+      "sha256": "3e18c27e74fa75717fe34c14222c996fa9d900dc59f4bda6a8ffe76a5cb311ce",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 82
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18797396/preview-02.webp",
+        "alt": "Included resource: 5.G.A.1 teaching slides preview: Worked models: build a coordinate plane",
+        "caption": "Included resource: Worked models: build a coordinate plane",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18797396/preview-03.webp",
+        "alt": "Included resource: 5.G.A.1 teaching slides preview: Worked examples: read ordered pairs",
+        "caption": "Included resource: Worked examples: read ordered pairs",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18797396/preview-04.webp",
+        "alt": "Included resource: 5.G.A.1 teaching slides preview: Worked examples: plot points from the origin",
+        "caption": "Included resource: Worked examples: plot points from the origin",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 82,
+      "pages": 175
+    }
   },
   {
     "id": "tpt-18795593",
@@ -83634,7 +85209,56 @@
     "usGrade": "5",
     "packCount": 2,
     "seoTitle": "5th Grade Volume Bundle | 5.MD.C.5 | SkillrHub",
-    "metaDescription": "5th Grade Volume Bundle — Slides & Worksheets (Common Core 5.MD.C.5). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Volume Bundle — Slides & Worksheets (Common Core 5.MD.C.5). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18795593",
+      "productId": "18795532",
+      "title": "5th Grade Volume Teaching Slides | Prisms & Composite Solids | 5.MD.C.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Volume-Bundle-Rectangular-Prisms-Composite-Solids-5MDC5-18795593",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Volume-Teaching-Slides-Prisms-Composite-Solids-5MDC5-18795532",
+      "nativePreviewRoute": "/Preview/5th-Grade-Volume-Teaching-Slides-Prisms-Composite-Solids-5-MD-C-5-18795532",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "af291dfe7594db4f877a1337ac702f21004b8e65d61fb231ad12501953e0c17a",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeVolumeTeachingSlidesPrismsCompositeSolids5MDC518795532.pdf",
+      "sha256": "af291dfe7594db4f877a1337ac702f21004b8e65d61fb231ad12501953e0c17a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 75
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18795532/preview-02.webp",
+        "alt": "Included resource: 5.MD.C.5 teaching slides preview: Worked examples: build volume with unit cubes",
+        "caption": "Included resource: Worked examples: build volume with unit cubes",
+        "width": 1200,
+        "height": 1550,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18795532/preview-03.webp",
+        "alt": "Included resource: 5.MD.C.5 teaching slides preview: Worked models: find volume from edge lengths",
+        "caption": "Included resource: Worked models: find volume from edge lengths",
+        "width": 1200,
+        "height": 1550,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18795532/preview-05.webp",
+        "alt": "Included resource: 5.MD.C.5 teaching slides preview: Worked models: find composite volume",
+        "caption": "Included resource: Worked models: find composite volume",
+        "width": 1200,
+        "height": 1550,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 75,
+      "pages": 140
+    }
   },
   {
     "id": "tpt-18782096",
@@ -83672,7 +85296,56 @@
     "usGrade": "5",
     "packCount": 2,
     "seoTitle": "5th Grade Fractional Line Plots Bundle | 5.MD.B.2 | SkillrHub",
-    "metaDescription": "5th Grade Fractional Line Plots Bundle — Slides & Worksheets (Common Core 5.MD.B.2). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Fractional Line Plots Bundle — Slides & Worksheets (Common Core 5.MD.B.2). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18782096",
+      "productId": "18781950",
+      "title": "5th Grade Fractional Line Plots Teaching Slides | PowerPoint | 5.MD.B.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Fractional-Line-Plots-Bundle-Measurement-Data-5MDB2-18782096",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Fractional-Line-Plots-Teaching-Slides-PowerPoint-5MDB2-18781950",
+      "nativePreviewRoute": "/Preview/5th-Grade-Fractional-Line-Plots-Teaching-Slides-PowerPoint-5-MD-B-2-18781950",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "29011328f1fe7694485343b58a79f2fbfc0406a3197c3543f94106e6657043de",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeFractionalLinePlotsTeachingSlidesPowerPoint5MDB218781950.pdf",
+      "sha256": "29011328f1fe7694485343b58a79f2fbfc0406a3197c3543f94106e6657043de",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 80
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18781950/preview-02.webp",
+        "alt": "Included resource: 5.MD.B.2 teaching slides preview: Worked models: build and update a line plot",
+        "caption": "Included resource: Worked models: build and update a line plot",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18781950/preview-03.webp",
+        "alt": "Included resource: 5.MD.B.2 teaching slides preview: Worked examples: read counts and measurements",
+        "caption": "Included resource: Worked examples: read counts and measurements",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18781950/preview-04.webp",
+        "alt": "Included resource: 5.MD.B.2 teaching slides preview: Worked models: find a combined measurement",
+        "caption": "Included resource: Worked models: find a combined measurement",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 80,
+      "pages": 139
+    }
   },
   {
     "id": "tpt-18801021",
@@ -83709,7 +85382,56 @@
     "usGrade": "5",
     "packCount": 2,
     "seoTitle": "5th Grade Fractions as Division Bundle | 5.NF.B.3 | SkillrHub",
-    "metaDescription": "5th Grade Fractions as Division Bundle — Slides & Worksheets (Common Core 5.NF.B.3). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Fractions as Division Bundle — Slides & Worksheets (Common Core 5.NF.B.3). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18801021",
+      "productId": "18800971",
+      "title": "5th Grade Fractions as Division Teaching Slides | Equal Sharing | 5.NF.B.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Fractions-as-Division-Bundle-Equal-Sharing-5NFB3-18801021",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Fractions-as-Division-Teaching-Slides-Equal-Sharing-5NFB3-18800971",
+      "nativePreviewRoute": "/Preview/5th-Grade-Fractions-as-Division-Teaching-Slides-Equal-Sharing-5-NF-B-3-18800971",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "e1fa851fb5a2f685b7110bcd7b70e7b5de3bbd30110306aaf7475f07d207f3f8",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeFractionsasDivisionTeachingSlidesEqualSharing5NFB318800971.pdf",
+      "sha256": "e1fa851fb5a2f685b7110bcd7b70e7b5de3bbd30110306aaf7475f07d207f3f8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 75
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18800971/preview-02.webp",
+        "alt": "Included resource: 5.NF.B.3 teaching slides preview: Worked model: read a fraction as division",
+        "caption": "Included resource: Worked model: read a fraction as division",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18800971/preview-03.webp",
+        "alt": "Included resource: 5.NF.B.3 teaching slides preview: Worked example: show two names for one share",
+        "caption": "Included resource: Worked example: show two names for one share",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18800971/preview-04.webp",
+        "alt": "Included resource: 5.NF.B.3 teaching slides preview: Worked model: share whole units and leftovers",
+        "caption": "Included resource: Worked model: share whole units and leftovers",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 75,
+      "pages": 92
+    }
   },
   {
     "id": "tpt-18799616",
@@ -83746,7 +85468,56 @@
     "usGrade": "5",
     "packCount": 2,
     "seoTitle": "5th Grade Classifying 2D Shapes Bundle | 5.G.B.3 | SkillrHub",
-    "metaDescription": "5th Grade Classifying 2D Shapes Bundle — Slides & Worksheets (Common Core 5.G.B.3). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Classifying 2D Shapes Bundle — Slides & Worksheets (Common Core 5.G.B.3). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18799616",
+      "productId": "18799591",
+      "title": "5th Grade Classifying 2D Shapes Teaching Slides | Shape Properties | 5.G.B.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Classifying-2D-Shapes-Bundle-Shape-Attributes-5GB3-18799616",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Classifying-2D-Shapes-Teaching-Slides-Shape-Properties-5GB3-18799591",
+      "nativePreviewRoute": "/Preview/5th-Grade-Classifying-2D-Shapes-Teaching-Slides-Shape-Properties-5-G-B-3-18799591",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "c01435095675c5d0f274e99f1676863f367759c5d6145c1f4e3d31474bc5f7cf",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeClassifying2DShapesTeachingSlidesShapeProperties5GB318799591.pdf",
+      "sha256": "c01435095675c5d0f274e99f1676863f367759c5d6145c1f4e3d31474bc5f7cf",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 94
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18799591/preview-02.webp",
+        "alt": "Included resource: 5.G.B.3 teaching slides preview: Worked models: read shape markings",
+        "caption": "Included resource: Worked models: read shape markings",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18799591/preview-03.webp",
+        "alt": "Included resource: 5.G.B.3 teaching slides preview: Worked examples: follow category rules",
+        "caption": "Included resource: Worked examples: follow category rules",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18799591/preview-04.webp",
+        "alt": "Included resource: 5.G.B.3 teaching slides preview: Worked examples: test claims about shape categories",
+        "caption": "Included resource: Worked examples: test claims about shape categories",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 94,
+      "pages": 87
+    }
   },
   {
     "id": "tpt-18784058",
@@ -83783,7 +85554,56 @@
     "usGrade": "5",
     "packCount": 2,
     "seoTitle": "5th Grade Volume Bundle | 5.MD.C.4 | SkillrHub",
-    "metaDescription": "5th Grade Volume Bundle — Slides & Worksheets (Common Core 5.MD.C.4). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Volume Bundle — Slides & Worksheets (Common Core 5.MD.C.4). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18784058",
+      "productId": "18784034",
+      "title": "5th Grade Measuring Volume with Unit Cubes | Teaching Slides | 5.MD.C.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Volume-Bundle-Counting-Unit-Cubes-5MDC4-18784058",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Measuring-Volume-with-Unit-Cubes-Teaching-Slides-5MDC4-18784034",
+      "nativePreviewRoute": "/Preview/5th-Grade-Measuring-Volume-with-Unit-Cubes-Teaching-Slides-5-MD-C-4-18784034",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "e178ddbd325752f4d501dbfb7f985bf02c46f4872efdeb337a8fa532d6674fbe",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeMeasuringVolumewithUnitCubesTeachingSlides5MDC418784034.pdf",
+      "sha256": "e178ddbd325752f4d501dbfb7f985bf02c46f4872efdeb337a8fa532d6674fbe",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 72
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18784034/preview-02.webp",
+        "alt": "Included resource: 5.MD.C.4 teaching slides preview: Worked models: choose the measuring cube",
+        "caption": "Included resource: Worked models: choose the measuring cube",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18784034/preview-03.webp",
+        "alt": "Included resource: 5.MD.C.4 teaching slides preview: Worked examples: count complete layers",
+        "caption": "Included resource: Worked examples: count complete layers",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18784034/preview-04.webp",
+        "alt": "Included resource: 5.MD.C.4 teaching slides preview: Worked models: measure a partially filled box",
+        "caption": "Included resource: Worked models: measure a partially filled box",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 72,
+      "pages": 92
+    }
   },
   {
     "id": "tpt-18783584",
@@ -83820,7 +85640,56 @@
     "usGrade": "5",
     "packCount": 2,
     "seoTitle": "5th Grade Volume Bundle | 5.MD.C.3 | SkillrHub",
-    "metaDescription": "5th Grade Volume Bundle — Slides & Worksheets (Common Core 5.MD.C.3). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Volume Bundle — Slides & Worksheets (Common Core 5.MD.C.3). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18783584",
+      "productId": "18783537",
+      "title": "5th Grade Volume with Unit Cubes Teaching Slides | PowerPoint | 5.MD.C.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Volume-Bundle-Unit-Cubes-Volume-Concepts-5MDC3-18783584",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Volume-with-Unit-Cubes-Teaching-Slides-PowerPoint-5MDC3-18783537",
+      "nativePreviewRoute": "/Preview/5th-Grade-Volume-with-Unit-Cubes-Teaching-Slides-PowerPoint-5-MD-C-3-18783537",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "81dfb86e939d759ddbab3bae3494a3d91d2143d05aab8c010c0afab507841cc9",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeVolumewithUnitCubesTeachingSlidesPowerPoint5MDC318783537.pdf",
+      "sha256": "81dfb86e939d759ddbab3bae3494a3d91d2143d05aab8c010c0afab507841cc9",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 75
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18783537/preview-02.webp",
+        "alt": "Included resource: 5.MD.C.3 teaching slides preview: Worked models: understand a cubic unit",
+        "caption": "Included resource: Worked models: understand a cubic unit",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18783537/preview-03.webp",
+        "alt": "Included resource: 5.MD.C.3 teaching slides preview: Worked examples: pack a space exactly",
+        "caption": "Included resource: Worked examples: pack a space exactly",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18783537/preview-04.webp",
+        "alt": "Included resource: 5.MD.C.3 teaching slides preview: Worked examples: count cubes by layers",
+        "caption": "Included resource: Worked examples: count cubes by layers",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 75,
+      "pages": 99
+    }
   },
   {
     "id": "tpt-18782022",
@@ -83857,7 +85726,56 @@
     "usGrade": "5",
     "packCount": 2,
     "seoTitle": "5th Grade Measurement Conversion Bundle | 5.MD.A.1 | SkillrHub",
-    "metaDescription": "5th Grade Measurement Conversion Bundle — Slides & Worksheets (Common Core 5.MD.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Measurement Conversion Bundle — Slides & Worksheets (Common Core 5.MD.A.1). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18782022",
+      "productId": "18778929",
+      "title": "5th Grade Measurement Conversion Teaching Slides | 5.MD.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Measurement-Conversion-Bundle-Metric-Customary-5MDA1-18782022",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/5th-Grade-Measurement-Conversion-Teaching-Slides-5MDA1-18778929",
+      "nativePreviewRoute": "/Preview/5th-Grade-Measurement-Conversion-Teaching-Slides-5-MD-A-1-18778929",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "61373570bc734ec669298bfce637f02d93adf60ef4accc038ff3ff8850998cf7",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo5thGradeMeasurementConversionTeachingSlides5MDA118778929.pdf",
+      "sha256": "61373570bc734ec669298bfce637f02d93adf60ef4accc038ff3ff8850998cf7",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 96
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18778929/preview-02.webp",
+        "alt": "Included resource: 5.MD.A.1 teaching slides preview: Visual model: see the same length in two units",
+        "caption": "Included resource: Visual model: see the same length in two units",
+        "width": 1200,
+        "height": 875,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18778929/preview-03.webp",
+        "alt": "Included resource: 5.MD.A.1 teaching slides preview: Worked model: convert US customary units",
+        "caption": "Included resource: Worked model: convert US customary units",
+        "width": 1200,
+        "height": 875,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18778929/preview-04.webp",
+        "alt": "Included resource: 5.MD.A.1 teaching slides preview: Worked model: compare measurements in a common unit",
+        "caption": "Included resource: Worked model: compare measurements in a common unit",
+        "width": 1200,
+        "height": 875,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 96,
+      "pages": 78
+    }
   },
   {
     "id": "tpt-18824648",
@@ -88656,7 +90574,41 @@
       "slides": 75
     },
     "seoTitle": "5th Grade Fractions as Division Slides | 5.NF.B.3 | SkillrHub",
-    "metaDescription": "5th Grade Fractions as Division Teaching Slides (Common Core 5.NF.B.3). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Fractions as Division Teaching Slides (Common Core 5.NF.B.3). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo5thGradeFractionsasDivisionTeachingSlidesEqualSharing5NFB318800971.pdf",
+      "sha256": "e1fa851fb5a2f685b7110bcd7b70e7b5de3bbd30110306aaf7475f07d207f3f8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 75
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18800971/preview-02.webp",
+        "alt": "5.NF.B.3 teaching slides preview: Worked model: read a fraction as division",
+        "caption": "Worked model: read a fraction as division",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18800971/preview-03.webp",
+        "alt": "5.NF.B.3 teaching slides preview: Worked example: show two names for one share",
+        "caption": "Worked example: show two names for one share",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18800971/preview-04.webp",
+        "alt": "5.NF.B.3 teaching slides preview: Worked model: share whole units and leftovers",
+        "caption": "Worked model: share whole units and leftovers",
+        "width": 1200,
+        "height": 807,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18800875",
@@ -88693,7 +90645,44 @@
     "subjectLabel": "Math",
     "usGrade": "5",
     "seoTitle": "5th Grade Classifying 2D Shapes Slides | 5.G.B.4 | SkillrHub",
-    "metaDescription": "5th Grade Classifying 2D Shapes Teaching Slides (Common Core 5.G.B.4). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Classifying 2D Shapes Teaching Slides (Common Core 5.G.B.4). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo5thGradeClassifying2DShapesTeachingSlidesShapeHierarchy5GB418800875.pdf",
+      "sha256": "0573a27187346cf721ce06c88f7aa1d6ac963370a8c503e27c21f685410960d3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 95
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18800875/preview-02.webp",
+        "alt": "5.G.B.4 teaching slides preview: Teacher models: interpret hierarchy arrows",
+        "caption": "Teacher models: interpret hierarchy arrows",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18800875/preview-03.webp",
+        "alt": "5.G.B.4 teaching slides preview: Worked examples: follow both paths in a hierarchy",
+        "caption": "Worked examples: follow both paths in a hierarchy",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18800875/preview-04.webp",
+        "alt": "5.G.B.4 teaching slides preview: Worked examples: complete a shape hierarchy",
+        "caption": "Worked examples: complete a shape hierarchy",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 95
+    }
   },
   {
     "id": "tpt-18799591",
@@ -88730,7 +90719,44 @@
     "subjectLabel": "Math",
     "usGrade": "5",
     "seoTitle": "5th Grade Classifying 2D Shapes Slides | 5.G.B.3 | SkillrHub",
-    "metaDescription": "5th Grade Classifying 2D Shapes Teaching Slides (Common Core 5.G.B.3). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Classifying 2D Shapes Teaching Slides (Common Core 5.G.B.3). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo5thGradeClassifying2DShapesTeachingSlidesShapeProperties5GB318799591.pdf",
+      "sha256": "c01435095675c5d0f274e99f1676863f367759c5d6145c1f4e3d31474bc5f7cf",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 94
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18799591/preview-02.webp",
+        "alt": "5.G.B.3 teaching slides preview: Worked models: read shape markings",
+        "caption": "Worked models: read shape markings",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18799591/preview-03.webp",
+        "alt": "5.G.B.3 teaching slides preview: Worked examples: follow category rules",
+        "caption": "Worked examples: follow category rules",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18799591/preview-04.webp",
+        "alt": "5.G.B.3 teaching slides preview: Worked examples: test claims about shape categories",
+        "caption": "Worked examples: test claims about shape categories",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 94
+    }
   },
   {
     "id": "tpt-18798199",
@@ -88767,7 +90793,44 @@
     "subjectLabel": "Math",
     "usGrade": "5",
     "seoTitle": "5th Grade Coordinate Plane Word Problems Slides | 5.G.A.2 | SkillrHub",
-    "metaDescription": "5th Grade Coordinate Plane Word Problems Teaching Slides (Common Core 5.G.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Coordinate Plane Word Problems Teaching Slides (Common Core 5.G.A.2). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo5thGradeCoordinatePlaneWordProblemsTeachingSlides5GA218798199.pdf",
+      "sha256": "ca92645b59e611d803756e18cd73ce4adb90063adebfeaadba18137d3170bc05",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18798199/preview-02.webp",
+        "alt": "5.G.A.2 teaching slides preview: Worked models: map a place on a coordinate plane",
+        "caption": "Worked models: map a place on a coordinate plane",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18798199/preview-03.webp",
+        "alt": "5.G.A.2 teaching slides preview: Worked models: turn a table row into a point",
+        "caption": "Worked models: turn a table row into a point",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18798199/preview-04.webp",
+        "alt": "5.G.A.2 teaching slides preview: Worked examples: read and compare plotted data",
+        "caption": "Worked examples: read and compare plotted data",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97
+    }
   },
   {
     "id": "tpt-18797396",
@@ -88804,7 +90867,44 @@
     "subjectLabel": "Math",
     "usGrade": "5",
     "seoTitle": "5th Grade Coordinate Plane Slides | 5.G.A.1 | SkillrHub",
-    "metaDescription": "5th Grade Coordinate Plane Teaching Slides (Common Core 5.G.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Coordinate Plane Teaching Slides (Common Core 5.G.A.1). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo5thGradeCoordinatePlaneTeachingSlidesOrderedPairs5GA118797396.pdf",
+      "sha256": "3e18c27e74fa75717fe34c14222c996fa9d900dc59f4bda6a8ffe76a5cb311ce",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 82
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18797396/preview-02.webp",
+        "alt": "5.G.A.1 teaching slides preview: Worked models: build a coordinate plane",
+        "caption": "Worked models: build a coordinate plane",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18797396/preview-03.webp",
+        "alt": "5.G.A.1 teaching slides preview: Worked examples: read ordered pairs",
+        "caption": "Worked examples: read ordered pairs",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18797396/preview-04.webp",
+        "alt": "5.G.A.1 teaching slides preview: Worked examples: plot points from the origin",
+        "caption": "Worked examples: plot points from the origin",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 82
+    }
   },
   {
     "id": "tpt-18795532",
@@ -88841,7 +90941,44 @@
     "subjectLabel": "Math",
     "usGrade": "5",
     "seoTitle": "5th Grade Volume Slides | 5.MD.C.5 | SkillrHub",
-    "metaDescription": "5th Grade Volume Teaching Slides (Common Core 5.MD.C.5). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Volume Teaching Slides (Common Core 5.MD.C.5). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo5thGradeVolumeTeachingSlidesPrismsCompositeSolids5MDC518795532.pdf",
+      "sha256": "af291dfe7594db4f877a1337ac702f21004b8e65d61fb231ad12501953e0c17a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 75
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18795532/preview-02.webp",
+        "alt": "5.MD.C.5 teaching slides preview: Worked examples: build volume with unit cubes",
+        "caption": "Worked examples: build volume with unit cubes",
+        "width": 1200,
+        "height": 1550,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18795532/preview-03.webp",
+        "alt": "5.MD.C.5 teaching slides preview: Worked models: find volume from edge lengths",
+        "caption": "Worked models: find volume from edge lengths",
+        "width": 1200,
+        "height": 1550,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18795532/preview-05.webp",
+        "alt": "5.MD.C.5 teaching slides preview: Worked models: find composite volume",
+        "caption": "Worked models: find composite volume",
+        "width": 1200,
+        "height": 1550,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 75
+    }
   },
   {
     "id": "tpt-18784034",
@@ -88882,7 +91019,41 @@
       "slides": 72
     },
     "seoTitle": "5th Grade Measuring Volume with Unit Cubes Slides | SkillrHub",
-    "metaDescription": "5th Grade Measuring Volume with Unit Cubes Teaching Slides (Common Core 5.MD.C.4). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Measuring Volume with Unit Cubes Teaching Slides (Common Core 5.MD.C.4). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo5thGradeMeasuringVolumewithUnitCubesTeachingSlides5MDC418784034.pdf",
+      "sha256": "e178ddbd325752f4d501dbfb7f985bf02c46f4872efdeb337a8fa532d6674fbe",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 72
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18784034/preview-02.webp",
+        "alt": "5.MD.C.4 teaching slides preview: Worked models: choose the measuring cube",
+        "caption": "Worked models: choose the measuring cube",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18784034/preview-03.webp",
+        "alt": "5.MD.C.4 teaching slides preview: Worked examples: count complete layers",
+        "caption": "Worked examples: count complete layers",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18784034/preview-04.webp",
+        "alt": "5.MD.C.4 teaching slides preview: Worked models: measure a partially filled box",
+        "caption": "Worked models: measure a partially filled box",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18783537",
@@ -88923,7 +91094,41 @@
       "slides": 75
     },
     "seoTitle": "5th Grade Volume with Unit Cubes Slides | 5.MD.C.3 | SkillrHub",
-    "metaDescription": "5th Grade Volume with Unit Cubes Teaching Slides (Common Core 5.MD.C.3). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Volume with Unit Cubes Teaching Slides (Common Core 5.MD.C.3). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo5thGradeVolumewithUnitCubesTeachingSlidesPowerPoint5MDC318783537.pdf",
+      "sha256": "81dfb86e939d759ddbab3bae3494a3d91d2143d05aab8c010c0afab507841cc9",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 75
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18783537/preview-02.webp",
+        "alt": "5.MD.C.3 teaching slides preview: Worked models: understand a cubic unit",
+        "caption": "Worked models: understand a cubic unit",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18783537/preview-03.webp",
+        "alt": "5.MD.C.3 teaching slides preview: Worked examples: pack a space exactly",
+        "caption": "Worked examples: pack a space exactly",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18783537/preview-04.webp",
+        "alt": "5.MD.C.3 teaching slides preview: Worked examples: count cubes by layers",
+        "caption": "Worked examples: count cubes by layers",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18781950",
@@ -88963,7 +91168,41 @@
       "slides": 80
     },
     "seoTitle": "5th Grade Fractional Line Plots Slides | 5.MD.B.2 | SkillrHub",
-    "metaDescription": "5th Grade Fractional Line Plots Teaching Slides (Common Core 5.MD.B.2). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Fractional Line Plots Teaching Slides (Common Core 5.MD.B.2). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo5thGradeFractionalLinePlotsTeachingSlidesPowerPoint5MDB218781950.pdf",
+      "sha256": "29011328f1fe7694485343b58a79f2fbfc0406a3197c3543f94106e6657043de",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 80
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18781950/preview-02.webp",
+        "alt": "5.MD.B.2 teaching slides preview: Worked models: build and update a line plot",
+        "caption": "Worked models: build and update a line plot",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18781950/preview-03.webp",
+        "alt": "5.MD.B.2 teaching slides preview: Worked examples: read counts and measurements",
+        "caption": "Worked examples: read counts and measurements",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18781950/preview-04.webp",
+        "alt": "5.MD.B.2 teaching slides preview: Worked models: find a combined measurement",
+        "caption": "Worked models: find a combined measurement",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18778929",
@@ -89001,7 +91240,41 @@
       "slides": 96
     },
     "seoTitle": "5th Grade Measurement Conversion Slides | 5.MD.A.1 | SkillrHub",
-    "metaDescription": "5th Grade Measurement Conversion Teaching Slides (Common Core 5.MD.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "5th Grade Measurement Conversion Teaching Slides (Common Core 5.MD.A.1). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo5thGradeMeasurementConversionTeachingSlides5MDA118778929.pdf",
+      "sha256": "61373570bc734ec669298bfce637f02d93adf60ef4accc038ff3ff8850998cf7",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 96
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18778929/preview-02.webp",
+        "alt": "5.MD.A.1 teaching slides preview: Visual model: see the same length in two units",
+        "caption": "Visual model: see the same length in two units",
+        "width": 1200,
+        "height": 875,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18778929/preview-03.webp",
+        "alt": "5.MD.A.1 teaching slides preview: Worked model: convert US customary units",
+        "caption": "Worked model: convert US customary units",
+        "width": 1200,
+        "height": 875,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18778929/preview-04.webp",
+        "alt": "5.MD.A.1 teaching slides preview: Worked model: compare measurements in a common unit",
+        "caption": "Worked model: compare measurements in a common unit",
+        "width": 1200,
+        "height": 875,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18824577",
