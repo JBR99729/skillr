@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-30",
-  "expectedCount": 1701,
+  "expectedCount": 1705,
   "pages": 1,
-  "source": "Prior reconciled inventory plus three newly reconciled active native listings identified by the current 30 December Most Recent storefront; storefront reported 1701.",
+  "source": "Prior reconciled inventory plus four newly reconciled active native listings identified by the current 30 December Most Recent storefront; storefront reported 1705.",
   "priorSnapshot": "tpt-observed-store-20261229.json",
   "duplicateListings": {},
   "products": [
@@ -21589,9 +21589,53 @@
       "isBundle": true,
       "description": "Pair 91 teaching slides and 104 printable worksheet pages for solving systems by graphing, substitution and elimination.",
       "text": "9th Grade Systems of Linear Equations Bundle | Slides & Worksheets | HSA-REI.C.6\nPair 91 teaching slides and 104 printable worksheet pages for solving systems by graphing, substitution and elimination."
+    },
+    {
+      "productId": "19038367",
+      "title": "9th Grade Solving Linear & Quadratic Systems of Equations Slides | HSA-REI.C.7",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Solving-Linear-Quadratic-Systems-of-Equations-Slides-HSA-REIC7-19038367",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Solving-Linear-Quadratic-Systems-of-Equations-Slides-HSA-REI-C-7-19038367-1798599586/original-19038367-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": false,
+      "description": "Model systems of linear and quadratic equations in 94 teaching slides with graphs, algebraic solutions and verification.",
+      "text": "9th Grade Solving Linear & Quadratic Systems of Equations Slides | HSA-REI.C.7\nModel systems of linear and quadratic equations in 94 teaching slides with graphs, algebraic solutions and verification."
+    },
+    {
+      "productId": "19038397",
+      "title": "9th Grade Linear-Quadratic Systems Bundle | Slides & Worksheets | HSA-REI.C.7",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Linear-Quadratic-Systems-Bundle-Slides-Worksheets-HSA-REIC7-19038397",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Linear-Quadratic-Systems-Bundle-Slides-Worksheets-HSA-REI-C-7-19038397-1798600065/original-19038397-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": true,
+      "description": "Pair 94 teaching slides and 123 printable worksheet pages to solve line–parabola and line–circle systems.",
+      "text": "9th Grade Linear-Quadratic Systems Bundle | Slides & Worksheets | HSA-REI.C.7\nPair 94 teaching slides and 123 printable worksheet pages to solve line–parabola and line–circle systems."
+    },
+    {
+      "productId": "19038224",
+      "title": "2nd Grade Matter Worksheets | Same Pieces, New Objects | NGSS 2-PS1-3",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Matter-Worksheets-Same-Pieces-New-Objects-NGSS-2-PS1-3-19038224",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Matter-Worksheets-Same-Pieces-New-Objects-NGSS-2-PS1-3-19038224-1798598496/original-19038224-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": false,
+      "description": "Use 29 printable science pages to track pieces, compare arrangements, investigate rebuilding and explain observations.",
+      "text": "2nd Grade Matter Worksheets | Same Pieces, New Objects | NGSS 2-PS1-3\nUse 29 printable science pages to track pieces, compare arrangements, investigate rebuilding and explain observations."
+    },
+    {
+      "productId": "19038281",
+      "title": "2nd Grade Same Pieces, New Objects Bundle | Slides & Worksheets | NGSS 2-PS1-3",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Same-Pieces-New-Objects-Bundle-Slides-Worksheets-NGSS-2-PS1-3-19038281",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Same-Pieces-New-Objects-Bundle-Slides-Worksheets-NGSS-2-PS1-3-19038281-1798599032/original-19038281-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": true,
+      "description": "Pair 95 teaching slides and 29 printable science pages to observe, rebuild and explain what changes using the same pieces.",
+      "text": "2nd Grade Same Pieces, New Objects Bundle | Slides & Worksheets | NGSS 2-PS1-3\nPair 95 teaching slides and 29 printable science pages to observe, rebuild and explain what changes using the same pieces."
     }
   ],
-  "storefrontReportedCount": 1701,
+  "storefrontReportedCount": 1705,
   "previousSnapshot": "data/tpt-observed-store-20261229.json",
   "pendingReview": []
 }

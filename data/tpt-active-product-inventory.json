@@ -1,7 +1,7 @@
 {
   "auditedAt": "2026-12-30",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1701,
+  "activeProductCount": 1705,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
@@ -13614,6 +13614,38 @@
       "title": "9th Grade Systems of Linear Equations Bundle | Slides & Worksheets | HSA-REI.C.6",
       "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Systems-of-Linear-Equations-Bundle-Slides-Worksheets-HSA-REIC6-19037249",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Systems-of-Linear-Equations-Bundle-Slides-Worksheets-HSA-REI-C-6-19037249-1798592672/original-19037249-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19038367",
+      "title": "9th Grade Solving Linear & Quadratic Systems of Equations Slides | HSA-REI.C.7",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Solving-Linear-Quadratic-Systems-of-Equations-Slides-HSA-REIC7-19038367",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Solving-Linear-Quadratic-Systems-of-Equations-Slides-HSA-REI-C-7-19038367-1798599586/original-19038367-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19038397",
+      "title": "9th Grade Linear-Quadratic Systems Bundle | Slides & Worksheets | HSA-REI.C.7",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Linear-Quadratic-Systems-Bundle-Slides-Worksheets-HSA-REIC7-19038397",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Linear-Quadratic-Systems-Bundle-Slides-Worksheets-HSA-REI-C-7-19038397-1798600065/original-19038397-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19038224",
+      "title": "2nd Grade Matter Worksheets | Same Pieces, New Objects | NGSS 2-PS1-3",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Matter-Worksheets-Same-Pieces-New-Objects-NGSS-2-PS1-3-19038224",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Matter-Worksheets-Same-Pieces-New-Objects-NGSS-2-PS1-3-19038224-1798598496/original-19038224-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19038281",
+      "title": "2nd Grade Same Pieces, New Objects Bundle | Slides & Worksheets | NGSS 2-PS1-3",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Same-Pieces-New-Objects-Bundle-Slides-Worksheets-NGSS-2-PS1-3-19038281",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Same-Pieces-New-Objects-Bundle-Slides-Worksheets-NGSS-2-PS1-3-19038281-1798599032/original-19038281-1.jpg",
       "free": false,
       "observedAt": "2026-12-30"
     }
