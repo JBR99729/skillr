@@ -1,7 +1,7 @@
 {
   "auditedAt": "2026-12-30",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1687,
+  "activeProductCount": 1690,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
@@ -13502,6 +13502,30 @@
       "title": "8th Grade Math Term 4 Bundle | Statistics & Probability | 8.SP.A",
       "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Math-Term-4-Bundle-Statistics-Probability-8SPA-19025744",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/8th-Grade-Math-Term-4-Bundle-Statistics-Probability-8-SP-A-19025744-1798534970/original-19025744-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19034629",
+      "title": "9th Grade Solving Quadratic Equations PowerPoint | Algebra 1 | HSA-REI.B.4",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Solving-Quadratic-Equations-PowerPoint-Algebra-1-HSA-REIB4-19034629",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Solving-Quadratic-Equations-PowerPoint-Algebra-1-HSA-REI-B-4-19034629-1798573736/original-19034629-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19034701",
+      "title": "Kindergarten Habitats Worksheets | Plants, Animals & People | NGSS K-ESS3-1",
+      "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Habitats-Worksheets-Plants-Animals-People-NGSS-K-ESS3-1-19034701",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Habitats-Worksheets-Plants-Animals-People-NGSS-K-ESS3-1-19034701-1798574088/original-19034701-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19034849",
+      "title": "Kindergarten Habitats Bundle | Teaching Slides & Worksheets | NGSS K-ESS3-1",
+      "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Habitats-Bundle-Teaching-Slides-Worksheets-NGSS-K-ESS3-1-19034849",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Habitats-Bundle-Teaching-Slides-Worksheets-NGSS-K-ESS3-1-19034849-1798575172/original-19034849-1.jpg",
       "free": false,
       "observedAt": "2026-12-30"
     }
