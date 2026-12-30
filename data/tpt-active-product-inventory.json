@@ -1,7 +1,7 @@
 {
   "auditedAt": "2026-12-30",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1691,
+  "activeProductCount": 1698,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
@@ -13534,6 +13534,62 @@
       "title": "2nd Grade Properties of Materials PowerPoint Slides | NGSS 2-PS1-1",
       "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Properties-of-Materials-PowerPoint-Slides-NGSS-2-PS1-1-19036348",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Properties-of-Materials-PowerPoint-Slides-NGSS-2-PS1-1-19036348-1798584041/original-19036348-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19036439",
+      "title": "9th Grade Systems of Equations Slides | Why Elimination Works | HSA-REI.C.5",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Systems-of-Equations-Slides-Why-Elimination-Works-HSA-REIC5-19036439",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Systems-of-Equations-Slides-Why-Elimination-Works-HSA-REI-C-5-19036439-1798584826/original-19036439-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19037124",
+      "title": "9th Grade Equivalent Systems Bundle | Why Elimination Works | HSA-REI.C.5",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Equivalent-Systems-Bundle-Why-Elimination-Works-HSA-REIC5-19037124",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equivalent-Systems-Bundle-Why-Elimination-Works-HSA-REI-C-5-19037124-1798591202/original-19037124-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19036992",
+      "title": "2nd Grade Choosing Materials for a Job Science Slides | 2-PS1-2",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Choosing-Materials-for-a-Job-Science-Slides-2-PS1-2-19036992",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Choosing-Materials-for-a-Job-Science-Slides-2-PS1-2-19036992-1798589737/original-19036992-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19037069",
+      "title": "2nd Grade Materials Testing Worksheets | Choosing Materials for a Job | 2-PS1-2",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Materials-Testing-Worksheets-Choosing-Materials-for-a-Job-2-PS1-2-19037069",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Materials-Testing-Worksheets-Choosing-Materials-for-a-Job-2-PS1-2-19037069-1798591502/original-19037069-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19037103",
+      "title": "2nd Grade Choosing Materials for a Job Bundle | Slides & Worksheets | 2-PS1-2",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Choosing-Materials-for-a-Job-Bundle-Slides-Worksheets-2-PS1-2-19037103",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Choosing-Materials-for-a-Job-Bundle-Slides-Worksheets-2-PS1-2-19037103-1798591147/original-19037103-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19036493",
+      "title": "2nd Grade Properties of Materials Worksheets | 2-PS1-1",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Properties-of-Materials-Worksheets-2-PS1-1-19036493",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Properties-of-Materials-Worksheets-2-PS1-1-19036493-1798585197/original-19036493-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19036527",
+      "title": "2nd Grade Properties of Materials Bundle | Slides & Worksheets | 2-PS1-1",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Properties-of-Materials-Bundle-Slides-Worksheets-2-PS1-1-19036527",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Properties-of-Materials-Bundle-Slides-Worksheets-2-PS1-1-19036527-1798585597/original-19036527-1.jpg",
       "free": false,
       "observedAt": "2026-12-30"
     }

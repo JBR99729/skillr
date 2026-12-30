@@ -1729,37 +1729,37 @@
       "code": "1-PS4-2",
       "format": "teaching-slides",
       "source": {
-        "fileName": "SkillrHub_1PS42_Light_Helps_Us_See_Product_Preview.pdf",
-        "sha256": "ea948b954fc1f6b08caee8d30c6e06ffce1547ad18cbd28e1cad5128e619b9b0",
+        "fileName": "demo1stGradeLightandLightSourcesSlidesHowWeSeeObjectsNGSS1PS4218850612.pdf",
+        "sha256": "c432c4d3a6388a41ce1a0e14584e398f4343a05d7b91bb6903f08ec47658023d",
         "sourceType": "seller-product-preview-pdf",
-        "sourcePageCount": 4,
-        "reviewedAt": "2026-12-28",
+        "sourcePageCount": 3,
+        "reviewedAt": "2026-12-30",
         "resourceSlideCount": 46
       },
       "images": [
         {
-          "sourcePage": 1,
-          "caption": "Overview of how light helps us see",
           "src": "/assets/product-previews/18850612/preview-01.webp",
           "alt": "1-PS4-2 teaching slides preview: Overview of how light helps us see",
+          "caption": "Overview of how light helps us see",
           "width": 1200,
-          "height": 1553
+          "height": 1553,
+          "sourcePage": 1
         },
         {
-          "sourcePage": 2,
-          "caption": "Model seeing the same object with light on and off",
           "src": "/assets/product-previews/18850612/preview-02.webp",
-          "alt": "1-PS4-2 teaching slides preview: Model seeing the same object with light on and off",
+          "alt": "1-PS4-2 teaching slides preview: Teacher modelling: compare a puzzle piece and lantern with light on and off",
+          "caption": "Teacher modelling: compare a puzzle piece and lantern with light on and off",
           "width": 1200,
-          "height": 1553
+          "height": 1553,
+          "sourcePage": 2
         },
         {
-          "sourcePage": 3,
-          "caption": "Identify a light source and compare fair-test setups",
           "src": "/assets/product-previews/18850612/preview-03.webp",
-          "alt": "1-PS4-2 teaching slides preview: Identify a light source and compare fair-test setups",
+          "alt": "1-PS4-2 teaching slides preview: Guided practice: identify a light source and choose a fair test",
+          "caption": "Guided practice: identify a light source and choose a fair test",
           "width": 1200,
-          "height": 1553
+          "height": 1553,
+          "sourcePage": 3
         }
       ],
       "detailUrl": "/products/tpt-18850612/",
@@ -50656,6 +50656,881 @@
         "nativePreviewRoute": "/Preview/Foundation-Data-Sorting-Slides-AC9MFST01-Australian-Curriculum-v9-17812026",
         "membershipSource": "native-tpt-public-main-preview-product",
         "sourceSha256": "894a5e0dea90a260f4a0d1defc6b13caa9442859d4d1325bbfee98c97feefa61",
+        "verifiedAt": "2026-12-30"
+      }
+    },
+    {
+      "productId": "18840529",
+      "code": "6.G.A.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo6thGradeNetsandSurfaceAreaTeachingSlides3DShapes6GA418840529.pdf",
+        "sha256": "8a8a70e5d2e53ae2dec31bec33d20be2a0360dc3d854e0320a24c528f855e452",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 60
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18840529/preview-02.webp",
+          "alt": "6.G.A.4 teaching slides preview: Worked model: identify opposite faces from a cube net",
+          "caption": "Worked model: identify opposite faces from a cube net",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18840529/preview-04.webp",
+          "alt": "6.G.A.4 teaching slides preview: Worked example: add six rectangular face areas",
+          "caption": "Worked example: add six rectangular face areas",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18840529/preview-07.webp",
+          "alt": "6.G.A.4 teaching slides preview: Worked example: calculate the surface area of a pyramid",
+          "caption": "Worked example: calculate the surface area of a pyramid",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18840529/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19036439",
+      "code": "HSA.REI.C.5",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo9thGradeSystemsofEquationsSlidesWhyEliminationWorksHSAREIC519036439.pdf",
+        "sha256": "5f889b3a595c90067ca3cd38f47434e48ea4ec2fa0d3e29655c724c18aacbc1f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19036439/preview-03.webp",
+          "alt": "HSA.REI.C.5 teaching slides preview: Predict which multiplier cancels a variable",
+          "caption": "Predict which multiplier cancels a variable",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19036439/preview-04.webp",
+          "alt": "HSA.REI.C.5 teaching slides preview: Worked model: prove an equation replacement preserves solutions in both directions",
+          "caption": "Worked model: prove an equation replacement preserves solutions in both directions",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/19036439/preview-06.webp",
+          "alt": "HSA.REI.C.5 teaching slides preview: Applied example: model a kit sale with equivalent systems",
+          "caption": "Applied example: model a kit sale with equivalent systems",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-19036439/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19036992",
+      "code": "2-PS1-2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeChoosingMaterialsforaJobScienceSlides2PS1219036992.pdf",
+        "sha256": "92e06882d07587fdd72ccf85d8a9ad8c51a4401b54d836bed5799519c6953256",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 93
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19036992/preview-02.webp",
+          "alt": "2-PS1-2 teaching slides preview: Worked model: match a bend-test observation to its sample",
+          "caption": "Worked model: match a bend-test observation to its sample",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19036992/preview-06.webp",
+          "alt": "2-PS1-2 teaching slides preview: Worked example: match a material to two job requirements",
+          "caption": "Worked example: match a material to two job requirements",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/19036992/preview-08.webp",
+          "alt": "2-PS1-2 teaching slides preview: Class investigation: compare two matched water tests",
+          "caption": "Class investigation: compare two matched water tests",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-19036992/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19037069",
+      "code": "2-PS1-2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeMaterialsTestingWorksheetsChoosingMaterialsforaJob2PS1219037069.pdf",
+        "sha256": "54c78add499643393a06ad96632ceb2758ea68aa82ea1f214351001bcf022228",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 29
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19037069/preview-04.webp",
+          "alt": "2-PS1-2 resource preview: Model and guided practice: record material test results",
+          "caption": "Model and guided practice: record material test results",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/19037069/preview-05.webp",
+          "alt": "2-PS1-2 resource preview: Practice: match test results to a job",
+          "caption": "Practice: match test results to a job",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19037069/preview-06.webp",
+          "alt": "2-PS1-2 resource preview: Investigation: plan two comparisons with water",
+          "caption": "Investigation: plan two comparisons with water",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-19037069/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19036493",
+      "code": "2-PS1-1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradePropertiesofMaterialsWorksheets2PS1119036493.pdf",
+        "sha256": "b0ae799498022a45c866ead3267b7f9c8661b8fbd3ce88c6d1ea13f07bbce5aa",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 8,
+        "reviewedAt": "2026-12-30",
+        "resourcePageCount": 29
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19036493/preview-03.webp",
+          "alt": "2-PS1-1 resource preview: Model and guided practice: observe and record properties",
+          "caption": "Model and guided practice: observe and record properties",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19036493/preview-04.webp",
+          "alt": "2-PS1-1 resource preview: Practice: sort materials using a rule",
+          "caption": "Practice: sort materials using a rule",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/19036493/preview-05.webp",
+          "alt": "2-PS1-1 resource preview: Investigation: plan a fair material-property test",
+          "caption": "Investigation: plan a fair material-property test",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-19036493/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18983545",
+      "code": "8.EE.C.8",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo8thGradeSystemsofLinearEquationsTeachingSlides8EEC818983545.pdf",
+        "sha256": "047bb458d715b734b3bfa00e259294efe203cbed4495725716d42f95b1833ea4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 95
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18983545/preview-03.webp",
+          "alt": "8.EE.C.8 teaching slides preview: Worked model: estimate the intersection of two lines",
+          "caption": "Worked model: estimate the intersection of two lines",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18983545/preview-04.webp",
+          "alt": "8.EE.C.8 teaching slides preview: Worked model: substitute an isolated expression",
+          "caption": "Worked model: substitute an isolated expression",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18983545/preview-05.webp",
+          "alt": "8.EE.C.8 teaching slides preview: Worked model: scale and subtract an equation",
+          "caption": "Worked model: scale and subtract an equation",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18983545/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18983329",
+      "code": "8.EE.C.7",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo8thGradeSolvingLinearEquationsSlidesOneVariable8EEC718983329.pdf",
+        "sha256": "e325aabd2476abc16fb53a36a5dc86362af06b8666cee4a574bdc36f600b4508",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 115
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18983329/preview-03.webp",
+          "alt": "8.EE.C.7 teaching slides preview: Worked model: balance an equation with packets and units",
+          "caption": "Worked model: balance an equation with packets and units",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18983329/preview-05.webp",
+          "alt": "8.EE.C.7 teaching slides preview: Worked model: clear fractions term by term",
+          "caption": "Worked model: clear fractions term by term",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18983329/preview-06.webp",
+          "alt": "8.EE.C.7 teaching slides preview: Worked model: solve after scaling decimal coefficients",
+          "caption": "Worked model: solve after scaling decimal coefficients",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18983329/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18974887",
+      "code": "8.EE.B.6",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo8thGradeSimilarTrianglesSlopeLinearEquationsSlides8EEB618974887.pdf",
+        "sha256": "1480f724d84bf19e262f27a2e520af007f39a6fe9680c91fb14134dada64ad0a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 88
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18974887/preview-03.webp",
+          "alt": "8.EE.B.6 teaching slides preview: Worked model: match similar slope triangles",
+          "caption": "Worked model: match similar slope triangles",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18974887/preview-05.webp",
+          "alt": "8.EE.B.6 teaching slides preview: Derive the equation of a line through the origin",
+          "caption": "Derive the equation of a line through the origin",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18974887/preview-06.webp",
+          "alt": "8.EE.B.6 teaching slides preview: Derive the line equation from its y-intercept",
+          "caption": "Derive the line equation from its y-intercept",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18974887/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18974104",
+      "code": "HSN.RN.B.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo9thGradeRationalIrrationalNumbersSlidesSumsProductsHSNRNB318974104.pdf",
+        "sha256": "761b7a05b55e2b3e0b7d18e62adec15c6fef476a76ba8aae73673cbcf9beb8f0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 79
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18974104/preview-04.webp",
+          "alt": "HSN.RN.B.3 teaching slides preview: Worked proof: the sum of two rational numbers is rational",
+          "caption": "Worked proof: the sum of two rational numbers is rational",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18974104/preview-05.webp",
+          "alt": "HSN.RN.B.3 teaching slides preview: Worked proof: a rational plus an irrational is irrational",
+          "caption": "Worked proof: a rational plus an irrational is irrational",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18974104/preview-06.webp",
+          "alt": "HSN.RN.B.3 teaching slides preview: Worked model: identify the zero exception in mixed products",
+          "caption": "Worked model: identify the zero exception in mixed products",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18974104/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18971230",
+      "code": "7.SP.C.8",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeCompoundEventsProbabilitySimulationsSlides7SPC818971230.pdf",
+        "sha256": "dad8e9605d58e5373b4997fe7ff2b4acd8769a96e9aaf1f0fbe027896ac25249",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 97
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18971230/preview-03.webp",
+          "alt": "7.SP.C.8 teaching slides preview: Worked model: organize outcomes in an ordered list",
+          "caption": "Worked model: organize outcomes in an ordered list",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18971230/preview-04.webp",
+          "alt": "7.SP.C.8 teaching slides preview: Worked model: count outcomes in a sample-space table",
+          "caption": "Worked model: count outcomes in a sample-space table",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18971230/preview-05.webp",
+          "alt": "7.SP.C.8 teaching slides preview: Worked model: draw a tree diagram without replacement",
+          "caption": "Worked model: draw a tree diagram without replacement",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18971230/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18971074",
+      "code": "8.NS.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo8thGradeApproximatingIrrationalNumbersSlidesSquareRoots8NSA218971074.pdf",
+        "sha256": "c23f3c572f583cbb02ea9058e065d97ab496b5efc6210348bea8833a711eebf8",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 69
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18971074/preview-02.webp",
+          "alt": "8.NS.A.2 teaching slides preview: Explain how square numbers bound a square root",
+          "caption": "Explain how square numbers bound a square root",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18971074/preview-03.webp",
+          "alt": "8.NS.A.2 teaching slides preview: Worked steps: tighten bounds from whole numbers to thousandths",
+          "caption": "Worked steps: tighten bounds from whole numbers to thousandths",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18971074/preview-08.webp",
+          "alt": "8.NS.A.2 teaching slides preview: Worked steps: locate a square root on a zoomed number line",
+          "caption": "Worked steps: locate a square root on a zoomed number line",
+          "width": 1200,
+          "height": 862,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18971074/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18970743",
+      "code": "7.SP.C.7",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeProbabilityModelsSlidesExperimentalProbability7SPC718970743.pdf",
+        "sha256": "f073ffa60fc44cd05600ea8138500649c5f8cbefd93bc7cd00334f99333e57b4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 106
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18970743/preview-03.webp",
+          "alt": "7.SP.C.7 teaching slides preview: Worked model: group equally likely spinner sectors",
+          "caption": "Worked model: group equally likely spinner sectors",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18970743/preview-04.webp",
+          "alt": "7.SP.C.7 teaching slides preview: Worked model: build probabilities from observed counts",
+          "caption": "Worked model: build probabilities from observed counts",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18970743/preview-06.webp",
+          "alt": "7.SP.C.7 teaching slides preview: Worked model: compare model probabilities with observed rates",
+          "caption": "Worked model: compare model probabilities with observed rates",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18970743/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18970102",
+      "code": "7.SP.C.6",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeExperimentalProbabilityRelativeFrequencySlides7SPC618970102.pdf",
+        "sha256": "1391bd96095cba5a5aed06f3bca1b9ac1beb48db25f94fd335e4579c5d4a1d4f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 105
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18970102/preview-03.webp",
+          "alt": "7.SP.C.6 teaching slides preview: Worked model: pool outcomes across unequal trial batches",
+          "caption": "Worked model: pool outcomes across unequal trial batches",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18970102/preview-05.webp",
+          "alt": "7.SP.C.6 teaching slides preview: Worked model: compare a forecast with observed frequency",
+          "caption": "Worked model: compare a forecast with observed frequency",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18970102/preview-06.webp",
+          "alt": "7.SP.C.6 teaching slides preview: Worked model: compare running rates with a benchmark",
+          "caption": "Worked model: compare running rates with a benchmark",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18970102/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18969671",
+      "code": "7.SP.C.5",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeProbabilityLikelihoodTeachingSlides7SPC518969671.pdf",
+        "sha256": "5548e467e015d0195cad02cadd703565b64b26ac775289d834406d3264507479",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 81
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18969671/preview-02.webp",
+          "alt": "7.SP.C.5 teaching slides preview: Reference: read the zero-to-one probability scale",
+          "caption": "Reference: read the zero-to-one probability scale",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18969671/preview-03.webp",
+          "alt": "7.SP.C.5 teaching slides preview: Worked model: explain impossible and certain events",
+          "caption": "Worked model: explain impossible and certain events",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18969671/preview-04.webp",
+          "alt": "7.SP.C.5 teaching slides preview: Worked model: compare a probability with one half",
+          "caption": "Worked model: compare a probability with one half",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18969671/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18968376",
+      "code": "7.SP.B.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeComparingPopulationsSlidesRandomSamples7SPB418968376.pdf",
+        "sha256": "42ea9091398ea76fe0d65ff53d39ec140704ccbf153a0924d1c3e366d9f04c1f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 102
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18968376/preview-03.webp",
+          "alt": "7.SP.B.4 teaching slides preview: Worked model: calculate mean absolute deviation for each sample",
+          "caption": "Worked model: calculate mean absolute deviation for each sample",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18968376/preview-04.webp",
+          "alt": "7.SP.B.4 teaching slides preview: Worked model: compare the gap and spreads on dot plots",
+          "caption": "Worked model: compare the gap and spreads on dot plots",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18968376/preview-05.webp",
+          "alt": "7.SP.B.4 teaching slides preview: Worked model: compare medians and IQRs on one scale",
+          "caption": "Worked model: compare medians and IQRs on one scale",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18968376/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19037124",
+      "code": "HSA.REI.C.5",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo9thGradeSystemsofEquationsSlidesWhyEliminationWorksHSAREIC519036439.pdf",
+        "sha256": "5f889b3a595c90067ca3cd38f47434e48ea4ec2fa0d3e29655c724c18aacbc1f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19036439/preview-03.webp",
+          "alt": "Included resource: HSA.REI.C.5 teaching slides preview: Predict which multiplier cancels a variable",
+          "caption": "Included resource: Predict which multiplier cancels a variable",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19036439/preview-04.webp",
+          "alt": "Included resource: HSA.REI.C.5 teaching slides preview: Worked model: prove an equation replacement preserves solutions in both directions",
+          "caption": "Included resource: Worked model: prove an equation replacement preserves solutions in both directions",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/19036439/preview-06.webp",
+          "alt": "Included resource: HSA.REI.C.5 teaching slides preview: Applied example: model a kit sale with equivalent systems",
+          "caption": "Included resource: Applied example: model a kit sale with equivalent systems",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-19037124/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19037124",
+        "productId": "19036439",
+        "title": "9th Grade Systems of Equations Slides | Why Elimination Works | HSA-REI.C.5",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Equivalent-Systems-Bundle-Why-Elimination-Works-HSA-REIC5-19037124",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Systems-of-Equations-Slides-Why-Elimination-Works-HSA-REIC5-19036439",
+        "nativePreviewRoute": "/Preview/9th-Grade-Systems-of-Equations-Slides-Why-Elimination-Works-HSA-REI-C-5-19036439",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "5f889b3a595c90067ca3cd38f47434e48ea4ec2fa0d3e29655c724c18aacbc1f",
+        "verifiedAt": "2026-12-30"
+      }
+    },
+    {
+      "productId": "19037103",
+      "code": "2-PS1-2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeChoosingMaterialsforaJobScienceSlides2PS1219036992.pdf",
+        "sha256": "92e06882d07587fdd72ccf85d8a9ad8c51a4401b54d836bed5799519c6953256",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 93
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19036992/preview-02.webp",
+          "alt": "Included resource: 2-PS1-2 teaching slides preview: Worked model: match a bend-test observation to its sample",
+          "caption": "Included resource: Worked model: match a bend-test observation to its sample",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19036992/preview-06.webp",
+          "alt": "Included resource: 2-PS1-2 teaching slides preview: Worked example: match a material to two job requirements",
+          "caption": "Included resource: Worked example: match a material to two job requirements",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/19036992/preview-08.webp",
+          "alt": "Included resource: 2-PS1-2 teaching slides preview: Class investigation: compare two matched water tests",
+          "caption": "Included resource: Class investigation: compare two matched water tests",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-19037103/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19037103",
+        "productId": "19036992",
+        "title": "2nd Grade Choosing Materials for a Job Science Slides | 2-PS1-2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Choosing-Materials-for-a-Job-Bundle-Slides-Worksheets-2-PS1-2-19037103",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Choosing-Materials-for-a-Job-Science-Slides-2-PS1-2-19036992",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Choosing-Materials-for-a-Job-Science-Slides-2-PS1-2-19036992",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "92e06882d07587fdd72ccf85d8a9ad8c51a4401b54d836bed5799519c6953256",
+        "verifiedAt": "2026-12-30"
+      }
+    },
+    {
+      "productId": "19036527",
+      "code": "2-PS1-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradePropertiesofMaterialsPowerPointSlidesNGSS2PS1119036348.pdf",
+        "sha256": "7c40dc2898d9c88bbf819182f8c0ef81759a63e16a529a518cfe6bb3fc18d9ee",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 49
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19036348/preview-03.webp",
+          "alt": "Included resource: 2-PS1-1 teaching slides preview: Worked model: describe a silicone coaster using observed properties",
+          "caption": "Included resource: Worked model: describe a silicone coaster using observed properties",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19036348/preview-05.webp",
+          "alt": "Included resource: 2-PS1-1 teaching slides preview: Worked model: sort the same samples using a different rule",
+          "caption": "Included resource: Worked model: sort the same samples using a different rule",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19036348/preview-07.webp",
+          "alt": "Included resource: 2-PS1-1 teaching slides preview: Class investigation: plan a fair material-property test",
+          "caption": "Included resource: Class investigation: plan a fair material-property test",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-19036527/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19036527",
+        "productId": "19036348",
+        "title": "2nd Grade Properties of Materials PowerPoint Slides | NGSS 2-PS1-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Properties-of-Materials-Bundle-Slides-Worksheets-2-PS1-1-19036527",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Properties-of-Materials-PowerPoint-Slides-NGSS-2-PS1-1-19036348",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Properties-of-Materials-PowerPoint-Slides-NGSS-2-PS1-1-19036348",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "7c40dc2898d9c88bbf819182f8c0ef81759a63e16a529a518cfe6bb3fc18d9ee",
+        "verifiedAt": "2026-12-30"
+      }
+    },
+    {
+      "productId": "18840549",
+      "code": "6.G.A.4",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo6thGradeNetsandSurfaceAreaTeachingSlides3DShapes6GA418840529.pdf",
+        "sha256": "8a8a70e5d2e53ae2dec31bec33d20be2a0360dc3d854e0320a24c528f855e452",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 60
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18840529/preview-02.webp",
+          "alt": "Included resource: 6.G.A.4 teaching slides preview: Worked model: identify opposite faces from a cube net",
+          "caption": "Included resource: Worked model: identify opposite faces from a cube net",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18840529/preview-04.webp",
+          "alt": "Included resource: 6.G.A.4 teaching slides preview: Worked example: add six rectangular face areas",
+          "caption": "Included resource: Worked example: add six rectangular face areas",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18840529/preview-07.webp",
+          "alt": "Included resource: 6.G.A.4 teaching slides preview: Worked example: calculate the surface area of a pyramid",
+          "caption": "Included resource: Worked example: calculate the surface area of a pyramid",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18840549/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18840549",
+        "productId": "18840529",
+        "title": "6th Grade Nets and Surface Area Teaching Slides | 3D Shapes | 6.G.A.4",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Nets-Surface-Area-Bundle-3D-Shapes-6GA4-18840549",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Nets-and-Surface-Area-Teaching-Slides-3D-Shapes-6GA4-18840529",
+        "nativePreviewRoute": "/Preview/6th-Grade-Nets-and-Surface-Area-Teaching-Slides-3D-Shapes-6-G-A-4-18840529",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "8a8a70e5d2e53ae2dec31bec33d20be2a0360dc3d854e0320a24c528f855e452",
+        "verifiedAt": "2026-12-30"
+      }
+    },
+    {
+      "productId": "18851073",
+      "code": "1-PS4-2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo1stGradeLightandLightSourcesSlidesHowWeSeeObjectsNGSS1PS4218850612.pdf",
+        "sha256": "c432c4d3a6388a41ce1a0e14584e398f4343a05d7b91bb6903f08ec47658023d",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 3,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 46
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18850612/preview-01.webp",
+          "alt": "Included resource: 1-PS4-2 teaching slides preview: Overview of how light helps us see",
+          "caption": "Included resource: Overview of how light helps us see",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 1
+        },
+        {
+          "src": "/assets/product-previews/18850612/preview-02.webp",
+          "alt": "Included resource: 1-PS4-2 teaching slides preview: Teacher modelling: compare a puzzle piece and lantern with light on and off",
+          "caption": "Included resource: Teacher modelling: compare a puzzle piece and lantern with light on and off",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18850612/preview-03.webp",
+          "alt": "Included resource: 1-PS4-2 teaching slides preview: Guided practice: identify a light source and choose a fair test",
+          "caption": "Included resource: Guided practice: identify a light source and choose a fair test",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        }
+      ],
+      "detailUrl": "/products/tpt-18851073/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18851073",
+        "productId": "18850612",
+        "title": "1st Grade Light and Light Sources Slides | How We See Objects | NGSS 1-PS4-2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Light-Helps-Us-See-Bundle-Slides-Worksheets-NGSS-1-PS4-2-18851073",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Light-and-Light-Sources-Slides-How-We-See-Objects-NGSS-1-PS4-2-18850612",
+        "nativePreviewRoute": "/Preview/1st-Grade-Light-and-Light-Sources-Slides-How-We-See-Objects-NGSS-1-PS4-2-18850612",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "c432c4d3a6388a41ce1a0e14584e398f4343a05d7b91bb6903f08ec47658023d",
         "verifiedAt": "2026-12-30"
       }
     }
