@@ -86678,7 +86678,56 @@
     "usGrade": "K",
     "packCount": 2,
     "seoTitle": "Kindergarten Weather Forecasts & Severe Weather Bundle | SkillrHub",
-    "metaDescription": "Kindergarten Weather Forecasts & Severe Weather Bundle — Slides & Worksheets (NGSS K-ESS3-2). Preview contents and view the current price on TpT."
+    "metaDescription": "Kindergarten Weather Forecasts & Severe Weather Bundle — Slides & Worksheets (NGSS K-ESS3-2). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18831161",
+      "productId": "18831031",
+      "title": "Kindergarten Weather Forecasts & Severe Weather Slides | NGSS K-ESS3-2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Weather-Forecasts-Severe-Weather-Bundle-NGSS-K-ESS3-2-18831161",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Weather-Forecasts-Severe-Weather-Slides-NGSS-K-ESS3-2-18831031",
+      "nativePreviewRoute": "/Preview/Kindergarten-Weather-Forecasts-Severe-Weather-Slides-NGSS-K-ESS3-2-18831031",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "26eb0c9127621e8175d44cc2a5be5d9fd0a87b768a4ac840a99d784cd7ae2e2e",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoKindergartenWeatherForecastsSevereWeatherSlidesNGSSKESS3218831031.pdf",
+      "sha256": "26eb0c9127621e8175d44cc2a5be5d9fd0a87b768a4ac840a99d784cd7ae2e2e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 39
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18831031/preview-02.webp",
+        "alt": "Included resource: K-ESS3-2 teaching slides preview: Visual model: weather now and a forecast for later",
+        "caption": "Included resource: Visual model: weather now and a forecast for later",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18831031/preview-03.webp",
+        "alt": "Included resource: K-ESS3-2 teaching slides preview: Teacher model: where weather scientists obtain clues",
+        "caption": "Included resource: Teacher model: where weather scientists obtain clues",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18831031/preview-04.webp",
+        "alt": "Included resource: K-ESS3-2 teaching slides preview: Worked example: use a forecast to decide when to prepare",
+        "caption": "Included resource: Worked example: use a forecast to decide when to prepare",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 39,
+      "pages": 20
+    }
   },
   {
     "id": "tpt-18831140",
@@ -86905,7 +86954,56 @@
     "usGrade": "K",
     "packCount": 2,
     "seoTitle": "Kindergarten Living Things Change Places Science Bundle | SkillrHub",
-    "metaDescription": "Kindergarten Living Things Change Places Science Bundle — Slides & Worksheets (NGSS K-ESS2-2). Preview contents and view the current price on TpT."
+    "metaDescription": "Kindergarten Living Things Change Places Science Bundle — Slides & Worksheets (NGSS K-ESS2-2). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18828697",
+      "productId": "18828559",
+      "title": "Kindergarten Living Things Change Places Teaching Slides | NGSS K-ESS2-2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Living-Things-Change-Places-Science-Bundle-NGSS-K-ESS2-2-18828697",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Living-Things-Change-Places-Teaching-Slides-NGSS-K-ESS2-2-18828559",
+      "nativePreviewRoute": "/Preview/Kindergarten-Living-Things-Change-Places-Teaching-Slides-NGSS-K-ESS2-2-18828559",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "6d209eb811b4a60375706369768d4dc9e0f1e4f28a61fdf4a06b2aeb00165272",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoKindergartenLivingThingsChangePlacesTeachingSlidesNGSSKESS2218828559.pdf",
+      "sha256": "6d209eb811b4a60375706369768d4dc9e0f1e4f28a61fdf4a06b2aeb00165272",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 29
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18828559/preview-03.webp",
+        "alt": "Included resource: K-ESS2-2 teaching slides preview: Visual model: how roots can change a path",
+        "caption": "Included resource: Visual model: how roots can change a path",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18828559/preview-04.webp",
+        "alt": "Included resource: K-ESS2-2 teaching slides preview: Visual model: how a beaver changes a stream",
+        "caption": "Included resource: Visual model: how a beaver changes a stream",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18828559/preview-05.webp",
+        "alt": "Included resource: K-ESS2-2 teaching slides preview: Visual model: how people change a garden",
+        "caption": "Included resource: Visual model: how people change a garden",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 29,
+      "pages": 15
+    }
   },
   {
     "id": "tpt-18828668",
@@ -88548,7 +88646,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Area Bundle | 6.G.A.1 | SkillrHub",
-    "metaDescription": "6th Grade Area Bundle — Slides & Worksheets (Common Core 6.G.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Area Bundle — Slides & Worksheets (Common Core 6.G.A.1). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18831047",
+      "productId": "18830997",
+      "title": "6th Grade Area of Triangles, Quadrilaterals & Polygons Teaching Slides | 6.G.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Area-Bundle-Triangles-Quadrilaterals-Polygons-6GA1-18831047",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Area-of-Triangles-Quadrilaterals-Polygons-Teaching-Slides-6GA1-18830997",
+      "nativePreviewRoute": "/Preview/6th-Grade-Area-of-Triangles-Quadrilaterals-Polygons-Teaching-Slides-6-G-A-1-18830997",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "c721380f2a2d022a2133a2abedb05cd3f3d27c1ee4c6075b885d28ee2d6e507b",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeAreaofTrianglesQuadrilateralsPolygonsTeachingSlides6GA118830997.pdf",
+      "sha256": "c721380f2a2d022a2133a2abedb05cd3f3d27c1ee4c6075b885d28ee2d6e507b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 91
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18830997/preview-02.webp",
+        "alt": "Included resource: 6.G.A.1 teaching slides preview: Worked models: determine perpendicular height",
+        "caption": "Included resource: Worked models: determine perpendicular height",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18830997/preview-03.webp",
+        "alt": "Included resource: 6.G.A.1 teaching slides preview: Worked models: move or split shapes to find area",
+        "caption": "Included resource: Worked models: move or split shapes to find area",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18830997/preview-04.webp",
+        "alt": "Included resource: 6.G.A.1 teaching slides preview: Worked models: explain why area formulas work",
+        "caption": "Included resource: Worked models: explain why area formulas work",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 91,
+      "pages": 163
+    }
   },
   {
     "id": "tpt-18830997",
@@ -88660,7 +88807,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Dependent & Independent Variables Bundle | SkillrHub",
-    "metaDescription": "6th Grade Dependent & Independent Variables Bundle — Slides & Worksheets (Common Core 6.EE.C.9). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Dependent & Independent Variables Bundle — Slides & Worksheets (Common Core 6.EE.C.9). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18828856",
+      "productId": "18828805",
+      "title": "6th Grade Variables, Tables & Graphs Teaching Slides | 6.EE.C.9",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Dependent-Independent-Variables-Bundle-Tables-Graphs-6EEC9-18828856",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Variables-Tables-Graphs-Teaching-Slides-6EEC9-18828805",
+      "nativePreviewRoute": "/Preview/6th-Grade-Variables-Tables-Graphs-Teaching-Slides-6-EE-C-9-18828805",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "422690213945ce6795d2005d06bfb6e51c64a67b39aa3615a8e7b5ead536dd7e",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeVariablesTablesGraphsTeachingSlides6EEC918828805.pdf",
+      "sha256": "422690213945ce6795d2005d06bfb6e51c64a67b39aa3615a8e7b5ead536dd7e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 82
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18828805/preview-02.webp",
+        "alt": "Included resource: 6.EE.C.9 teaching slides preview: Worked models: represent a story with an equation",
+        "caption": "Included resource: Worked models: represent a story with an equation",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18828805/preview-03.webp",
+        "alt": "Included resource: 6.EE.C.9 teaching slides preview: Worked models: read and compare changes in a table",
+        "caption": "Included resource: Worked models: read and compare changes in a table",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18828805/preview-04.webp",
+        "alt": "Included resource: 6.EE.C.9 teaching slides preview: Worked models: decide when to join points on a graph",
+        "caption": "Included resource: Worked models: decide when to join points on a graph",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 82,
+      "pages": 233
+    }
   },
   {
     "id": "tpt-18828805",
@@ -92490,7 +92686,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Volume Bundle | 6.G.A.2 | SkillrHub",
-    "metaDescription": "6th Grade Volume Bundle — Slides & Worksheets (Common Core 6.G.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Volume Bundle — Slides & Worksheets (Common Core 6.G.A.2). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18838578",
+      "productId": "18838525",
+      "title": "6th Grade Prism Volume with Fractional Edge Lengths Teaching Slides | 6.G.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Volume-Bundle-Rectangular-Prisms-Fractional-Edges-6GA2-18838578",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Prism-Volume-with-Fractional-Edge-Lengths-Teaching-Slides-6GA2-18838525",
+      "nativePreviewRoute": "/Preview/6th-Grade-Prism-Volume-with-Fractional-Edge-Lengths-Teaching-Slides-6-G-A-2-18838525",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "d15101bdb6474b4c53b69a08b9310e7a573e767ea8541089c889f5def49f5a6f",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradePrismVolumewithFractionalEdgeLengthsTeachingSlides6GA218838525.pdf",
+      "sha256": "d15101bdb6474b4c53b69a08b9310e7a573e767ea8541089c889f5def49f5a6f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 84
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18838525/preview-02.webp",
+        "alt": "Included resource: 6.G.A.2 teaching slides preview: Worked examples: build and count equal prism layers",
+        "caption": "Included resource: Worked examples: build and count equal prism layers",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18838525/preview-03.webp",
+        "alt": "Included resource: 6.G.A.2 teaching slides preview: Worked examples: connect packing with multiplying fractional dimensions",
+        "caption": "Included resource: Worked examples: connect packing with multiplying fractional dimensions",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18838525/preview-04.webp",
+        "alt": "Included resource: 6.G.A.2 teaching slides preview: Worked examples: use the entire base area",
+        "caption": "Included resource: Worked examples: use the entire base area",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 84,
+      "pages": 144
+    }
   },
   {
     "id": "tpt-18867898",
@@ -92530,7 +92775,56 @@
     "packCount": 2,
     "description": "Teach first graders to spot patterns in the Sun, Moon, and stars with teaching slides and printable worksheets. Students compare sky observations to make predictions. Covers NGSS 1-ESS1-1.",
     "metaDescription": "Teach first graders to spot patterns in the Sun, Moon, and stars with teaching slides and printable worksheets. Covers NGSS 1-ESS1-1.",
-    "seoTitle": "1st Grade Sun, Moon & Star Patterns Bundle | 1-ESS1-1 | SkillrHub"
+    "seoTitle": "1st Grade Sun, Moon & Star Patterns Bundle | 1-ESS1-1 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18867898",
+      "productId": "18866557",
+      "title": "1st Grade Sun, Moon & Star Patterns PowerPoint Slides | NGSS 1-ESS1-1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Sun-Moon-Star-Patterns-Slides-and-Worksheets-NGSS-1-ESS1-1-18867898",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Sun-Moon-Star-Patterns-PowerPoint-Slides-NGSS-1-ESS1-1-18866557",
+      "nativePreviewRoute": "/Preview/1st-Grade-Sun-Moon-Star-Patterns-PowerPoint-Slides-NGSS-1-ESS1-1-18866557",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "62494e095e0ee76e5149eb9acda61e3693c6aaa2eef7655f95993ae0deebbfef",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "SkillrHub_1ESS11_Sun_Moon_and_Star_Patterns_Product_Preview.pdf",
+      "sha256": "62494e095e0ee76e5149eb9acda61e3693c6aaa2eef7655f95993ae0deebbfef",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-28",
+      "resourceSlideCount": 48
+    },
+    "previewImages": [
+      {
+        "sourcePage": 1,
+        "caption": "Included resource: Overview of Sun, Moon and star patterns",
+        "src": "/assets/product-previews/18866557/preview-01.webp",
+        "alt": "Included resource: 1-ESS1-1 teaching slides preview: Overview of Sun, Moon and star patterns",
+        "width": 1200,
+        "height": 1553
+      },
+      {
+        "sourcePage": 2,
+        "caption": "Included resource: Model recording the Sun and Moon",
+        "src": "/assets/product-previews/18866557/preview-02.webp",
+        "alt": "Included resource: 1-ESS1-1 teaching slides preview: Model recording the Sun and Moon",
+        "width": 1200,
+        "height": 1553
+      },
+      {
+        "sourcePage": 3,
+        "caption": "Included resource: Guided sky-pattern predictions",
+        "src": "/assets/product-previews/18866557/preview-03.webp",
+        "alt": "Included resource: 1-ESS1-1 teaching slides preview: Guided sky-pattern predictions",
+        "width": 1200,
+        "height": 1553
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 48,
+      "pages": 27
+    }
   },
   {
     "id": "tpt-18867531",
@@ -92648,7 +92942,53 @@
     "packCount": 12,
     "description": "Teach Grade 7 rational numbers, ratios, rates, proportional relationships, and percents with six PowerPoint lessons and six printable PDF packs.",
     "metaDescription": "Teach Grade 7 rational numbers, ratios, rates, proportional relationships, and percents with six PowerPoint lessons and six printable PDF packs.",
-    "seoTitle": "7th Grade Math Term 1 Bundle | SkillrHub"
+    "seoTitle": "7th Grade Math Term 1 Bundle | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18866842",
+      "productId": "18849435",
+      "title": "7th Grade Unit Rates with Fractions PowerPoint | Speed, Pace & Price | 7.RP.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Math-Term-1-Bundle-Rational-Numbers-Ratios-Rates-Percents-18866842",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Unit-Rates-with-Fractions-PowerPoint-Speed-Pace-Price-7RPA1-18849435",
+      "nativePreviewRoute": "/Preview/7th-Grade-Unit-Rates-with-Fractions-PowerPoint-Speed-Pace-Price-7-RP-A-1-18849435",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "bd09653dcf793d6bc1fb540575c52b254275f00a35d96fe248f68e024a9fab7e",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeUnitRateswithFractionsPowerPointSpeedPacePrice7RPA118849435.pdf",
+      "sha256": "bd09653dcf793d6bc1fb540575c52b254275f00a35d96fe248f68e024a9fab7e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 96
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18849435/preview-02.webp",
+        "alt": "Included resource: 7.RP.A.1 teaching slides preview: Visual model: scale both fractional quantities by the same factor",
+        "caption": "Included resource: Visual model: scale both fractional quantities by the same factor",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18849435/preview-05.webp",
+        "alt": "Included resource: 7.RP.A.1 teaching slides preview: Visual model: compare speed and pace",
+        "caption": "Included resource: Visual model: compare speed and pace",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18849435/preview-07.webp",
+        "alt": "Included resource: 7.RP.A.1 teaching slides preview: Guided practice: calculate cost per pound",
+        "caption": "Included resource: Guided practice: calculate cost per pound",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 7
+      }
+    ],
+    "verifiedListingFacts": {}
   },
   {
     "id": "tpt-18866557",
@@ -92758,7 +93098,56 @@
     "packCount": 2,
     "description": "Grade 7 teaching slides and printable worksheets for multistep word problems. Topics include rational numbers. Covers US Common Core 7.EE.B.3.",
     "metaDescription": "Grade 7 teaching slides and printable worksheets for multistep word problems. Topics include rational numbers. Covers US Common Core 7.EE.B.3.",
-    "seoTitle": "7th Grade Multistep Word Problems Bundle | 7.EE.B.3 | SkillrHub"
+    "seoTitle": "7th Grade Multistep Word Problems Bundle | 7.EE.B.3 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18866379",
+      "productId": "18866253",
+      "title": "7th Grade Multistep Word Problem Slides | Rational Numbers & Percents | 7.EE.B.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Multistep-Word-Problems-Bundle-Rational-Numbers-7EEB3-18866379",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Multistep-Word-Problem-Slides-Rational-Numbers-Percents-7EEB3-18866253",
+      "nativePreviewRoute": "/Preview/7th-Grade-Multistep-Word-Problem-Slides-Rational-Numbers-Percents-7-EE-B-3-18866253",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "a95b7771e85e56bdcb35a706ff3fecd6c1d6e6123403f7deba06ac40f3e1359e",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeMultistepWordProblemSlidesRationalNumbersPercents7EEB318866253.pdf",
+      "sha256": "a95b7771e85e56bdcb35a706ff3fecd6c1d6e6123403f7deba06ac40f3e1359e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 106
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18866253/preview-04.webp",
+        "alt": "Included resource: 7.EE.B.3 teaching slides preview: Worked example: signed temperature changes",
+        "caption": "Included resource: Worked example: signed temperature changes",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18866253/preview-05.webp",
+        "alt": "Included resource: 7.EE.B.3 teaching slides preview: Worked model: calculate a fraction of a whole amount",
+        "caption": "Included resource: Worked model: calculate a fraction of a whole amount",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18866253/preview-08.webp",
+        "alt": "Included resource: 7.EE.B.3 teaching slides preview: Worked example: calculate tax and tip on a bill",
+        "caption": "Included resource: Worked example: calculate tax and tip on a bill",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 8
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 106,
+      "pages": 63
+    }
   },
   {
     "id": "tpt-18866253",
@@ -93610,7 +93999,56 @@
     "packCount": 2,
     "description": "Grade 7 teaching slides and printable worksheets for equivalent expressions. Covers US Common Core 7.EE.A.2.",
     "metaDescription": "Grade 7 teaching slides and printable worksheets for equivalent expressions. Covers US Common Core 7.EE.A.2.",
-    "seoTitle": "7th Grade Equivalent Expressions Bundle | 7.EE.A.2 | SkillrHub"
+    "seoTitle": "7th Grade Equivalent Expressions Bundle | 7.EE.A.2 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18864646",
+      "productId": "18864503",
+      "title": "7th Grade Equivalent Expressions Teaching Slides | Percent Change | 7.EE.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Equivalent-Expressions-Bundle-Slides-Worksheets-7EEA2-18864646",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Equivalent-Expressions-Teaching-Slides-Percent-Change-7EEA2-18864503",
+      "nativePreviewRoute": "/Preview/7th-Grade-Equivalent-Expressions-Teaching-Slides-Percent-Change-7-EE-A-2-18864503",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "417d363e3b4f5296b3333bdb268cfd7fb7e2b3a6cc680a8da2d8ef2df057b762",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeEquivalentExpressionsTeachingSlidesPercentChange7EEA218864503.pdf",
+      "sha256": "417d363e3b4f5296b3333bdb268cfd7fb7e2b3a6cc680a8da2d8ef2df057b762",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 94
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18864503/preview-03.webp",
+        "alt": "Included resource: 7.EE.A.2 teaching slides preview: Worked model: group quantities into equivalent expressions",
+        "caption": "Included resource: Worked model: group quantities into equivalent expressions",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18864503/preview-05.webp",
+        "alt": "Included resource: 7.EE.A.2 teaching slides preview: Worked model: represent a percent increase",
+        "caption": "Included resource: Worked model: represent a percent increase",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18864503/preview-06.webp",
+        "alt": "Included resource: 7.EE.A.2 teaching slides preview: Worked model: write equivalent discount expressions",
+        "caption": "Included resource: Worked model: write equivalent discount expressions",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 94,
+      "pages": 64
+    }
   },
   {
     "id": "tpt-18864597",
@@ -94388,7 +94826,56 @@
     "packCount": 2,
     "description": "Grade 7 teaching slides and printable worksheets for linear expressions. Covers US Common Core 7.EE.A.1.",
     "metaDescription": "Grade 7 teaching slides and printable worksheets for linear expressions. Covers US Common Core 7.EE.A.1.",
-    "seoTitle": "7th Grade Linear Expressions Bundle | 7.EE.A.1 | SkillrHub"
+    "seoTitle": "7th Grade Linear Expressions Bundle | 7.EE.A.1 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18860210",
+      "productId": "18860075",
+      "title": "7th Grade Linear Expressions Teaching Slides | Add, Expand & Factor | 7.EE.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Linear-Expressions-Bundle-Slides-Worksheets-7EEA1-18860210",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Linear-Expressions-Teaching-Slides-Add-Expand-Factor-7EEA1-18860075",
+      "nativePreviewRoute": "/Preview/7th-Grade-Linear-Expressions-Teaching-Slides-Add-Expand-Factor-7-EE-A-1-18860075",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "dab8d9a8086a2c27d2e42498c94d9decd23ac4458b401b2f27043b3a44e0a701",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeLinearExpressionsTeachingSlidesAddExpandFactor7EEA118860075.pdf",
+      "sha256": "dab8d9a8086a2c27d2e42498c94d9decd23ac4458b401b2f27043b3a44e0a701",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 96
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18860075/preview-03.webp",
+        "alt": "Included resource: 7.EE.A.1 teaching slides preview: Worked model: combine like terms with rational coefficients",
+        "caption": "Included resource: Worked model: combine like terms with rational coefficients",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18860075/preview-06.webp",
+        "alt": "Included resource: 7.EE.A.1 teaching slides preview: Worked model: subtract an entire expression",
+        "caption": "Included resource: Worked model: subtract an entire expression",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18860075/preview-07.webp",
+        "alt": "Included resource: 7.EE.A.1 teaching slides preview: Worked model: expand using the distributive property",
+        "caption": "Included resource: Worked model: expand using the distributive property",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 7
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 96,
+      "pages": 63
+    }
   },
   {
     "id": "tpt-18860075",
@@ -94937,7 +95424,56 @@
     "packCount": 2,
     "description": "Grade 7 teaching slides and printable worksheets for rational number word problems. Covers US Common Core 7.NS.A.3.",
     "metaDescription": "Grade 7 teaching slides and printable worksheets for rational number word problems. Covers US Common Core 7.NS.A.3.",
-    "seoTitle": "7th Grade Rational Number Word Problems Bundle | 7.NS.A.3 | SkillrHub"
+    "seoTitle": "7th Grade Rational Number Word Problems Bundle | 7.NS.A.3 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18858916",
+      "productId": "18858777",
+      "title": "7th Grade Rational Number Word Problems & Operations Teaching Slides | 7.NS.A.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Rational-Number-Word-Problems-Bundle-7NSA3-18858916",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Rational-Number-Word-Problems-Operations-Teaching-Slides-7NSA3-18858777",
+      "nativePreviewRoute": "/Preview/7th-Grade-Rational-Number-Word-Problems-Operations-Teaching-Slides-7-NS-A-3-18858777",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "9534f8a595d51458c9705afaa75181038492eca7e7981662198a6d92089bc3bc",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeRationalNumberWordProblemsOperationsTeachingSlides7NSA318858777.pdf",
+      "sha256": "9534f8a595d51458c9705afaa75181038492eca7e7981662198a6d92089bc3bc",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 91
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18858777/preview-02.webp",
+        "alt": "Included resource: 7.NS.A.3 teaching slides preview: Worked example: calculate signed position and net change",
+        "caption": "Included resource: Worked example: calculate signed position and net change",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18858777/preview-06.webp",
+        "alt": "Included resource: 7.NS.A.3 teaching slides preview: Worked example: subtract fractions in a measuring problem",
+        "caption": "Included resource: Worked example: subtract fractions in a measuring problem",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18858777/preview-08.webp",
+        "alt": "Included resource: 7.NS.A.3 teaching slides preview: Worked example: evaluate a numerical complex fraction",
+        "caption": "Included resource: Worked example: evaluate a numerical complex fraction",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 8
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 91,
+      "pages": 63
+    }
   },
   {
     "id": "tpt-18858779",
@@ -95423,7 +95959,56 @@
     "packCount": 2,
     "description": "Grade 7 teaching slides and printable worksheets for multiplying and dividing rational numbers. Covers US Common Core 7.NS.A.2.",
     "metaDescription": "Grade 7 teaching slides and printable worksheets for multiplying and dividing rational numbers. Covers US Common Core 7.NS.A.2.",
-    "seoTitle": "7th Grade Multiplying & Dividing Rational Numbers Bundle | SkillrHub"
+    "seoTitle": "7th Grade Multiplying & Dividing Rational Numbers Bundle | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18857775",
+      "productId": "18857635",
+      "title": "7th Grade Multiplying & Dividing Rational Numbers Teaching Slides | 7.NS.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Multiplying-Dividing-Rational-Numbers-Bundle-7NSA2-18857775",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Multiplying-Dividing-Rational-Numbers-Teaching-Slides-7NSA2-18857635",
+      "nativePreviewRoute": "/Preview/7th-Grade-Multiplying-Dividing-Rational-Numbers-Teaching-Slides-7-NS-A-2-18857635",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "f6c594d130d6dcc514c539839de66c20c61081eb6a32032aa7b3a250ff0e0d83",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeMultiplyingDividingRationalNumbersTeachingSlides7NSA218857635.pdf",
+      "sha256": "f6c594d130d6dcc514c539839de66c20c61081eb6a32032aa7b3a250ff0e0d83",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 110
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18857635/preview-03.webp",
+        "alt": "Included resource: 7.NS.A.2 teaching slides preview: Worked example: repeated negative change",
+        "caption": "Included resource: Worked example: repeated negative change",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18857635/preview-06.webp",
+        "alt": "Included resource: 7.NS.A.2 teaching slides preview: Worked example: divide two negative fractions",
+        "caption": "Included resource: Worked example: divide two negative fractions",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18857635/preview-08.webp",
+        "alt": "Included resource: 7.NS.A.2 teaching slides preview: Worked example: use long division to identify a repeating decimal",
+        "caption": "Included resource: Worked example: use long division to identify a repeating decimal",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 8
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 110,
+      "pages": 63
+    }
   },
   {
     "id": "tpt-18857664",
@@ -96425,7 +97010,56 @@
     "packCount": 2,
     "description": "Grade 7 teaching slides and printable worksheets for adding and subtracting rational numbers. Covers US Common Core 7.NS.A.1.",
     "metaDescription": "Grade 7 teaching slides and printable worksheets for adding and subtracting rational numbers. Covers US Common Core 7.NS.A.1.",
-    "seoTitle": "7th Grade Adding & Subtracting Rational Numbers Bundle | SkillrHub"
+    "seoTitle": "7th Grade Adding & Subtracting Rational Numbers Bundle | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18854681",
+      "productId": "18854514",
+      "title": "7th Grade Adding & Subtracting Rational Numbers Teaching Slides | 7.NS.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Adding-Subtracting-Rational-Numbers-Bundle-7NSA1-18854681",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Adding-Subtracting-Rational-Numbers-Teaching-Slides-7NSA1-18854514",
+      "nativePreviewRoute": "/Preview/7th-Grade-Adding-Subtracting-Rational-Numbers-Teaching-Slides-7-NS-A-1-18854514",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "b59aaba50458719df6ad313318467a915ed44228cb14c4b87848ca5d6b8449d5",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeAddingSubtractingRationalNumbersTeachingSlides7NSA118854514.pdf",
+      "sha256": "b59aaba50458719df6ad313318467a915ed44228cb14c4b87848ca5d6b8449d5",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 5,
+      "reviewedAt": "2026-12-29",
+      "resourceSlideCount": 98
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18854514/preview-02.webp",
+        "alt": "Included resource: 7.NS.A.1 resource preview: Model opposite rational numbers making zero",
+        "caption": "Included resource: Model opposite rational numbers making zero",
+        "width": 1200,
+        "height": 784,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18854514/preview-04.webp",
+        "alt": "Included resource: 7.NS.A.1 resource preview: Model addition and subtraction of signed fractions",
+        "caption": "Included resource: Model addition and subtraction of signed fractions",
+        "width": 1200,
+        "height": 784,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18854514/preview-05.webp",
+        "alt": "Included resource: 7.NS.A.1 resource preview: Guided try: subtract unlike fractions",
+        "caption": "Included resource: Guided try: subtract unlike fractions",
+        "width": 1200,
+        "height": 784,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 98,
+      "pages": 69
+    }
   },
   {
     "id": "tpt-18854514",
@@ -96694,7 +97328,56 @@
     "packCount": 2,
     "description": "Grade 7 teaching slides and printable worksheets for ratio and percent problems. Covers US Common Core 7.RP.A.3.",
     "metaDescription": "Grade 7 teaching slides and printable worksheets for ratio and percent problems. Covers US Common Core 7.RP.A.3.",
-    "seoTitle": "7th Grade Ratio and Percent Problems Bundle | 7.RP.A.3 | SkillrHub"
+    "seoTitle": "7th Grade Ratio and Percent Problems Bundle | 7.RP.A.3 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18853028",
+      "productId": "18852889",
+      "title": "7th Grade Multistep Ratio and Percent Problems Teaching Slides | 7.RP.A.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Ratio-and-Percent-Problems-Bundle-Slides-Worksheets-7RPA3-18853028",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Multistep-Ratio-and-Percent-Problems-Teaching-Slides-7RPA3-18852889",
+      "nativePreviewRoute": "/Preview/7th-Grade-Multistep-Ratio-and-Percent-Problems-Teaching-Slides-7-RP-A-3-18852889",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "bd98502ac75a2a9fbdd724cf5031c02684301047b036b52aad564aa5a37bd023",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeMultistepRatioandPercentProblemsTeachingSlides7RPA318852889.pdf",
+      "sha256": "bd98502ac75a2a9fbdd724cf5031c02684301047b036b52aad564aa5a37bd023",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 96
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18852889/preview-02.webp",
+        "alt": "Included resource: 7.RP.A.3 teaching slides preview: Worked example: divide an amount in a ratio",
+        "caption": "Included resource: Worked example: divide an amount in a ratio",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18852889/preview-04.webp",
+        "alt": "Included resource: 7.RP.A.3 teaching slides preview: Worked example: calculate successive price changes",
+        "caption": "Included resource: Worked example: calculate successive price changes",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18852889/preview-08.webp",
+        "alt": "Included resource: 7.RP.A.3 teaching slides preview: Worked example: simple interest for a fraction of a year",
+        "caption": "Included resource: Worked example: simple interest for a fraction of a year",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 8
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 96,
+      "pages": 63
+    }
   },
   {
     "id": "tpt-18853027",
@@ -97924,7 +98607,56 @@
     "packCount": 2,
     "description": "Grade 7 teaching slides and printable worksheets for proportional relationships. Covers US Common Core 7.RP.A.2.",
     "metaDescription": "Grade 7 teaching slides and printable worksheets for proportional relationships. Covers US Common Core 7.RP.A.2.",
-    "seoTitle": "7th Grade Proportional Relationships Bundle | 7.RP.A.2 | SkillrHub"
+    "seoTitle": "7th Grade Proportional Relationships Bundle | 7.RP.A.2 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18850437",
+      "productId": "18681560",
+      "title": "7th Grade Proportional Relationships Worksheets | Graphs & Equations | 7.RP.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Proportional-Relationships-Bundle-Slides-Worksheets-7RPA2-18850437",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Proportional-Relationships-Worksheets-Graphs-Equations-7RPA2-18681560",
+      "nativePreviewRoute": "/Preview/7th-Grade-Proportional-Relationships-Worksheets-Graphs-Equations-7-RP-A-2-18681560",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "a848cc4cc2e19e5c9403028fed92a0ff584f198c11100b608de3c797bc11bc56",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeProportionalRelationshipsWorksheetsGraphsEquations7RPA218681560.pdf",
+      "sha256": "a848cc4cc2e19e5c9403028fed92a0ff584f198c11100b608de3c797bc11bc56",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 82
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18681560/preview-06.webp",
+        "alt": "Included resource: 7.RP.A.2 resource preview: Proportional Relationships: worked model",
+        "caption": "Included resource: Proportional Relationships: worked model",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18681560/preview-08.webp",
+        "alt": "Included resource: 7.RP.A.2 resource preview: Proportional Relationships: practice example",
+        "caption": "Included resource: Proportional Relationships: practice example",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      },
+      {
+        "src": "/assets/product-previews/18681560/preview-09.webp",
+        "alt": "Included resource: 7.RP.A.2 resource preview: Proportional Relationships: further practice",
+        "caption": "Included resource: Proportional Relationships: further practice",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 9
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 85,
+      "pages": 82
+    }
   },
   {
     "id": "tpt-18850379",
@@ -98295,7 +99027,56 @@
     "packCount": 2,
     "description": "Grade 7 teaching slides and printable worksheets for unit rates with fractions. Covers US Common Core 7.RP.A.1.",
     "metaDescription": "Grade 7 teaching slides and printable worksheets for unit rates with fractions. Covers US Common Core 7.RP.A.1.",
-    "seoTitle": "7th Grade Unit Rates with Fractions Bundle | 7.RP.A.1 | SkillrHub"
+    "seoTitle": "7th Grade Unit Rates with Fractions Bundle | 7.RP.A.1 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18849478",
+      "productId": "18849435",
+      "title": "7th Grade Unit Rates with Fractions PowerPoint | Speed, Pace & Price | 7.RP.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Unit-Rates-with-Fractions-Bundle-7RPA1-18849478",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Unit-Rates-with-Fractions-PowerPoint-Speed-Pace-Price-7RPA1-18849435",
+      "nativePreviewRoute": "/Preview/7th-Grade-Unit-Rates-with-Fractions-PowerPoint-Speed-Pace-Price-7-RP-A-1-18849435",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "bd09653dcf793d6bc1fb540575c52b254275f00a35d96fe248f68e024a9fab7e",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeUnitRateswithFractionsPowerPointSpeedPacePrice7RPA118849435.pdf",
+      "sha256": "bd09653dcf793d6bc1fb540575c52b254275f00a35d96fe248f68e024a9fab7e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 96
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18849435/preview-02.webp",
+        "alt": "Included resource: 7.RP.A.1 teaching slides preview: Visual model: scale both fractional quantities by the same factor",
+        "caption": "Included resource: Visual model: scale both fractional quantities by the same factor",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18849435/preview-05.webp",
+        "alt": "Included resource: 7.RP.A.1 teaching slides preview: Visual model: compare speed and pace",
+        "caption": "Included resource: Visual model: compare speed and pace",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18849435/preview-07.webp",
+        "alt": "Included resource: 7.RP.A.1 teaching slides preview: Guided practice: calculate cost per pound",
+        "caption": "Included resource: Guided practice: calculate cost per pound",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 7
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 96,
+      "pages": 63
+    }
   },
   {
     "id": "tpt-18849435",
@@ -98778,7 +99559,53 @@
     "packCount": 10,
     "description": "Teach Grade 6 statistics and data displays with five PowerPoint lessons and five printable worksheet packs.",
     "metaDescription": "Teach Grade 6 statistics and data displays with five PowerPoint lessons and five printable worksheet packs.",
-    "seoTitle": "6th Grade Math Term 4 Bundle | SkillrHub"
+    "seoTitle": "6th Grade Math Term 4 Bundle | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18844233",
+      "productId": "18840884",
+      "title": "6th Grade Statistical Questions & Variability Teaching Slides | 6.SP.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Math-Term-4-Bundle-Statistics-Data-Displays-18844233",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Statistical-Questions-Variability-Teaching-Slides-6SPA1-18840884",
+      "nativePreviewRoute": "/Preview/6th-Grade-Statistical-Questions-Variability-Teaching-Slides-6-SP-A-1-18840884",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "192f980aa74a44f602cdaee4b5221c4455b1fe83520bb90f08d8e889ded3dfaa",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeStatisticalQuestionsVariabilityTeachingSlides6SPA118840884.pdf",
+      "sha256": "192f980aa74a44f602cdaee4b5221c4455b1fe83520bb90f08d8e889ded3dfaa",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 63
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18840884/preview-02.webp",
+        "alt": "Included resource: 6.SP.A.1 teaching slides preview: Worked example: distinguish statistical and non-statistical questions",
+        "caption": "Included resource: Worked example: distinguish statistical and non-statistical questions",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18840884/preview-03.webp",
+        "alt": "Included resource: 6.SP.A.1 teaching slides preview: Worked example: compare measurements within each day",
+        "caption": "Included resource: Worked example: compare measurements within each day",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18840884/preview-06.webp",
+        "alt": "Included resource: 6.SP.A.1 teaching slides preview: Worked example: refine a statistical question with place and time",
+        "caption": "Included resource: Worked example: refine a statistical question with place and time",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {}
   },
   {
     "id": "tpt-18844201",
@@ -99010,7 +99837,56 @@
     "packCount": 2,
     "description": "Grade 6 teaching slides and printable worksheets for summarizing data. Topics include mean, median, IQR and MAD. Covers US Common Core 6.SP.B.5.",
     "metaDescription": "Grade 6 teaching slides and printable worksheets for summarizing data. Topics include mean, median, IQR and MAD. Covers US Common Core 6.SP.B.5.",
-    "seoTitle": "6th Grade Summarizing Data Bundle | 6.SP.B.5 | SkillrHub"
+    "seoTitle": "6th Grade Summarizing Data Bundle | 6.SP.B.5 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18844122",
+      "productId": "18843934",
+      "title": "6th Grade Summarize Data in Context Slides | Mean, Median, IQR & MAD | 6.SP.B.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Summarizing-Data-Bundle-Mean-Median-IQR-MAD-6SPB5-18844122",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Summarize-Data-in-Context-Slides-Mean-Median-IQR-MAD-6SPB5-18843934",
+      "nativePreviewRoute": "/Preview/6th-Grade-Summarize-Data-in-Context-Slides-Mean-Median-IQR-MAD-6-SP-B-5-18843934",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "4e62a2b5035d128f41355d7265e089af0bcd8247cc1b41c4eaa4f0719ab5fcdf",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeSummarizeDatainContextSlidesMeanMedianIQRMAD6SPB518843934.pdf",
+      "sha256": "4e62a2b5035d128f41355d7265e089af0bcd8247cc1b41c4eaa4f0719ab5fcdf",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 82
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18843934/preview-03.webp",
+        "alt": "Included resource: 6.SP.B.5 teaching slides preview: Worked example: calculate a median from ordered observations",
+        "caption": "Included resource: Worked example: calculate a median from ordered observations",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18843934/preview-04.webp",
+        "alt": "Included resource: 6.SP.B.5 teaching slides preview: Worked example: calculate interquartile range",
+        "caption": "Included resource: Worked example: calculate interquartile range",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18843934/preview-05.webp",
+        "alt": "Included resource: 6.SP.B.5 teaching slides preview: Teacher model: mean absolute deviation as average distance",
+        "caption": "Included resource: Teacher model: mean absolute deviation as average distance",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 82,
+      "pages": 166
+    }
   },
   {
     "id": "tpt-18843972",
@@ -99489,7 +100365,56 @@
     "packCount": 2,
     "description": "Grade 6 teaching slides and printable worksheets for dot plots, histograms and box plots. Covers US Common Core 6.SP.B.4.",
     "metaDescription": "Grade 6 teaching slides and printable worksheets for dot plots, histograms and box plots. Covers US Common Core 6.SP.B.4.",
-    "seoTitle": "6th Grade Dot Plots, Histograms & Box Plots Bundle | SkillrHub"
+    "seoTitle": "6th Grade Dot Plots, Histograms & Box Plots Bundle | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18843591",
+      "productId": "18843549",
+      "title": "6th Grade Dot Plots, Histograms & Box Plots Teaching Slides | 6.SP.B.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Dot-Plots-Histograms-Box-Plots-Bundle-6SPB4-18843591",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Dot-Plots-Histograms-Box-Plots-Teaching-Slides-6SPB4-18843549",
+      "nativePreviewRoute": "/Preview/6th-Grade-Dot-Plots-Histograms-Box-Plots-Teaching-Slides-6-SP-B-4-18843549",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "eeb4220379c4f8295c7eedba45a077260e292fc676d4e067e2bd998b1e8974a9",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeDotPlotsHistogramsBoxPlotsTeachingSlides6SPB418843549.pdf",
+      "sha256": "eeb4220379c4f8295c7eedba45a077260e292fc676d4e067e2bd998b1e8974a9",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 65
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18843549/preview-02.webp",
+        "alt": "Included resource: 6.SP.B.4 teaching slides preview: Worked example: construct a dot plot",
+        "caption": "Included resource: Worked example: construct a dot plot",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18843549/preview-03.webp",
+        "alt": "Included resource: 6.SP.B.4 teaching slides preview: Worked example: group waiting times into histogram bins",
+        "caption": "Included resource: Worked example: group waiting times into histogram bins",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18843549/preview-05.webp",
+        "alt": "Included resource: 6.SP.B.4 teaching slides preview: Worked example: construct a box plot",
+        "caption": "Included resource: Worked example: construct a box plot",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 65,
+      "pages": 211
+    }
   },
   {
     "id": "tpt-18843549",
@@ -99601,7 +100526,56 @@
     "packCount": 2,
     "description": "Kindergarten teaching slides and printable worksheets for local weather patterns. Covers NGSS K-ESS2-1.",
     "metaDescription": "Kindergarten teaching slides and printable worksheets for local weather patterns. Covers NGSS K-ESS2-1.",
-    "seoTitle": "Kindergarten Local Weather Patterns Bundle | K-ESS2-1 | SkillrHub"
+    "seoTitle": "Kindergarten Local Weather Patterns Bundle | K-ESS2-1 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18842135",
+      "productId": "18842042",
+      "title": "Kindergarten Local Weather Patterns Science Slides | NGSS K-ESS2-1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Local-Weather-Patterns-Science-Bundle-NGSS-K-ESS2-1-18842135",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Local-Weather-Patterns-Science-Slides-NGSS-K-ESS2-1-18842042",
+      "nativePreviewRoute": "/Preview/Kindergarten-Local-Weather-Patterns-Science-Slides-NGSS-K-ESS2-1-18842042",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "0430f20642108b4a5cd02d59f64d66b74a213192721013c5df85c57bd26606c9",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoKindergartenLocalWeatherPatternsScienceSlidesNGSSKESS2118842042.pdf",
+      "sha256": "0430f20642108b4a5cd02d59f64d66b74a213192721013c5df85c57bd26606c9",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 57
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18842042/preview-01.webp",
+        "alt": "Included resource: K-ESS2-1 teaching slides preview: Overview: local weather patterns",
+        "caption": "Included resource: Overview: local weather patterns",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 1
+      },
+      {
+        "src": "/assets/product-previews/18842042/preview-02.webp",
+        "alt": "Included resource: K-ESS2-1 teaching slides preview: Teacher modeling: record daily weather in a chart",
+        "caption": "Included resource: Teacher modeling: record daily weather in a chart",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18842042/preview-03.webp",
+        "alt": "Included resource: K-ESS2-1 teaching slides preview: Guided practice: match weather pictures and compare days",
+        "caption": "Included resource: Guided practice: match weather pictures and compare days",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 57,
+      "pages": 17
+    }
   },
   {
     "id": "tpt-18842109",
@@ -99749,7 +100723,56 @@
     "packCount": 2,
     "description": "Grade 6 teaching slides and printable worksheets for mean, median and range. Topics include center and variation. Covers US Common Core 6.SP.A.3.",
     "metaDescription": "Grade 6 teaching slides and printable worksheets for mean, median and range. Topics include center and variation. Covers US Common Core 6.SP.A.3.",
-    "seoTitle": "6th Grade Mean, Median & Range Bundle | 6.SP.A.3 | SkillrHub"
+    "seoTitle": "6th Grade Mean, Median & Range Bundle | 6.SP.A.3 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18841973",
+      "productId": "18841941",
+      "title": "6th Grade Mean, Median & Range Slides | Center and Variation | 6.SP.A.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Mean-Median-Range-Bundle-Center-Variation-6SPA3-18841973",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Mean-Median-Range-Slides-Center-and-Variation-6SPA3-18841941",
+      "nativePreviewRoute": "/Preview/6th-Grade-Mean-Median-Range-Slides-Center-and-Variation-6-SP-A-3-18841941",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "3460e94843d3a15e1b1cbb4c9fd51dd81ee366b55a43fbf50b0b9fa8a3281a56",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeMeanMedianRangeSlidesCenterandVariation6SPA318841941.pdf",
+      "sha256": "3460e94843d3a15e1b1cbb4c9fd51dd81ee366b55a43fbf50b0b9fa8a3281a56",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 67
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18841941/preview-02.webp",
+        "alt": "Included resource: 6.SP.A.3 teaching slides preview: Teacher model: mean as fair share",
+        "caption": "Included resource: Teacher model: mean as fair share",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18841941/preview-03.webp",
+        "alt": "Included resource: 6.SP.A.3 teaching slides preview: Worked example: find the median of an ordered set",
+        "caption": "Included resource: Worked example: find the median of an ordered set",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18841941/preview-04.webp",
+        "alt": "Included resource: 6.SP.A.3 teaching slides preview: Visual model: range from least to greatest",
+        "caption": "Included resource: Visual model: range from least to greatest",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 67,
+      "pages": 130
+    }
   },
   {
     "id": "tpt-18841941",
@@ -99862,7 +100885,56 @@
     "packCount": 2,
     "description": "Grade 6 teaching slides and printable worksheets for data distributions. Topics include center, spread and shape. Covers US Common Core 6.SP.A.2.",
     "metaDescription": "Grade 6 teaching slides and printable worksheets for data distributions. Topics include center, spread and shape. Covers US Common Core 6.SP.A.2.",
-    "seoTitle": "6th Grade Data Distributions Bundle | 6.SP.A.2 | SkillrHub"
+    "seoTitle": "6th Grade Data Distributions Bundle | 6.SP.A.2 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18841616",
+      "productId": "18841589",
+      "title": "6th Grade Dot Plot Slides | Data Distributions: Center, Spread, Shape | 6.SP.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Data-Distributions-Bundle-Center-Spread-Shape-6SPA2-18841616",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Dot-Plot-Slides-Data-Distributions-Center-Spread-Shape-6SPA2-18841589",
+      "nativePreviewRoute": "/Preview/6th-Grade-Dot-Plot-Slides-Data-Distributions-Center-Spread-Shape-6-SP-A-2-18841589",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "40f35167ba0f0b122f33571f2b89b037d17739abb33fc96c39a892a09cdfc807",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeDotPlotSlidesDataDistributionsCenterSpreadShape6SPA218841589.pdf",
+      "sha256": "40f35167ba0f0b122f33571f2b89b037d17739abb33fc96c39a892a09cdfc807",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 59
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18841589/preview-02.webp",
+        "alt": "Included resource: 6.SP.A.2 teaching slides preview: Visual model: describe center, spread and shape",
+        "caption": "Included resource: Visual model: describe center, spread and shape",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18841589/preview-03.webp",
+        "alt": "Included resource: 6.SP.A.2 teaching slides preview: Worked example: identify the center on a dot plot",
+        "caption": "Included resource: Worked example: identify the center on a dot plot",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18841589/preview-06.webp",
+        "alt": "Included resource: 6.SP.A.2 teaching slides preview: Worked example: compare distribution shapes",
+        "caption": "Included resource: Worked example: compare distribution shapes",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 59,
+      "pages": 160
+    }
   },
   {
     "id": "tpt-18841589",
@@ -99977,7 +101049,56 @@
     "packCount": 2,
     "description": "Kindergarten teaching slides and printable worksheets for engineering design. Topics include test and compare designs. Covers NGSS K-2-ETS1-3.",
     "metaDescription": "Kindergarten teaching slides and printable worksheets for engineering design. Topics include test and compare designs. Covers NGSS K-2-ETS1-3.",
-    "seoTitle": "Kindergarten Engineering Design Bundle | K-2-ETS1-3 | SkillrHub"
+    "seoTitle": "Kindergarten Engineering Design Bundle | K-2-ETS1-3 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18841478",
+      "productId": "18841356",
+      "title": "Kindergarten Engineering Design Slides | Test and Compare Designs | K-2-ETS1-3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Engineering-Design-Bundle-Test-and-Compare-Designs-K-2-ETS1-3-18841478",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Engineering-Design-Slides-Test-and-Compare-Designs-K-2-ETS1-3-18841356",
+      "nativePreviewRoute": "/Preview/Kindergarten-Engineering-Design-Slides-Test-and-Compare-Designs-K-2-ETS1-3-18841356",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "ae45eb5103d93c3a13270a8a08277881099a0bedbb83ebdd945767c7ec557f08",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoKindergartenEngineeringDesignSlidesTestandCompareDesignsK2ETS1318841356.pdf",
+      "sha256": "ae45eb5103d93c3a13270a8a08277881099a0bedbb83ebdd945767c7ec557f08",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 74
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18841356/preview-01.webp",
+        "alt": "Included resource: K-2-ETS1-3 teaching slides preview: Overview: test and compare designs",
+        "caption": "Included resource: Overview: test and compare designs",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 1
+      },
+      {
+        "src": "/assets/product-previews/18841356/preview-02.webp",
+        "alt": "Included resource: K-2-ETS1-3 teaching slides preview: Teacher modeling: compare two support designs",
+        "caption": "Included resource: Teacher modeling: compare two support designs",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18841356/preview-03.webp",
+        "alt": "Included resource: K-2-ETS1-3 teaching slides preview: Picture-led guided practice: compare design test results",
+        "caption": "Included resource: Picture-led guided practice: compare design test results",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 74,
+      "pages": 17
+    }
   },
   {
     "id": "tpt-18841459",
@@ -100615,7 +101736,56 @@
     "packCount": 2,
     "description": "Grade 6 teaching slides and printable worksheets for statistical questions and variability. Covers US Common Core 6.SP.A.1.",
     "metaDescription": "Grade 6 teaching slides and printable worksheets for statistical questions and variability. Covers US Common Core 6.SP.A.1.",
-    "seoTitle": "6th Grade Statistical Questions & Variability Bundle | SkillrHub"
+    "seoTitle": "6th Grade Statistical Questions & Variability Bundle | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18840912",
+      "productId": "18840884",
+      "title": "6th Grade Statistical Questions & Variability Teaching Slides | 6.SP.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Statistical-Questions-Variability-Bundle-6SPA1-18840912",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Statistical-Questions-Variability-Teaching-Slides-6SPA1-18840884",
+      "nativePreviewRoute": "/Preview/6th-Grade-Statistical-Questions-Variability-Teaching-Slides-6-SP-A-1-18840884",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "192f980aa74a44f602cdaee4b5221c4455b1fe83520bb90f08d8e889ded3dfaa",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeStatisticalQuestionsVariabilityTeachingSlides6SPA118840884.pdf",
+      "sha256": "192f980aa74a44f602cdaee4b5221c4455b1fe83520bb90f08d8e889ded3dfaa",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 63
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18840884/preview-02.webp",
+        "alt": "Included resource: 6.SP.A.1 teaching slides preview: Worked example: distinguish statistical and non-statistical questions",
+        "caption": "Included resource: Worked example: distinguish statistical and non-statistical questions",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18840884/preview-03.webp",
+        "alt": "Included resource: 6.SP.A.1 teaching slides preview: Worked example: compare measurements within each day",
+        "caption": "Included resource: Worked example: compare measurements within each day",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18840884/preview-06.webp",
+        "alt": "Included resource: 6.SP.A.1 teaching slides preview: Worked example: refine a statistical question with place and time",
+        "caption": "Included resource: Worked example: refine a statistical question with place and time",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 63,
+      "pages": 114
+    }
   },
   {
     "id": "tpt-18840884",
@@ -100726,7 +101896,56 @@
     "packCount": 2,
     "description": "Kindergarten teaching slides and printable worksheets for engineering design. Topics include shape helps it work. Covers NGSS K-2-ETS1-2.",
     "metaDescription": "Kindergarten teaching slides and printable worksheets for engineering design. Topics include shape helps it work. Covers NGSS K-2-ETS1-2.",
-    "seoTitle": "Kindergarten Engineering Design Bundle | K-2-ETS1-2 | SkillrHub"
+    "seoTitle": "Kindergarten Engineering Design Bundle | K-2-ETS1-2 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18840817",
+      "productId": "18840706",
+      "title": "Kindergarten Engineering Design Slides | Shape Helps It Work | NGSS K-2-ETS1-2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Engineering-Design-Bundle-Shape-Helps-It-Work-K-2-ETS1-2-18840817",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Engineering-Design-Slides-Shape-Helps-It-Work-NGSS-K-2-ETS1-2-18840706",
+      "nativePreviewRoute": "/Preview/Kindergarten-Engineering-Design-Slides-Shape-Helps-It-Work-NGSS-K-2-ETS1-2-18840706",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "d860d11739eb98962e5104651e96f7c081ae3963cdef312222520246c83b9037",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoKindergartenEngineeringDesignSlidesShapeHelpsItWorkNGSSK2ETS1218840706.pdf",
+      "sha256": "d860d11739eb98962e5104651e96f7c081ae3963cdef312222520246c83b9037",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 61
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18840706/preview-01.webp",
+        "alt": "Included resource: K-2-ETS1-2 teaching slides preview: Overview: how shape helps a design work",
+        "caption": "Included resource: Overview: how shape helps a design work",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 1
+      },
+      {
+        "src": "/assets/product-previews/18840706/preview-02.webp",
+        "alt": "Included resource: K-2-ETS1-2 teaching slides preview: Teacher modeling: compare book supports",
+        "caption": "Included resource: Teacher modeling: compare book supports",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18840706/preview-03.webp",
+        "alt": "Included resource: K-2-ETS1-2 teaching slides preview: Guided practice: design an opening for a bus",
+        "caption": "Included resource: Guided practice: design an opening for a bus",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 61,
+      "pages": 17
+    }
   },
   {
     "id": "tpt-18840788",
@@ -101234,7 +102453,56 @@
     "packCount": 2,
     "description": "Kindergarten teaching slides and printable worksheets for engineering design. Topics include find the problem. Covers NGSS K-2-ETS1-1.",
     "metaDescription": "Kindergarten teaching slides and printable worksheets for engineering design. Topics include find the problem. Covers NGSS K-2-ETS1-1.",
-    "seoTitle": "Kindergarten Engineering Design Bundle | K-2-ETS1-1 | SkillrHub"
+    "seoTitle": "Kindergarten Engineering Design Bundle | K-2-ETS1-1 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18840031",
+      "productId": "18839834",
+      "title": "Kindergarten Engineering Design Slides | Defining Problems | NGSS K-2-ETS1-1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Engineering-Design-Bundle-Find-the-Problem-NGSS-K-2-ETS1-1-18840031",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Engineering-Design-Slides-Defining-Problems-NGSS-K-2-ETS1-1-18839834",
+      "nativePreviewRoute": "/Preview/Kindergarten-Engineering-Design-Slides-Defining-Problems-NGSS-K-2-ETS1-1-18839834",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "91c2126ec8f02406b31e9f5a98f83e890b93900240148c0f6be9535fd40dcb00",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoKindergartenEngineeringDesignSlidesDefiningProblemsNGSSK2ETS1118839834.pdf",
+      "sha256": "91c2126ec8f02406b31e9f5a98f83e890b93900240148c0f6be9535fd40dcb00",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 46
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18839834/preview-01.webp",
+        "alt": "Included resource: K-2-ETS1-1 teaching slides preview: Overview: identify a problem before building",
+        "caption": "Included resource: Overview: identify a problem before building",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 1
+      },
+      {
+        "src": "/assets/product-previews/18839834/preview-02.webp",
+        "alt": "Included resource: K-2-ETS1-1 teaching slides preview: Teacher modeling: observe a problem at an art table",
+        "caption": "Included resource: Teacher modeling: observe a problem at an art table",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18839834/preview-03.webp",
+        "alt": "Included resource: K-2-ETS1-1 teaching slides preview: Guided practice: identify a problem at the paint table",
+        "caption": "Included resource: Guided practice: identify a problem at the paint table",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 46,
+      "pages": 17
+    }
   },
   {
     "id": "tpt-18839990",
@@ -101431,7 +102699,56 @@
     "packCount": 2,
     "description": "Grade 6 teaching slides and printable worksheets for polygons on the coordinate plane. Covers US Common Core 6.G.A.3.",
     "metaDescription": "Grade 6 teaching slides and printable worksheets for polygons on the coordinate plane. Covers US Common Core 6.G.A.3.",
-    "seoTitle": "6th Grade Polygons on the Coordinate Plane Bundle | SkillrHub"
+    "seoTitle": "6th Grade Polygons on the Coordinate Plane Bundle | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18839127",
+      "productId": "18839082",
+      "title": "6th Grade Polygons on the Coordinate Plane Teaching Slides | 6.G.A.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Polygons-on-the-Coordinate-Plane-Bundle-6GA3-18839127",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Polygons-on-the-Coordinate-Plane-Teaching-Slides-6GA3-18839082",
+      "nativePreviewRoute": "/Preview/6th-Grade-Polygons-on-the-Coordinate-Plane-Teaching-Slides-6-G-A-3-18839082",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "cdf81cd7c1d46db8604077af5477238c4f413532c23ac87de17b559d0095292e",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradePolygonsontheCoordinatePlaneTeachingSlides6GA318839082.pdf",
+      "sha256": "cdf81cd7c1d46db8604077af5477238c4f413532c23ac87de17b559d0095292e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 74
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18839082/preview-02.webp",
+        "alt": "Included resource: 6.G.A.3 teaching slides preview: Worked examples: plot ordered pairs to draw a polygon",
+        "caption": "Included resource: Worked examples: plot ordered pairs to draw a polygon",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18839082/preview-03.webp",
+        "alt": "Included resource: 6.G.A.3 teaching slides preview: Worked examples: compare coordinates to find side lengths",
+        "caption": "Included resource: Worked examples: compare coordinates to find side lengths",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18839082/preview-04.webp",
+        "alt": "Included resource: 6.G.A.3 teaching slides preview: Guided practice: use grid scale to measure sides",
+        "caption": "Included resource: Guided practice: use grid scale to measure sides",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 74,
+      "pages": 188
+    }
   },
   {
     "id": "tpt-18839082",
@@ -101544,7 +102861,56 @@
     "packCount": 2,
     "description": "Kindergarten teaching slides and printable worksheets for human impact on the environment. Covers NGSS K-ESS3-3.",
     "metaDescription": "Kindergarten teaching slides and printable worksheets for human impact on the environment. Covers NGSS K-ESS3-3.",
-    "seoTitle": "Kindergarten Human Impact on the… Bundle | K-ESS3-3 | SkillrHub"
+    "seoTitle": "Kindergarten Human Impact on the… Bundle | K-ESS3-3 | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18838733",
+      "productId": "18838599",
+      "title": "Kindergarten Science Slides | Human Impact on the Environment | NGSS K-ESS3-3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Human-Impact-on-the-Environment-Science-Bundle-NGSS-K-ESS3-3-18838733",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Science-Slides-Human-Impact-on-the-Environment-NGSS-K-ESS3-3-18838599",
+      "nativePreviewRoute": "/Preview/Kindergarten-Science-Slides-Human-Impact-on-the-Environment-NGSS-K-ESS3-3-18838599",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "bfd5cf764aae3353ffc6b97f389a1dec31885c98be755a9ba0b3a13100ecd9ec",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demoKindergartenScienceSlidesHumanImpactontheEnvironmentNGSSKESS3318838599.pdf",
+      "sha256": "bfd5cf764aae3353ffc6b97f389a1dec31885c98be755a9ba0b3a13100ecd9ec",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 31
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18838599/preview-01.webp",
+        "alt": "Included resource: K-ESS3-3 teaching slides preview: Overview: help the places we share",
+        "caption": "Included resource: Overview: help the places we share",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 1
+      },
+      {
+        "src": "/assets/product-previews/18838599/preview-02.webp",
+        "alt": "Included resource: K-ESS3-3 teaching slides preview: Teacher modeling and practice: make choices that reduce waste",
+        "caption": "Included resource: Teacher modeling and practice: make choices that reduce waste",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18838599/preview-03.webp",
+        "alt": "Included resource: K-ESS3-3 teaching slides preview: Picture-led explanation: use and care for shared resources",
+        "caption": "Included resource: Picture-led explanation: use and care for shared resources",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 31,
+      "pages": 15
+    }
   },
   {
     "id": "tpt-18838700",
@@ -101618,7 +102984,56 @@
       "worksheets"
     ],
     "usGrade": "7",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18913252",
+      "productId": "18913163",
+      "title": "7th Grade Constructing Triangles Teaching Slides | 7.G.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Constructing-Triangles-Bundle-Slides-Worksheets-7GA2-18913252",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Constructing-Triangles-Teaching-Slides-7GA2-18913163",
+      "nativePreviewRoute": "/Preview/7th-Grade-Constructing-Triangles-Teaching-Slides-7-G-A-2-18913163",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "ea0a61b0c42a65b3f299d3c10c4b4d0d9b362ed2375f9b785efb9378d35f747e",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeConstructingTrianglesTeachingSlides7GA218913163.pdf",
+      "sha256": "ea0a61b0c42a65b3f299d3c10c4b4d0d9b362ed2375f9b785efb9378d35f747e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 87
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18913163/preview-04.webp",
+        "alt": "Included resource: 7.G.A.2 teaching slides preview: Model: test whether three side lengths close",
+        "caption": "Included resource: Model: test whether three side lengths close",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18913163/preview-06.webp",
+        "alt": "Included resource: 7.G.A.2 teaching slides preview: Worked example: construct with two sides and an included angle",
+        "caption": "Included resource: Worked example: construct with two sides and an included angle",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18913163/preview-08.webp",
+        "alt": "Included resource: 7.G.A.2 teaching slides preview: Worked example: find two possible third vertices",
+        "caption": "Included resource: Worked example: find two possible third vertices",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 8
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 87,
+      "pages": 118
+    }
   },
   {
     "id": "tpt-18913163",
@@ -101937,7 +103352,56 @@
       "worksheets"
     ],
     "usGrade": "7",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18899705",
+      "productId": "18899639",
+      "title": "7th Grade Scale Drawings Teaching Slides | Scale Factors & Area | 7.G.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Scale-Drawings-Bundle-Slides-Worksheets-7GA1-18899705",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Scale-Drawings-Teaching-Slides-Scale-Factors-Area-7GA1-18899639",
+      "nativePreviewRoute": "/Preview/7th-Grade-Scale-Drawings-Teaching-Slides-Scale-Factors-Area-7-G-A-1-18899639",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "ee0eb7e6ccbd881c70e5bfd10efbbdf283bc6481fe550d640ea9e78d625ea509",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeScaleDrawingsTeachingSlidesScaleFactorsArea7GA118899639.pdf",
+      "sha256": "ee0eb7e6ccbd881c70e5bfd10efbbdf283bc6481fe550d640ea9e78d625ea509",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 70
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18899639/preview-02.webp",
+        "alt": "Included resource: 7.G.A.1 teaching slides preview: Worked example: find actual distance using a scale",
+        "caption": "Included resource: Worked example: find actual distance using a scale",
+        "width": 1200,
+        "height": 928,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18899639/preview-06.webp",
+        "alt": "Included resource: 7.G.A.1 teaching slides preview: Visual model: scale area in two directions",
+        "caption": "Included resource: Visual model: scale area in two directions",
+        "width": 1200,
+        "height": 928,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18899639/preview-08.webp",
+        "alt": "Included resource: 7.G.A.1 teaching slides preview: Worked example: redraw a shape at a new scale",
+        "caption": "Included resource: Worked example: redraw a shape at a new scale",
+        "width": 1200,
+        "height": 928,
+        "sourcePage": 8
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 70,
+      "pages": 77
+    }
   },
   {
     "id": "tpt-18899639",
@@ -102052,7 +103516,56 @@
       "worksheets"
     ],
     "usGrade": "7",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18897318",
+      "productId": "18897093",
+      "title": "7th Grade Two-Step Equations & Inequalities Slides | Word Problems | 7.EE.B.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Grade-7-Two-Step-Equations-Inequalities-Slides-Worksheets-Bundle-7EEB4-18897318",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Two-Step-Equations-Inequalities-Slides-Word-Problems-7EEB4-18897093",
+      "nativePreviewRoute": "/Preview/7th-Grade-Two-Step-Equations-Inequalities-Slides-Word-Problems-7-EE-B-4-18897093",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "c235a94fd6885233e35f91026890476ec51dc4904eff44cada972c3cb6c4ad28",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeTwoStepEquationsInequalitiesSlidesWordProblems7EEB418897093.pdf",
+      "sha256": "c235a94fd6885233e35f91026890476ec51dc4904eff44cada972c3cb6c4ad28",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 105
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18897093/preview-03.webp",
+        "alt": "Included resource: 7.EE.B.4 teaching slides preview: Worked model: write an equation for an order",
+        "caption": "Included resource: Worked model: write an equation for an order",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18897093/preview-05.webp",
+        "alt": "Included resource: 7.EE.B.4 teaching slides preview: Worked model: add a strip then scale",
+        "caption": "Included resource: Worked model: add a strip then scale",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18897093/preview-08.webp",
+        "alt": "Included resource: 7.EE.B.4 teaching slides preview: Visual model: why multiplying by a negative reverses an inequality",
+        "caption": "Included resource: Visual model: why multiplying by a negative reverses an inequality",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 8
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 105,
+      "pages": 70
+    }
   },
   {
     "id": "tpt-18897093",
@@ -102739,7 +104252,56 @@
       "pyramids",
       "cutting planes"
     ],
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18922792",
+      "productId": "18922744",
+      "title": "7th Grade Cross Sections of 3D Solids Teaching Slides | 7.G.A.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Cross-Sections-Bundle-Slides-Worksheets-7GA3-18922792",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Cross-Sections-of-3D-Solids-Teaching-Slides-7GA3-18922744",
+      "nativePreviewRoute": "/Preview/7th-Grade-Cross-Sections-of-3D-Solids-Teaching-Slides-7-G-A-3-18922744",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "9cb17c3c53e1f125df462d43f142080cb562e31152292642923cfb9243304b82",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeCrossSectionsof3DSolidsTeachingSlides7GA318922744.pdf",
+      "sha256": "9cb17c3c53e1f125df462d43f142080cb562e31152292642923cfb9243304b82",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 90
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18922744/preview-03.webp",
+        "alt": "Included resource: 7.G.A.3 teaching slides preview: Worked model: trace a cut parallel to the base",
+        "caption": "Included resource: Worked model: trace a cut parallel to the base",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18922744/preview-05.webp",
+        "alt": "Included resource: 7.G.A.3 teaching slides preview: Worked model: trace a tilted rectangular cut",
+        "caption": "Included resource: Worked model: trace a tilted rectangular cut",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18922744/preview-07.webp",
+        "alt": "Included resource: 7.G.A.3 teaching slides preview: Worked model: a vertical cut beside the apex",
+        "caption": "Included resource: Worked model: a vertical cut beside the apex",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 7
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 90,
+      "pages": 147
+    }
   },
   {
     "id": "tpt-18922744",
@@ -103283,7 +104845,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18969706",
+      "productId": "18969671",
+      "title": "7th Grade Probability & Likelihood Teaching Slides | 7.SP.C.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Probability-Likelihood-Bundle-Slides-Worksheets-7SPC5-18969706",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Probability-Likelihood-Teaching-Slides-7SPC5-18969671",
+      "nativePreviewRoute": "/Preview/7th-Grade-Probability-Likelihood-Teaching-Slides-7-SP-C-5-18969671",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "5548e467e015d0195cad02cadd703565b64b26ac775289d834406d3264507479",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeProbabilityLikelihoodTeachingSlides7SPC518969671.pdf",
+      "sha256": "5548e467e015d0195cad02cadd703565b64b26ac775289d834406d3264507479",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 81
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18969671/preview-02.webp",
+        "alt": "Included resource: 7.SP.C.5 teaching slides preview: Reference: read the zero-to-one probability scale",
+        "caption": "Included resource: Reference: read the zero-to-one probability scale",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18969671/preview-03.webp",
+        "alt": "Included resource: 7.SP.C.5 teaching slides preview: Worked model: explain impossible and certain events",
+        "caption": "Included resource: Worked model: explain impossible and certain events",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18969671/preview-04.webp",
+        "alt": "Included resource: 7.SP.C.5 teaching slides preview: Worked model: compare a probability with one half",
+        "caption": "Included resource: Worked model: compare a probability with one half",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 81,
+      "pages": 75
+    }
   },
   {
     "id": "tpt-18969671",
@@ -103392,7 +105003,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18968452",
+      "productId": "18968376",
+      "title": "7th Grade Comparing Populations Slides | Random Samples | 7.SP.B.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Comparing-Populations-Bundle-Slides-Worksheets-7SPB4-18968452",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Comparing-Populations-Slides-Random-Samples-7SPB4-18968376",
+      "nativePreviewRoute": "/Preview/7th-Grade-Comparing-Populations-Slides-Random-Samples-7-SP-B-4-18968376",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "42ea9091398ea76fe0d65ff53d39ec140704ccbf153a0924d1c3e366d9f04c1f",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeComparingPopulationsSlidesRandomSamples7SPB418968376.pdf",
+      "sha256": "42ea9091398ea76fe0d65ff53d39ec140704ccbf153a0924d1c3e366d9f04c1f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 102
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18968376/preview-03.webp",
+        "alt": "Included resource: 7.SP.B.4 teaching slides preview: Worked model: calculate mean absolute deviation for each sample",
+        "caption": "Included resource: Worked model: calculate mean absolute deviation for each sample",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18968376/preview-04.webp",
+        "alt": "Included resource: 7.SP.B.4 teaching slides preview: Worked model: compare the gap and spreads on dot plots",
+        "caption": "Included resource: Worked model: compare the gap and spreads on dot plots",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18968376/preview-05.webp",
+        "alt": "Included resource: 7.SP.B.4 teaching slides preview: Worked model: compare medians and IQRs on one scale",
+        "caption": "Included resource: Worked model: compare medians and IQRs on one scale",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 102,
+      "pages": 85
+    }
   },
   {
     "id": "tpt-18968376",
@@ -103502,7 +105162,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18962157",
+      "productId": "18962080",
+      "title": "7th Grade Comparing Distributions Slides | Dot Plots & MAD | 7.SP.B.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Comparing-Distributions-Bundle-Slides-Worksheets-7SPB3-18962157",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Comparing-Distributions-Slides-Dot-Plots-MAD-7SPB3-18962080",
+      "nativePreviewRoute": "/Preview/7th-Grade-Comparing-Distributions-Slides-Dot-Plots-MAD-7-SP-B-3-18962080",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "8c1a289d6ad21be3236229b654d0d243becea9ea6140ad453bee019fcf5bc84b",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeComparingDistributionsSlidesDotPlotsMAD7SPB318962080.pdf",
+      "sha256": "8c1a289d6ad21be3236229b654d0d243becea9ea6140ad453bee019fcf5bc84b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 87
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18962080/preview-02.webp",
+        "alt": "Included resource: 7.SP.B.3 teaching slides preview: Worked example: describe overlap on a common dot-plot scale",
+        "caption": "Included resource: Worked example: describe overlap on a common dot-plot scale",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18962080/preview-03.webp",
+        "alt": "Included resource: 7.SP.B.3 teaching slides preview: Worked example: find and interpret a mean gap",
+        "caption": "Included resource: Worked example: find and interpret a mean gap",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18962080/preview-04.webp",
+        "alt": "Included resource: 7.SP.B.3 teaching slides preview: Worked example: compare mean absolute deviation",
+        "caption": "Included resource: Worked example: compare mean absolute deviation",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 87,
+      "pages": 109
+    }
   },
   {
     "id": "tpt-18962080",
@@ -103613,7 +105322,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18961099",
+      "productId": "18961078",
+      "title": "7th Grade Random Sampling & Population Estimates Teaching Slides | 7.SP.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Population-Estimates-Bundle-Slides-Worksheets-7SPA2-18961099",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Random-Sampling-Population-Estimates-Teaching-Slides-7SPA2-18961078",
+      "nativePreviewRoute": "/Preview/7th-Grade-Random-Sampling-Population-Estimates-Teaching-Slides-7-SP-A-2-18961078",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "37dd267c804f02e407be561b28d5cee93a40074340d8fdf962749ba6ce917f23",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeRandomSamplingPopulationEstimatesTeachingSlides7SPA218961078.pdf",
+      "sha256": "37dd267c804f02e407be561b28d5cee93a40074340d8fdf962749ba6ce917f23",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 87
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18961078/preview-02.webp",
+        "alt": "Included resource: 7.SP.A.2 teaching slides preview: Worked model: estimate a population proportion",
+        "caption": "Included resource: Worked model: estimate a population proportion",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18961078/preview-04.webp",
+        "alt": "Included resource: 7.SP.A.2 teaching slides preview: Worked model: estimate a mean from a frequency table",
+        "caption": "Included resource: Worked model: estimate a mean from a frequency table",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18961078/preview-05.webp",
+        "alt": "Included resource: 7.SP.A.2 teaching slides preview: Worked model: graph estimates from equal-size samples",
+        "caption": "Included resource: Worked model: graph estimates from equal-size samples",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 87,
+      "pages": 79
+    }
   },
   {
     "id": "tpt-18961078",
@@ -103725,7 +105483,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18960755",
+      "productId": "18960718",
+      "title": "7th Grade Populations, Samples & Random Sampling Teaching Slides | 7.SP.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Random-Sampling-Bundle-Teaching-Slides-Worksheets-7SPA1-18960755",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Populations-Samples-Random-Sampling-Teaching-Slides-7SPA1-18960718",
+      "nativePreviewRoute": "/Preview/7th-Grade-Populations-Samples-Random-Sampling-Teaching-Slides-7-SP-A-1-18960718",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "39d860d363501017587d1ad76677957cfaab76bb618eef38eeead162f8e3b0a0",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradePopulationsSamplesRandomSamplingTeachingSlides7SPA118960718.pdf",
+      "sha256": "39d860d363501017587d1ad76677957cfaab76bb618eef38eeead162f8e3b0a0",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 81
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18960718/preview-02.webp",
+        "alt": "Included resource: 7.SP.A.1 teaching slides preview: Worked model: identify the population, sample and characteristic",
+        "caption": "Included resource: Worked model: identify the population, sample and characteristic",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18960718/preview-03.webp",
+        "alt": "Included resource: 7.SP.A.1 teaching slides preview: Misconception: more responses cannot repair a narrow selection",
+        "caption": "Included resource: Misconception: more responses cannot repair a narrow selection",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18960718/preview-04.webp",
+        "alt": "Included resource: 7.SP.A.1 teaching slides preview: Worked model: choose seven bins by fair chance",
+        "caption": "Included resource: Worked model: choose seven bins by fair chance",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 81,
+      "pages": 66
+    }
   },
   {
     "id": "tpt-18960718",
@@ -103837,7 +105644,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18960496",
+      "productId": "18960470",
+      "title": "7th Grade Area, Surface Area & Volume Teaching Slides | 7.G.B.6",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Area-Surface-Area-Volume-Bundle-Slides-Worksheets-7GB6-18960496",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Area-Surface-Area-Volume-Teaching-Slides-7GB6-18960470",
+      "nativePreviewRoute": "/Preview/7th-Grade-Area-Surface-Area-Volume-Teaching-Slides-7-G-B-6-18960470",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "772ca4620226288975ee78efd5ad79c17cf1dec1a3bad1cbb523d00404bac615",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeAreaSurfaceAreaVolumeTeachingSlides7GB618960470.pdf",
+      "sha256": "772ca4620226288975ee78efd5ad79c17cf1dec1a3bad1cbb523d00404bac615",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 89
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18960470/preview-02.webp",
+        "alt": "Included resource: 7.G.B.6 teaching slides preview: Visual model: build a trapezoid area formula",
+        "caption": "Included resource: Visual model: build a trapezoid area formula",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18960470/preview-03.webp",
+        "alt": "Included resource: 7.G.B.6 teaching slides preview: Worked model: volume of a right triangular prism",
+        "caption": "Included resource: Worked model: volume of a right triangular prism",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18960470/preview-06.webp",
+        "alt": "Included resource: 7.G.B.6 teaching slides preview: Worked example: calculate surface area from a triangular prism net",
+        "caption": "Included resource: Worked example: calculate surface area from a triangular prism net",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 89,
+      "pages": 98
+    }
   },
   {
     "id": "tpt-18960470",
@@ -103947,7 +105803,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18959984",
+      "productId": "18959942",
+      "title": "7th Grade Angle Relationships & Equations Teaching Slides | 7.G.B.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Angle-Relationships-Bundle-Slides-Worksheets-7GB5-18959984",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Angle-Relationships-Equations-Teaching-Slides-7GB5-18959942",
+      "nativePreviewRoute": "/Preview/7th-Grade-Angle-Relationships-Equations-Teaching-Slides-7-G-B-5-18959942",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "9dbd3bc53a4b892bf62a5409d87bc77ca573cc9f76ff63a80b392bd9e3bfe8ae",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeAngleRelationshipsEquationsTeachingSlides7GB518959942.pdf",
+      "sha256": "9dbd3bc53a4b892bf62a5409d87bc77ca573cc9f76ff63a80b392bd9e3bfe8ae",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 76
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18959942/preview-02.webp",
+        "alt": "Included resource: 7.G.B.5 teaching slides preview: Visual vocabulary: complementary and supplementary angles",
+        "caption": "Included resource: Visual vocabulary: complementary and supplementary angles",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18959942/preview-05.webp",
+        "alt": "Included resource: 7.G.B.5 teaching slides preview: Worked example: write and solve a linear-pair equation",
+        "caption": "Included resource: Worked example: write and solve a linear-pair equation",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18959942/preview-06.webp",
+        "alt": "Included resource: 7.G.B.5 teaching slides preview: Worked model: set vertical-angle expressions equal",
+        "caption": "Included resource: Worked model: set vertical-angle expressions equal",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 76,
+      "pages": 98
+    }
   },
   {
     "id": "tpt-18959942",
@@ -104058,7 +105963,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18959419",
+      "productId": "18959384",
+      "title": "7th Grade Circle Circumference & Area Teaching Slides | 7.G.B.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Circle-Circumference-Area-Bundle-Slides-Worksheets-7GB4-18959419",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Circle-Circumference-Area-Teaching-Slides-7GB4-18959384",
+      "nativePreviewRoute": "/Preview/7th-Grade-Circle-Circumference-Area-Teaching-Slides-7-G-B-4-18959384",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "2ca0e072d8e026992b33b950ac02338c5cc4ad4450b16adc336d52386c661728",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeCircleCircumferenceAreaTeachingSlides7GB418959384.pdf",
+      "sha256": "2ca0e072d8e026992b33b950ac02338c5cc4ad4450b16adc336d52386c661728",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 83
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18959384/preview-03.webp",
+        "alt": "Included resource: 7.G.B.4 teaching slides preview: Worked example: how the diameter changes circumference",
+        "caption": "Included resource: Worked example: how the diameter changes circumference",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18959384/preview-05.webp",
+        "alt": "Included resource: 7.G.B.4 teaching slides preview: Worked example: calculate area from diameter",
+        "caption": "Included resource: Worked example: calculate area from diameter",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18959384/preview-06.webp",
+        "alt": "Included resource: 7.G.B.4 teaching slides preview: Visual model: rearrange circle wedges into a strip",
+        "caption": "Included resource: Visual model: rearrange circle wedges into a strip",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 83,
+      "pages": 78
+    }
   },
   {
     "id": "tpt-18959384",
@@ -104166,7 +106120,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18974937",
+      "productId": "18974887",
+      "title": "8th Grade Similar Triangles, Slope & Linear Equations Slides | 8.EE.B.6",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Similar-Triangles-Slope-Line-Equations-Bundle-8EEB6-18974937",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Similar-Triangles-Slope-Linear-Equations-Slides-8EEB6-18974887",
+      "nativePreviewRoute": "/Preview/8th-Grade-Similar-Triangles-Slope-Linear-Equations-Slides-8-EE-B-6-18974887",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "1480f724d84bf19e262f27a2e520af007f39a6fe9680c91fb14134dada64ad0a",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo8thGradeSimilarTrianglesSlopeLinearEquationsSlides8EEB618974887.pdf",
+      "sha256": "1480f724d84bf19e262f27a2e520af007f39a6fe9680c91fb14134dada64ad0a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 88
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18974887/preview-03.webp",
+        "alt": "Included resource: 8.EE.B.6 teaching slides preview: Worked model: match similar slope triangles",
+        "caption": "Included resource: Worked model: match similar slope triangles",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18974887/preview-05.webp",
+        "alt": "Included resource: 8.EE.B.6 teaching slides preview: Derive the equation of a line through the origin",
+        "caption": "Included resource: Derive the equation of a line through the origin",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18974887/preview-06.webp",
+        "alt": "Included resource: 8.EE.B.6 teaching slides preview: Derive the line equation from its y-intercept",
+        "caption": "Included resource: Derive the line equation from its y-intercept",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 88,
+      "pages": 130
+    }
   },
   {
     "id": "tpt-18974900",
@@ -104567,7 +106570,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18974578",
+      "productId": "18974543",
+      "title": "8th Grade Graphing & Comparing Proportional Relationships Slides | 8.EE.B.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Proportional-Relationships-Bundle-Slides-Worksheets-8EEB5-18974578",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Graphing-Comparing-Proportional-Relationships-Slides-8EEB5-18974543",
+      "nativePreviewRoute": "/Preview/8th-Grade-Graphing-Comparing-Proportional-Relationships-Slides-8-EE-B-5-18974543",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "00736e3fc91ad0127ea1835cfed07082351b91c39750f9e7bb74120700125ed9",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo8thGradeGraphingComparingProportionalRelationshipsSlides8EEB518974543.pdf",
+      "sha256": "00736e3fc91ad0127ea1835cfed07082351b91c39750f9e7bb74120700125ed9",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-29",
+      "resourceSlideCount": 77
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18974543/preview-03.webp",
+        "alt": "Included resource: 8.EE.B.5 resource preview: Plot a proportional relationship from a table",
+        "caption": "Included resource: Plot a proportional relationship from a table",
+        "width": 1200,
+        "height": 920,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18974543/preview-04.webp",
+        "alt": "Included resource: 8.EE.B.5 resource preview: Find unit rate using rise and run",
+        "caption": "Included resource: Find unit rate using rise and run",
+        "width": 1200,
+        "height": 920,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18974543/preview-06.webp",
+        "alt": "Included resource: 8.EE.B.5 resource preview: Compare a graph and a table in guided practice",
+        "caption": "Included resource: Compare a graph and a table in guided practice",
+        "width": 1200,
+        "height": 920,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 77,
+      "pages": 165
+    }
   },
   {
     "id": "tpt-18974543",
@@ -104818,7 +106870,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18974129",
+      "productId": "18974104",
+      "title": "9th Grade Rational & Irrational Numbers Slides | Sums & Products | HSN-RN.B.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Rational-Irrational-Numbers-Bundle-Algebra-1-HSN-RNB3-18974129",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Rational-Irrational-Numbers-Slides-Sums-Products-HSN-RNB3-18974104",
+      "nativePreviewRoute": "/Preview/9th-Grade-Rational-Irrational-Numbers-Slides-Sums-Products-HSN-RN-B-3-18974104",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "761b7a05b55e2b3e0b7d18e62adec15c6fef476a76ba8aae73673cbcf9beb8f0",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo9thGradeRationalIrrationalNumbersSlidesSumsProductsHSNRNB318974104.pdf",
+      "sha256": "761b7a05b55e2b3e0b7d18e62adec15c6fef476a76ba8aae73673cbcf9beb8f0",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 79
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18974104/preview-04.webp",
+        "alt": "Included resource: HSN.RN.B.3 teaching slides preview: Worked proof: the sum of two rational numbers is rational",
+        "caption": "Included resource: Worked proof: the sum of two rational numbers is rational",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18974104/preview-05.webp",
+        "alt": "Included resource: HSN.RN.B.3 teaching slides preview: Worked proof: a rational plus an irrational is irrational",
+        "caption": "Included resource: Worked proof: a rational plus an irrational is irrational",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18974104/preview-06.webp",
+        "alt": "Included resource: HSN.RN.B.3 teaching slides preview: Worked model: identify the zero exception in mixed products",
+        "caption": "Included resource: Worked model: identify the zero exception in mixed products",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 79,
+      "pages": 83
+    }
   },
   {
     "id": "tpt-18974104",
@@ -105217,7 +107318,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18972928",
+      "productId": "18972910",
+      "title": "8th Grade Square Roots & Cube Roots Teaching Slides | 8.EE.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Square-Roots-Cube-Roots-Bundle-Slides-Worksheets-8EEA2-18972928",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Square-Roots-Cube-Roots-Teaching-Slides-8EEA2-18972910",
+      "nativePreviewRoute": "/Preview/8th-Grade-Square-Roots-Cube-Roots-Teaching-Slides-8-EE-A-2-18972910",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "2f42c4ee1f7418a7adb9ffd109ed1149a6915b3aba062909345ef3866b902414",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "SkillrHub_8EEA2_Square_Roots_and_Cube_Roots_Product_Preview.pdf",
+      "sha256": "2f42c4ee1f7418a7adb9ffd109ed1149a6915b3aba062909345ef3866b902414",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "resourceSlideCount": 100,
+      "reviewedAt": "2026-12-28"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18972910/preview-02.webp",
+        "alt": "Included resource: 8.EE.A.2 teaching slides preview: Take a principal square root, then the opposite",
+        "caption": "Included resource: Take a principal square root, then the opposite",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18972910/preview-04.webp",
+        "alt": "Included resource: 8.EE.A.2 teaching slides preview: Both signs solve a square equation",
+        "caption": "Included resource: Both signs solve a square equation",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18972910/preview-06.webp",
+        "alt": "Included resource: 8.EE.A.2 teaching slides preview: Model why odd times odd is odd",
+        "caption": "Included resource: Model why odd times odd is odd",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 100,
+      "pages": 64
+    }
   },
   {
     "id": "tpt-18972910",
@@ -105617,7 +107767,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 16
+    "packCount": 16,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18971556",
+      "productId": "18960718",
+      "title": "7th Grade Populations, Samples & Random Sampling Teaching Slides | 7.SP.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Math-Term-4-Bundle-Statistics-Probability-18971556",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Populations-Samples-Random-Sampling-Teaching-Slides-7SPA1-18960718",
+      "nativePreviewRoute": "/Preview/7th-Grade-Populations-Samples-Random-Sampling-Teaching-Slides-7-SP-A-1-18960718",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "39d860d363501017587d1ad76677957cfaab76bb618eef38eeead162f8e3b0a0",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradePopulationsSamplesRandomSamplingTeachingSlides7SPA118960718.pdf",
+      "sha256": "39d860d363501017587d1ad76677957cfaab76bb618eef38eeead162f8e3b0a0",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 81
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18960718/preview-02.webp",
+        "alt": "Included resource: 7.SP.A.1 teaching slides preview: Worked model: identify the population, sample and characteristic",
+        "caption": "Included resource: Worked model: identify the population, sample and characteristic",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18960718/preview-03.webp",
+        "alt": "Included resource: 7.SP.A.1 teaching slides preview: Misconception: more responses cannot repair a narrow selection",
+        "caption": "Included resource: Misconception: more responses cannot repair a narrow selection",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18960718/preview-04.webp",
+        "alt": "Included resource: 7.SP.A.1 teaching slides preview: Worked model: choose seven bins by fair chance",
+        "caption": "Included resource: Worked model: choose seven bins by fair chance",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 746,
+      "pages": 640
+    }
   },
   {
     "id": "tpt-18971450",
@@ -105651,7 +107850,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18971450",
+      "productId": "18971074",
+      "title": "8th Grade Approximating Irrational Numbers Slides | Square Roots | 8.NS.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Approximating-Irrational-Numbers-Bundle-8NSA2-18971450",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Approximating-Irrational-Numbers-Slides-Square-Roots-8NSA2-18971074",
+      "nativePreviewRoute": "/Preview/8th-Grade-Approximating-Irrational-Numbers-Slides-Square-Roots-8-NS-A-2-18971074",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "c23f3c572f583cbb02ea9058e065d97ab496b5efc6210348bea8833a711eebf8",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo8thGradeApproximatingIrrationalNumbersSlidesSquareRoots8NSA218971074.pdf",
+      "sha256": "c23f3c572f583cbb02ea9058e065d97ab496b5efc6210348bea8833a711eebf8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 69
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18971074/preview-02.webp",
+        "alt": "Included resource: 8.NS.A.2 teaching slides preview: Explain how square numbers bound a square root",
+        "caption": "Included resource: Explain how square numbers bound a square root",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18971074/preview-03.webp",
+        "alt": "Included resource: 8.NS.A.2 teaching slides preview: Worked steps: tighten bounds from whole numbers to thousandths",
+        "caption": "Included resource: Worked steps: tighten bounds from whole numbers to thousandths",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18971074/preview-08.webp",
+        "alt": "Included resource: 8.NS.A.2 teaching slides preview: Worked steps: locate a square root on a zoomed number line",
+        "caption": "Included resource: Worked steps: locate a square root on a zoomed number line",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 8
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 69,
+      "pages": 74
+    }
   },
   {
     "id": "tpt-18971309",
@@ -105684,7 +107932,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18971309",
+      "productId": "18970743",
+      "title": "7th Grade Probability Models Slides | Experimental Probability | 7.SP.C.7",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Probability-Models-Bundle-Slides-Worksheets-7SPC7-18971309",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Probability-Models-Slides-Experimental-Probability-7SPC7-18970743",
+      "nativePreviewRoute": "/Preview/7th-Grade-Probability-Models-Slides-Experimental-Probability-7-SP-C-7-18970743",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "f073ffa60fc44cd05600ea8138500649c5f8cbefd93bc7cd00334f99333e57b4",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeProbabilityModelsSlidesExperimentalProbability7SPC718970743.pdf",
+      "sha256": "f073ffa60fc44cd05600ea8138500649c5f8cbefd93bc7cd00334f99333e57b4",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 106
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18970743/preview-03.webp",
+        "alt": "Included resource: 7.SP.C.7 teaching slides preview: Worked model: group equally likely spinner sectors",
+        "caption": "Included resource: Worked model: group equally likely spinner sectors",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18970743/preview-04.webp",
+        "alt": "Included resource: 7.SP.C.7 teaching slides preview: Worked model: build probabilities from observed counts",
+        "caption": "Included resource: Worked model: build probabilities from observed counts",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18970743/preview-06.webp",
+        "alt": "Included resource: 7.SP.C.7 teaching slides preview: Worked model: compare model probabilities with observed rates",
+        "caption": "Included resource: Worked model: compare model probabilities with observed rates",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 106,
+      "pages": 67
+    }
   },
   {
     "id": "tpt-18971308",
@@ -105718,7 +108015,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18971308",
+      "productId": "18971230",
+      "title": "7th Grade Compound Events & Probability Simulations Slides | 7.SP.C.8",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Compound-Probability-Bundle-Slides-Worksheets-7SPC8-18971308",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Compound-Events-Probability-Simulations-Slides-7SPC8-18971230",
+      "nativePreviewRoute": "/Preview/7th-Grade-Compound-Events-Probability-Simulations-Slides-7-SP-C-8-18971230",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "dad8e9605d58e5373b4997fe7ff2b4acd8769a96e9aaf1f0fbe027896ac25249",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeCompoundEventsProbabilitySimulationsSlides7SPC818971230.pdf",
+      "sha256": "dad8e9605d58e5373b4997fe7ff2b4acd8769a96e9aaf1f0fbe027896ac25249",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18971230/preview-03.webp",
+        "alt": "Included resource: 7.SP.C.8 teaching slides preview: Worked model: organize outcomes in an ordered list",
+        "caption": "Included resource: Worked model: organize outcomes in an ordered list",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18971230/preview-04.webp",
+        "alt": "Included resource: 7.SP.C.8 teaching slides preview: Worked model: count outcomes in a sample-space table",
+        "caption": "Included resource: Worked model: count outcomes in a sample-space table",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18971230/preview-05.webp",
+        "alt": "Included resource: 7.SP.C.8 teaching slides preview: Worked model: draw a tree diagram without replacement",
+        "caption": "Included resource: Worked model: draw a tree diagram without replacement",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97,
+      "pages": 81
+    }
   },
   {
     "id": "tpt-18971230",
@@ -105961,7 +108307,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18970345",
+      "productId": "18970284",
+      "title": "8th Grade Rational & Irrational Numbers Teaching Slides | 8.NS.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Rational-Irrational-Numbers-Bundle-Slides-Worksheets-8NSA1-18970345",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Rational-Irrational-Numbers-Teaching-Slides-8NSA1-18970284",
+      "nativePreviewRoute": "/Preview/8th-Grade-Rational-Irrational-Numbers-Teaching-Slides-8-NS-A-1-18970284",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "4df66fc6944bf0e476d469702a6e890c01ef2dda155fcf4ba5e2a2683c8da37d",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo8thGradeRationalIrrationalNumbersTeachingSlides8NSA118970284.pdf",
+      "sha256": "4df66fc6944bf0e476d469702a6e890c01ef2dda155fcf4ba5e2a2683c8da37d",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-29",
+      "resourceSlideCount": 55
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18970284/preview-02.webp",
+        "alt": "Included resource: 8.NS.A.1 resource preview: Distinguish rational and irrational numbers",
+        "caption": "Included resource: Distinguish rational and irrational numbers",
+        "width": 1200,
+        "height": 920,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18970284/preview-04.webp",
+        "alt": "Included resource: 8.NS.A.1 resource preview: Follow repeating decimal remainders",
+        "caption": "Included resource: Follow repeating decimal remainders",
+        "width": 1200,
+        "height": 920,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18970284/preview-08.webp",
+        "alt": "Included resource: 8.NS.A.1 resource preview: Convert a delayed repeating decimal",
+        "caption": "Included resource: Convert a delayed repeating decimal",
+        "width": 1200,
+        "height": 920,
+        "sourcePage": 8
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 55,
+      "pages": 72
+    }
   },
   {
     "id": "tpt-18970284",
@@ -106064,7 +108459,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18970128",
+      "productId": "18970102",
+      "title": "7th Grade Experimental Probability & Relative Frequency Slides | 7.SP.C.6",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Experimental-Probability-Bundle-Slides-Worksheets-7SPC6-18970128",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Experimental-Probability-Relative-Frequency-Slides-7SPC6-18970102",
+      "nativePreviewRoute": "/Preview/7th-Grade-Experimental-Probability-Relative-Frequency-Slides-7-SP-C-6-18970102",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "1391bd96095cba5a5aed06f3bca1b9ac1beb48db25f94fd335e4579c5d4a1d4f",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeExperimentalProbabilityRelativeFrequencySlides7SPC618970102.pdf",
+      "sha256": "1391bd96095cba5a5aed06f3bca1b9ac1beb48db25f94fd335e4579c5d4a1d4f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 105
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18970102/preview-03.webp",
+        "alt": "Included resource: 7.SP.C.6 teaching slides preview: Worked model: pool outcomes across unequal trial batches",
+        "caption": "Included resource: Worked model: pool outcomes across unequal trial batches",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18970102/preview-05.webp",
+        "alt": "Included resource: 7.SP.C.6 teaching slides preview: Worked model: compare a forecast with observed frequency",
+        "caption": "Included resource: Worked model: compare a forecast with observed frequency",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18970102/preview-06.webp",
+        "alt": "Included resource: 7.SP.C.6 teaching slides preview: Worked model: compare running rates with a benchmark",
+        "caption": "Included resource: Worked model: compare running rates with a benchmark",
+        "width": 1200,
+        "height": 800,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 105,
+      "pages": 78
+    }
   },
   {
     "id": "tpt-18970102",
@@ -106170,7 +108614,53 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 8
+    "packCount": 8,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18969800",
+      "productId": "18860075",
+      "title": "7th Grade Linear Expressions Teaching Slides | Add, Expand & Factor | 7.EE.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Math-Term-2-Bundle-Expressions-Equations-Inequalities-18969800",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Linear-Expressions-Teaching-Slides-Add-Expand-Factor-7EEA1-18860075",
+      "nativePreviewRoute": "/Preview/7th-Grade-Linear-Expressions-Teaching-Slides-Add-Expand-Factor-7-EE-A-1-18860075",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "dab8d9a8086a2c27d2e42498c94d9decd23ac4458b401b2f27043b3a44e0a701",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeLinearExpressionsTeachingSlidesAddExpandFactor7EEA118860075.pdf",
+      "sha256": "dab8d9a8086a2c27d2e42498c94d9decd23ac4458b401b2f27043b3a44e0a701",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 96
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18860075/preview-03.webp",
+        "alt": "Included resource: 7.EE.A.1 teaching slides preview: Worked model: combine like terms with rational coefficients",
+        "caption": "Included resource: Worked model: combine like terms with rational coefficients",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18860075/preview-06.webp",
+        "alt": "Included resource: 7.EE.A.1 teaching slides preview: Worked model: subtract an entire expression",
+        "caption": "Included resource: Worked model: subtract an entire expression",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18860075/preview-07.webp",
+        "alt": "Included resource: 7.EE.A.1 teaching slides preview: Worked model: expand using the distributive property",
+        "caption": "Included resource: Worked model: expand using the distributive property",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 7
+      }
+    ],
+    "verifiedListingFacts": {}
   },
   {
     "id": "tpt-18969799",
@@ -106208,7 +108698,56 @@
     ],
     "listingConfirmedAt": "2026-12-26",
     "tptObservedAt": "2026-12-26",
-    "packCount": 12
+    "packCount": 12,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18969799",
+      "productId": "18899639",
+      "title": "7th Grade Scale Drawings Teaching Slides | Scale Factors & Area | 7.G.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Math-Term-3-Bundle-Geometry-Slides-Worksheets-18969799",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/7th-Grade-Scale-Drawings-Teaching-Slides-Scale-Factors-Area-7GA1-18899639",
+      "nativePreviewRoute": "/Preview/7th-Grade-Scale-Drawings-Teaching-Slides-Scale-Factors-Area-7-G-A-1-18899639",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "ee0eb7e6ccbd881c70e5bfd10efbbdf283bc6481fe550d640ea9e78d625ea509",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo7thGradeScaleDrawingsTeachingSlidesScaleFactorsArea7GA118899639.pdf",
+      "sha256": "ee0eb7e6ccbd881c70e5bfd10efbbdf283bc6481fe550d640ea9e78d625ea509",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 70
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18899639/preview-02.webp",
+        "alt": "Included resource: 7.G.A.1 teaching slides preview: Worked example: find actual distance using a scale",
+        "caption": "Included resource: Worked example: find actual distance using a scale",
+        "width": 1200,
+        "height": 928,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18899639/preview-06.webp",
+        "alt": "Included resource: 7.G.A.1 teaching slides preview: Visual model: scale area in two directions",
+        "caption": "Included resource: Visual model: scale area in two directions",
+        "width": 1200,
+        "height": 928,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/18899639/preview-08.webp",
+        "alt": "Included resource: 7.G.A.1 teaching slides preview: Worked example: redraw a shape at a new scale",
+        "caption": "Included resource: Worked example: redraw a shape at a new scale",
+        "width": 1200,
+        "height": 928,
+        "sourcePage": 8
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 495,
+      "pages": 616
+    }
   },
   {
     "id": "tpt-18984185",
@@ -106322,7 +108861,56 @@
     ],
     "listingConfirmedAt": "2026-12-27",
     "tptObservedAt": "2026-12-27",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18983582",
+      "productId": "18983545",
+      "title": "8th Grade Systems of Linear Equations Teaching Slides | 8.EE.C.8",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Systems-of-Equations-Bundle-Slides-Worksheets-8EEC8-18983582",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Systems-of-Linear-Equations-Teaching-Slides-8EEC8-18983545",
+      "nativePreviewRoute": "/Preview/8th-Grade-Systems-of-Linear-Equations-Teaching-Slides-8-EE-C-8-18983545",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "047bb458d715b734b3bfa00e259294efe203cbed4495725716d42f95b1833ea4",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo8thGradeSystemsofLinearEquationsTeachingSlides8EEC818983545.pdf",
+      "sha256": "047bb458d715b734b3bfa00e259294efe203cbed4495725716d42f95b1833ea4",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 95
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18983545/preview-03.webp",
+        "alt": "Included resource: 8.EE.C.8 teaching slides preview: Worked model: estimate the intersection of two lines",
+        "caption": "Included resource: Worked model: estimate the intersection of two lines",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18983545/preview-04.webp",
+        "alt": "Included resource: 8.EE.C.8 teaching slides preview: Worked model: substitute an isolated expression",
+        "caption": "Included resource: Worked model: substitute an isolated expression",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18983545/preview-05.webp",
+        "alt": "Included resource: 8.EE.C.8 teaching slides preview: Worked model: scale and subtract an equation",
+        "caption": "Included resource: Worked model: scale and subtract an equation",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 95,
+      "pages": 101
+    }
   },
   {
     "id": "tpt-18983545",
@@ -106426,7 +109014,56 @@
     ],
     "listingConfirmedAt": "2026-12-27",
     "tptObservedAt": "2026-12-27",
-    "packCount": 2
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "18983440",
+      "productId": "18983329",
+      "title": "8th Grade Solving Linear Equations Slides | One Variable | 8.EE.C.7",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Solving-Linear-Equations-Bundle-Slides-Worksheets-8EEC7-18983440",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/8th-Grade-Solving-Linear-Equations-Slides-One-Variable-8EEC7-18983329",
+      "nativePreviewRoute": "/Preview/8th-Grade-Solving-Linear-Equations-Slides-One-Variable-8-EE-C-7-18983329",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "e325aabd2476abc16fb53a36a5dc86362af06b8666cee4a574bdc36f600b4508",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo8thGradeSolvingLinearEquationsSlidesOneVariable8EEC718983329.pdf",
+      "sha256": "e325aabd2476abc16fb53a36a5dc86362af06b8666cee4a574bdc36f600b4508",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 115
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18983329/preview-03.webp",
+        "alt": "Included resource: 8.EE.C.7 teaching slides preview: Worked model: balance an equation with packets and units",
+        "caption": "Included resource: Worked model: balance an equation with packets and units",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18983329/preview-05.webp",
+        "alt": "Included resource: 8.EE.C.7 teaching slides preview: Worked model: clear fractions term by term",
+        "caption": "Included resource: Worked model: clear fractions term by term",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18983329/preview-06.webp",
+        "alt": "Included resource: 8.EE.C.7 teaching slides preview: Worked model: solve after scaling decimal coefficients",
+        "caption": "Included resource: Worked model: solve after scaling decimal coefficients",
+        "width": 1200,
+        "height": 862,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 115,
+      "pages": 71
+    }
   },
   {
     "id": "tpt-18983337",
@@ -113873,6 +116510,391 @@
     "verifiedListingFacts": {
       "slides": 95,
       "pages": 29
+    }
+  },
+  {
+    "id": "tpt-19039424",
+    "title": "2nd Grade Heating and Cooling Changes Slides | NGSS 2-PS1-4",
+    "url": "/products/tpt-19039424/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Heating-and-Cooling-Changes-Slides-NGSS-2-PS1-4-19039424",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Heating-and-Cooling-Changes-Slides-NGSS-2-PS1-4-19039424-1798610811/original-19039424-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-PS1-4"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Use 95 teaching slides to compare reversible and irreversible changes caused by heating or cooling and explain observations.",
+    "seoTitle": "Grade 2 Heating and Cooling Changes Slides | 2-PS1-4 | SkillrHub",
+    "metaDescription": "Use 95 teaching slides to compare reversible and irreversible changes caused by heating or cooling and explain observations.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "and",
+      "changes",
+      "cooling",
+      "heating"
+    ],
+    "listingConfirmedAt": "2026-12-30",
+    "tptObservedAt": "2026-12-30",
+    "previewSource": {
+      "fileName": "demo2ndGradeHeatingandCoolingChangesSlidesNGSS2PS1419039424.pdf",
+      "sha256": "c7319bfd5408520af012282dada2215fbcff7c1668f15df39be4b831d293391f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 95
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19039424/preview-02.webp",
+        "alt": "2-PS1-4 teaching slides preview: Worked model: identify a change after warming",
+        "caption": "Worked model: identify a change after warming",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19039424/preview-03.webp",
+        "alt": "2-PS1-4 teaching slides preview: Guided practice: choose a way to make water freeze",
+        "caption": "Guided practice: choose a way to make water freeze",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19039424/preview-08.webp",
+        "alt": "2-PS1-4 teaching slides preview: Teacher-guided water investigation: prepare and observe safely",
+        "caption": "Teacher-guided water investigation: prepare and observe safely",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 8
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 95
+    }
+  },
+  {
+    "id": "tpt-19039584",
+    "title": "2nd Grade Heating and Cooling Changes Worksheets | 2-PS1-4",
+    "url": "/products/tpt-19039584/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Heating-and-Cooling-Changes-Worksheets-2-PS1-4-19039584",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Heating-and-Cooling-Changes-Worksheets-2-PS1-4-19039584-1798609030/original-19039584-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-PS1-4"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Use 47 printable pages to observe changes caused by heating or cooling, investigate water and support claims with evidence.",
+    "seoTitle": "Grade 2 Heating and Cooling Changes Worksheets | 2-PS1-4 | SkillrHub",
+    "metaDescription": "Use 47 printable pages to observe changes caused by heating or cooling, investigate water and support claims with evidence.",
+    "resourceType": "worksheet",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable worksheets",
+    "topics": [
+      "and",
+      "changes",
+      "cooling",
+      "heating"
+    ],
+    "listingConfirmedAt": "2026-12-30",
+    "tptObservedAt": "2026-12-30",
+    "previewSource": {
+      "fileName": "demo2ndGradeHeatingandCoolingChangesWorksheets2PS1419039584.pdf",
+      "sha256": "343c4f85995671d448f634368959a53fcef8ebbc89a13ea81afe6d17e86e8d67",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 47
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19039584/preview-04.webp",
+        "alt": "2-PS1-4 resource preview: Model and try: observe changes from warming and cooling",
+        "caption": "Model and try: observe changes from warming and cooling",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/19039584/preview-05.webp",
+        "alt": "2-PS1-4 resource preview: Practice: use picture clues to make a claim",
+        "caption": "Practice: use picture clues to make a claim",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/19039584/preview-06.webp",
+        "alt": "2-PS1-4 resource preview: Investigation: follow the same water sample",
+        "caption": "Investigation: follow the same water sample",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 47
+    }
+  },
+  {
+    "id": "tpt-19039686",
+    "title": "2nd Grade Heating and Cooling Changes Bundle | Slides + Worksheets | 2-PS1-4",
+    "url": "/products/tpt-19039686/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Heating-and-Cooling-Changes-Bundle-Slides-Worksheets-2-PS1-4-19039686",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Heating-and-Cooling-Changes-Bundle-Slides-Worksheets-2-PS1-4-19039686-1798610820/original-19039686-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-PS1-4"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Pair 95 teaching slides and 47 printable pages to observe reversible and irreversible changes and explain evidence.",
+    "seoTitle": "Grade 2 Heating and Cooling Changes Bundle | 2-PS1-4 | SkillrHub",
+    "metaDescription": "Pair 95 teaching slides and 47 printable pages to observe reversible and irreversible changes and explain evidence.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "and",
+      "changes",
+      "cooling",
+      "heating"
+    ],
+    "listingConfirmedAt": "2026-12-30",
+    "tptObservedAt": "2026-12-30",
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "19039686",
+      "productId": "19039424",
+      "title": "2nd Grade Heating and Cooling Changes Slides | NGSS 2-PS1-4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Heating-and-Cooling-Changes-Bundle-Slides-Worksheets-2-PS1-4-19039686",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Heating-and-Cooling-Changes-Slides-NGSS-2-PS1-4-19039424",
+      "nativePreviewRoute": "/Preview/2nd-Grade-Heating-and-Cooling-Changes-Slides-NGSS-2-PS1-4-19039424",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "c7319bfd5408520af012282dada2215fbcff7c1668f15df39be4b831d293391f",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo2ndGradeHeatingandCoolingChangesSlidesNGSS2PS1419039424.pdf",
+      "sha256": "c7319bfd5408520af012282dada2215fbcff7c1668f15df39be4b831d293391f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 95
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19039424/preview-02.webp",
+        "alt": "Included resource: 2-PS1-4 teaching slides preview: Worked model: identify a change after warming",
+        "caption": "Included resource: Worked model: identify a change after warming",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19039424/preview-03.webp",
+        "alt": "Included resource: 2-PS1-4 teaching slides preview: Guided practice: choose a way to make water freeze",
+        "caption": "Included resource: Guided practice: choose a way to make water freeze",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19039424/preview-08.webp",
+        "alt": "Included resource: 2-PS1-4 teaching slides preview: Teacher-guided water investigation: prepare and observe safely",
+        "caption": "Included resource: Teacher-guided water investigation: prepare and observe safely",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 8
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 95,
+      "pages": 47
+    }
+  },
+  {
+    "id": "tpt-19039503",
+    "title": "9th Grade Equations and Their Graphs Slides | HSA-REI.D.10",
+    "url": "/products/tpt-19039503/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-and-Their-Graphs-Slides-HSA-REID10-19039503",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-and-Their-Graphs-Slides-HSA-REI-D-10-19039503-1798608539/original-19039503-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSA.REI.D.10"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Use 76 teaching slides to check ordered pairs, plot solutions, and interpret graphs as solution sets.",
+    "seoTitle": "Grade 9 Equations and Their Graphs Slides | HSA-REI.D.10 | SkillrHub",
+    "metaDescription": "Use 76 teaching slides to check ordered pairs, plot solutions, and interpret graphs as solution sets.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "and",
+      "equations",
+      "graphs",
+      "hsa",
+      "rei",
+      "their"
+    ],
+    "listingConfirmedAt": "2026-12-30",
+    "tptObservedAt": "2026-12-30",
+    "previewSource": {
+      "fileName": "demo9thGradeEquationsandTheirGraphsSlidesHSAREID1019039503.pdf",
+      "sha256": "e4fbb73e311949e8fd8ab3007efe97560e73e000141182049edabdbab28ce4b6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 76
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19039503/preview-03.webp",
+        "alt": "HSA.REI.D.10 teaching slides preview: Worked example: check an ordered pair by substitution",
+        "caption": "Worked example: check an ordered pair by substitution",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19039503/preview-04.webp",
+        "alt": "HSA.REI.D.10 teaching slides preview: Worked example: build a parabola from exact points",
+        "caption": "Worked example: build a parabola from exact points",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/19039503/preview-05.webp",
+        "alt": "HSA.REI.D.10 teaching slides preview: Worked model: read both solutions at a fixed x on a circle",
+        "caption": "Worked model: read both solutions at a fixed x on a circle",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 76
+    }
+  },
+  {
+    "id": "tpt-19039570",
+    "title": "9th Grade Equations & Graphs Bundle | Slides & Worksheets | HSA-REI.D.10",
+    "url": "/products/tpt-19039570/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-Graphs-Bundle-Slides-Worksheets-HSA-REID10-19039570",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-Graphs-Bundle-Slides-Worksheets-HSA-REI-D-10-19039570-1798608965/original-19039570-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSA.REI.D.10"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Pair 76 teaching slides and 125 printable pages to connect equations, tables and graphs and interpret solution sets.",
+    "seoTitle": "Grade 9 Equations and Their Graphs Bundle | HSA-REI.D.10 | SkillrHub",
+    "metaDescription": "Pair 76 teaching slides and 125 printable pages to connect equations, tables and graphs and interpret solution sets.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "and",
+      "equations",
+      "graphs",
+      "hsa",
+      "rei",
+      "their"
+    ],
+    "listingConfirmedAt": "2026-12-30",
+    "tptObservedAt": "2026-12-30",
+    "packCount": 2,
+    "bundlePreviewComponent": {
+      "bundleProductId": "19039570",
+      "productId": "19039503",
+      "title": "9th Grade Equations and Their Graphs Slides | HSA-REI.D.10",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-Graphs-Bundle-Slides-Worksheets-HSA-REID10-19039570",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-and-Their-Graphs-Slides-HSA-REID10-19039503",
+      "nativePreviewRoute": "/Preview/9th-Grade-Equations-and-Their-Graphs-Slides-HSA-REI-D-10-19039503",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "e4fbb73e311949e8fd8ab3007efe97560e73e000141182049edabdbab28ce4b6",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "demo9thGradeEquationsandTheirGraphsSlidesHSAREID1019039503.pdf",
+      "sha256": "e4fbb73e311949e8fd8ab3007efe97560e73e000141182049edabdbab28ce4b6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourceSlideCount": 76
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19039503/preview-03.webp",
+        "alt": "Included resource: HSA.REI.D.10 teaching slides preview: Worked example: check an ordered pair by substitution",
+        "caption": "Included resource: Worked example: check an ordered pair by substitution",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19039503/preview-04.webp",
+        "alt": "Included resource: HSA.REI.D.10 teaching slides preview: Worked example: build a parabola from exact points",
+        "caption": "Included resource: Worked example: build a parabola from exact points",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/19039503/preview-05.webp",
+        "alt": "Included resource: HSA.REI.D.10 teaching slides preview: Worked model: read both solutions at a fixed x on a circle",
+        "caption": "Included resource: Worked model: read both solutions at a fixed x on a circle",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 76,
+      "pages": 125
     }
   }
 ]
