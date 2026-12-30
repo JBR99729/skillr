@@ -61255,6 +61255,2792 @@
         "sourceSha256": "52fc664164da5b6c7e46a178ca128314d135b86913f625e5b91d1b5add70e4a8",
         "verifiedAt": "2026-12-31"
       }
+    },
+    {
+      "productId": "18623489",
+      "code": "3.MD.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo3rdGradeTellingTimeElapsedTimeSlides3MDA118623489.pdf",
+        "sha256": "d7ea4f5c0b9236f3fc5dab63fe08c1da31f1d28df69a922aa2ad8c2d1d1ac54b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 98
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18623489/preview-02.webp",
+          "alt": "3.MD.A.1 teaching slides preview: Teaching example: Read and write time to the minute",
+          "caption": "Teaching example: Read and write time to the minute",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18623489/preview-03.webp",
+          "alt": "3.MD.A.1 teaching slides preview: Teaching example: Measure elapsed minutes",
+          "caption": "Teaching example: Measure elapsed minutes",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18623489/preview-04.webp",
+          "alt": "3.MD.A.1 teaching slides preview: Teaching example: Find a start or end time",
+          "caption": "Teaching example: Find a start or end time",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18623489/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18623049",
+      "code": "3.NBT.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo3rdGradeMultiplybyMultiplesof10Slides3NBTA318623049.pdf",
+        "sha256": "803b9c66d8ff59782759798cc924e99866b83cd1e8541f42f41bfe1e8eb5df12",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 98
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18623049/preview-02.webp",
+          "alt": "3.NBT.A.3 teaching slides preview: Teaching example: Model and count tens",
+          "caption": "Teaching example: Model and count tens",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18623049/preview-03.webp",
+          "alt": "3.NBT.A.3 teaching slides preview: Teaching example: Use facts and properties",
+          "caption": "Teaching example: Use facts and properties",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18623049/preview-04.webp",
+          "alt": "3.NBT.A.3 teaching slides preview: Teaching example: Apply and explain multiplication by tens",
+          "caption": "Teaching example: Apply and explain multiplication by tens",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18623049/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18622302",
+      "code": "3.NBT.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo3rdGradeAddandSubtractWithin1000Slides3NBTA218622302.pdf",
+        "sha256": "8286e99e850f78e10ffe1dee7a6fda4fadb80e9cb7e38edb68065ab531953d66",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 93
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18622302/preview-02.webp",
+          "alt": "3.NBT.A.2 teaching slides preview: Teaching example: Add within 1,000",
+          "caption": "Teaching example: Add within 1,000",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18622302/preview-03.webp",
+          "alt": "3.NBT.A.2 teaching slides preview: Teaching example: Subtract within 1,000",
+          "caption": "Teaching example: Subtract within 1,000",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18622302/preview-04.webp",
+          "alt": "3.NBT.A.2 teaching slides preview: Teaching example: Choose and explain a calculation method",
+          "caption": "Teaching example: Choose and explain a calculation method",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18622302/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18621461",
+      "code": "3.NBT.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo3rdGradeRoundingtotheNearest10and100Slides3NBTA118621461.pdf",
+        "sha256": "930d0030459ac8471290fde095723d0955abf9045516872d1fd76d12d7495eba",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 97
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18621461/preview-02.webp",
+          "alt": "3.NBT.A.1 teaching slides preview: Teaching example: Round to the nearest ten",
+          "caption": "Teaching example: Round to the nearest ten",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18621461/preview-03.webp",
+          "alt": "3.NBT.A.1 teaching slides preview: Teaching example: Round to the nearest hundred",
+          "caption": "Teaching example: Round to the nearest hundred",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18621461/preview-04.webp",
+          "alt": "3.NBT.A.1 teaching slides preview: Teaching example: Explain and check rounding",
+          "caption": "Teaching example: Explain and check rounding",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18621461/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18620929",
+      "code": "3.OA.D.9",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo3rdGradeArithmeticPatternsSlidesAdditionMultiplication3OAD918620929.pdf",
+        "sha256": "420e76696001f01445cbaad624e3c205515a580e8492f8c6b90d8b7a16742034",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18620929/preview-02.webp",
+          "alt": "3.OA.D.9 teaching slides preview: Teaching example: Explore addition-table patterns",
+          "caption": "Teaching example: Explore addition-table patterns",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18620929/preview-03.webp",
+          "alt": "3.OA.D.9 teaching slides preview: Teaching example: Explore multiplication-table patterns",
+          "caption": "Teaching example: Explore multiplication-table patterns",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18620929/preview-04.webp",
+          "alt": "3.OA.D.9 teaching slides preview: Teaching example: Explain, test and create rules",
+          "caption": "Teaching example: Explain, test and create rules",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18620929/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18620315",
+      "code": "3.OA.D.8",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo3rdGradeTwoStepWordProblemsSlides3OAD818620315.pdf",
+        "sha256": "780559f43d7df42f51736c3859fcb80168dec10b92e688d9771b37e9b21ccf4b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 99
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18620315/preview-02.webp",
+          "alt": "3.OA.D.8 teaching slides preview: Teaching example: Plan two-step additive stories",
+          "caption": "Teaching example: Plan two-step additive stories",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18620315/preview-03.webp",
+          "alt": "3.OA.D.8 teaching slides preview: Teaching example: Connect equal groups and sharing",
+          "caption": "Teaching example: Connect equal groups and sharing",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18620315/preview-04.webp",
+          "alt": "3.OA.D.8 teaching slides preview: Teaching example: Represent and check answers",
+          "caption": "Teaching example: Represent and check answers",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18620315/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18619946",
+      "code": "3.OA.C.7",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo3rdGradeMultiplicationDivisionSlidesWithin1003OAC718619946.pdf",
+        "sha256": "d7696ea106451725708b04acff1626c7065bdefac52d5a62676d6a0462d7bb35",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 98
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18619946/preview-02.webp",
+          "alt": "3.OA.C.7 teaching slides preview: Teaching example: Build multiplication facts",
+          "caption": "Teaching example: Build multiplication facts",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18619946/preview-03.webp",
+          "alt": "3.OA.C.7 teaching slides preview: Teaching example: Use efficient division strategies",
+          "caption": "Teaching example: Use efficient division strategies",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18619946/preview-04.webp",
+          "alt": "3.OA.C.7 teaching slides preview: Teaching example: Recall, choose and check facts",
+          "caption": "Teaching example: Recall, choose and check facts",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18619946/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18619160",
+      "code": "3.OA.B.6",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo3rdGradeDivisionSlidesFindtheMissingFactor3OAB618619160.pdf",
+        "sha256": "437c17a9c6e458cd6edcf4366479cb3a6085489e9b41c0da544bf28f25ee7211",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 118
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18619160/preview-02.webp",
+          "alt": "3.OA.B.6 teaching slides preview: Teaching example: Model the missing factor",
+          "caption": "Teaching example: Model the missing factor",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18619160/preview-03.webp",
+          "alt": "3.OA.B.6 teaching slides preview: Teaching example: Use multiplication to divide",
+          "caption": "Teaching example: Use multiplication to divide",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18619160/preview-04.webp",
+          "alt": "3.OA.B.6 teaching slides preview: Teaching example: Reason about and apply division",
+          "caption": "Teaching example: Reason about and apply division",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18619160/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18609718",
+      "code": "3.OA.B.5",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo3rdGradeMultiplicationDivisionPropertiesSlides3OAB518609718.pdf",
+        "sha256": "7368115a7a2c3c3901f050f0c0cb33479b17dde21794f97fee2bb848855ad5f3",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 97
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18609718/preview-02.webp",
+          "alt": "3.OA.B.5 teaching slides preview: Teaching example: Turn factors",
+          "caption": "Teaching example: Turn factors",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18609718/preview-03.webp",
+          "alt": "3.OA.B.5 teaching slides preview: Teaching example: Regroup three factors",
+          "caption": "Teaching example: Regroup three factors",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18609718/preview-04.webp",
+          "alt": "3.OA.B.5 teaching slides preview: Teaching example: Split and join products",
+          "caption": "Teaching example: Split and join products",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18609718/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18609183",
+      "code": "3.OA.A.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo3rdGradeMissingNumberSlidesMultiplicationDivision3OAA418609183.pdf",
+        "sha256": "e3ca82ae7ea05cd757248d7948cb13cdb6f406cf4c28b56f894eb0533223a5eb",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 109
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18609183/preview-02.webp",
+          "alt": "3.OA.A.4 teaching slides preview: Teaching example: Find multiplication unknowns",
+          "caption": "Teaching example: Find multiplication unknowns",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18609183/preview-03.webp",
+          "alt": "3.OA.A.4 teaching slides preview: Teaching example: Find division unknowns",
+          "caption": "Teaching example: Find division unknowns",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18609183/preview-04.webp",
+          "alt": "3.OA.A.4 teaching slides preview: Teaching example: Read, check and repair equations",
+          "caption": "Teaching example: Read, check and repair equations",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18609183/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18597089",
+      "code": "3.OA.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo3rdGradeMultiplicationDivisionWordProblemSlides3OAA318597089.pdf",
+        "sha256": "e4a5c8b1aa9ef604ef3e04724724bf0608986a986b0856004640a90a379155cf",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 136
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18597089/preview-02.webp",
+          "alt": "3.OA.A.3 teaching slides preview: Teaching example: Solve equal-group problems",
+          "caption": "Teaching example: Solve equal-group problems",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18597089/preview-03.webp",
+          "alt": "3.OA.A.3 teaching slides preview: Teaching example: Use arrays to solve problems",
+          "caption": "Teaching example: Use arrays to solve problems",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18597089/preview-04.webp",
+          "alt": "3.OA.A.3 teaching slides preview: Teaching example: Solve measurement problems",
+          "caption": "Teaching example: Solve measurement problems",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18597089/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18596631",
+      "code": "3.OA.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo3rdGradeDivisionSlidesEqualSharingGrouping3OAA218596631.pdf",
+        "sha256": "9ae2627412016713e813fa29d774dc281720f3f7d305d8bb7ef839ed108036a4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 104
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18596631/preview-02.webp",
+          "alt": "3.OA.A.2 teaching slides preview: Teaching example: Share equally",
+          "caption": "Teaching example: Share equally",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18596631/preview-03.webp",
+          "alt": "3.OA.A.2 teaching slides preview: Teaching example: Make groups of a given size",
+          "caption": "Teaching example: Make groups of a given size",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18596631/preview-04.webp",
+          "alt": "3.OA.A.2 teaching slides preview: Teaching example: Explain what the quotient counts",
+          "caption": "Teaching example: Explain what the quotient counts",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18596631/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18595972",
+      "code": "3.OA.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo3rdGradeMultiplicationSlidesEqualGroupsArrays3OAA118595972.pdf",
+        "sha256": "b330d99e45fc1543b03618d1a0389a8ad7736381c0aae0e5006d618d874a2cc8",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 109
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18595972/preview-02.webp",
+          "alt": "3.OA.A.1 teaching slides preview: Teaching example: Read equal groups",
+          "caption": "Teaching example: Read equal groups",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18595972/preview-03.webp",
+          "alt": "3.OA.A.1 teaching slides preview: Teaching example: Connect models and products",
+          "caption": "Teaching example: Connect models and products",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18595972/preview-04.webp",
+          "alt": "3.OA.A.1 teaching slides preview: Teaching example: Describe multiplication situations",
+          "caption": "Teaching example: Describe multiplication situations",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18595972/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18595812",
+      "code": "2.G.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeHalvesThirdsandFourthsSlidesEqualShares2GA318595812.pdf",
+        "sha256": "9d0e51068722c2a27bb065e4b247cc7d69c004c702f4c73a6301a1964f39eb09",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 104
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18595812/preview-02.webp",
+          "alt": "2.G.A.3 teaching slides preview: Teaching example: Recognize equal shares",
+          "caption": "Teaching example: Recognize equal shares",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18595812/preview-03.webp",
+          "alt": "2.G.A.3 teaching slides preview: Teaching example: Make equal shares",
+          "caption": "Teaching example: Make equal shares",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18595812/preview-04.webp",
+          "alt": "2.G.A.3 teaching slides preview: Teaching example: Name and compare shares",
+          "caption": "Teaching example: Name and compare shares",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18595812/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18595341",
+      "code": "2.G.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradePartitionRectanglesintoEqualSquaresSlides2GA218595341.pdf",
+        "sha256": "d51514a671c8f2b4827a06a568489914d587270879304d9fda6c0ca0e8fc31a7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 104
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18595341/preview-02.webp",
+          "alt": "2.G.A.2 teaching slides preview: Teaching example: Read rows and columns",
+          "caption": "Teaching example: Read rows and columns",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18595341/preview-03.webp",
+          "alt": "2.G.A.2 teaching slides preview: Teaching example: Partition into equal squares",
+          "caption": "Teaching example: Partition into equal squares",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18595341/preview-04.webp",
+          "alt": "2.G.A.2 teaching slides preview: Teaching example: Count and check totals",
+          "caption": "Teaching example: Count and check totals",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18595341/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18594864",
+      "code": "2.G.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeShapeAttributesCubesTeachingSlides2GA118594864.pdf",
+        "sha256": "0b9eae5080cf2f89e3cba30a7a8013afcf81895812cf0b385dc29a247632370e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 111
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18594864/preview-02.webp",
+          "alt": "2.G.A.1 teaching slides preview: Teaching example: Count and name polygons",
+          "caption": "Teaching example: Count and name polygons",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18594864/preview-03.webp",
+          "alt": "2.G.A.1 teaching slides preview: Teaching example: Draw and complete polygons",
+          "caption": "Teaching example: Draw and complete polygons",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18594864/preview-04.webp",
+          "alt": "2.G.A.1 teaching slides preview: Teaching example: Recognize and draw cubes",
+          "caption": "Teaching example: Recognize and draw cubes",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18594864/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18594621",
+      "code": "2.MD.D.10",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradePictureGraphsBarGraphsTeachingSlides2MDD1018594621.pdf",
+        "sha256": "d1ace08a1f094d004bcd986c6e98b917f51f0e93adb70335304142e1fb2e57c4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 106
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18594621/preview-02.webp",
+          "alt": "2.MD.D.10 teaching slides preview: Teaching example: Read and make picture graphs",
+          "caption": "Teaching example: Read and make picture graphs",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18594621/preview-03.webp",
+          "alt": "2.MD.D.10 teaching slides preview: Teaching example: Draw bar graphs",
+          "caption": "Teaching example: Draw bar graphs",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18594621/preview-04.webp",
+          "alt": "2.MD.D.10 teaching slides preview: Teaching example: Solve problems from bar graphs",
+          "caption": "Teaching example: Solve problems from bar graphs",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18594621/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18593711",
+      "code": "2.MD.C.8",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeMoneyWordProblemsTeachingSlides2MDC818593711.pdf",
+        "sha256": "c2ef651b1d7e0ec85761e8ac6a7a0fa2e3469bf74782df118165382bd6793a03",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 105
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18593711/preview-02.webp",
+          "alt": "2.MD.C.8 teaching slides preview: Teaching example: Count and trade money",
+          "caption": "Teaching example: Count and trade money",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18593711/preview-03.webp",
+          "alt": "2.MD.C.8 teaching slides preview: Teaching example: Combine and compare amounts",
+          "caption": "Teaching example: Combine and compare amounts",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18593711/preview-04.webp",
+          "alt": "2.MD.C.8 teaching slides preview: Teaching example: Find change and use a budget",
+          "caption": "Teaching example: Find change and use a budget",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18593711/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18592818",
+      "code": "2.MD.C.7",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeTellingTimeSlidesTotheNearest5Minutes2MDC718592818.pdf",
+        "sha256": "1f6399033b5b635ef5e925b835a2a4e09a7d393d4a7ce091e6156a8bcd06dbe2",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 99,
+        "resourceCountSource": "native-listing-description-and-preview-cover"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18592818/preview-02.webp",
+          "alt": "2.MD.C.7 teaching slides preview: Teaching example: Read analog clocks",
+          "caption": "Teaching example: Read analog clocks",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18592818/preview-03.webp",
+          "alt": "2.MD.C.7 teaching slides preview: Teaching example: Match and draw times",
+          "caption": "Teaching example: Match and draw times",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18592818/preview-04.webp",
+          "alt": "2.MD.C.7 teaching slides preview: Teaching example: Use a.m. and p.m.",
+          "caption": "Teaching example: Use a.m. and p.m.",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18592818/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18592359",
+      "code": "2.MD.B.6",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeNumberLineSlidesAddSubtractWithin1002MDB618592359.pdf",
+        "sha256": "b5d70731bf69f72158fb15c758fcd4d04e78000301e44637a1e52c60914228c9",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 111
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18592359/preview-02.webp",
+          "alt": "2.MD.B.6 teaching slides preview: Teaching example: Show lengths from zero",
+          "caption": "Teaching example: Show lengths from zero",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18592359/preview-03.webp",
+          "alt": "2.MD.B.6 teaching slides preview: Teaching example: Model sums with rightward jumps",
+          "caption": "Teaching example: Model sums with rightward jumps",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18592359/preview-04.webp",
+          "alt": "2.MD.B.6 teaching slides preview: Teaching example: Show differences two ways",
+          "caption": "Teaching example: Show differences two ways",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18592359/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18591390",
+      "code": "2.MD.B.5",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeLengthWordProblems96PowerPointSlides2MDB518591390.pdf",
+        "sha256": "b7f10d5d38f67c2e9f7d2fb3ad339d80e7310b710e4beec94dc8a8ecd7a3fd8a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 96
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18591390/preview-02.webp",
+          "alt": "2.MD.B.5 teaching slides preview: Teaching example: Join lengths and find totals",
+          "caption": "Teaching example: Join lengths and find totals",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18591390/preview-03.webp",
+          "alt": "2.MD.B.5 teaching slides preview: Teaching example: Find a missing length",
+          "caption": "Teaching example: Find a missing length",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18591390/preview-04.webp",
+          "alt": "2.MD.B.5 teaching slides preview: Teaching example: Compare and explain lengths",
+          "caption": "Teaching example: Compare and explain lengths",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18591390/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18590600",
+      "code": "2.MD.A.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeComparingLengthsMeasurementPowerPoint101Slides2MDA418590600.pdf",
+        "sha256": "a2ac99dc3db2f6621b701bc86ea5e79d9919f1be1ebbe40e9cab5dfeb75d00f6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 101
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18590600/preview-02.webp",
+          "alt": "2.MD.A.4 teaching slides preview: Teaching example: Measure and compare",
+          "caption": "Teaching example: Measure and compare",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18590600/preview-03.webp",
+          "alt": "2.MD.A.4 teaching slides preview: Teaching example: Find the difference",
+          "caption": "Teaching example: Find the difference",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18590600/preview-04.webp",
+          "alt": "2.MD.A.4 teaching slides preview: Teaching example: Check and explain length comparisons",
+          "caption": "Teaching example: Check and explain length comparisons",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18590600/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18565864",
+      "code": "2.MD.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeEstimatingLengthInchesFeetcmm105Slides2MDA318565864.pdf",
+        "sha256": "dd7294706c624ef0f1ca3f5140670c58e99342f53987879e4a2b190b3e0a7008",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 105
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18565864/preview-02.webp",
+          "alt": "2.MD.A.3 teaching slides preview: Teaching example: Choose a unit and a reference",
+          "caption": "Teaching example: Choose a unit and a reference",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18565864/preview-03.webp",
+          "alt": "2.MD.A.3 teaching slides preview: Teaching example: Use equal copies to estimate",
+          "caption": "Teaching example: Use equal copies to estimate",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18565864/preview-04.webp",
+          "alt": "2.MD.A.3 teaching slides preview: Teaching example: Estimate first, then check",
+          "caption": "Teaching example: Estimate first, then check",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18565864/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18565606",
+      "code": "2.MD.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeMeasuringLengthinInchesCentimeters92Slides2MDA218565606.pdf",
+        "sha256": "b87b8729a4216f1e41af3488922188cdb49b73129f77a5870f483c23fbab0a50",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 92,
+        "resourceCountSource": "native-listing-description-and-preview-cover"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18565606/preview-02.webp",
+          "alt": "2.MD.A.2 teaching slides preview: Teaching example: Read one length in two units",
+          "caption": "Teaching example: Read one length in two units",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18565606/preview-03.webp",
+          "alt": "2.MD.A.2 teaching slides preview: Teaching example: See how unit size changes the count",
+          "caption": "Teaching example: See how unit size changes the count",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18565606/preview-04.webp",
+          "alt": "2.MD.A.2 teaching slides preview: Teaching example: Measure and check",
+          "caption": "Teaching example: Measure and check",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18565606/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18551944",
+      "code": "2.MD.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeMeasuringLengthRulersMeasuringTools100Slides2MDA118551944.pdf",
+        "sha256": "bde72ae9029e9e7aa92616984c95a9d0607afcbe9f30f3e4a6ca6e9231726d8e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18551944/preview-02.webp",
+          "alt": "2.MD.A.1 teaching slides preview: Teaching example: Choose a tool that fits",
+          "caption": "Teaching example: Choose a tool that fits",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18551944/preview-03.webp",
+          "alt": "2.MD.A.1 teaching slides preview: Teaching example: Read the marks on a ruler",
+          "caption": "Teaching example: Read the marks on a ruler",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18551944/preview-04.webp",
+          "alt": "2.MD.A.1 teaching slides preview: Teaching example: Measure and check with a real tool",
+          "caption": "Teaching example: Measure and check with a real tool",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18551944/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18548551",
+      "code": "2.NBT.B.9",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeAdditionSubtractionStrategies80TeachingSlides2NBTB918548551.pdf",
+        "sha256": "5b7f082f492b3cdd36cce1fefe88d2a3e78f47abd956fad441c79de6022549f2",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 80
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18548551/preview-02.webp",
+          "alt": "2.NBT.B.9 teaching slides preview: Teaching example: Explain why a trade works",
+          "caption": "Teaching example: Explain why a trade works",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18548551/preview-03.webp",
+          "alt": "2.NBT.B.9 teaching slides preview: Teaching example: Find the difference by counting up",
+          "caption": "Teaching example: Find the difference by counting up",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18548551/preview-04.webp",
+          "alt": "2.NBT.B.9 teaching slides preview: Teaching example: Compare two addition strategies",
+          "caption": "Teaching example: Compare two addition strategies",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18548551/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18681161",
+      "code": "3.OA.B.5",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeMultiplicationDivisionPropertiesSlides3OAB518609718.pdf",
+        "sha256": "7368115a7a2c3c3901f050f0c0cb33479b17dde21794f97fee2bb848855ad5f3",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 97
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18609718/preview-02.webp",
+          "alt": "Included resource: 3.OA.B.5 teaching slides preview: Teaching example: Turn factors",
+          "caption": "Included resource: Teaching example: Turn factors",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18609718/preview-03.webp",
+          "alt": "Included resource: 3.OA.B.5 teaching slides preview: Teaching example: Regroup three factors",
+          "caption": "Included resource: Teaching example: Regroup three factors",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18609718/preview-04.webp",
+          "alt": "Included resource: 3.OA.B.5 teaching slides preview: Teaching example: Split and join products",
+          "caption": "Included resource: Teaching example: Split and join products",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18681161/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18681161",
+        "productId": "18609718",
+        "title": "3rd Grade Multiplication & Division Properties Slides | 3.OA.B.5",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Math-Term-2-Bundle-Multiplication-Division-Patterns-18681161",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Multiplication-Division-Properties-Slides-3OAB5-18609718",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Multiplication-Division-Properties-Slides-3-OA-B-5-18609718",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "7368115a7a2c3c3901f050f0c0cb33479b17dde21794f97fee2bb848855ad5f3",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18681151",
+      "code": "3.NBT.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeRoundingtotheNearest10and100Slides3NBTA118621461.pdf",
+        "sha256": "930d0030459ac8471290fde095723d0955abf9045516872d1fd76d12d7495eba",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 97
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18621461/preview-02.webp",
+          "alt": "Included resource: 3.NBT.A.1 teaching slides preview: Teaching example: Round to the nearest ten",
+          "caption": "Included resource: Teaching example: Round to the nearest ten",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18621461/preview-03.webp",
+          "alt": "Included resource: 3.NBT.A.1 teaching slides preview: Teaching example: Round to the nearest hundred",
+          "caption": "Included resource: Teaching example: Round to the nearest hundred",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18621461/preview-04.webp",
+          "alt": "Included resource: 3.NBT.A.1 teaching slides preview: Teaching example: Explain and check rounding",
+          "caption": "Included resource: Teaching example: Explain and check rounding",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18681151/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18681151",
+        "productId": "18621461",
+        "title": "3rd Grade Rounding to the Nearest 10 and 100 Slides | 3.NBT.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Math-Term-1-Bundle-Place-Value-Multiplication-Foundations-18681151",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Rounding-to-the-Nearest-10-and-100-Slides-3NBTA1-18621461",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Rounding-to-the-Nearest-10-and-100-Slides-3-NBT-A-1-18621461",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "930d0030459ac8471290fde095723d0955abf9045516872d1fd76d12d7495eba",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18623521",
+      "code": "3.MD.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeTellingTimeElapsedTimeSlides3MDA118623489.pdf",
+        "sha256": "d7ea4f5c0b9236f3fc5dab63fe08c1da31f1d28df69a922aa2ad8c2d1d1ac54b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 98
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18623489/preview-02.webp",
+          "alt": "Included resource: 3.MD.A.1 teaching slides preview: Teaching example: Read and write time to the minute",
+          "caption": "Included resource: Teaching example: Read and write time to the minute",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18623489/preview-03.webp",
+          "alt": "Included resource: 3.MD.A.1 teaching slides preview: Teaching example: Measure elapsed minutes",
+          "caption": "Included resource: Teaching example: Measure elapsed minutes",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18623489/preview-04.webp",
+          "alt": "Included resource: 3.MD.A.1 teaching slides preview: Teaching example: Find a start or end time",
+          "caption": "Included resource: Teaching example: Find a start or end time",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18623521/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18623521",
+        "productId": "18623489",
+        "title": "3rd Grade Telling Time & Elapsed Time Slides | 3.MD.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Telling-Time-Elapsed-Time-Bundle-3MDA1-18623521",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Telling-Time-Elapsed-Time-Slides-3MDA1-18623489",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Telling-Time-Elapsed-Time-Slides-3-MD-A-1-18623489",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "d7ea4f5c0b9236f3fc5dab63fe08c1da31f1d28df69a922aa2ad8c2d1d1ac54b",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18623096",
+      "code": "3.NBT.A.3",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeMultiplybyMultiplesof10Slides3NBTA318623049.pdf",
+        "sha256": "803b9c66d8ff59782759798cc924e99866b83cd1e8541f42f41bfe1e8eb5df12",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 98
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18623049/preview-02.webp",
+          "alt": "Included resource: 3.NBT.A.3 teaching slides preview: Teaching example: Model and count tens",
+          "caption": "Included resource: Teaching example: Model and count tens",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18623049/preview-03.webp",
+          "alt": "Included resource: 3.NBT.A.3 teaching slides preview: Teaching example: Use facts and properties",
+          "caption": "Included resource: Teaching example: Use facts and properties",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18623049/preview-04.webp",
+          "alt": "Included resource: 3.NBT.A.3 teaching slides preview: Teaching example: Apply and explain multiplication by tens",
+          "caption": "Included resource: Teaching example: Apply and explain multiplication by tens",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18623096/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18623096",
+        "productId": "18623049",
+        "title": "3rd Grade Multiply by Multiples of 10 Slides | 3.NBT.A.3",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Multiply-by-Multiples-of-10-Bundle-3NBTA3-18623096",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Multiply-by-Multiples-of-10-Slides-3NBTA3-18623049",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Multiply-by-Multiples-of-10-Slides-3-NBT-A-3-18623049",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "803b9c66d8ff59782759798cc924e99866b83cd1e8541f42f41bfe1e8eb5df12",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18622352",
+      "code": "3.NBT.A.2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeAddandSubtractWithin1000Slides3NBTA218622302.pdf",
+        "sha256": "8286e99e850f78e10ffe1dee7a6fda4fadb80e9cb7e38edb68065ab531953d66",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 93
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18622302/preview-02.webp",
+          "alt": "Included resource: 3.NBT.A.2 teaching slides preview: Teaching example: Add within 1,000",
+          "caption": "Included resource: Teaching example: Add within 1,000",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18622302/preview-03.webp",
+          "alt": "Included resource: 3.NBT.A.2 teaching slides preview: Teaching example: Subtract within 1,000",
+          "caption": "Included resource: Teaching example: Subtract within 1,000",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18622302/preview-04.webp",
+          "alt": "Included resource: 3.NBT.A.2 teaching slides preview: Teaching example: Choose and explain a calculation method",
+          "caption": "Included resource: Teaching example: Choose and explain a calculation method",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18622352/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18622352",
+        "productId": "18622302",
+        "title": "3rd Grade Add and Subtract Within 1,000 Slides | 3.NBT.A.2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Addition-Subtraction-Within-1000-Bundle-3NBTA2-18622352",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Add-and-Subtract-Within-1000-Slides-3NBTA2-18622302",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Add-and-Subtract-Within-1-000-Slides-3-NBT-A-2-18622302",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "8286e99e850f78e10ffe1dee7a6fda4fadb80e9cb7e38edb68065ab531953d66",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18621495",
+      "code": "3.NBT.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeRoundingtotheNearest10and100Slides3NBTA118621461.pdf",
+        "sha256": "930d0030459ac8471290fde095723d0955abf9045516872d1fd76d12d7495eba",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 97
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18621461/preview-02.webp",
+          "alt": "Included resource: 3.NBT.A.1 teaching slides preview: Teaching example: Round to the nearest ten",
+          "caption": "Included resource: Teaching example: Round to the nearest ten",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18621461/preview-03.webp",
+          "alt": "Included resource: 3.NBT.A.1 teaching slides preview: Teaching example: Round to the nearest hundred",
+          "caption": "Included resource: Teaching example: Round to the nearest hundred",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18621461/preview-04.webp",
+          "alt": "Included resource: 3.NBT.A.1 teaching slides preview: Teaching example: Explain and check rounding",
+          "caption": "Included resource: Teaching example: Explain and check rounding",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18621495/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18621495",
+        "productId": "18621461",
+        "title": "3rd Grade Rounding to the Nearest 10 and 100 Slides | 3.NBT.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Rounding-Bundle-Nearest-10-100-3NBTA1-18621495",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Rounding-to-the-Nearest-10-and-100-Slides-3NBTA1-18621461",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Rounding-to-the-Nearest-10-and-100-Slides-3-NBT-A-1-18621461",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "930d0030459ac8471290fde095723d0955abf9045516872d1fd76d12d7495eba",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18620988",
+      "code": "3.OA.D.9",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeArithmeticPatternsSlidesAdditionMultiplication3OAD918620929.pdf",
+        "sha256": "420e76696001f01445cbaad624e3c205515a580e8492f8c6b90d8b7a16742034",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18620929/preview-02.webp",
+          "alt": "Included resource: 3.OA.D.9 teaching slides preview: Teaching example: Explore addition-table patterns",
+          "caption": "Included resource: Teaching example: Explore addition-table patterns",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18620929/preview-03.webp",
+          "alt": "Included resource: 3.OA.D.9 teaching slides preview: Teaching example: Explore multiplication-table patterns",
+          "caption": "Included resource: Teaching example: Explore multiplication-table patterns",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18620929/preview-04.webp",
+          "alt": "Included resource: 3.OA.D.9 teaching slides preview: Teaching example: Explain, test and create rules",
+          "caption": "Included resource: Teaching example: Explain, test and create rules",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18620988/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18620988",
+        "productId": "18620929",
+        "title": "3rd Grade Arithmetic Patterns Slides | Addition & Multiplication | 3.OA.D.9",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Arithmetic-Patterns-Bundle-Addition-Multiplication-3OAD9-18620988",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Arithmetic-Patterns-Slides-Addition-Multiplication-3OAD9-18620929",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Arithmetic-Patterns-Slides-Addition-Multiplication-3-OA-D-9-18620929",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "420e76696001f01445cbaad624e3c205515a580e8492f8c6b90d8b7a16742034",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18620349",
+      "code": "3.OA.D.8",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeTwoStepWordProblemsSlides3OAD818620315.pdf",
+        "sha256": "780559f43d7df42f51736c3859fcb80168dec10b92e688d9771b37e9b21ccf4b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 99
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18620315/preview-02.webp",
+          "alt": "Included resource: 3.OA.D.8 teaching slides preview: Teaching example: Plan two-step additive stories",
+          "caption": "Included resource: Teaching example: Plan two-step additive stories",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18620315/preview-03.webp",
+          "alt": "Included resource: 3.OA.D.8 teaching slides preview: Teaching example: Connect equal groups and sharing",
+          "caption": "Included resource: Teaching example: Connect equal groups and sharing",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18620315/preview-04.webp",
+          "alt": "Included resource: 3.OA.D.8 teaching slides preview: Teaching example: Represent and check answers",
+          "caption": "Included resource: Teaching example: Represent and check answers",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18620349/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18620349",
+        "productId": "18620315",
+        "title": "3rd Grade Two-Step Word Problems Slides | 3.OA.D.8",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Two-Step-Word-Problems-Bundle-3OAD8-18620349",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Two-Step-Word-Problems-Slides-3OAD8-18620315",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Two-Step-Word-Problems-Slides-3-OA-D-8-18620315",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "780559f43d7df42f51736c3859fcb80168dec10b92e688d9771b37e9b21ccf4b",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18620002",
+      "code": "3.OA.C.7",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeMultiplicationDivisionSlidesWithin1003OAC718619946.pdf",
+        "sha256": "d7696ea106451725708b04acff1626c7065bdefac52d5a62676d6a0462d7bb35",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 98
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18619946/preview-02.webp",
+          "alt": "Included resource: 3.OA.C.7 teaching slides preview: Teaching example: Build multiplication facts",
+          "caption": "Included resource: Teaching example: Build multiplication facts",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18619946/preview-03.webp",
+          "alt": "Included resource: 3.OA.C.7 teaching slides preview: Teaching example: Use efficient division strategies",
+          "caption": "Included resource: Teaching example: Use efficient division strategies",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18619946/preview-04.webp",
+          "alt": "Included resource: 3.OA.C.7 teaching slides preview: Teaching example: Recall, choose and check facts",
+          "caption": "Included resource: Teaching example: Recall, choose and check facts",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18620002/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18620002",
+        "productId": "18619946",
+        "title": "3rd Grade Multiplication & Division Slides | Within 100 | 3.OA.C.7",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Multiplication-Division-Fluency-Bundle-3OAC7-18620002",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Multiplication-Division-Slides-Within-100-3OAC7-18619946",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Multiplication-Division-Slides-Within-100-3-OA-C-7-18619946",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "d7696ea106451725708b04acff1626c7065bdefac52d5a62676d6a0462d7bb35",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18619218",
+      "code": "3.OA.B.6",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeDivisionSlidesFindtheMissingFactor3OAB618619160.pdf",
+        "sha256": "437c17a9c6e458cd6edcf4366479cb3a6085489e9b41c0da544bf28f25ee7211",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 118
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18619160/preview-02.webp",
+          "alt": "Included resource: 3.OA.B.6 teaching slides preview: Teaching example: Model the missing factor",
+          "caption": "Included resource: Teaching example: Model the missing factor",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18619160/preview-03.webp",
+          "alt": "Included resource: 3.OA.B.6 teaching slides preview: Teaching example: Use multiplication to divide",
+          "caption": "Included resource: Teaching example: Use multiplication to divide",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18619160/preview-04.webp",
+          "alt": "Included resource: 3.OA.B.6 teaching slides preview: Teaching example: Reason about and apply division",
+          "caption": "Included resource: Teaching example: Reason about and apply division",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18619218/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18619218",
+        "productId": "18619160",
+        "title": "3rd Grade Division Slides | Find the Missing Factor | 3.OA.B.6",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Division-as-a-Missing-Factor-Bundle-Slides-Worksheets-3OAB6-18619218",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Division-Slides-Find-the-Missing-Factor-3OAB6-18619160",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Division-Slides-Find-the-Missing-Factor-3-OA-B-6-18619160",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "437c17a9c6e458cd6edcf4366479cb3a6085489e9b41c0da544bf28f25ee7211",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18609743",
+      "code": "3.OA.B.5",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeMultiplicationDivisionPropertiesSlides3OAB518609718.pdf",
+        "sha256": "7368115a7a2c3c3901f050f0c0cb33479b17dde21794f97fee2bb848855ad5f3",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 97
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18609718/preview-02.webp",
+          "alt": "Included resource: 3.OA.B.5 teaching slides preview: Teaching example: Turn factors",
+          "caption": "Included resource: Teaching example: Turn factors",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18609718/preview-03.webp",
+          "alt": "Included resource: 3.OA.B.5 teaching slides preview: Teaching example: Regroup three factors",
+          "caption": "Included resource: Teaching example: Regroup three factors",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18609718/preview-04.webp",
+          "alt": "Included resource: 3.OA.B.5 teaching slides preview: Teaching example: Split and join products",
+          "caption": "Included resource: Teaching example: Split and join products",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18609743/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18609743",
+        "productId": "18609718",
+        "title": "3rd Grade Multiplication & Division Properties Slides | 3.OA.B.5",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Multiplication-Properties-Division-Strategies-Bundle-3OAB5-18609743",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Multiplication-Division-Properties-Slides-3OAB5-18609718",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Multiplication-Division-Properties-Slides-3-OA-B-5-18609718",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "7368115a7a2c3c3901f050f0c0cb33479b17dde21794f97fee2bb848855ad5f3",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18609252",
+      "code": "3.OA.A.4",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeMissingNumberSlidesMultiplicationDivision3OAA418609183.pdf",
+        "sha256": "e3ca82ae7ea05cd757248d7948cb13cdb6f406cf4c28b56f894eb0533223a5eb",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 109
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18609183/preview-02.webp",
+          "alt": "Included resource: 3.OA.A.4 teaching slides preview: Teaching example: Find multiplication unknowns",
+          "caption": "Included resource: Teaching example: Find multiplication unknowns",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18609183/preview-03.webp",
+          "alt": "Included resource: 3.OA.A.4 teaching slides preview: Teaching example: Find division unknowns",
+          "caption": "Included resource: Teaching example: Find division unknowns",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18609183/preview-04.webp",
+          "alt": "Included resource: 3.OA.A.4 teaching slides preview: Teaching example: Read, check and repair equations",
+          "caption": "Included resource: Teaching example: Read, check and repair equations",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18609252/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18609252",
+        "productId": "18609183",
+        "title": "3rd Grade Missing Number Slides | Multiplication & Division | 3.OA.A.4",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Missing-Number-Bundle-Multiplication-Division-3OAA4-18609252",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Missing-Number-Slides-Multiplication-Division-3OAA4-18609183",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Missing-Number-Slides-Multiplication-Division-3-OA-A-4-18609183",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "e3ca82ae7ea05cd757248d7948cb13cdb6f406cf4c28b56f894eb0533223a5eb",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18597130",
+      "code": "3.OA.A.3",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeMultiplicationDivisionWordProblemSlides3OAA318597089.pdf",
+        "sha256": "e4a5c8b1aa9ef604ef3e04724724bf0608986a986b0856004640a90a379155cf",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 136
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18597089/preview-02.webp",
+          "alt": "Included resource: 3.OA.A.3 teaching slides preview: Teaching example: Solve equal-group problems",
+          "caption": "Included resource: Teaching example: Solve equal-group problems",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18597089/preview-03.webp",
+          "alt": "Included resource: 3.OA.A.3 teaching slides preview: Teaching example: Use arrays to solve problems",
+          "caption": "Included resource: Teaching example: Use arrays to solve problems",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18597089/preview-04.webp",
+          "alt": "Included resource: 3.OA.A.3 teaching slides preview: Teaching example: Solve measurement problems",
+          "caption": "Included resource: Teaching example: Solve measurement problems",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18597130/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18597130",
+        "productId": "18597089",
+        "title": "3rd Grade Multiplication & Division Word Problem Slides | 3.OA.A.3",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Multiplication-Division-Word-Problems-Bundle-3OAA3-18597130",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Multiplication-Division-Word-Problem-Slides-3OAA3-18597089",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Multiplication-Division-Word-Problem-Slides-3-OA-A-3-18597089",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "e4a5c8b1aa9ef604ef3e04724724bf0608986a986b0856004640a90a379155cf",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18596677",
+      "code": "3.OA.A.2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeDivisionSlidesEqualSharingGrouping3OAA218596631.pdf",
+        "sha256": "9ae2627412016713e813fa29d774dc281720f3f7d305d8bb7ef839ed108036a4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 104
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18596631/preview-02.webp",
+          "alt": "Included resource: 3.OA.A.2 teaching slides preview: Teaching example: Share equally",
+          "caption": "Included resource: Teaching example: Share equally",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18596631/preview-03.webp",
+          "alt": "Included resource: 3.OA.A.2 teaching slides preview: Teaching example: Make groups of a given size",
+          "caption": "Included resource: Teaching example: Make groups of a given size",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18596631/preview-04.webp",
+          "alt": "Included resource: 3.OA.A.2 teaching slides preview: Teaching example: Explain what the quotient counts",
+          "caption": "Included resource: Teaching example: Explain what the quotient counts",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18596677/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18596677",
+        "productId": "18596631",
+        "title": "3rd Grade Division Slides | Equal Sharing & Grouping | 3.OA.A.2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Division-Bundle-Equal-Sharing-Grouping-3OAA2-18596677",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Division-Slides-Equal-Sharing-Grouping-3OAA2-18596631",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Division-Slides-Equal-Sharing-Grouping-3-OA-A-2-18596631",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "9ae2627412016713e813fa29d774dc281720f3f7d305d8bb7ef839ed108036a4",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18595985",
+      "code": "3.OA.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo3rdGradeMultiplicationSlidesEqualGroupsArrays3OAA118595972.pdf",
+        "sha256": "b330d99e45fc1543b03618d1a0389a8ad7736381c0aae0e5006d618d874a2cc8",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 109
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18595972/preview-02.webp",
+          "alt": "Included resource: 3.OA.A.1 teaching slides preview: Teaching example: Read equal groups",
+          "caption": "Included resource: Teaching example: Read equal groups",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18595972/preview-03.webp",
+          "alt": "Included resource: 3.OA.A.1 teaching slides preview: Teaching example: Connect models and products",
+          "caption": "Included resource: Teaching example: Connect models and products",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18595972/preview-04.webp",
+          "alt": "Included resource: 3.OA.A.1 teaching slides preview: Teaching example: Describe multiplication situations",
+          "caption": "Included resource: Teaching example: Describe multiplication situations",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18595985/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18595985",
+        "productId": "18595972",
+        "title": "3rd Grade Multiplication Slides | Equal Groups & Arrays | 3.OA.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Multiplication-Bundle-Equal-Groups-Arrays-3OAA1-18595985",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Multiplication-Slides-Equal-Groups-Arrays-3OAA1-18595972",
+        "nativePreviewRoute": "/Preview/3rd-Grade-Multiplication-Slides-Equal-Groups-Arrays-3-OA-A-1-18595972",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "b330d99e45fc1543b03618d1a0389a8ad7736381c0aae0e5006d618d874a2cc8",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18595887",
+      "code": "2.G.A.2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradePartitionRectanglesintoEqualSquaresSlides2GA218595341.pdf",
+        "sha256": "d51514a671c8f2b4827a06a568489914d587270879304d9fda6c0ca0e8fc31a7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 104
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18595341/preview-02.webp",
+          "alt": "Included resource: 2.G.A.2 teaching slides preview: Teaching example: Read rows and columns",
+          "caption": "Included resource: Teaching example: Read rows and columns",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18595341/preview-03.webp",
+          "alt": "Included resource: 2.G.A.2 teaching slides preview: Teaching example: Partition into equal squares",
+          "caption": "Included resource: Teaching example: Partition into equal squares",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18595341/preview-04.webp",
+          "alt": "Included resource: 2.G.A.2 teaching slides preview: Teaching example: Count and check totals",
+          "caption": "Included resource: Teaching example: Count and check totals",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18595887/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18595887",
+        "productId": "18595341",
+        "title": "2nd Grade Partition Rectangles into Equal Squares Slides | 2.G.A.2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Math-Term-4-Bundle-Time-Money-Data-Geometry-18595887",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Partition-Rectangles-into-Equal-Squares-Slides-2GA2-18595341",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Partition-Rectangles-into-Equal-Squares-Slides-2-G-A-2-18595341",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "d51514a671c8f2b4827a06a568489914d587270879304d9fda6c0ca0e8fc31a7",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18595866",
+      "code": "2.G.A.3",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeHalvesThirdsandFourthsSlidesEqualShares2GA318595812.pdf",
+        "sha256": "9d0e51068722c2a27bb065e4b247cc7d69c004c702f4c73a6301a1964f39eb09",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 104
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18595812/preview-02.webp",
+          "alt": "Included resource: 2.G.A.3 teaching slides preview: Teaching example: Recognize equal shares",
+          "caption": "Included resource: Teaching example: Recognize equal shares",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18595812/preview-03.webp",
+          "alt": "Included resource: 2.G.A.3 teaching slides preview: Teaching example: Make equal shares",
+          "caption": "Included resource: Teaching example: Make equal shares",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18595812/preview-04.webp",
+          "alt": "Included resource: 2.G.A.3 teaching slides preview: Teaching example: Name and compare shares",
+          "caption": "Included resource: Teaching example: Name and compare shares",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18595866/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18595866",
+        "productId": "18595812",
+        "title": "2nd Grade Halves, Thirds, and Fourths Slides | Equal Shares | 2.G.A.3",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Halves-Thirds-Fourths-Bundle-2GA3-18595866",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Halves-Thirds-and-Fourths-Slides-Equal-Shares-2GA3-18595812",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Halves-Thirds-and-Fourths-Slides-Equal-Shares-2-G-A-3-18595812",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "9d0e51068722c2a27bb065e4b247cc7d69c004c702f4c73a6301a1964f39eb09",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18595378",
+      "code": "2.MD.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeMeasuringLengthRulersMeasuringTools100Slides2MDA118551944.pdf",
+        "sha256": "bde72ae9029e9e7aa92616984c95a9d0607afcbe9f30f3e4a6ca6e9231726d8e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18551944/preview-02.webp",
+          "alt": "Included resource: 2.MD.A.1 teaching slides preview: Teaching example: Choose a tool that fits",
+          "caption": "Included resource: Teaching example: Choose a tool that fits",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18551944/preview-03.webp",
+          "alt": "Included resource: 2.MD.A.1 teaching slides preview: Teaching example: Read the marks on a ruler",
+          "caption": "Included resource: Teaching example: Read the marks on a ruler",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18551944/preview-04.webp",
+          "alt": "Included resource: 2.MD.A.1 teaching slides preview: Teaching example: Measure and check with a real tool",
+          "caption": "Included resource: Teaching example: Measure and check with a real tool",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18595378/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18595378",
+        "productId": "18551944",
+        "title": "2nd Grade Measuring Length Slides | Rulers & Measuring Tools | 2.MD.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Math-Term-3-Bundle-Length-Measurement-Number-Lines-18595378",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Measuring-Length-Slides-Rulers-Measuring-Tools-2MDA1-18551944",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Measuring-Length-Rulers-Measuring-Tools-100-Slides-2-MD-A-1-18551944",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "bde72ae9029e9e7aa92616984c95a9d0607afcbe9f30f3e4a6ca6e9231726d8e",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18595377",
+      "code": "2.G.A.2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradePartitionRectanglesintoEqualSquaresSlides2GA218595341.pdf",
+        "sha256": "d51514a671c8f2b4827a06a568489914d587270879304d9fda6c0ca0e8fc31a7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 104
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18595341/preview-02.webp",
+          "alt": "Included resource: 2.G.A.2 teaching slides preview: Teaching example: Read rows and columns",
+          "caption": "Included resource: Teaching example: Read rows and columns",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18595341/preview-03.webp",
+          "alt": "Included resource: 2.G.A.2 teaching slides preview: Teaching example: Partition into equal squares",
+          "caption": "Included resource: Teaching example: Partition into equal squares",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18595341/preview-04.webp",
+          "alt": "Included resource: 2.G.A.2 teaching slides preview: Teaching example: Count and check totals",
+          "caption": "Included resource: Teaching example: Count and check totals",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18595377/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18595377",
+        "productId": "18595341",
+        "title": "2nd Grade Partition Rectangles into Equal Squares Slides | 2.G.A.2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Partitioning-Rectangles-Bundle-Slides-Worksheets-2GA2-18595377",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Partition-Rectangles-into-Equal-Squares-Slides-2GA2-18595341",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Partition-Rectangles-into-Equal-Squares-Slides-2-G-A-2-18595341",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "d51514a671c8f2b4827a06a568489914d587270879304d9fda6c0ca0e8fc31a7",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18594910",
+      "code": "2.G.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeShapeAttributesCubesTeachingSlides2GA118594864.pdf",
+        "sha256": "0b9eae5080cf2f89e3cba30a7a8013afcf81895812cf0b385dc29a247632370e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 111
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18594864/preview-02.webp",
+          "alt": "Included resource: 2.G.A.1 teaching slides preview: Teaching example: Count and name polygons",
+          "caption": "Included resource: Teaching example: Count and name polygons",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18594864/preview-03.webp",
+          "alt": "Included resource: 2.G.A.1 teaching slides preview: Teaching example: Draw and complete polygons",
+          "caption": "Included resource: Teaching example: Draw and complete polygons",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18594864/preview-04.webp",
+          "alt": "Included resource: 2.G.A.1 teaching slides preview: Teaching example: Recognize and draw cubes",
+          "caption": "Included resource: Teaching example: Recognize and draw cubes",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18594910/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18594910",
+        "productId": "18594864",
+        "title": "2nd Grade Shape Attributes & Cubes Teaching Slides | 2.G.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Shape-Attributes-Cubes-Bundle-Slides-Worksheets-2GA1-18594910",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Shape-Attributes-Cubes-Teaching-Slides-2GA1-18594864",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Shape-Attributes-Cubes-Teaching-Slides-2-G-A-1-18594864",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "0b9eae5080cf2f89e3cba30a7a8013afcf81895812cf0b385dc29a247632370e",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18594642",
+      "code": "2.MD.D.10",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradePictureGraphsBarGraphsTeachingSlides2MDD1018594621.pdf",
+        "sha256": "d1ace08a1f094d004bcd986c6e98b917f51f0e93adb70335304142e1fb2e57c4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 106
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18594621/preview-02.webp",
+          "alt": "Included resource: 2.MD.D.10 teaching slides preview: Teaching example: Read and make picture graphs",
+          "caption": "Included resource: Teaching example: Read and make picture graphs",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18594621/preview-03.webp",
+          "alt": "Included resource: 2.MD.D.10 teaching slides preview: Teaching example: Draw bar graphs",
+          "caption": "Included resource: Teaching example: Draw bar graphs",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18594621/preview-04.webp",
+          "alt": "Included resource: 2.MD.D.10 teaching slides preview: Teaching example: Solve problems from bar graphs",
+          "caption": "Included resource: Teaching example: Solve problems from bar graphs",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18594642/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18594642",
+        "productId": "18594621",
+        "title": "2nd Grade Picture Graphs & Bar Graphs Teaching Slides | 2.MD.D.10",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Picture-Bar-Graphs-Bundle-Slides-Worksheets-2MDD10-18594642",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Picture-Graphs-Bar-Graphs-Teaching-Slides-2MDD10-18594621",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Picture-Graphs-Bar-Graphs-Teaching-Slides-2-MD-D-10-18594621",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "d1ace08a1f094d004bcd986c6e98b917f51f0e93adb70335304142e1fb2e57c4",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18593858",
+      "code": "2.MD.C.8",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeMoneyWordProblemsTeachingSlides2MDC818593711.pdf",
+        "sha256": "c2ef651b1d7e0ec85761e8ac6a7a0fa2e3469bf74782df118165382bd6793a03",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 105
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18593711/preview-02.webp",
+          "alt": "Included resource: 2.MD.C.8 teaching slides preview: Teaching example: Count and trade money",
+          "caption": "Included resource: Teaching example: Count and trade money",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18593711/preview-03.webp",
+          "alt": "Included resource: 2.MD.C.8 teaching slides preview: Teaching example: Combine and compare amounts",
+          "caption": "Included resource: Teaching example: Combine and compare amounts",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18593711/preview-04.webp",
+          "alt": "Included resource: 2.MD.C.8 teaching slides preview: Teaching example: Find change and use a budget",
+          "caption": "Included resource: Teaching example: Find change and use a budget",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18593858/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18593858",
+        "productId": "18593711",
+        "title": "2nd Grade Money Word Problems Teaching Slides | 2.MD.C.8",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Money-Word-Problems-Bundle-Slides-Worksheets-2MDC8-18593858",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Money-Word-Problems-Teaching-Slides-2MDC8-18593711",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Money-Word-Problems-Teaching-Slides-2-MD-C-8-18593711",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "c2ef651b1d7e0ec85761e8ac6a7a0fa2e3469bf74782df118165382bd6793a03",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18592867",
+      "code": "2.MD.C.7",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeTellingTimeSlidesTotheNearest5Minutes2MDC718592818.pdf",
+        "sha256": "1f6399033b5b635ef5e925b835a2a4e09a7d393d4a7ce091e6156a8bcd06dbe2",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 99,
+        "resourceCountSource": "native-listing-description-and-preview-cover"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18592818/preview-02.webp",
+          "alt": "Included resource: 2.MD.C.7 teaching slides preview: Teaching example: Read analog clocks",
+          "caption": "Included resource: Teaching example: Read analog clocks",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18592818/preview-03.webp",
+          "alt": "Included resource: 2.MD.C.7 teaching slides preview: Teaching example: Match and draw times",
+          "caption": "Included resource: Teaching example: Match and draw times",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18592818/preview-04.webp",
+          "alt": "Included resource: 2.MD.C.7 teaching slides preview: Teaching example: Use a.m. and p.m.",
+          "caption": "Included resource: Teaching example: Use a.m. and p.m.",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18592867/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18592867",
+        "productId": "18592818",
+        "title": "2nd Grade Telling Time Slides | To the Nearest 5 Minutes | 2.MD.C.7",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Telling-Time-Bundle-Slides-Worksheets-2MDC7-18592867",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Telling-Time-Slides-To-the-Nearest-5-Minutes-2MDC7-18592818",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Telling-Time-Slides-To-the-Nearest-5-Minutes-2-MD-C-7-18592818",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "1f6399033b5b635ef5e925b835a2a4e09a7d393d4a7ce091e6156a8bcd06dbe2",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18592436",
+      "code": "2.MD.B.6",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeNumberLineSlidesAddSubtractWithin1002MDB618592359.pdf",
+        "sha256": "b5d70731bf69f72158fb15c758fcd4d04e78000301e44637a1e52c60914228c9",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 111
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18592359/preview-02.webp",
+          "alt": "Included resource: 2.MD.B.6 teaching slides preview: Teaching example: Show lengths from zero",
+          "caption": "Included resource: Teaching example: Show lengths from zero",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18592359/preview-03.webp",
+          "alt": "Included resource: 2.MD.B.6 teaching slides preview: Teaching example: Model sums with rightward jumps",
+          "caption": "Included resource: Teaching example: Model sums with rightward jumps",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18592359/preview-04.webp",
+          "alt": "Included resource: 2.MD.B.6 teaching slides preview: Teaching example: Show differences two ways",
+          "caption": "Included resource: Teaching example: Show differences two ways",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18592436/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18592436",
+        "productId": "18592359",
+        "title": "2nd Grade Number Line Slides | Add & Subtract Within 100 | 2.MD.B.6",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Number-Line-Bundle-Slides-Worksheets-2MDB6-18592436",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Number-Line-Slides-Add-Subtract-Within-100-2MDB6-18592359",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Number-Line-Slides-Add-Subtract-Within-100-2-MD-B-6-18592359",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "b5d70731bf69f72158fb15c758fcd4d04e78000301e44637a1e52c60914228c9",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18591539",
+      "code": "2.MD.B.5",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeLengthWordProblems96PowerPointSlides2MDB518591390.pdf",
+        "sha256": "b7f10d5d38f67c2e9f7d2fb3ad339d80e7310b710e4beec94dc8a8ecd7a3fd8a",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 96
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18591390/preview-02.webp",
+          "alt": "Included resource: 2.MD.B.5 teaching slides preview: Teaching example: Join lengths and find totals",
+          "caption": "Included resource: Teaching example: Join lengths and find totals",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18591390/preview-03.webp",
+          "alt": "Included resource: 2.MD.B.5 teaching slides preview: Teaching example: Find a missing length",
+          "caption": "Included resource: Teaching example: Find a missing length",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18591390/preview-04.webp",
+          "alt": "Included resource: 2.MD.B.5 teaching slides preview: Teaching example: Compare and explain lengths",
+          "caption": "Included resource: Teaching example: Compare and explain lengths",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18591539/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18591539",
+        "productId": "18591390",
+        "title": "2nd Grade Length Word Problems PowerPoint Slides | 2.MD.B.5",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Length-Word-Problems-Bundle-Slides-Worksheets-2MDB5-18591539",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Length-Word-Problems-PowerPoint-Slides-2MDB5-18591390",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Length-Word-Problems-96-PowerPoint-Slides-2-MD-B-5-18591390",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "b7f10d5d38f67c2e9f7d2fb3ad339d80e7310b710e4beec94dc8a8ecd7a3fd8a",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18590776",
+      "code": "2.MD.A.4",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeComparingLengthsMeasurementPowerPoint101Slides2MDA418590600.pdf",
+        "sha256": "a2ac99dc3db2f6621b701bc86ea5e79d9919f1be1ebbe40e9cab5dfeb75d00f6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 101
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18590600/preview-02.webp",
+          "alt": "Included resource: 2.MD.A.4 teaching slides preview: Teaching example: Measure and compare",
+          "caption": "Included resource: Teaching example: Measure and compare",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18590600/preview-03.webp",
+          "alt": "Included resource: 2.MD.A.4 teaching slides preview: Teaching example: Find the difference",
+          "caption": "Included resource: Teaching example: Find the difference",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18590600/preview-04.webp",
+          "alt": "Included resource: 2.MD.A.4 teaching slides preview: Teaching example: Check and explain length comparisons",
+          "caption": "Included resource: Teaching example: Check and explain length comparisons",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18590776/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18590776",
+        "productId": "18590600",
+        "title": "2nd Grade Comparing Lengths PowerPoint Slides | 2.MD.A.4",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Comparing-Lengths-Bundle-Slides-Worksheets-2MDA4-18590776",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Comparing-Lengths-PowerPoint-Slides-2MDA4-18590600",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Comparing-Lengths-Measurement-PowerPoint-101-Slides-2-MD-A-4-18590600",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "a2ac99dc3db2f6621b701bc86ea5e79d9919f1be1ebbe40e9cab5dfeb75d00f6",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18565893",
+      "code": "2.MD.A.3",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeEstimatingLengthInchesFeetcmm105Slides2MDA318565864.pdf",
+        "sha256": "dd7294706c624ef0f1ca3f5140670c58e99342f53987879e4a2b190b3e0a7008",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 105
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18565864/preview-02.webp",
+          "alt": "Included resource: 2.MD.A.3 teaching slides preview: Teaching example: Choose a unit and a reference",
+          "caption": "Included resource: Teaching example: Choose a unit and a reference",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18565864/preview-03.webp",
+          "alt": "Included resource: 2.MD.A.3 teaching slides preview: Teaching example: Use equal copies to estimate",
+          "caption": "Included resource: Teaching example: Use equal copies to estimate",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18565864/preview-04.webp",
+          "alt": "Included resource: 2.MD.A.3 teaching slides preview: Teaching example: Estimate first, then check",
+          "caption": "Included resource: Teaching example: Estimate first, then check",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18565893/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18565893",
+        "productId": "18565864",
+        "title": "2nd Grade Estimating Length Slides | Inches, Feet, cm & m | 2.MD.A.3",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Estimating-Length-Bundle-Slides-Worksheets-2MDA3-18565893",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Estimating-Length-Slides-Inches-Feet-cm-m-2MDA3-18565864",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Estimating-Length-Inches-Feet-cm-m-105-Slides-2-MD-A-3-18565864",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "dd7294706c624ef0f1ca3f5140670c58e99342f53987879e4a2b190b3e0a7008",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18565652",
+      "code": "2.MD.A.2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeMeasuringLengthinInchesCentimeters92Slides2MDA218565606.pdf",
+        "sha256": "b87b8729a4216f1e41af3488922188cdb49b73129f77a5870f483c23fbab0a50",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 92,
+        "resourceCountSource": "native-listing-description-and-preview-cover"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18565606/preview-02.webp",
+          "alt": "Included resource: 2.MD.A.2 teaching slides preview: Teaching example: Read one length in two units",
+          "caption": "Included resource: Teaching example: Read one length in two units",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18565606/preview-03.webp",
+          "alt": "Included resource: 2.MD.A.2 teaching slides preview: Teaching example: See how unit size changes the count",
+          "caption": "Included resource: Teaching example: See how unit size changes the count",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18565606/preview-04.webp",
+          "alt": "Included resource: 2.MD.A.2 teaching slides preview: Teaching example: Measure and check",
+          "caption": "Included resource: Teaching example: Measure and check",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18565652/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18565652",
+        "productId": "18565606",
+        "title": "2nd Grade Measuring Length in Inches & Centimeters Slides | 2.MD.A.2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Measure-Length-Twice-Bundle-Slides-Worksheets-2MDA2-18565652",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Measuring-Length-in-Inches-Centimeters-Slides-2MDA2-18565606",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Measuring-Length-in-Inches-Centimeters-92-Slides-2-MD-A-2-18565606",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "b87b8729a4216f1e41af3488922188cdb49b73129f77a5870f483c23fbab0a50",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18551972",
+      "code": "2.MD.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeMeasuringLengthRulersMeasuringTools100Slides2MDA118551944.pdf",
+        "sha256": "bde72ae9029e9e7aa92616984c95a9d0607afcbe9f30f3e4a6ca6e9231726d8e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18551944/preview-02.webp",
+          "alt": "Included resource: 2.MD.A.1 teaching slides preview: Teaching example: Choose a tool that fits",
+          "caption": "Included resource: Teaching example: Choose a tool that fits",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18551944/preview-03.webp",
+          "alt": "Included resource: 2.MD.A.1 teaching slides preview: Teaching example: Read the marks on a ruler",
+          "caption": "Included resource: Teaching example: Read the marks on a ruler",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18551944/preview-04.webp",
+          "alt": "Included resource: 2.MD.A.1 teaching slides preview: Teaching example: Measure and check with a real tool",
+          "caption": "Included resource: Teaching example: Measure and check with a real tool",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18551972/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18551972",
+        "productId": "18551944",
+        "title": "2nd Grade Measuring Length Slides | Rulers & Measuring Tools | 2.MD.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Measuring-Length-Bundle-Slides-Worksheets-2MDA1-18551972",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Measuring-Length-Slides-Rulers-Measuring-Tools-2MDA1-18551944",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Measuring-Length-Rulers-Measuring-Tools-100-Slides-2-MD-A-1-18551944",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "bde72ae9029e9e7aa92616984c95a9d0607afcbe9f30f3e4a6ca6e9231726d8e",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18548603",
+      "code": "2.NBT.B.9",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeAdditionSubtractionStrategies80TeachingSlides2NBTB918548551.pdf",
+        "sha256": "5b7f082f492b3cdd36cce1fefe88d2a3e78f47abd956fad441c79de6022549f2",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 80
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18548551/preview-02.webp",
+          "alt": "Included resource: 2.NBT.B.9 teaching slides preview: Teaching example: Explain why a trade works",
+          "caption": "Included resource: Teaching example: Explain why a trade works",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18548551/preview-03.webp",
+          "alt": "Included resource: 2.NBT.B.9 teaching slides preview: Teaching example: Find the difference by counting up",
+          "caption": "Included resource: Teaching example: Find the difference by counting up",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18548551/preview-04.webp",
+          "alt": "Included resource: 2.NBT.B.9 teaching slides preview: Teaching example: Compare two addition strategies",
+          "caption": "Included resource: Teaching example: Compare two addition strategies",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18548603/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18548603",
+        "productId": "18548551",
+        "title": "2nd Grade Addition & Subtraction Strategies Teaching Slides | 2.NBT.B.9",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Add-Subtract-Strategies-Bundle-Slides-Worksheets-2NBTB9-18548603",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Addition-Subtraction-Strategies-Teaching-Slides-2NBTB9-18548551",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Addition-Subtraction-Strategies-80-Teaching-Slides-2-NBT-B-9-18548551",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "5b7f082f492b3cdd36cce1fefe88d2a3e78f47abd956fad441c79de6022549f2",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18535429",
+      "code": "2.NBT.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradePlaceValueWorksheetsHundredsTensOnes2NBTA118189187.pdf",
+        "sha256": "a81f022ca533e86b206c3842be957f0030ef0b85c0f5ea363165065ae0f8e793",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 55
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18189187/preview-02.webp",
+          "alt": "Included resource: 2.NBT.A.1 resource preview: Worked examples: count exact hundreds",
+          "caption": "Included resource: Worked examples: count exact hundreds",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18189187/preview-03.webp",
+          "alt": "Included resource: 2.NBT.A.1 resource preview: Read hundreds and tens",
+          "caption": "Included resource: Read hundreds and tens",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18189187/preview-04.webp",
+          "alt": "Included resource: 2.NBT.A.1 resource preview: Explain place-value models",
+          "caption": "Included resource: Explain place-value models",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18535429/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18535429",
+        "productId": "18189187",
+        "title": "2nd Grade Place Value Worksheets | Hundreds, Tens & Ones | 2.NBT.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Place-Value-Bundle-Hundreds-Tens-Ones-Slides-Worksheets-18535429",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Place-Value-Worksheets-Hundreds-Tens-Ones-2NBTA1-18189187",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Place-Value-Worksheets-Hundreds-Tens-Ones-2-NBT-A-1-18189187",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "a81f022ca533e86b206c3842be957f0030ef0b85c0f5ea363165065ae0f8e793",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18499905",
+      "code": "1.OA.C.6",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo1stGradeAddSubtractWithin20WorksheetsFluencyWithin101OAC618186128.pdf",
+        "sha256": "8efdc7fedef837300148696eca65f0366224374273840fb046bbec93eab0edee",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 55
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18186128/preview-02.webp",
+          "alt": "Included resource: 1.OA.C.6 resource preview: Worked examples: use facts and make-ten strategies within 20",
+          "caption": "Included resource: Worked examples: use facts and make-ten strategies within 20",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18186128/preview-03.webp",
+          "alt": "Included resource: 1.OA.C.6 resource preview: Practise addition using known facts",
+          "caption": "Included resource: Practise addition using known facts",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18186128/preview-04.webp",
+          "alt": "Included resource: 1.OA.C.6 resource preview: Connect addition and subtraction facts and explain a strategy",
+          "caption": "Included resource: Connect addition and subtraction facts and explain a strategy",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18499905/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18499905",
+        "productId": "18186128",
+        "title": "1st Grade Add & Subtract Within 20 Worksheets | Fluency Within 10 | 1.OA.C.6",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Add-Subtract-Within-20-Bundle-Slides-Worksheets-1OAC6-18499905",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Add-Subtract-Within-20-Worksheets-Fluency-Within-10-1OAC6-18186128",
+        "nativePreviewRoute": "/Preview/1st-Grade-Add-Subtract-Within-20-Worksheets-Fluency-Within-10-1-OA-C-6-18186128",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "8efdc7fedef837300148696eca65f0366224374273840fb046bbec93eab0edee",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18486700",
+      "code": "1.OA.B.4",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo1stGradeMissingAddendSubtractionWithin20Worksheets1OAB418185400.pdf",
+        "sha256": "78d9a5eec5f177aa2cff86d29ad0eaee2ba6f11134734551fa8dedd7ebea1020",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-29",
+        "resourcePageCount": 55
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18185400/preview-02.webp",
+          "alt": "Included resource: 1.OA.B.4 resource preview: Worked examples: count on to find the missing part",
+          "caption": "Included resource: Worked examples: count on to find the missing part",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18185400/preview-03.webp",
+          "alt": "Included resource: 1.OA.B.4 resource preview: Use a number track to connect subtraction and missing addends",
+          "caption": "Included resource: Use a number track to connect subtraction and missing addends",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18185400/preview-04.webp",
+          "alt": "Included resource: 1.OA.B.4 resource preview: Solve missing-part stories and explain checks",
+          "caption": "Included resource: Solve missing-part stories and explain checks",
+          "width": 1200,
+          "height": 1611,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18486700/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18486700",
+        "productId": "18185400",
+        "title": "1st Grade Missing Addend & Subtraction Within 20 Worksheets | 1.OA.B.4",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Missing-Addends-Bundle-Slides-Worksheets-1OAB4-18486700",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Missing-Addend-Subtraction-Within-20-Worksheets-1OAB4-18185400",
+        "nativePreviewRoute": "/Preview/1st-Grade-Missing-Addend-Subtraction-Within-20-Worksheets-1-OA-B-4-18185400",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "78d9a5eec5f177aa2cff86d29ad0eaee2ba6f11134734551fa8dedd7ebea1020",
+        "verifiedAt": "2026-12-31"
+      }
     }
   ]
 }
