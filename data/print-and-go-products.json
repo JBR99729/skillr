@@ -71800,7 +71800,53 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "3rd Grade Math Term 3 Bundle | SkillrHub",
-    "metaDescription": "3rd Grade Math Term 3 Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT."
+    "metaDescription": "3rd Grade Math Term 3 Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18681171",
+      "productId": "18486338",
+      "title": "3rd Grade Fractions Worksheets | Equal Parts & Unit Fractions | 3.NF.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Math-Term-3-Bundle-Fractions-Time-Mass-Volume-18681171",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/3rd-Grade-Fractions-Worksheets-Equal-Parts-Unit-Fractions-3NFA1-18486338",
+      "nativePreviewRoute": "/Preview/3rd-Grade-Fractions-Worksheets-Equal-Parts-Unit-Fractions-3-NF-A-1-18486338",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "16c3880678e651ce801e59738f355d670cf98554b6d0073ef51a200e7598d0b4",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo3rdGradeFractionsWorksheetsEqualPartsUnitFractions3NFA118486338.pdf",
+      "sha256": "16c3880678e651ce801e59738f355d670cf98554b6d0073ef51a200e7598d0b4",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 5,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 144
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18486338/preview-03.webp",
+        "alt": "Included resource: 3.NF.A.1 resource preview: Worked example: understand one whole and unit fractions",
+        "caption": "Included resource: Worked example: understand one whole and unit fractions",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18486338/preview-04.webp",
+        "alt": "Included resource: 3.NF.A.1 resource preview: Worked example: build fractions from unit parts",
+        "caption": "Included resource: Worked example: build fractions from unit parts",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18486338/preview-05.webp",
+        "alt": "Included resource: 3.NF.A.1 resource preview: Guided try: identify unit and fraction shares",
+        "caption": "Included resource: Guided try: identify unit and fraction shares",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {}
   },
   {
     "id": "tpt-18681161",
@@ -83848,7 +83894,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Algebraic Expressions Bundle | 6.EE.A.2 | SkillrHub",
-    "metaDescription": "6th Grade Algebraic Expressions Bundle — Slides & Worksheets (Common Core 6.EE.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Algebraic Expressions Bundle — Slides & Worksheets (Common Core 6.EE.A.2). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18824648",
+      "productId": "18824577",
+      "title": "6th Grade Algebraic Expressions Teaching Slides | Write & Evaluate | 6.EE.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Algebraic-Expressions-Bundle-Write-Evaluate-6EEA2-18824648",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Algebraic-Expressions-Teaching-Slides-Write-Evaluate-6EEA2-18824577",
+      "nativePreviewRoute": "/Preview/6th-Grade-Algebraic-Expressions-Teaching-Slides-Write-Evaluate-6-EE-A-2-18824577",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "991d309221ee3dbbf3744b5047464dbe3b2aa09af20399dc4379f5308cccff6f",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeAlgebraicExpressionsTeachingSlidesWriteEvaluate6EEA218824577.pdf",
+      "sha256": "991d309221ee3dbbf3744b5047464dbe3b2aa09af20399dc4379f5308cccff6f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 85
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18824577/preview-02.webp",
+        "alt": "Included resource: 6.EE.A.2 teaching slides preview: Worked examples: translate the words",
+        "caption": "Included resource: Worked examples: translate the words",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18824577/preview-03.webp",
+        "alt": "Included resource: 6.EE.A.2 teaching slides preview: Worked models: build an expression",
+        "caption": "Included resource: Worked models: build an expression",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18824577/preview-04.webp",
+        "alt": "Included resource: 6.EE.A.2 teaching slides preview: Worked examples: name parts of expressions",
+        "caption": "Included resource: Worked examples: name parts of expressions",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 85,
+      "pages": 129
+    }
   },
   {
     "id": "tpt-18817132",
@@ -83884,7 +83979,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Exponents Bundle | 6.EE.A.1 | SkillrHub",
-    "metaDescription": "6th Grade Exponents Bundle — Slides & Worksheets (Common Core 6.EE.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Exponents Bundle — Slides & Worksheets (Common Core 6.EE.A.1). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18817132",
+      "productId": "18817100",
+      "title": "6th Grade Exponents & Order of Operations Teaching Slides | 6.EE.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Exponents-Bundle-Order-of-Operations-6EEA1-18817132",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Exponents-Order-of-Operations-Teaching-Slides-6EEA1-18817100",
+      "nativePreviewRoute": "/Preview/6th-Grade-Exponents-Order-of-Operations-Teaching-Slides-6-EE-A-1-18817100",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "65b631e80940464c98b3345aaf409c726268326bb587eaf1ffbaeceef5fa6248",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeExponentsOrderofOperationsTeachingSlides6EEA118817100.pdf",
+      "sha256": "65b631e80940464c98b3345aaf409c726268326bb587eaf1ffbaeceef5fa6248",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 90
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18817100/preview-02.webp",
+        "alt": "Included resource: 6.EE.A.1 teaching slides preview: Worked models: read and write powers",
+        "caption": "Included resource: Worked models: read and write powers",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18817100/preview-03.webp",
+        "alt": "Included resource: 6.EE.A.1 teaching slides preview: Worked examples: multiply the factors",
+        "caption": "Included resource: Worked examples: multiply the factors",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18817100/preview-04.webp",
+        "alt": "Included resource: 6.EE.A.1 teaching slides preview: Worked examples: evaluate one step at a time",
+        "caption": "Included resource: Worked examples: evaluate one step at a time",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 90,
+      "pages": 129
+    }
   },
   {
     "id": "tpt-18816785",
@@ -83921,7 +84065,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Coordinate Plane Bundle | 6.NS.C.8 | SkillrHub",
-    "metaDescription": "6th Grade Coordinate Plane Bundle — Slides & Worksheets (Common Core 6.NS.C.8). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Coordinate Plane Bundle — Slides & Worksheets (Common Core 6.NS.C.8). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18816785",
+      "productId": "18816757",
+      "title": "6th Grade Coordinate Plane & Distance Teaching Slides | 6.NS.C.8",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Coordinate-Plane-Bundle-Graphing-Distance-6NSC8-18816785",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Coordinate-Plane-Distance-Teaching-Slides-6NSC8-18816757",
+      "nativePreviewRoute": "/Preview/6th-Grade-Coordinate-Plane-Distance-Teaching-Slides-6-NS-C-8-18816757",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "44c43339ead1887ca4ffdaee8e048b84c70a3a986bc81a3fa0ca883a40e021d2",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeCoordinatePlaneDistanceTeachingSlides6NSC818816757.pdf",
+      "sha256": "44c43339ead1887ca4ffdaee8e048b84c70a3a986bc81a3fa0ca883a40e021d2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18816757/preview-02.webp",
+        "alt": "Included resource: 6.NS.C.8 teaching slides preview: Worked examples: read and plot locations",
+        "caption": "Included resource: Worked examples: read and plot locations",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18816757/preview-03.webp",
+        "alt": "Included resource: 6.NS.C.8 teaching slides preview: Worked models: find horizontal distance",
+        "caption": "Included resource: Worked models: find horizontal distance",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18816757/preview-04.webp",
+        "alt": "Included resource: 6.NS.C.8 teaching slides preview: Worked models: find vertical distance",
+        "caption": "Included resource: Worked models: find vertical distance",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97,
+      "pages": 182
+    }
   },
   {
     "id": "tpt-18813869",
@@ -83960,7 +84153,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Rational Numbers Bundle | 6.NS.C.6 | SkillrHub",
-    "metaDescription": "6th Grade Rational Numbers Bundle — Slides & Worksheets (Common Core 6.NS.C.6). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Rational Numbers Bundle — Slides & Worksheets (Common Core 6.NS.C.6). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18813869",
+      "productId": "18813759",
+      "title": "6th Grade Rational Numbers & Coordinate Plane Teaching Slides | 6.NS.C.6",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Rational-Numbers-Bundle-Number-Lines-Coordinate-Plane-6NSC6-18813869",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Rational-Numbers-Coordinate-Plane-Teaching-Slides-6NSC6-18813759",
+      "nativePreviewRoute": "/Preview/6th-Grade-Rational-Numbers-Coordinate-Plane-Teaching-Slides-6-NS-C-6-18813759",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "94da8929370e5467c1334a1a79cf19328115990febf6c0c4e2da6dc2fed5e0b0",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeRationalNumbersCoordinatePlaneTeachingSlides6NSC618813759.pdf",
+      "sha256": "94da8929370e5467c1334a1a79cf19328115990febf6c0c4e2da6dc2fed5e0b0",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 92
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18813759/preview-02.webp",
+        "alt": "Included resource: 6.NS.C.6 teaching slides preview: Worked models: explain opposites and zero",
+        "caption": "Included resource: Worked models: explain opposites and zero",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18813759/preview-03.webp",
+        "alt": "Included resource: 6.NS.C.6 teaching slides preview: Worked examples: read and plot rational numbers",
+        "caption": "Included resource: Worked examples: read and plot rational numbers",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18813759/preview-04.webp",
+        "alt": "Included resource: 6.NS.C.6 teaching slides preview: Worked examples: plot in all four quadrants",
+        "caption": "Included resource: Worked examples: plot in all four quadrants",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 92,
+      "pages": 181
+    }
   },
   {
     "id": "tpt-18811623",
@@ -83997,7 +84239,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Decimal Operations Bundle | 6.NS.B.3 | SkillrHub",
-    "metaDescription": "6th Grade Decimal Operations Bundle — Slides & Worksheets (Common Core 6.NS.B.3). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Decimal Operations Bundle — Slides & Worksheets (Common Core 6.NS.B.3). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18811623",
+      "productId": "18811584",
+      "title": "6th Grade Decimal Operations Teaching Slides | 6.NS.B.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Decimal-Operations-Bundle-All-Four-Operations-6NSB3-18811623",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Decimal-Operations-Teaching-Slides-6NSB3-18811584",
+      "nativePreviewRoute": "/Preview/6th-Grade-Decimal-Operations-Teaching-Slides-6-NS-B-3-18811584",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "b8aded820e2018016ed6dd6409c122485b8bdd48694395859209e36996b8b517",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeDecimalOperationsTeachingSlides6NSB318811584.pdf",
+      "sha256": "b8aded820e2018016ed6dd6409c122485b8bdd48694395859209e36996b8b517",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 106
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18811584/preview-02.webp",
+        "alt": "Included resource: 6.NS.B.3 teaching slides preview: Worked models: add and subtract decimals",
+        "caption": "Included resource: Worked models: add and subtract decimals",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18811584/preview-03.webp",
+        "alt": "Included resource: 6.NS.B.3 teaching slides preview: Worked models: multiply decimals",
+        "caption": "Included resource: Worked models: multiply decimals",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18811584/preview-04.webp",
+        "alt": "Included resource: 6.NS.B.3 teaching slides preview: Worked models: divide decimals",
+        "caption": "Included resource: Worked models: divide decimals",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 106,
+      "pages": 236
+    }
   },
   {
     "id": "tpt-18810548",
@@ -84035,7 +84326,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Long Division Bundle | 6.NS.B.2 | SkillrHub",
-    "metaDescription": "6th Grade Long Division Bundle — Slides & Worksheets (Common Core 6.NS.B.2). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Long Division Bundle — Slides & Worksheets (Common Core 6.NS.B.2). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18810548",
+      "productId": "18810493",
+      "title": "6th Grade Long Division Teaching Slides | Multi-Digit Division | 6.NS.B.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Long-Division-Bundle-Multi-Digit-Divisors-6NSB2-18810548",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Long-Division-Teaching-Slides-Multi-Digit-Division-6NSB2-18810493",
+      "nativePreviewRoute": "/Preview/6th-Grade-Long-Division-Teaching-Slides-Multi-Digit-Division-6-NS-B-2-18810493",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "e6448c6cc78ab61fc4a1a158f3f92dd2582b9885a9610fc3d8ccddf7bbdc21b1",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeLongDivisionTeachingSlidesMultiDigitDivision6NSB218810493.pdf",
+      "sha256": "e6448c6cc78ab61fc4a1a158f3f92dd2582b9885a9610fc3d8ccddf7bbdc21b1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18810493/preview-02.webp",
+        "alt": "Included resource: 6.NS.B.2 teaching slides preview: Worked models: regroup by place value",
+        "caption": "Included resource: Worked models: regroup by place value",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18810493/preview-03.webp",
+        "alt": "Included resource: 6.NS.B.2 teaching slides preview: Worked examples: estimate, test and adjust",
+        "caption": "Included resource: Worked examples: estimate, test and adjust",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18810493/preview-04.webp",
+        "alt": "Included resource: 6.NS.B.2 teaching slides preview: Worked examples: keep every quotient place",
+        "caption": "Included resource: Worked examples: keep every quotient place",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97,
+      "pages": 231
+    }
   },
   {
     "id": "tpt-18816502",
@@ -84111,7 +84451,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Positive & Negative Numbers Bundle | 6.NS.C.5 | SkillrHub",
-    "metaDescription": "6th Grade Positive & Negative Numbers Bundle — Slides & Worksheets (Common Core 6.NS.C.5). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Positive & Negative Numbers Bundle — Slides & Worksheets (Common Core 6.NS.C.5). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18812960",
+      "productId": "18812908",
+      "title": "6th Grade Positive & Negative Numbers Teaching Slides | 6.NS.C.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Positive-Negative-Numbers-Bundle-Meaning-of-Zero-6NSC5-18812960",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Positive-Negative-Numbers-Teaching-Slides-6NSC5-18812908",
+      "nativePreviewRoute": "/Preview/6th-Grade-Positive-Negative-Numbers-Teaching-Slides-6-NS-C-5-18812908",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "82c3926ff4ff32629139f8a5b1a72b23c9bf618d40c92a122ab2f3374980dba1",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradePositiveNegativeNumbersTeachingSlides6NSC518812908.pdf",
+      "sha256": "82c3926ff4ff32629139f8a5b1a72b23c9bf618d40c92a122ab2f3374980dba1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 88
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18812908/preview-02.webp",
+        "alt": "Included resource: 6.NS.C.5 teaching slides preview: Worked models: read a value on a scale",
+        "caption": "Included resource: Worked models: read a value on a scale",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18812908/preview-03.webp",
+        "alt": "Included resource: 6.NS.C.5 teaching slides preview: Worked examples: separate position from change",
+        "caption": "Included resource: Worked examples: separate position from change",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18812908/preview-04.webp",
+        "alt": "Included resource: 6.NS.C.5 teaching slides preview: Worked examples: describe balances and transactions",
+        "caption": "Included resource: Worked examples: describe balances and transactions",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 88,
+      "pages": 78
+    }
   },
   {
     "id": "tpt-18812345",
@@ -84148,7 +84537,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade GCF & LCM Bundle | 6.NS.B.4 | SkillrHub",
-    "metaDescription": "6th Grade GCF & LCM Bundle — Slides & Worksheets (Common Core 6.NS.B.4). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade GCF & LCM Bundle — Slides & Worksheets (Common Core 6.NS.B.4). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18812345",
+      "productId": "18605331",
+      "title": "6th Grade GCF & LCM Worksheets | Distributive Property | 6.NS.B.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-GCF-LCM-Bundle-Distributive-Property-6NSB4-18812345",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-GCF-LCM-Worksheets-Distributive-Property-6NSB4-18605331",
+      "nativePreviewRoute": "/Preview/6th-Grade-GCF-LCM-Worksheets-Distributive-Property-6-NS-B-4-18605331",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "fd72cdf76e51ca5be398f86dce7e1381ce1295605e988c6cba116fab907b6773",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeGCFLCMWorksheetsDistributiveProperty6NSB418605331.pdf",
+      "sha256": "fd72cdf76e51ca5be398f86dce7e1381ce1295605e988c6cba116fab907b6773",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 96
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18605331/preview-05.webp",
+        "alt": "Included resource: 6.NS.B.4 resource preview: Find and explain greatest common factors",
+        "caption": "Included resource: Find and explain greatest common factors",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18605331/preview-07.webp",
+        "alt": "Included resource: 6.NS.B.4 resource preview: Find least common multiples",
+        "caption": "Included resource: Find least common multiples",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18605331/preview-08.webp",
+        "alt": "Included resource: 6.NS.B.4 resource preview: Factor a sum completely",
+        "caption": "Included resource: Factor a sum completely",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 88,
+      "pages": 96
+    }
   },
   {
     "id": "tpt-18809821",
@@ -84186,7 +84624,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Dividing Fractions Bundle | 6.NS.A.1 | SkillrHub",
-    "metaDescription": "6th Grade Dividing Fractions Bundle — Slides & Worksheets (Common Core 6.NS.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Dividing Fractions Bundle — Slides & Worksheets (Common Core 6.NS.A.1). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18809821",
+      "productId": "18809776",
+      "title": "6th Grade Dividing Fractions Teaching Slides | Models & Word Problems | 6.NS.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Dividing-Fractions-Bundle-Models-Word-Problems-6NSA1-18809821",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Dividing-Fractions-Teaching-Slides-Models-Word-Problems-6NSA1-18809776",
+      "nativePreviewRoute": "/Preview/6th-Grade-Dividing-Fractions-Teaching-Slides-Models-Word-Problems-6-NS-A-1-18809776",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "b56c9cb10e44299975439f5ab42cb004da7ee51427b4015862ffe9ecc7ba79bf",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeDividingFractionsTeachingSlidesModelsWordProblems6NSA118809776.pdf",
+      "sha256": "b56c9cb10e44299975439f5ab42cb004da7ee51427b4015862ffe9ecc7ba79bf",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 91
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18809776/preview-02.webp",
+        "alt": "Included resource: 6.NS.A.1 teaching slides preview: Worked models: interpret fraction division",
+        "caption": "Included resource: Worked models: interpret fraction division",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18809776/preview-03.webp",
+        "alt": "Included resource: 6.NS.A.1 teaching slides preview: Worked models: find the amount in one whole",
+        "caption": "Included resource: Worked models: find the amount in one whole",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18809776/preview-04.webp",
+        "alt": "Included resource: 6.NS.A.1 teaching slides preview: Worked models: explain the reciprocal",
+        "caption": "Included resource: Worked models: explain the reciprocal",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 91,
+      "pages": 105
+    }
   },
   {
     "id": "tpt-18802343",
@@ -84225,7 +84712,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Ratio & Rate Bundle | 6.RP.A.3 | SkillrHub",
-    "metaDescription": "6th Grade Ratio & Rate Bundle — Slides & Worksheets (Common Core 6.RP.A.3). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Ratio & Rate Bundle — Slides & Worksheets (Common Core 6.RP.A.3). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18802343",
+      "productId": "18593821",
+      "title": "6th Grade Ratio & Rate Worksheets | Percents & Conversions | 6.RP.A.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Ratio-Rate-Bundle-Unit-Rates-Percents-Conversions-6RPA3-18802343",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Ratio-Rate-Worksheets-Percents-Conversions-6RPA3-18593821",
+      "nativePreviewRoute": "/Preview/6th-Grade-Ratio-Rate-Worksheets-Percents-Conversions-6-RP-A-3-18593821",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "087c0caf9915e639e17254d03a2e237497a219cade4008388d14008e33079982",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeRatioRateWorksheetsPercentsConversions6RPA318593821.pdf",
+      "sha256": "087c0caf9915e639e17254d03a2e237497a219cade4008388d14008e33079982",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 11,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 104
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18593821/preview-05.webp",
+        "alt": "Included resource: 6.RP.A.3 resource preview: Complete and compare ratio tables and plots",
+        "caption": "Included resource: Complete and compare ratio tables and plots",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18593821/preview-07.webp",
+        "alt": "Included resource: 6.RP.A.3 resource preview: Solve price and constant-speed problems",
+        "caption": "Included resource: Solve price and constant-speed problems",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18593821/preview-08.webp",
+        "alt": "Included resource: 6.RP.A.3 resource preview: Find percent parts and wholes",
+        "caption": "Included resource: Find percent parts and wholes",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 94,
+      "pages": 104
+    }
   },
   {
     "id": "tpt-18801709",
@@ -84263,7 +84799,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Unit Rates Bundle | 6.RP.A.2 | SkillrHub",
-    "metaDescription": "6th Grade Unit Rates Bundle — Slides & Worksheets (Common Core 6.RP.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Unit Rates Bundle — Slides & Worksheets (Common Core 6.RP.A.2). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18801709",
+      "productId": "18801622",
+      "title": "6th Grade Unit Rates Teaching Slides | Unit Price & Rates per One | 6.RP.A.2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Unit-Rates-Bundle-Teaching-Slides-Worksheets-6RPA2-18801709",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Unit-Rates-Teaching-Slides-Unit-Price-Rates-per-One-6RPA2-18801622",
+      "nativePreviewRoute": "/Preview/6th-Grade-Unit-Rates-Teaching-Slides-Unit-Price-Rates-per-One-6-RP-A-2-18801622",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "368589ee7b9197f803ebf1289a8ad70b06977b77199db9c4ec9b186b165b7b6c",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeUnitRatesTeachingSlidesUnitPriceRatesperOne6RPA218801622.pdf",
+      "sha256": "368589ee7b9197f803ebf1289a8ad70b06977b77199db9c4ec9b186b165b7b6c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 70
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18801622/preview-02.webp",
+        "alt": "Included resource: 6.RP.A.2 teaching slides preview: Worked models: find the amount for one",
+        "caption": "Included resource: Worked models: find the amount for one",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18801622/preview-03.webp",
+        "alt": "Included resource: 6.RP.A.2 teaching slides preview: Worked models: model unit price",
+        "caption": "Included resource: Worked models: model unit price",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18801622/preview-04.webp",
+        "alt": "Included resource: 6.RP.A.2 teaching slides preview: Worked models: keep exact fractions",
+        "caption": "Included resource: Worked models: keep exact fractions",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 70,
+      "pages": 92
+    }
   },
   {
     "id": "tpt-18801086",
@@ -84301,7 +84886,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Ratios Bundle | 6.RP.A.1 | SkillrHub",
-    "metaDescription": "6th Grade Ratios Bundle — Slides & Worksheets (Common Core 6.RP.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Ratios Bundle — Slides & Worksheets (Common Core 6.RP.A.1). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18801086",
+      "productId": "18593714",
+      "title": "6th Grade Ratio Worksheets | Ratio Language & Models | 6.RP.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Ratios-Bundle-Ratio-Language-Visual-Models-6RPA1-18801086",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Ratio-Worksheets-Ratio-Language-Models-6RPA1-18593714",
+      "nativePreviewRoute": "/Preview/6th-Grade-Ratio-Worksheets-Ratio-Language-Models-6-RP-A-1-18593714",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "9fba449eecb5eba8f110a2688d6720c2210d07e1d618ce010690bc2849b73182",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeRatioWorksheetsRatioLanguageModels6RPA118593714.pdf",
+      "sha256": "9fba449eecb5eba8f110a2688d6720c2210d07e1d618ce010690bc2849b73182",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 125
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18593714/preview-05.webp",
+        "alt": "Included resource: 6.RP.A.1 resource preview: Use ordered ratio notation",
+        "caption": "Included resource: Use ordered ratio notation",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18593714/preview-07.webp",
+        "alt": "Included resource: 6.RP.A.1 resource preview: Distinguish parts and the whole",
+        "caption": "Included resource: Distinguish parts and the whole",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/18593714/preview-08.webp",
+        "alt": "Included resource: 6.RP.A.1 resource preview: Describe ratios with models",
+        "caption": "Included resource: Describe ratios with models",
+        "width": 1200,
+        "height": 1611,
+        "sourcePage": 8
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 71,
+      "pages": 125
+    }
   },
   {
     "id": "tpt-18825358",
@@ -86521,7 +87155,56 @@
     "usGrade": "K",
     "packCount": 2,
     "seoTitle": "Kindergarten Pushes and Pulls Bundle | K-PS2-1 | SkillrHub",
-    "metaDescription": "Kindergarten Pushes and Pulls Bundle — Slides & Worksheets (NGSS K-PS2-1). Preview contents and view the current price on TpT."
+    "metaDescription": "Kindergarten Pushes and Pulls Bundle — Slides & Worksheets (NGSS K-PS2-1). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18813249",
+      "productId": "18813120",
+      "title": "Kindergarten Pushes and Pulls Teaching Slides | NGSS K-PS2-1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Pushes-and-Pulls-Bundle-Force-and-Motion-NGSS-K-PS2-1-18813249",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Pushes-and-Pulls-Teaching-Slides-NGSS-K-PS2-1-18813120",
+      "nativePreviewRoute": "/Preview/Kindergarten-Pushes-and-Pulls-Teaching-Slides-NGSS-K-PS2-1-18813120",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "6005af08cd62a5ce6eab5b9a881ae7ff0d2f1955e989e93ffccfa3581583e43b",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoKindergartenPushesandPullsTeachingSlidesNGSSKPS2118813120.pdf",
+      "sha256": "6005af08cd62a5ce6eab5b9a881ae7ff0d2f1955e989e93ffccfa3581583e43b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 28
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18813120/preview-02.webp",
+        "alt": "Included resource: K-PS2-1 teaching slides preview: Picture-based model: see how a push works",
+        "caption": "Included resource: Picture-based model: see how a push works",
+        "width": 1200,
+        "height": 817,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18813120/preview-03.webp",
+        "alt": "Included resource: K-PS2-1 teaching slides preview: Guided practice: point to a pull",
+        "caption": "Included resource: Guided practice: point to a pull",
+        "width": 1200,
+        "height": 817,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18813120/preview-04.webp",
+        "alt": "Included resource: K-PS2-1 teaching slides preview: Worked model: compare the stops",
+        "caption": "Included resource: Worked model: compare the stops",
+        "width": 1200,
+        "height": 817,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 28,
+      "pages": 15
+    }
   },
   {
     "id": "tpt-18825281",
@@ -86563,7 +87246,41 @@
       "slides": 28
     },
     "seoTitle": "Kindergarten Push and Pull Science Slides | K-PS2-2 | SkillrHub",
-    "metaDescription": "28 Kindergarten science slides for NGSS K-PS2-2. Model how pushes and pulls change motion and guide children to explain their observations."
+    "metaDescription": "28 Kindergarten science slides for NGSS K-PS2-2. Model how pushes and pulls change motion and guide children to explain their observations.",
+    "previewSource": {
+      "fileName": "demoKindergartenPushandPullScienceSlidesForcesandMotionNGSSKPS2218825281.pdf",
+      "sha256": "315fb48095cdad6e47ddda30e494c8dec21f63bc36b4d9689e6d3aaadc4672a3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 28
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18825281/preview-02.webp",
+        "alt": "K-PS2-2 teaching slides preview: Four-step test routine: goal, look, match and tell",
+        "caption": "Four-step test routine: goal, look, match and tell",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18825281/preview-03.webp",
+        "alt": "K-PS2-2 teaching slides preview: Worked example: model a direction test",
+        "caption": "Worked example: model a direction test",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18825281/preview-04.webp",
+        "alt": "K-PS2-2 teaching slides preview: Picture-led guided practice: identify evidence",
+        "caption": "Picture-led guided practice: identify evidence",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18813120",
@@ -86600,7 +87317,44 @@
     "subjectLabel": "Science",
     "usGrade": "K",
     "seoTitle": "Kindergarten Pushes and Pulls Slides | K-PS2-1 | SkillrHub",
-    "metaDescription": "Kindergarten Pushes and Pulls Teaching Slides (NGSS K-PS2-1). Preview contents and view the current price on TpT."
+    "metaDescription": "Kindergarten Pushes and Pulls Teaching Slides (NGSS K-PS2-1). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoKindergartenPushesandPullsTeachingSlidesNGSSKPS2118813120.pdf",
+      "sha256": "6005af08cd62a5ce6eab5b9a881ae7ff0d2f1955e989e93ffccfa3581583e43b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 28
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18813120/preview-02.webp",
+        "alt": "K-PS2-1 teaching slides preview: Picture-based model: see how a push works",
+        "caption": "Picture-based model: see how a push works",
+        "width": 1200,
+        "height": 817,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18813120/preview-03.webp",
+        "alt": "K-PS2-1 teaching slides preview: Guided practice: point to a pull",
+        "caption": "Guided practice: point to a pull",
+        "width": 1200,
+        "height": 817,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18813120/preview-04.webp",
+        "alt": "K-PS2-1 teaching slides preview: Worked model: compare the stops",
+        "caption": "Worked model: compare the stops",
+        "width": 1200,
+        "height": 817,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 28
+    }
   },
   {
     "id": "tpt-18813201",
@@ -87158,7 +87912,56 @@
     "usGrade": "K",
     "packCount": 2,
     "seoTitle": "Kindergarten What Living Things Need Science Bundle | SkillrHub",
-    "metaDescription": "Kindergarten What Living Things Need Science Bundle — Slides & Worksheets (NGSS K-LS1-1). Preview contents and view the current price on TpT."
+    "metaDescription": "Kindergarten What Living Things Need Science Bundle — Slides & Worksheets (NGSS K-LS1-1). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18828144",
+      "productId": "18828059",
+      "title": "Kindergarten What Living Things Need Slides | Plants & Animals | NGSS K-LS1-1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-What-Living-Things-Need-Science-Bundle-NGSS-K-LS1-1-18828144",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-What-Living-Things-Need-Slides-Plants-Animals-NGSS-K-LS1-1-18828059",
+      "nativePreviewRoute": "/Preview/Kindergarten-What-Living-Things-Need-Slides-Plants-Animals-NGSS-K-LS1-1-18828059",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "5e2063b9ad98382c45b2b2855da342bc62538af2d0ad2de6ec41320a36eb4faa",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoKindergartenWhatLivingThingsNeedSlidesPlantsAnimalsNGSSKLS1118828059.pdf",
+      "sha256": "5e2063b9ad98382c45b2b2855da342bc62538af2d0ad2de6ec41320a36eb4faa",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 29
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18828059/preview-02.webp",
+        "alt": "Included resource: K-LS1-1 teaching slides preview: Observation routine: look, match and tell",
+        "caption": "Included resource: Observation routine: look, match and tell",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18828059/preview-03.webp",
+        "alt": "Included resource: K-LS1-1 teaching slides preview: Picture-based model: compare plant growth",
+        "caption": "Included resource: Picture-based model: compare plant growth",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18828059/preview-05.webp",
+        "alt": "Included resource: K-LS1-1 teaching slides preview: Picture-based explanation: compare animal foods",
+        "caption": "Included resource: Picture-based explanation: compare animal foods",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 29,
+      "pages": 15
+    }
   },
   {
     "id": "tpt-18828125",
@@ -87241,7 +88044,41 @@
       "slides": 29
     },
     "seoTitle": "Kindergarten What Living Things Need Slides | K-LS1-1 | SkillrHub",
-    "metaDescription": "Kindergarten What Living Things Need Slides (NGSS K-LS1-1). Preview contents and view the current price on TpT."
+    "metaDescription": "Kindergarten What Living Things Need Slides (NGSS K-LS1-1). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoKindergartenWhatLivingThingsNeedSlidesPlantsAnimalsNGSSKLS1118828059.pdf",
+      "sha256": "5e2063b9ad98382c45b2b2855da342bc62538af2d0ad2de6ec41320a36eb4faa",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 29
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18828059/preview-02.webp",
+        "alt": "K-LS1-1 teaching slides preview: Observation routine: look, match and tell",
+        "caption": "Observation routine: look, match and tell",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18828059/preview-03.webp",
+        "alt": "K-LS1-1 teaching slides preview: Picture-based model: compare plant growth",
+        "caption": "Picture-based model: compare plant growth",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18828059/preview-05.webp",
+        "alt": "K-LS1-1 teaching slides preview: Picture-based explanation: compare animal foods",
+        "caption": "Picture-based explanation: compare animal foods",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-18827522",
@@ -87280,7 +88117,56 @@
     "usGrade": "K",
     "packCount": 2,
     "seoTitle": "Kindergarten Build a Sunshade STEM Bundle | K-PS3-2 | SkillrHub",
-    "metaDescription": "Kindergarten Build a Sunshade STEM Bundle — Slides & Worksheets (NGSS K-PS3-2). Preview contents and view the current price on TpT."
+    "metaDescription": "Kindergarten Build a Sunshade STEM Bundle — Slides & Worksheets (NGSS K-PS3-2). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18827522",
+      "productId": "18827276",
+      "title": "Kindergarten Build a Sunshade Teaching Slides | Sunlight & Shade | NGSS K-PS3-2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Build-a-Sunshade-STEM-Bundle-Sunlight-Shade-NGSS-K-PS3-2-18827522",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Build-a-Sunshade-Teaching-Slides-Sunlight-Shade-NGSS-K-PS3-2-18827276",
+      "nativePreviewRoute": "/Preview/Kindergarten-Build-a-Sunshade-Teaching-Slides-Sunlight-Shade-NGSS-K-PS3-2-18827276",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "22c2f53558696b73adaffa40b154ad95d23acb32d77b8f4f709f3822e84561df",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoKindergartenBuildaSunshadeTeachingSlidesSunlightShadeNGSSKPS3218827276.pdf",
+      "sha256": "22c2f53558696b73adaffa40b154ad95d23acb32d77b8f4f709f3822e84561df",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 29
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18827276/preview-02.webp",
+        "alt": "Included resource: K-PS3-2 teaching slides preview: Four-step design routine: spot, plan, build and check",
+        "caption": "Included resource: Four-step design routine: spot, plan, build and check",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18827276/preview-03.webp",
+        "alt": "Included resource: K-PS3-2 teaching slides preview: Worked design plan: model where shade falls",
+        "caption": "Included resource: Worked design plan: model where shade falls",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18827276/preview-04.webp",
+        "alt": "Included resource: K-PS3-2 teaching slides preview: Teacher model: build a sunshade",
+        "caption": "Included resource: Teacher model: build a sunshade",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 29,
+      "pages": 15
+    }
   },
   {
     "id": "tpt-18827460",
@@ -87359,7 +88245,44 @@
     "subjectLabel": "Science",
     "usGrade": "K",
     "seoTitle": "Kindergarten Build a Sunshade Slides | K-PS3-2 | SkillrHub",
-    "metaDescription": "Kindergarten Build a Sunshade Teaching Slides (NGSS K-PS3-2). Preview contents and view the current price on TpT."
+    "metaDescription": "Kindergarten Build a Sunshade Teaching Slides (NGSS K-PS3-2). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoKindergartenBuildaSunshadeTeachingSlidesSunlightShadeNGSSKPS3218827276.pdf",
+      "sha256": "22c2f53558696b73adaffa40b154ad95d23acb32d77b8f4f709f3822e84561df",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 29
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18827276/preview-02.webp",
+        "alt": "K-PS3-2 teaching slides preview: Four-step design routine: spot, plan, build and check",
+        "caption": "Four-step design routine: spot, plan, build and check",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18827276/preview-03.webp",
+        "alt": "K-PS3-2 teaching slides preview: Worked design plan: model where shade falls",
+        "caption": "Worked design plan: model where shade falls",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18827276/preview-04.webp",
+        "alt": "K-PS3-2 teaching slides preview: Teacher model: build a sunshade",
+        "caption": "Teacher model: build a sunshade",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 29
+    }
   },
   {
     "id": "tpt-18826351",
@@ -87398,7 +88321,56 @@
     "usGrade": "K",
     "packCount": 2,
     "seoTitle": "Kindergarten Sunlight and Shade Bundle | K-PS3-1 | SkillrHub",
-    "metaDescription": "Kindergarten Sunlight and Shade Bundle — Slides & Worksheets (NGSS K-PS3-1). Preview contents and view the current price on TpT."
+    "metaDescription": "Kindergarten Sunlight and Shade Bundle — Slides & Worksheets (NGSS K-PS3-1). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18826351",
+      "productId": "18826240",
+      "title": "Kindergarten Sunlight and Shade Slides | Earth’s Surface Warming | NGSS K-PS3-1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Sunlight-and-Shade-Bundle-Earths-Surface-NGSS-K-PS3-1-18826351",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Sunlight-and-Shade-Slides-Earths-Surface-Warming-NGSS-K-PS3-1-18826240",
+      "nativePreviewRoute": "/Preview/Kindergarten-Sunlight-and-Shade-Slides-Earth-s-Surface-Warming-NGSS-K-PS3-1-18826240",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "f1ac580187cfc5c31121318182d6fb491404e06a6f7f9dccf4e76e02473f8eb8",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoKindergartenSunlightandShadeSlidesEarthsSurfaceWarmingNGSSKPS3118826240.pdf",
+      "sha256": "f1ac580187cfc5c31121318182d6fb491404e06a6f7f9dccf4e76e02473f8eb8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 29
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18826240/preview-02.webp",
+        "alt": "Included resource: K-PS3-1 teaching slides preview: Picture-led observation routine",
+        "caption": "Included resource: Picture-led observation routine",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18826240/preview-03.webp",
+        "alt": "Included resource: K-PS3-1 teaching slides preview: Worked example: find the shade",
+        "caption": "Included resource: Worked example: find the shade",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18826240/preview-05.webp",
+        "alt": "Included resource: K-PS3-1 teaching slides preview: Teacher-guided observation: compare sunlight and shade",
+        "caption": "Included resource: Teacher-guided observation: compare sunlight and shade",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 29,
+      "pages": 15
+    }
   },
   {
     "id": "tpt-18826327",
@@ -87481,7 +88453,41 @@
       "slides": 29
     },
     "seoTitle": "Kindergarten Sunlight and Shade Slides | K-PS3-1 | SkillrHub",
-    "metaDescription": "Kindergarten Sunlight and Shade Slides (NGSS K-PS3-1). Preview contents and view the current price on TpT."
+    "metaDescription": "Kindergarten Sunlight and Shade Slides (NGSS K-PS3-1). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoKindergartenSunlightandShadeSlidesEarthsSurfaceWarmingNGSSKPS3118826240.pdf",
+      "sha256": "f1ac580187cfc5c31121318182d6fb491404e06a6f7f9dccf4e76e02473f8eb8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 29
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18826240/preview-02.webp",
+        "alt": "K-PS3-1 teaching slides preview: Picture-led observation routine",
+        "caption": "Picture-led observation routine",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18826240/preview-03.webp",
+        "alt": "K-PS3-1 teaching slides preview: Worked example: find the shade",
+        "caption": "Worked example: find the shade",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18826240/preview-05.webp",
+        "alt": "K-PS3-1 teaching slides preview: Teacher-guided observation: compare sunlight and shade",
+        "caption": "Teacher-guided observation: compare sunlight and shade",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-18825719",
@@ -87520,7 +88526,56 @@
     "usGrade": "K",
     "packCount": 2,
     "seoTitle": "Kindergarten Pushes and Pulls Bundle | K-PS2-2 | SkillrHub",
-    "metaDescription": "Kindergarten Pushes and Pulls Bundle — Slides & Worksheets (NGSS K-PS2-2). Preview contents and view the current price on TpT."
+    "metaDescription": "Kindergarten Pushes and Pulls Bundle — Slides & Worksheets (NGSS K-PS2-2). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18825719",
+      "productId": "18825281",
+      "title": "Kindergarten Push and Pull Science Slides | Forces and Motion | NGSS K-PS2-2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Pushes-and-Pulls-Bundle-Speed-Direction-NGSS-K-PS2-2-18825719",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Push-and-Pull-Science-Slides-Forces-and-Motion-NGSS-K-PS2-2-18825281",
+      "nativePreviewRoute": "/Preview/Kindergarten-Push-and-Pull-Science-Slides-Forces-and-Motion-NGSS-K-PS2-2-18825281",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "315fb48095cdad6e47ddda30e494c8dec21f63bc36b4d9689e6d3aaadc4672a3",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoKindergartenPushandPullScienceSlidesForcesandMotionNGSSKPS2218825281.pdf",
+      "sha256": "315fb48095cdad6e47ddda30e494c8dec21f63bc36b4d9689e6d3aaadc4672a3",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 28
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18825281/preview-02.webp",
+        "alt": "Included resource: K-PS2-2 teaching slides preview: Four-step test routine: goal, look, match and tell",
+        "caption": "Included resource: Four-step test routine: goal, look, match and tell",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18825281/preview-03.webp",
+        "alt": "Included resource: K-PS2-2 teaching slides preview: Worked example: model a direction test",
+        "caption": "Included resource: Worked example: model a direction test",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18825281/preview-04.webp",
+        "alt": "Included resource: K-PS2-2 teaching slides preview: Picture-led guided practice: identify evidence",
+        "caption": "Included resource: Picture-led guided practice: identify evidence",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 28,
+      "pages": 15
+    }
   },
   {
     "id": "tpt-18825687",
@@ -87986,7 +89041,41 @@
       "slides": 85
     },
     "seoTitle": "6th Grade Algebraic Expressions Slides | 6.EE.A.2 | SkillrHub",
-    "metaDescription": "6th Grade Algebraic Expressions Teaching Slides (Common Core 6.EE.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Algebraic Expressions Teaching Slides (Common Core 6.EE.A.2). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeAlgebraicExpressionsTeachingSlidesWriteEvaluate6EEA218824577.pdf",
+      "sha256": "991d309221ee3dbbf3744b5047464dbe3b2aa09af20399dc4379f5308cccff6f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 85
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18824577/preview-02.webp",
+        "alt": "6.EE.A.2 teaching slides preview: Worked examples: translate the words",
+        "caption": "Worked examples: translate the words",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18824577/preview-03.webp",
+        "alt": "6.EE.A.2 teaching slides preview: Worked models: build an expression",
+        "caption": "Worked models: build an expression",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18824577/preview-04.webp",
+        "alt": "6.EE.A.2 teaching slides preview: Worked examples: name parts of expressions",
+        "caption": "Worked examples: name parts of expressions",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18817100",
@@ -88025,7 +89114,41 @@
       "slides": 90
     },
     "seoTitle": "6th Grade Exponents & Order of Operations Slides | SkillrHub",
-    "metaDescription": "6th Grade Exponents & Order of Operations Teaching Slides (Common Core 6.EE.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Exponents & Order of Operations Teaching Slides (Common Core 6.EE.A.1). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeExponentsOrderofOperationsTeachingSlides6EEA118817100.pdf",
+      "sha256": "65b631e80940464c98b3345aaf409c726268326bb587eaf1ffbaeceef5fa6248",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 90
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18817100/preview-02.webp",
+        "alt": "6.EE.A.1 teaching slides preview: Worked models: read and write powers",
+        "caption": "Worked models: read and write powers",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18817100/preview-03.webp",
+        "alt": "6.EE.A.1 teaching slides preview: Worked examples: multiply the factors",
+        "caption": "Worked examples: multiply the factors",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18817100/preview-04.webp",
+        "alt": "6.EE.A.1 teaching slides preview: Worked examples: evaluate one step at a time",
+        "caption": "Worked examples: evaluate one step at a time",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18816757",
@@ -88064,7 +89187,41 @@
       "slides": 97
     },
     "seoTitle": "6th Grade Coordinate Plane & Distance Slides | 6.NS.C.8 | SkillrHub",
-    "metaDescription": "6th Grade Coordinate Plane & Distance Teaching Slides (Common Core 6.NS.C.8). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Coordinate Plane & Distance Teaching Slides (Common Core 6.NS.C.8). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeCoordinatePlaneDistanceTeachingSlides6NSC818816757.pdf",
+      "sha256": "44c43339ead1887ca4ffdaee8e048b84c70a3a986bc81a3fa0ca883a40e021d2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18816757/preview-02.webp",
+        "alt": "6.NS.C.8 teaching slides preview: Worked examples: read and plot locations",
+        "caption": "Worked examples: read and plot locations",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18816757/preview-03.webp",
+        "alt": "6.NS.C.8 teaching slides preview: Worked models: find horizontal distance",
+        "caption": "Worked models: find horizontal distance",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18816757/preview-04.webp",
+        "alt": "6.NS.C.8 teaching slides preview: Worked models: find vertical distance",
+        "caption": "Worked models: find vertical distance",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18816416",
@@ -88105,7 +89262,41 @@
       "slides": 93
     },
     "seoTitle": "6th Grade Ordering Rational Numbers & Absolute… Slides | SkillrHub",
-    "metaDescription": "6th Grade Ordering Rational Numbers & Absolute Value Teaching Slides (Common Core 6.NS.C.7). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Ordering Rational Numbers & Absolute Value Teaching Slides (Common Core 6.NS.C.7). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeOrderingRationalNumbersAbsoluteValueTeachingSlides6NSC718816416.pdf",
+      "sha256": "667dfd09d2a3d14add189a6541490f1e29eb9f7afb84e1ae9aed8ba82408b443",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 93
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18816416/preview-02.webp",
+        "alt": "6.NS.C.7 teaching slides preview: Worked examples: order on a number line",
+        "caption": "Worked examples: order on a number line",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18816416/preview-03.webp",
+        "alt": "6.NS.C.7 teaching slides preview: Worked models: explain order in context",
+        "caption": "Worked models: explain order in context",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18816416/preview-04.webp",
+        "alt": "6.NS.C.7 teaching slides preview: Worked examples: find distance from zero",
+        "caption": "Worked examples: find distance from zero",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18813759",
@@ -88142,7 +89333,44 @@
     "subjectLabel": "Math",
     "usGrade": "6",
     "seoTitle": "6th Grade Rational Numbers & Coordinate Plane Slides | SkillrHub",
-    "metaDescription": "6th Grade Rational Numbers & Coordinate Plane Teaching Slides (Common Core 6.NS.C.6). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Rational Numbers & Coordinate Plane Teaching Slides (Common Core 6.NS.C.6). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeRationalNumbersCoordinatePlaneTeachingSlides6NSC618813759.pdf",
+      "sha256": "94da8929370e5467c1334a1a79cf19328115990febf6c0c4e2da6dc2fed5e0b0",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 92
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18813759/preview-02.webp",
+        "alt": "6.NS.C.6 teaching slides preview: Worked models: explain opposites and zero",
+        "caption": "Worked models: explain opposites and zero",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18813759/preview-03.webp",
+        "alt": "6.NS.C.6 teaching slides preview: Worked examples: read and plot rational numbers",
+        "caption": "Worked examples: read and plot rational numbers",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18813759/preview-04.webp",
+        "alt": "6.NS.C.6 teaching slides preview: Worked examples: plot in all four quadrants",
+        "caption": "Worked examples: plot in all four quadrants",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 92
+    }
   },
   {
     "id": "tpt-18812908",
@@ -88181,7 +89409,41 @@
       "slides": 88
     },
     "seoTitle": "6th Grade Positive & Negative Numbers Slides | 6.NS.C.5 | SkillrHub",
-    "metaDescription": "6th Grade Positive & Negative Numbers Teaching Slides (Common Core 6.NS.C.5). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Positive & Negative Numbers Teaching Slides (Common Core 6.NS.C.5). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradePositiveNegativeNumbersTeachingSlides6NSC518812908.pdf",
+      "sha256": "82c3926ff4ff32629139f8a5b1a72b23c9bf618d40c92a122ab2f3374980dba1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 88
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18812908/preview-02.webp",
+        "alt": "6.NS.C.5 teaching slides preview: Worked models: read a value on a scale",
+        "caption": "Worked models: read a value on a scale",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18812908/preview-03.webp",
+        "alt": "6.NS.C.5 teaching slides preview: Worked examples: separate position from change",
+        "caption": "Worked examples: separate position from change",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18812908/preview-04.webp",
+        "alt": "6.NS.C.5 teaching slides preview: Worked examples: describe balances and transactions",
+        "caption": "Worked examples: describe balances and transactions",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18812310",
@@ -88218,7 +89480,44 @@
     "subjectLabel": "Math",
     "usGrade": "6",
     "seoTitle": "6th Grade GCF, LCM & Distributive Property Slides | SkillrHub",
-    "metaDescription": "6th Grade GCF, LCM & Distributive Property Teaching Slides (Common Core 6.NS.B.4). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade GCF, LCM & Distributive Property Teaching Slides (Common Core 6.NS.B.4). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeGCFLCMDistributivePropertyTeachingSlides6NSB418812310.pdf",
+      "sha256": "ddf2b43ee5142f64f9e87d3c70a758f7f1433c2fe45dbd8635a8f1b49c54c2c6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 88
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18812310/preview-02.webp",
+        "alt": "6.NS.B.4 teaching slides preview: Worked examples: find the greatest common factor",
+        "caption": "Worked examples: find the greatest common factor",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18812310/preview-03.webp",
+        "alt": "6.NS.B.4 teaching slides preview: Worked examples: find the least common multiple",
+        "caption": "Worked examples: find the least common multiple",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18812310/preview-04.webp",
+        "alt": "6.NS.B.4 teaching slides preview: Worked models: factor a sum completely",
+        "caption": "Worked models: factor a sum completely",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 88
+    }
   },
   {
     "id": "tpt-18811584",
@@ -88253,7 +89552,44 @@
     "subjectLabel": "Math",
     "usGrade": "6",
     "seoTitle": "6th Grade Decimal Operations Slides | 6.NS.B.3 | SkillrHub",
-    "metaDescription": "6th Grade Decimal Operations Teaching Slides (Common Core 6.NS.B.3). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Decimal Operations Teaching Slides (Common Core 6.NS.B.3). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeDecimalOperationsTeachingSlides6NSB318811584.pdf",
+      "sha256": "b8aded820e2018016ed6dd6409c122485b8bdd48694395859209e36996b8b517",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 106
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18811584/preview-02.webp",
+        "alt": "6.NS.B.3 teaching slides preview: Worked models: add and subtract decimals",
+        "caption": "Worked models: add and subtract decimals",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18811584/preview-03.webp",
+        "alt": "6.NS.B.3 teaching slides preview: Worked models: multiply decimals",
+        "caption": "Worked models: multiply decimals",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18811584/preview-04.webp",
+        "alt": "6.NS.B.3 teaching slides preview: Worked models: divide decimals",
+        "caption": "Worked models: divide decimals",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 106
+    }
   },
   {
     "id": "tpt-18810493",
@@ -88290,7 +89626,44 @@
     "subjectLabel": "Math",
     "usGrade": "6",
     "seoTitle": "6th Grade Long Division Slides | 6.NS.B.2 | SkillrHub",
-    "metaDescription": "6th Grade Long Division Teaching Slides (Common Core 6.NS.B.2). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Long Division Teaching Slides (Common Core 6.NS.B.2). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeLongDivisionTeachingSlidesMultiDigitDivision6NSB218810493.pdf",
+      "sha256": "e6448c6cc78ab61fc4a1a158f3f92dd2582b9885a9610fc3d8ccddf7bbdc21b1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18810493/preview-02.webp",
+        "alt": "6.NS.B.2 teaching slides preview: Worked models: regroup by place value",
+        "caption": "Worked models: regroup by place value",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18810493/preview-03.webp",
+        "alt": "6.NS.B.2 teaching slides preview: Worked examples: estimate, test and adjust",
+        "caption": "Worked examples: estimate, test and adjust",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18810493/preview-04.webp",
+        "alt": "6.NS.B.2 teaching slides preview: Worked examples: keep every quotient place",
+        "caption": "Worked examples: keep every quotient place",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 97
+    }
   },
   {
     "id": "tpt-18809776",
@@ -88328,7 +89701,44 @@
     "subjectLabel": "Math",
     "usGrade": "6",
     "seoTitle": "6th Grade Dividing Fractions Slides | 6.NS.A.1 | SkillrHub",
-    "metaDescription": "Teach students what a fraction quotient means and how to find it with 91 PowerPoint teaching slides aligned to Grade 6 Common Core 6.NS.A.1."
+    "metaDescription": "Teach students what a fraction quotient means and how to find it with 91 PowerPoint teaching slides aligned to Grade 6 Common Core 6.NS.A.1.",
+    "previewSource": {
+      "fileName": "demo6thGradeDividingFractionsTeachingSlidesModelsWordProblems6NSA118809776.pdf",
+      "sha256": "b56c9cb10e44299975439f5ab42cb004da7ee51427b4015862ffe9ecc7ba79bf",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 91
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18809776/preview-02.webp",
+        "alt": "6.NS.A.1 teaching slides preview: Worked models: interpret fraction division",
+        "caption": "Worked models: interpret fraction division",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18809776/preview-03.webp",
+        "alt": "6.NS.A.1 teaching slides preview: Worked models: find the amount in one whole",
+        "caption": "Worked models: find the amount in one whole",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18809776/preview-04.webp",
+        "alt": "6.NS.A.1 teaching slides preview: Worked models: explain the reciprocal",
+        "caption": "Worked models: explain the reciprocal",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 91
+    }
   },
   {
     "id": "tpt-18802309",
@@ -88364,7 +89774,44 @@
     "subjectLabel": "Math",
     "usGrade": "6",
     "seoTitle": "6th Grade Ratios, Rates & Percents Slides | 6.RP.A.3 | SkillrHub",
-    "metaDescription": "6th Grade Ratios, Rates & Percents Teaching Slides (Common Core 6.RP.A.3). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Ratios, Rates & Percents Teaching Slides (Common Core 6.RP.A.3). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeRatiosRatesPercentsTeachingSlides6RPA318802309.pdf",
+      "sha256": "7f9a2f31dcabc31122c532099d36e6ec7a49ec2f2fac7d1b193d5217a0aca338",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 94
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18802309/preview-02.webp",
+        "alt": "6.RP.A.3 teaching slides preview: Worked examples: build tables and plot points",
+        "caption": "Worked examples: build tables and plot points",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18802309/preview-03.webp",
+        "alt": "6.RP.A.3 teaching slides preview: Worked examples: apply unit prices and speeds",
+        "caption": "Worked examples: apply unit prices and speeds",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18802309/preview-04.webp",
+        "alt": "6.RP.A.3 teaching slides preview: Worked models: find percent parts and wholes",
+        "caption": "Worked models: find percent parts and wholes",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 94
+    }
   },
   {
     "id": "tpt-18801622",
@@ -88402,7 +89849,44 @@
     "subjectLabel": "Math",
     "usGrade": "6",
     "seoTitle": "6th Grade Unit Rates Slides | 6.RP.A.2 | SkillrHub",
-    "metaDescription": "6th Grade Unit Rates Teaching Slides (Common Core 6.RP.A.2). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Unit Rates Teaching Slides (Common Core 6.RP.A.2). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeUnitRatesTeachingSlidesUnitPriceRatesperOne6RPA218801622.pdf",
+      "sha256": "368589ee7b9197f803ebf1289a8ad70b06977b77199db9c4ec9b186b165b7b6c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 70
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18801622/preview-02.webp",
+        "alt": "6.RP.A.2 teaching slides preview: Worked models: find the amount for one",
+        "caption": "Worked models: find the amount for one",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18801622/preview-03.webp",
+        "alt": "6.RP.A.2 teaching slides preview: Worked models: model unit price",
+        "caption": "Worked models: model unit price",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18801622/preview-04.webp",
+        "alt": "6.RP.A.2 teaching slides preview: Worked models: keep exact fractions",
+        "caption": "Worked models: keep exact fractions",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 70
+    }
   },
   {
     "id": "tpt-18801064",
@@ -88443,7 +89927,41 @@
       "slides": 71
     },
     "seoTitle": "6th Grade Ratios Slides | 6.RP.A.1 | SkillrHub",
-    "metaDescription": "6th Grade Ratios Teaching Slides (Common Core 6.RP.A.1). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Ratios Teaching Slides (Common Core 6.RP.A.1). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeRatiosTeachingSlidesRatioLanguageVisualModels6RPA118801064.pdf",
+      "sha256": "6b79bb6e5fea322558c4ec2b5729d4d382b810e82e3654fa78e70273b06e247d",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 71
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18801064/preview-02.webp",
+        "alt": "6.RP.A.1 teaching slides preview: Worked models: read ratios in order",
+        "caption": "Worked models: read ratios in order",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18801064/preview-03.webp",
+        "alt": "6.RP.A.1 teaching slides preview: Worked examples: compare parts and the whole",
+        "caption": "Worked examples: compare parts and the whole",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18801064/preview-04.webp",
+        "alt": "6.RP.A.1 teaching slides preview: Worked models: explain equivalent ratios",
+        "caption": "Worked models: explain equivalent ratios",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18838525",
@@ -88564,7 +90082,53 @@
     "usGrade": "6",
     "packCount": 16,
     "seoTitle": "6th Grade Math Term 2 Bundle | SkillrHub",
-    "metaDescription": "6th Grade Math Term 2 Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Math Term 2 Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18831238",
+      "productId": "18812908",
+      "title": "6th Grade Positive & Negative Numbers Teaching Slides | 6.NS.C.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Math-Term-2-Bundle-Rational-Numbers-Expressions-18831238",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Positive-Negative-Numbers-Teaching-Slides-6NSC5-18812908",
+      "nativePreviewRoute": "/Preview/6th-Grade-Positive-Negative-Numbers-Teaching-Slides-6-NS-C-5-18812908",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "82c3926ff4ff32629139f8a5b1a72b23c9bf618d40c92a122ab2f3374980dba1",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradePositiveNegativeNumbersTeachingSlides6NSC518812908.pdf",
+      "sha256": "82c3926ff4ff32629139f8a5b1a72b23c9bf618d40c92a122ab2f3374980dba1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 88
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18812908/preview-02.webp",
+        "alt": "Included resource: 6.NS.C.5 teaching slides preview: Worked models: read a value on a scale",
+        "caption": "Included resource: Worked models: read a value on a scale",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18812908/preview-03.webp",
+        "alt": "Included resource: 6.NS.C.5 teaching slides preview: Worked examples: separate position from change",
+        "caption": "Included resource: Worked examples: separate position from change",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18812908/preview-04.webp",
+        "alt": "Included resource: 6.NS.C.5 teaching slides preview: Worked examples: describe balances and transactions",
+        "caption": "Included resource: Worked examples: describe balances and transactions",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {}
   },
   {
     "id": "tpt-18831220",
@@ -88609,7 +90173,53 @@
     "usGrade": "6",
     "packCount": 14,
     "seoTitle": "6th Grade Math Term 1 Bundle | SkillrHub",
-    "metaDescription": "6th Grade Math Term 1 Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Math Term 1 Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18831220",
+      "productId": "18801064",
+      "title": "6th Grade Ratios Teaching Slides | Ratio Language & Visual Models | 6.RP.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Math-Term-1-Bundle-Ratios-Rates-Number-Operations-18831220",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Ratios-Teaching-Slides-Ratio-Language-Visual-Models-6RPA1-18801064",
+      "nativePreviewRoute": "/Preview/6th-Grade-Ratios-Teaching-Slides-Ratio-Language-Visual-Models-6-RP-A-1-18801064",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "6b79bb6e5fea322558c4ec2b5729d4d382b810e82e3654fa78e70273b06e247d",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeRatiosTeachingSlidesRatioLanguageVisualModels6RPA118801064.pdf",
+      "sha256": "6b79bb6e5fea322558c4ec2b5729d4d382b810e82e3654fa78e70273b06e247d",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 71
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18801064/preview-02.webp",
+        "alt": "Included resource: 6.RP.A.1 teaching slides preview: Worked models: read ratios in order",
+        "caption": "Included resource: Worked models: read ratios in order",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18801064/preview-03.webp",
+        "alt": "Included resource: 6.RP.A.1 teaching slides preview: Worked examples: compare parts and the whole",
+        "caption": "Included resource: Worked examples: compare parts and the whole",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18801064/preview-04.webp",
+        "alt": "Included resource: 6.RP.A.1 teaching slides preview: Worked models: explain equivalent ratios",
+        "caption": "Included resource: Worked models: explain equivalent ratios",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {}
   },
   {
     "id": "tpt-18831047",
@@ -88967,7 +90577,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Writing & Graphing Inequalities Bundle | SkillrHub",
-    "metaDescription": "6th Grade Writing & Graphing Inequalities Bundle — Slides & Worksheets (Common Core 6.EE.B.8). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Writing & Graphing Inequalities Bundle — Slides & Worksheets (Common Core 6.EE.B.8). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18828495",
+      "productId": "18828471",
+      "title": "6th Grade Writing and Graphing Inequalities Teaching Slides | 6.EE.B.8",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Writing-Graphing-Inequalities-Bundle-Number-Lines-6EEB8-18828495",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Writing-and-Graphing-Inequalities-Teaching-Slides-6EEB8-18828471",
+      "nativePreviewRoute": "/Preview/6th-Grade-Writing-and-Graphing-Inequalities-Teaching-Slides-6-EE-B-8-18828471",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "4ee647032c468832b3ef4c6ddb16fa4698524497aace3adc7bd2e7a3db580ba6",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeWritingandGraphingInequalitiesTeachingSlides6EEB818828471.pdf",
+      "sha256": "4ee647032c468832b3ef4c6ddb16fa4698524497aace3adc7bd2e7a3db580ba6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 75
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18828471/preview-02.webp",
+        "alt": "Included resource: 6.EE.B.8 teaching slides preview: Teacher model: write inequalities from words",
+        "caption": "Included resource: Teacher model: write inequalities from words",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18828471/preview-03.webp",
+        "alt": "Included resource: 6.EE.B.8 teaching slides preview: Worked models: draw endpoints and rays",
+        "caption": "Included resource: Worked models: draw endpoints and rays",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18828471/preview-04.webp",
+        "alt": "Included resource: 6.EE.B.8 teaching slides preview: Worked examples: find more solutions",
+        "caption": "Included resource: Worked examples: find more solutions",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 75,
+      "pages": 129
+    }
   },
   {
     "id": "tpt-18828471",
@@ -89004,7 +90663,44 @@
     "subjectLabel": "Math",
     "usGrade": "6",
     "seoTitle": "6th Grade Writing and Graphing Inequalities Slides | SkillrHub",
-    "metaDescription": "6th Grade Writing and Graphing Inequalities Teaching Slides (Common Core 6.EE.B.8). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Writing and Graphing Inequalities Teaching Slides (Common Core 6.EE.B.8). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeWritingandGraphingInequalitiesTeachingSlides6EEB818828471.pdf",
+      "sha256": "4ee647032c468832b3ef4c6ddb16fa4698524497aace3adc7bd2e7a3db580ba6",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 75
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18828471/preview-02.webp",
+        "alt": "6.EE.B.8 teaching slides preview: Teacher model: write inequalities from words",
+        "caption": "Teacher model: write inequalities from words",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18828471/preview-03.webp",
+        "alt": "6.EE.B.8 teaching slides preview: Worked models: draw endpoints and rays",
+        "caption": "Worked models: draw endpoints and rays",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18828471/preview-04.webp",
+        "alt": "6.EE.B.8 teaching slides preview: Worked examples: find more solutions",
+        "caption": "Worked examples: find more solutions",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 75
+    }
   },
   {
     "id": "tpt-18828066",
@@ -89042,7 +90738,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade One-Step Equations Bundle | 6.EE.B.7 | SkillrHub",
-    "metaDescription": "6th Grade One-Step Equations Bundle — Slides & Worksheets (Common Core 6.EE.B.7). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade One-Step Equations Bundle — Slides & Worksheets (Common Core 6.EE.B.7). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18828066",
+      "productId": "18828026",
+      "title": "6th Grade One-Step Equations Teaching Slides | Inverse Operations | 6.EE.B.7",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-One-Step-Equations-Bundle-Word-Problems-6EEB7-18828066",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-One-Step-Equations-Teaching-Slides-Inverse-Operations-6EEB7-18828026",
+      "nativePreviewRoute": "/Preview/6th-Grade-One-Step-Equations-Teaching-Slides-Inverse-Operations-6-EE-B-7-18828026",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "0e09f8b1e2bf40b8d321c06e940249f2e97c930317b610561a190dfb7afe552e",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeOneStepEquationsTeachingSlidesInverseOperations6EEB718828026.pdf",
+      "sha256": "0e09f8b1e2bf40b8d321c06e940249f2e97c930317b610561a190dfb7afe552e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 76
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18828026/preview-02.webp",
+        "alt": "Included resource: 6.EE.B.7 teaching slides preview: Worked models: keep both sides equal",
+        "caption": "Included resource: Worked models: keep both sides equal",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18828026/preview-03.webp",
+        "alt": "Included resource: 6.EE.B.7 teaching slides preview: Worked examples: solve by dividing",
+        "caption": "Included resource: Worked examples: solve by dividing",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18828026/preview-04.webp",
+        "alt": "Included resource: 6.EE.B.7 teaching slides preview: Worked models: use the reciprocal",
+        "caption": "Included resource: Worked models: use the reciprocal",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 76,
+      "pages": 129
+    }
   },
   {
     "id": "tpt-18828026",
@@ -89083,7 +90828,41 @@
       "slides": 76
     },
     "seoTitle": "6th Grade One-Step Equations Slides | 6.EE.B.7 | SkillrHub",
-    "metaDescription": "6th Grade One-Step Equations Teaching Slides (Common Core 6.EE.B.7). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade One-Step Equations Teaching Slides (Common Core 6.EE.B.7). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeOneStepEquationsTeachingSlidesInverseOperations6EEB718828026.pdf",
+      "sha256": "0e09f8b1e2bf40b8d321c06e940249f2e97c930317b610561a190dfb7afe552e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 76
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18828026/preview-02.webp",
+        "alt": "6.EE.B.7 teaching slides preview: Worked models: keep both sides equal",
+        "caption": "Worked models: keep both sides equal",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18828026/preview-03.webp",
+        "alt": "6.EE.B.7 teaching slides preview: Worked examples: solve by dividing",
+        "caption": "Worked examples: solve by dividing",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18828026/preview-04.webp",
+        "alt": "6.EE.B.7 teaching slides preview: Worked models: use the reciprocal",
+        "caption": "Worked models: use the reciprocal",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18827686",
@@ -89120,7 +90899,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Variables & Expressions Bundle | 6.EE.B.6 | SkillrHub",
-    "metaDescription": "6th Grade Variables & Expressions Bundle — Slides & Worksheets (Common Core 6.EE.B.6). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Variables & Expressions Bundle — Slides & Worksheets (Common Core 6.EE.B.6). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18827686",
+      "productId": "18827567",
+      "title": "6th Grade Writing Algebraic Expressions Teaching Slides | Variables | 6.EE.B.6",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Variables-Expressions-Bundle-Word-Problems-6EEB6-18827686",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Writing-Algebraic-Expressions-Teaching-Slides-Variables-6EEB6-18827567",
+      "nativePreviewRoute": "/Preview/6th-Grade-Writing-Algebraic-Expressions-Teaching-Slides-Variables-6-EE-B-6-18827567",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "554ed82223eaad1b0396e9b30b016e7d8be90db47c67cc5f5a72e1204aec22b2",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeWritingAlgebraicExpressionsTeachingSlidesVariables6EEB618827567.pdf",
+      "sha256": "554ed82223eaad1b0396e9b30b016e7d8be90db47c67cc5f5a72e1204aec22b2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 83
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18827567/preview-02.webp",
+        "alt": "Included resource: 6.EE.B.6 teaching slides preview: Worked examples: describe what a letter represents",
+        "caption": "Included resource: Worked examples: describe what a letter represents",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18827567/preview-03.webp",
+        "alt": "Included resource: 6.EE.B.6 teaching slides preview: Worked models: translate words into expressions",
+        "caption": "Included resource: Worked models: translate words into expressions",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18827567/preview-04.webp",
+        "alt": "Included resource: 6.EE.B.6 teaching slides preview: Worked models: build a two-step expression",
+        "caption": "Included resource: Worked models: build a two-step expression",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 83,
+      "pages": 129
+    }
   },
   {
     "id": "tpt-18827567",
@@ -89160,7 +90988,41 @@
       "slides": 83
     },
     "seoTitle": "6th Grade Writing Algebraic Expressions Slides | 6.EE.B.6 | SkillrHub",
-    "metaDescription": "6th Grade Writing Algebraic Expressions Teaching Slides (Common Core 6.EE.B.6). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Writing Algebraic Expressions Teaching Slides (Common Core 6.EE.B.6). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeWritingAlgebraicExpressionsTeachingSlidesVariables6EEB618827567.pdf",
+      "sha256": "554ed82223eaad1b0396e9b30b016e7d8be90db47c67cc5f5a72e1204aec22b2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 83
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18827567/preview-02.webp",
+        "alt": "6.EE.B.6 teaching slides preview: Worked examples: describe what a letter represents",
+        "caption": "Worked examples: describe what a letter represents",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18827567/preview-03.webp",
+        "alt": "6.EE.B.6 teaching slides preview: Worked models: translate words into expressions",
+        "caption": "Worked models: translate words into expressions",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18827567/preview-04.webp",
+        "alt": "6.EE.B.6 teaching slides preview: Worked models: build a two-step expression",
+        "caption": "Worked models: build a two-step expression",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18826664",
@@ -89196,7 +91058,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Equations & Inequalities Bundle | 6.EE.B.5 | SkillrHub",
-    "metaDescription": "6th Grade Equations & Inequalities Bundle — Slides & Worksheets (Common Core 6.EE.B.5). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Equations & Inequalities Bundle — Slides & Worksheets (Common Core 6.EE.B.5). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18826664",
+      "productId": "18826633",
+      "title": "6th Grade Equations & Inequalities Teaching Slides | Substitution | 6.EE.B.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Equations-Inequalities-Bundle-Substitution-6EEB5-18826664",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Equations-Inequalities-Teaching-Slides-Substitution-6EEB5-18826633",
+      "nativePreviewRoute": "/Preview/6th-Grade-Equations-Inequalities-Teaching-Slides-Substitution-6-EE-B-5-18826633",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "48d323d68b8c5d2373ce1920d80874a6dabf895ae03d05be2bd88cb21cbb6b2f",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeEquationsInequalitiesTeachingSlidesSubstitution6EEB518826633.pdf",
+      "sha256": "48d323d68b8c5d2373ce1920d80874a6dabf895ae03d05be2bd88cb21cbb6b2f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 75
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18826633/preview-02.webp",
+        "alt": "Included resource: 6.EE.B.5 teaching slides preview: Worked examples: check both sides",
+        "caption": "Included resource: Worked examples: check both sides",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18826633/preview-03.webp",
+        "alt": "Included resource: 6.EE.B.5 teaching slides preview: Teacher model: decide when equality counts",
+        "caption": "Included resource: Teacher model: decide when equality counts",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18826633/preview-04.webp",
+        "alt": "Included resource: 6.EE.B.5 teaching slides preview: Guided practice: check every candidate",
+        "caption": "Included resource: Guided practice: check every candidate",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 75,
+      "pages": 129
+    }
   },
   {
     "id": "tpt-18826633",
@@ -89235,7 +91146,41 @@
       "slides": 75
     },
     "seoTitle": "6th Grade Equations & Inequalities Slides | 6.EE.B.5 | SkillrHub",
-    "metaDescription": "6th Grade Equations & Inequalities Teaching Slides (Common Core 6.EE.B.5). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Equations & Inequalities Teaching Slides (Common Core 6.EE.B.5). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeEquationsInequalitiesTeachingSlidesSubstitution6EEB518826633.pdf",
+      "sha256": "48d323d68b8c5d2373ce1920d80874a6dabf895ae03d05be2bd88cb21cbb6b2f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 75
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18826633/preview-02.webp",
+        "alt": "6.EE.B.5 teaching slides preview: Worked examples: check both sides",
+        "caption": "Worked examples: check both sides",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18826633/preview-03.webp",
+        "alt": "6.EE.B.5 teaching slides preview: Teacher model: decide when equality counts",
+        "caption": "Teacher model: decide when equality counts",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18826633/preview-04.webp",
+        "alt": "6.EE.B.5 teaching slides preview: Guided practice: check every candidate",
+        "caption": "Guided practice: check every candidate",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18826026",
@@ -89271,7 +91216,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Equivalent Expressions Bundle | 6.EE.A.4 | SkillrHub",
-    "metaDescription": "6th Grade Equivalent Expressions Bundle — Slides & Worksheets (Common Core 6.EE.A.4). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Equivalent Expressions Bundle — Slides & Worksheets (Common Core 6.EE.A.4). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18826026",
+      "productId": "18825950",
+      "title": "6th Grade Equivalent Expressions Teaching Slides | Counterexamples | 6.EE.A.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Equivalent-Expressions-Bundle-Counterexamples-6EEA4-18826026",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Equivalent-Expressions-Teaching-Slides-Counterexamples-6EEA4-18825950",
+      "nativePreviewRoute": "/Preview/6th-Grade-Equivalent-Expressions-Slides-Distributive-Property-6-EE-A-3-18825950",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "104db1b64b1409eacd1950d97847b68eb6a5041d51c6a59f6306b15ba073a877",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeEquivalentExpressionsSlidesDistributiveProperty6EEA318825950.pdf",
+      "sha256": "104db1b64b1409eacd1950d97847b68eb6a5041d51c6a59f6306b15ba073a877",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 74
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18825950/preview-02.webp",
+        "alt": "Included resource: 6.EE.A.4 teaching slides preview: Worked examples: use models to identify the same total",
+        "caption": "Included resource: Worked examples: use models to identify the same total",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18825950/preview-03.webp",
+        "alt": "Included resource: 6.EE.A.4 teaching slides preview: Worked examples: test expressions using the same input",
+        "caption": "Included resource: Worked examples: test expressions using the same input",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18825950/preview-04.webp",
+        "alt": "Included resource: 6.EE.A.4 teaching slides preview: Worked examples: rewrite both expressions",
+        "caption": "Included resource: Worked examples: rewrite both expressions",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 74,
+      "pages": 129
+    }
   },
   {
     "id": "tpt-18825950",
@@ -89310,7 +91304,41 @@
       "slides": 74
     },
     "seoTitle": "6th Grade Equivalent Expressions Slides | 6.EE.A.4 | SkillrHub",
-    "metaDescription": "6th Grade Equivalent Expressions Teaching Slides (Common Core 6.EE.A.4). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Equivalent Expressions Teaching Slides (Common Core 6.EE.A.4). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeEquivalentExpressionsSlidesDistributiveProperty6EEA318825950.pdf",
+      "sha256": "104db1b64b1409eacd1950d97847b68eb6a5041d51c6a59f6306b15ba073a877",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 74
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18825950/preview-02.webp",
+        "alt": "6.EE.A.4 teaching slides preview: Worked examples: use models to identify the same total",
+        "caption": "Worked examples: use models to identify the same total",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18825950/preview-03.webp",
+        "alt": "6.EE.A.4 teaching slides preview: Worked examples: test expressions using the same input",
+        "caption": "Worked examples: test expressions using the same input",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18825950/preview-04.webp",
+        "alt": "6.EE.A.4 teaching slides preview: Worked examples: rewrite both expressions",
+        "caption": "Worked examples: rewrite both expressions",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18825633",
@@ -89347,7 +91375,56 @@
     "usGrade": "6",
     "packCount": 2,
     "seoTitle": "6th Grade Equivalent Expressions Bundle | 6.EE.A.3 | SkillrHub",
-    "metaDescription": "6th Grade Equivalent Expressions Bundle — Slides & Worksheets (Common Core 6.EE.A.3). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Equivalent Expressions Bundle — Slides & Worksheets (Common Core 6.EE.A.3). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18825633",
+      "productId": "18825584",
+      "title": "6th Grade Equivalent Expressions Slides | Distributive Property | 6.EE.A.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Equivalent-Expressions-Bundle-Expand-Factor-6EEA3-18825633",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Equivalent-Expressions-Slides-Distributive-Property-6EEA3-18825584",
+      "nativePreviewRoute": "/Preview/6th-Grade-Equivalent-Expressions-Slides-Distributive-Property-6-EE-A-3-18825584",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "d1a1769aa04d3f9bb2b8fa8a01fc6398feacc3d8ca22375cf9ec5ca5f73e1512",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeEquivalentExpressionsSlidesDistributiveProperty6EEA318825584.pdf",
+      "sha256": "d1a1769aa04d3f9bb2b8fa8a01fc6398feacc3d8ca22375cf9ec5ca5f73e1512",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 74
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18825584/preview-02.webp",
+        "alt": "Included resource: 6.EE.A.3 teaching slides preview: Worked models: expand every term",
+        "caption": "Included resource: Worked models: expand every term",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18825584/preview-03.webp",
+        "alt": "Included resource: 6.EE.A.3 teaching slides preview: Worked models: factor a sum or difference",
+        "caption": "Included resource: Worked models: factor a sum or difference",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18825584/preview-04.webp",
+        "alt": "Included resource: 6.EE.A.3 teaching slides preview: Worked examples: reorder, regroup and combine terms",
+        "caption": "Included resource: Worked examples: reorder, regroup and combine terms",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 74,
+      "pages": 129
+    }
   },
   {
     "id": "tpt-18825584",
@@ -89386,7 +91463,41 @@
       "slides": 74
     },
     "seoTitle": "6th Grade Equivalent Expressions Slides | 6.EE.A.3 | SkillrHub",
-    "metaDescription": "6th Grade Equivalent Expressions Slides (Common Core 6.EE.A.3). Preview contents and view the current price on TpT."
+    "metaDescription": "6th Grade Equivalent Expressions Slides (Common Core 6.EE.A.3). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demo6thGradeEquivalentExpressionsSlidesDistributiveProperty6EEA318825584.pdf",
+      "sha256": "d1a1769aa04d3f9bb2b8fa8a01fc6398feacc3d8ca22375cf9ec5ca5f73e1512",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 74
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18825584/preview-02.webp",
+        "alt": "6.EE.A.3 teaching slides preview: Worked models: expand every term",
+        "caption": "Worked models: expand every term",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18825584/preview-03.webp",
+        "alt": "6.EE.A.3 teaching slides preview: Worked models: factor a sum or difference",
+        "caption": "Worked models: factor a sum or difference",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18825584/preview-04.webp",
+        "alt": "6.EE.A.3 teaching slides preview: Worked examples: reorder, regroup and combine terms",
+        "caption": "Worked examples: reorder, regroup and combine terms",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ]
   },
   {
     "id": "tpt-18814142",
@@ -99724,7 +101835,53 @@
     "packCount": 18,
     "description": "Teach Grade 6 equations, inequalities, relationships between variables, and geometry with nine PowerPoint lessons and nine printable worksheet packs.",
     "metaDescription": "Teach Grade 6 equations, inequalities, relationships between variables, and geometry with nine PowerPoint lessons and nine printable worksheet packs.",
-    "seoTitle": "6th Grade Math Term 3 Bundle | SkillrHub"
+    "seoTitle": "6th Grade Math Term 3 Bundle | SkillrHub",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18844175",
+      "productId": "18826633",
+      "title": "6th Grade Equations & Inequalities Teaching Slides | Substitution | 6.EE.B.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Math-Term-3-Bundle-Equations-Inequalities-Geometry-18844175",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/6th-Grade-Equations-Inequalities-Teaching-Slides-Substitution-6EEB5-18826633",
+      "nativePreviewRoute": "/Preview/6th-Grade-Equations-Inequalities-Teaching-Slides-Substitution-6-EE-B-5-18826633",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "48d323d68b8c5d2373ce1920d80874a6dabf895ae03d05be2bd88cb21cbb6b2f",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo6thGradeEquationsInequalitiesTeachingSlidesSubstitution6EEB518826633.pdf",
+      "sha256": "48d323d68b8c5d2373ce1920d80874a6dabf895ae03d05be2bd88cb21cbb6b2f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 6,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 75
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18826633/preview-02.webp",
+        "alt": "Included resource: 6.EE.B.5 teaching slides preview: Worked examples: check both sides",
+        "caption": "Included resource: Worked examples: check both sides",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18826633/preview-03.webp",
+        "alt": "Included resource: 6.EE.B.5 teaching slides preview: Teacher model: decide when equality counts",
+        "caption": "Included resource: Teacher model: decide when equality counts",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18826633/preview-04.webp",
+        "alt": "Included resource: 6.EE.B.5 teaching slides preview: Guided practice: check every candidate",
+        "caption": "Included resource: Guided practice: check every candidate",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {}
   },
   {
     "id": "tpt-18844167",
