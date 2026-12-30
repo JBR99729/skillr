@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-30",
-  "expectedCount": 1705,
+  "expectedCount": 1710,
   "pages": 1,
-  "source": "Prior reconciled inventory plus four newly reconciled active native listings identified by the current 30 December Most Recent storefront; storefront reported 1705.",
+  "source": "Prior reconciled inventory plus five newly reconciled active native listings identified by the current 30 December Most Recent storefront; storefront reported 1710.",
   "priorSnapshot": "tpt-observed-store-20261229.json",
   "duplicateListings": {},
   "products": [
@@ -21633,9 +21633,64 @@
       "isBundle": true,
       "description": "Pair 95 teaching slides and 29 printable science pages to observe, rebuild and explain what changes using the same pieces.",
       "text": "2nd Grade Same Pieces, New Objects Bundle | Slides & Worksheets | NGSS 2-PS1-3\nPair 95 teaching slides and 29 printable science pages to observe, rebuild and explain what changes using the same pieces."
+    },
+    {
+      "productId": "19039424",
+      "title": "2nd Grade Heating and Cooling Changes Slides | NGSS 2-PS1-4",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Heating-and-Cooling-Changes-Slides-NGSS-2-PS1-4-19039424",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Heating-and-Cooling-Changes-Slides-NGSS-2-PS1-4-19039424-1798610811/original-19039424-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": false,
+      "description": "Use 95 teaching slides to compare reversible and irreversible changes caused by heating or cooling and explain observations.",
+      "text": "2nd Grade Heating and Cooling Changes Slides | NGSS 2-PS1-4\nUse 95 teaching slides to compare reversible and irreversible changes caused by heating or cooling and explain observations."
+    },
+    {
+      "productId": "19039584",
+      "title": "2nd Grade Heating and Cooling Changes Worksheets | 2-PS1-4",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Heating-and-Cooling-Changes-Worksheets-2-PS1-4-19039584",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Heating-and-Cooling-Changes-Worksheets-2-PS1-4-19039584-1798609030/original-19039584-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": false,
+      "description": "Use 47 printable pages to observe changes caused by heating or cooling, investigate water and support claims with evidence.",
+      "text": "2nd Grade Heating and Cooling Changes Worksheets | 2-PS1-4\nUse 47 printable pages to observe changes caused by heating or cooling, investigate water and support claims with evidence."
+    },
+    {
+      "productId": "19039686",
+      "title": "2nd Grade Heating and Cooling Changes Bundle | Slides + Worksheets | 2-PS1-4",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Heating-and-Cooling-Changes-Bundle-Slides-Worksheets-2-PS1-4-19039686",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Heating-and-Cooling-Changes-Bundle-Slides-Worksheets-2-PS1-4-19039686-1798610820/original-19039686-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": true,
+      "description": "Pair 95 teaching slides and 47 printable pages to observe reversible and irreversible changes and explain evidence.",
+      "text": "2nd Grade Heating and Cooling Changes Bundle | Slides + Worksheets | 2-PS1-4\nPair 95 teaching slides and 47 printable pages to observe reversible and irreversible changes and explain evidence."
+    },
+    {
+      "productId": "19039503",
+      "title": "9th Grade Equations and Their Graphs Slides | HSA-REI.D.10",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-and-Their-Graphs-Slides-HSA-REID10-19039503",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-and-Their-Graphs-Slides-HSA-REI-D-10-19039503-1798608539/original-19039503-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": false,
+      "description": "Use 76 teaching slides to check ordered pairs, plot solutions, and interpret graphs as solution sets.",
+      "text": "9th Grade Equations and Their Graphs Slides | HSA-REI.D.10\nUse 76 teaching slides to check ordered pairs, plot solutions, and interpret graphs as solution sets."
+    },
+    {
+      "productId": "19039570",
+      "title": "9th Grade Equations & Graphs Bundle | Slides & Worksheets | HSA-REI.D.10",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-Graphs-Bundle-Slides-Worksheets-HSA-REID10-19039570",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-Graphs-Bundle-Slides-Worksheets-HSA-REI-D-10-19039570-1798608965/original-19039570-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": true,
+      "description": "Pair 76 teaching slides and 125 printable pages to connect equations, tables and graphs and interpret solution sets.",
+      "text": "9th Grade Equations & Graphs Bundle | Slides & Worksheets | HSA-REI.D.10\nPair 76 teaching slides and 125 printable pages to connect equations, tables and graphs and interpret solution sets."
     }
   ],
-  "storefrontReportedCount": 1705,
+  "storefrontReportedCount": 1710,
   "previousSnapshot": "data/tpt-observed-store-20261229.json",
   "pendingReview": []
 }

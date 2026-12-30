@@ -1,7 +1,7 @@
 {
   "auditedAt": "2026-12-30",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1705,
+  "activeProductCount": 1710,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
@@ -13646,6 +13646,46 @@
       "title": "2nd Grade Same Pieces, New Objects Bundle | Slides & Worksheets | NGSS 2-PS1-3",
       "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Same-Pieces-New-Objects-Bundle-Slides-Worksheets-NGSS-2-PS1-3-19038281",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Same-Pieces-New-Objects-Bundle-Slides-Worksheets-NGSS-2-PS1-3-19038281-1798599032/original-19038281-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19039424",
+      "title": "2nd Grade Heating and Cooling Changes Slides | NGSS 2-PS1-4",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Heating-and-Cooling-Changes-Slides-NGSS-2-PS1-4-19039424",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Heating-and-Cooling-Changes-Slides-NGSS-2-PS1-4-19039424-1798610811/original-19039424-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19039584",
+      "title": "2nd Grade Heating and Cooling Changes Worksheets | 2-PS1-4",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Heating-and-Cooling-Changes-Worksheets-2-PS1-4-19039584",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Heating-and-Cooling-Changes-Worksheets-2-PS1-4-19039584-1798609030/original-19039584-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19039686",
+      "title": "2nd Grade Heating and Cooling Changes Bundle | Slides + Worksheets | 2-PS1-4",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Heating-and-Cooling-Changes-Bundle-Slides-Worksheets-2-PS1-4-19039686",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Heating-and-Cooling-Changes-Bundle-Slides-Worksheets-2-PS1-4-19039686-1798610820/original-19039686-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19039503",
+      "title": "9th Grade Equations and Their Graphs Slides | HSA-REI.D.10",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-and-Their-Graphs-Slides-HSA-REID10-19039503",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-and-Their-Graphs-Slides-HSA-REI-D-10-19039503-1798608539/original-19039503-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19039570",
+      "title": "9th Grade Equations & Graphs Bundle | Slides & Worksheets | HSA-REI.D.10",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Equations-Graphs-Bundle-Slides-Worksheets-HSA-REID10-19039570",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-Graphs-Bundle-Slides-Worksheets-HSA-REI-D-10-19039570-1798608965/original-19039570-1.jpg",
       "free": false,
       "observedAt": "2026-12-30"
     }
