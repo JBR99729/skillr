@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-30",
-  "expectedCount": 1690,
+  "expectedCount": 1691,
   "pages": 1,
-  "source": "Prior reconciled inventory plus ten exact active native listings identified by the current 30 December Most Recent storefront; storefront reported 1690.",
+  "source": "Prior reconciled inventory plus eleven exact active native listings identified by the current 30 December Most Recent storefront; storefront reported 1691.",
   "priorSnapshot": "tpt-observed-store-20261229.json",
   "duplicateListings": {},
   "products": [
@@ -21468,9 +21468,20 @@
       "isBundle": true,
       "description": "Teach how habitats provide what living things need with 32 illustrated teaching slides and 15 printable worksheet pages.",
       "text": "Kindergarten Habitats Bundle | Teaching Slides & Worksheets | NGSS K-ESS3-1\nTeach how habitats provide what living things need with 32 illustrated teaching slides and 15 printable worksheet pages."
+    },
+    {
+      "productId": "19036348",
+      "title": "2nd Grade Properties of Materials PowerPoint Slides | NGSS 2-PS1-1",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Properties-of-Materials-PowerPoint-Slides-NGSS-2-PS1-1-19036348",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Properties-of-Materials-PowerPoint-Slides-NGSS-2-PS1-1-19036348-1798584041/original-19036348-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": false,
+      "description": "Observe, test, record and sort everyday materials by their properties with 49 illustrated teaching slides and a class investigation.",
+      "text": "2nd Grade Properties of Materials PowerPoint Slides | NGSS 2-PS1-1\nObserve, test, record and sort everyday materials by their properties with 49 illustrated teaching slides and a class investigation."
     }
   ],
-  "storefrontReportedCount": 1690,
+  "storefrontReportedCount": 1691,
   "previousSnapshot": "data/tpt-observed-store-20261229.json",
   "pendingReview": []
 }
