@@ -51626,6 +51626,889 @@
         "sourceSha256": "8a11027bcdd5e6cb27218a675e37a4c8cdfe7292dfee7bf07fee34dc64dcf11f",
         "verifiedAt": "2026-12-30"
       }
+    },
+    {
+      "productId": "18962080",
+      "code": "7.SP.B.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeComparingDistributionsSlidesDotPlotsMAD7SPB318962080.pdf",
+        "sha256": "8c1a289d6ad21be3236229b654d0d243becea9ea6140ad453bee019fcf5bc84b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 87
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18962080/preview-02.webp",
+          "alt": "7.SP.B.3 teaching slides preview: Worked example: describe overlap on a common dot-plot scale",
+          "caption": "Worked example: describe overlap on a common dot-plot scale",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18962080/preview-03.webp",
+          "alt": "7.SP.B.3 teaching slides preview: Worked example: find and interpret a mean gap",
+          "caption": "Worked example: find and interpret a mean gap",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18962080/preview-04.webp",
+          "alt": "7.SP.B.3 teaching slides preview: Worked example: compare mean absolute deviation",
+          "caption": "Worked example: compare mean absolute deviation",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18962080/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18961078",
+      "code": "7.SP.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeRandomSamplingPopulationEstimatesTeachingSlides7SPA218961078.pdf",
+        "sha256": "37dd267c804f02e407be561b28d5cee93a40074340d8fdf962749ba6ce917f23",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 87
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18961078/preview-02.webp",
+          "alt": "7.SP.A.2 teaching slides preview: Worked model: estimate a population proportion",
+          "caption": "Worked model: estimate a population proportion",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18961078/preview-04.webp",
+          "alt": "7.SP.A.2 teaching slides preview: Worked model: estimate a mean from a frequency table",
+          "caption": "Worked model: estimate a mean from a frequency table",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18961078/preview-05.webp",
+          "alt": "7.SP.A.2 teaching slides preview: Worked model: graph estimates from equal-size samples",
+          "caption": "Worked model: graph estimates from equal-size samples",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-18961078/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18960718",
+      "code": "7.SP.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradePopulationsSamplesRandomSamplingTeachingSlides7SPA118960718.pdf",
+        "sha256": "39d860d363501017587d1ad76677957cfaab76bb618eef38eeead162f8e3b0a0",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 81
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18960718/preview-02.webp",
+          "alt": "7.SP.A.1 teaching slides preview: Worked model: identify the population, sample and characteristic",
+          "caption": "Worked model: identify the population, sample and characteristic",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18960718/preview-03.webp",
+          "alt": "7.SP.A.1 teaching slides preview: Misconception: more responses cannot repair a narrow selection",
+          "caption": "Misconception: more responses cannot repair a narrow selection",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18960718/preview-04.webp",
+          "alt": "7.SP.A.1 teaching slides preview: Worked model: choose seven bins by fair chance",
+          "caption": "Worked model: choose seven bins by fair chance",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/tpt-18960718/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18960470",
+      "code": "7.G.B.6",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeAreaSurfaceAreaVolumeTeachingSlides7GB618960470.pdf",
+        "sha256": "772ca4620226288975ee78efd5ad79c17cf1dec1a3bad1cbb523d00404bac615",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 89
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18960470/preview-02.webp",
+          "alt": "7.G.B.6 teaching slides preview: Visual model: build a trapezoid area formula",
+          "caption": "Visual model: build a trapezoid area formula",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18960470/preview-03.webp",
+          "alt": "7.G.B.6 teaching slides preview: Worked model: volume of a right triangular prism",
+          "caption": "Worked model: volume of a right triangular prism",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18960470/preview-06.webp",
+          "alt": "7.G.B.6 teaching slides preview: Worked example: calculate surface area from a triangular prism net",
+          "caption": "Worked example: calculate surface area from a triangular prism net",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18960470/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18959942",
+      "code": "7.G.B.5",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeAngleRelationshipsEquationsTeachingSlides7GB518959942.pdf",
+        "sha256": "9dbd3bc53a4b892bf62a5409d87bc77ca573cc9f76ff63a80b392bd9e3bfe8ae",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 76
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18959942/preview-02.webp",
+          "alt": "7.G.B.5 teaching slides preview: Visual vocabulary: complementary and supplementary angles",
+          "caption": "Visual vocabulary: complementary and supplementary angles",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18959942/preview-05.webp",
+          "alt": "7.G.B.5 teaching slides preview: Worked example: write and solve a linear-pair equation",
+          "caption": "Worked example: write and solve a linear-pair equation",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18959942/preview-06.webp",
+          "alt": "7.G.B.5 teaching slides preview: Worked model: set vertical-angle expressions equal",
+          "caption": "Worked model: set vertical-angle expressions equal",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18959942/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18959384",
+      "code": "7.G.B.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeCircleCircumferenceAreaTeachingSlides7GB418959384.pdf",
+        "sha256": "2ca0e072d8e026992b33b950ac02338c5cc4ad4450b16adc336d52386c661728",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 83
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18959384/preview-03.webp",
+          "alt": "7.G.B.4 teaching slides preview: Worked example: how the diameter changes circumference",
+          "caption": "Worked example: how the diameter changes circumference",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18959384/preview-05.webp",
+          "alt": "7.G.B.4 teaching slides preview: Worked example: calculate area from diameter",
+          "caption": "Worked example: calculate area from diameter",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18959384/preview-06.webp",
+          "alt": "7.G.B.4 teaching slides preview: Visual model: rearrange circle wedges into a strip",
+          "caption": "Visual model: rearrange circle wedges into a strip",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18959384/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18922744",
+      "code": "7.G.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeCrossSectionsof3DSolidsTeachingSlides7GA318922744.pdf",
+        "sha256": "9cb17c3c53e1f125df462d43f142080cb562e31152292642923cfb9243304b82",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 90
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18922744/preview-03.webp",
+          "alt": "7.G.A.3 teaching slides preview: Worked model: trace a cut parallel to the base",
+          "caption": "Worked model: trace a cut parallel to the base",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18922744/preview-05.webp",
+          "alt": "7.G.A.3 teaching slides preview: Worked model: trace a tilted rectangular cut",
+          "caption": "Worked model: trace a tilted rectangular cut",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18922744/preview-07.webp",
+          "alt": "7.G.A.3 teaching slides preview: Worked model: a vertical cut beside the apex",
+          "caption": "Worked model: a vertical cut beside the apex",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18922744/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18913163",
+      "code": "7.G.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeConstructingTrianglesTeachingSlides7GA218913163.pdf",
+        "sha256": "ea0a61b0c42a65b3f299d3c10c4b4d0d9b362ed2375f9b785efb9378d35f747e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 87
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18913163/preview-04.webp",
+          "alt": "7.G.A.2 teaching slides preview: Model: test whether three side lengths close",
+          "caption": "Model: test whether three side lengths close",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18913163/preview-06.webp",
+          "alt": "7.G.A.2 teaching slides preview: Worked example: construct with two sides and an included angle",
+          "caption": "Worked example: construct with two sides and an included angle",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18913163/preview-08.webp",
+          "alt": "7.G.A.2 teaching slides preview: Worked example: find two possible third vertices",
+          "caption": "Worked example: find two possible third vertices",
+          "width": 1200,
+          "height": 800,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18913163/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18899639",
+      "code": "7.G.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeScaleDrawingsTeachingSlidesScaleFactorsArea7GA118899639.pdf",
+        "sha256": "ee0eb7e6ccbd881c70e5bfd10efbbdf283bc6481fe550d640ea9e78d625ea509",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 70
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18899639/preview-02.webp",
+          "alt": "7.G.A.1 teaching slides preview: Worked example: find actual distance using a scale",
+          "caption": "Worked example: find actual distance using a scale",
+          "width": 1200,
+          "height": 928,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18899639/preview-06.webp",
+          "alt": "7.G.A.1 teaching slides preview: Visual model: scale area in two directions",
+          "caption": "Visual model: scale area in two directions",
+          "width": 1200,
+          "height": 928,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18899639/preview-08.webp",
+          "alt": "7.G.A.1 teaching slides preview: Worked example: redraw a shape at a new scale",
+          "caption": "Worked example: redraw a shape at a new scale",
+          "width": 1200,
+          "height": 928,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18899639/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18897093",
+      "code": "7.EE.B.4",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeTwoStepEquationsInequalitiesSlidesWordProblems7EEB418897093.pdf",
+        "sha256": "c235a94fd6885233e35f91026890476ec51dc4904eff44cada972c3cb6c4ad28",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 105
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18897093/preview-03.webp",
+          "alt": "7.EE.B.4 teaching slides preview: Worked model: write an equation for an order",
+          "caption": "Worked model: write an equation for an order",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18897093/preview-05.webp",
+          "alt": "7.EE.B.4 teaching slides preview: Worked model: add a strip then scale",
+          "caption": "Worked model: add a strip then scale",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18897093/preview-08.webp",
+          "alt": "7.EE.B.4 teaching slides preview: Visual model: why multiplying by a negative reverses an inequality",
+          "caption": "Visual model: why multiplying by a negative reverses an inequality",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18897093/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18866253",
+      "code": "7.EE.B.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeMultistepWordProblemSlidesRationalNumbersPercents7EEB318866253.pdf",
+        "sha256": "a95b7771e85e56bdcb35a706ff3fecd6c1d6e6123403f7deba06ac40f3e1359e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 106
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18866253/preview-04.webp",
+          "alt": "7.EE.B.3 teaching slides preview: Worked example: signed temperature changes",
+          "caption": "Worked example: signed temperature changes",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18866253/preview-05.webp",
+          "alt": "7.EE.B.3 teaching slides preview: Worked model: calculate a fraction of a whole amount",
+          "caption": "Worked model: calculate a fraction of a whole amount",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18866253/preview-08.webp",
+          "alt": "7.EE.B.3 teaching slides preview: Worked example: calculate tax and tip on a bill",
+          "caption": "Worked example: calculate tax and tip on a bill",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18866253/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18864503",
+      "code": "7.EE.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeEquivalentExpressionsTeachingSlidesPercentChange7EEA218864503.pdf",
+        "sha256": "417d363e3b4f5296b3333bdb268cfd7fb7e2b3a6cc680a8da2d8ef2df057b762",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 94
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18864503/preview-03.webp",
+          "alt": "7.EE.A.2 teaching slides preview: Worked model: group quantities into equivalent expressions",
+          "caption": "Worked model: group quantities into equivalent expressions",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18864503/preview-05.webp",
+          "alt": "7.EE.A.2 teaching slides preview: Worked model: represent a percent increase",
+          "caption": "Worked model: represent a percent increase",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18864503/preview-06.webp",
+          "alt": "7.EE.A.2 teaching slides preview: Worked model: write equivalent discount expressions",
+          "caption": "Worked model: write equivalent discount expressions",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/tpt-18864503/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18860075",
+      "code": "7.EE.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeLinearExpressionsTeachingSlidesAddExpandFactor7EEA118860075.pdf",
+        "sha256": "dab8d9a8086a2c27d2e42498c94d9decd23ac4458b401b2f27043b3a44e0a701",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 96
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18860075/preview-03.webp",
+          "alt": "7.EE.A.1 teaching slides preview: Worked model: combine like terms with rational coefficients",
+          "caption": "Worked model: combine like terms with rational coefficients",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18860075/preview-06.webp",
+          "alt": "7.EE.A.1 teaching slides preview: Worked model: subtract an entire expression",
+          "caption": "Worked model: subtract an entire expression",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18860075/preview-07.webp",
+          "alt": "7.EE.A.1 teaching slides preview: Worked model: expand using the distributive property",
+          "caption": "Worked model: expand using the distributive property",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18860075/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18858777",
+      "code": "7.NS.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeRationalNumberWordProblemsOperationsTeachingSlides7NSA318858777.pdf",
+        "sha256": "9534f8a595d51458c9705afaa75181038492eca7e7981662198a6d92089bc3bc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 91
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18858777/preview-02.webp",
+          "alt": "7.NS.A.3 teaching slides preview: Worked example: calculate signed position and net change",
+          "caption": "Worked example: calculate signed position and net change",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18858777/preview-06.webp",
+          "alt": "7.NS.A.3 teaching slides preview: Worked example: subtract fractions in a measuring problem",
+          "caption": "Worked example: subtract fractions in a measuring problem",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18858777/preview-08.webp",
+          "alt": "7.NS.A.3 teaching slides preview: Worked example: evaluate a numerical complex fraction",
+          "caption": "Worked example: evaluate a numerical complex fraction",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18858777/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18857635",
+      "code": "7.NS.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeMultiplyingDividingRationalNumbersTeachingSlides7NSA218857635.pdf",
+        "sha256": "f6c594d130d6dcc514c539839de66c20c61081eb6a32032aa7b3a250ff0e0d83",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 110
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18857635/preview-03.webp",
+          "alt": "7.NS.A.2 teaching slides preview: Worked example: repeated negative change",
+          "caption": "Worked example: repeated negative change",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18857635/preview-06.webp",
+          "alt": "7.NS.A.2 teaching slides preview: Worked example: divide two negative fractions",
+          "caption": "Worked example: divide two negative fractions",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18857635/preview-08.webp",
+          "alt": "7.NS.A.2 teaching slides preview: Worked example: use long division to identify a repeating decimal",
+          "caption": "Worked example: use long division to identify a repeating decimal",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18857635/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18852889",
+      "code": "7.RP.A.3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeMultistepRatioandPercentProblemsTeachingSlides7RPA318852889.pdf",
+        "sha256": "bd98502ac75a2a9fbdd724cf5031c02684301047b036b52aad564aa5a37bd023",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 96
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18852889/preview-02.webp",
+          "alt": "7.RP.A.3 teaching slides preview: Worked example: divide an amount in a ratio",
+          "caption": "Worked example: divide an amount in a ratio",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18852889/preview-04.webp",
+          "alt": "7.RP.A.3 teaching slides preview: Worked example: calculate successive price changes",
+          "caption": "Worked example: calculate successive price changes",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18852889/preview-08.webp",
+          "alt": "7.RP.A.3 teaching slides preview: Worked example: simple interest for a fraction of a year",
+          "caption": "Worked example: simple interest for a fraction of a year",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-18852889/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "18849435",
+      "code": "7.RP.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo7thGradeUnitRateswithFractionsPowerPointSpeedPacePrice7RPA118849435.pdf",
+        "sha256": "bd09653dcf793d6bc1fb540575c52b254275f00a35d96fe248f68e024a9fab7e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 96
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18849435/preview-02.webp",
+          "alt": "7.RP.A.1 teaching slides preview: Visual model: scale both fractional quantities by the same factor",
+          "caption": "Visual model: scale both fractional quantities by the same factor",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18849435/preview-05.webp",
+          "alt": "7.RP.A.1 teaching slides preview: Visual model: compare speed and pace",
+          "caption": "Visual model: compare speed and pace",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/18849435/preview-07.webp",
+          "alt": "7.RP.A.1 teaching slides preview: Guided practice: calculate cost per pound",
+          "caption": "Guided practice: calculate cost per pound",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18849435/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19038138",
+      "code": "2-PS1-3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeMatterSlidesSamePiecesNewObjectsNGSS2PS1319038138.pdf",
+        "sha256": "1e82cd490755a24660877977c5f4ab872411b5cab27be7b58495803d0e441114",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 95
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19038138/preview-02.webp",
+          "alt": "2-PS1-3 teaching slides preview: Worked model: track the same labeled piece",
+          "caption": "Worked model: track the same labeled piece",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19038138/preview-06.webp",
+          "alt": "2-PS1-3 teaching slides preview: Worked model: explain a change in arrangement",
+          "caption": "Worked model: explain a change in arrangement",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/19038138/preview-08.webp",
+          "alt": "2-PS1-3 teaching slides preview: Class investigation: set up and rebuild with the same pieces",
+          "caption": "Class investigation: set up and rebuild with the same pieces",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/tpt-19038138/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19037224",
+      "code": "HSA.REI.C.6",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo9thGradeSolvingSystemsofLinearEquationsSlidesHSAREIC619037224.pdf",
+        "sha256": "5774eb51ed227e8574d1a037c8d35cf12f580a0b6cf6e06527c7639febdb5b46",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 91
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19037224/preview-03.webp",
+          "alt": "HSA.REI.C.6 teaching slides preview: Worked model: graph a common solution",
+          "caption": "Worked model: graph a common solution",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19037224/preview-04.webp",
+          "alt": "HSA.REI.C.6 teaching slides preview: Worked model: solve a system by substitution",
+          "caption": "Worked model: solve a system by substitution",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/19037224/preview-05.webp",
+          "alt": "HSA.REI.C.6 teaching slides preview: Worked model: solve a system by elimination",
+          "caption": "Worked model: solve a system by elimination",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-19037224/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19037249",
+      "code": "HSA.REI.C.6",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo9thGradeSolvingSystemsofLinearEquationsSlidesHSAREIC619037224.pdf",
+        "sha256": "5774eb51ed227e8574d1a037c8d35cf12f580a0b6cf6e06527c7639febdb5b46",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 91
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19037224/preview-03.webp",
+          "alt": "Included resource: HSA.REI.C.6 teaching slides preview: Worked model: graph a common solution",
+          "caption": "Included resource: Worked model: graph a common solution",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19037224/preview-04.webp",
+          "alt": "Included resource: HSA.REI.C.6 teaching slides preview: Worked model: solve a system by substitution",
+          "caption": "Included resource: Worked model: solve a system by substitution",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/19037224/preview-05.webp",
+          "alt": "Included resource: HSA.REI.C.6 teaching slides preview: Worked model: solve a system by elimination",
+          "caption": "Included resource: Worked model: solve a system by elimination",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/tpt-19037249/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19037249",
+        "productId": "19037224",
+        "title": "9th Grade Solving Systems of Linear Equations Slides | HSA-REI.C.6",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Systems-of-Linear-Equations-Bundle-Slides-Worksheets-HSA-REIC6-19037249",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Solving-Systems-of-Linear-Equations-Slides-HSA-REIC6-19037224",
+        "nativePreviewRoute": "/Preview/9th-Grade-Solving-Systems-of-Linear-Equations-Slides-HSA-REI-C-6-19037224",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "5774eb51ed227e8574d1a037c8d35cf12f580a0b6cf6e06527c7639febdb5b46",
+        "verifiedAt": "2026-12-30"
+      }
+    },
+    {
+      "productId": "18869955",
+      "code": "1-PS4-2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo1stGradeLightandLightSourcesSlidesHowWeSeeObjectsNGSS1PS4218850612.pdf",
+        "sha256": "c432c4d3a6388a41ce1a0e14584e398f4343a05d7b91bb6903f08ec47658023d",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 3,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 46
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18850612/preview-01.webp",
+          "alt": "Included resource: 1-PS4-2 teaching slides preview: Overview of how light helps us see",
+          "caption": "Included resource: Overview of how light helps us see",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 1
+        },
+        {
+          "src": "/assets/product-previews/18850612/preview-02.webp",
+          "alt": "Included resource: 1-PS4-2 teaching slides preview: Teacher modelling: compare a puzzle piece and lantern with light on and off",
+          "caption": "Included resource: Teacher modelling: compare a puzzle piece and lantern with light on and off",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18850612/preview-03.webp",
+          "alt": "Included resource: 1-PS4-2 teaching slides preview: Guided practice: identify a light source and choose a fair test",
+          "caption": "Included resource: Guided practice: identify a light source and choose a fair test",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        }
+      ],
+      "detailUrl": "/products/tpt-18869955/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18869955",
+        "productId": "18850612",
+        "title": "1st Grade Light and Light Sources Slides | How We See Objects | NGSS 1-PS4-2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Science-Term-3-Bundle-Light-Shadows-Reflection-18869955",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Light-and-Light-Sources-Slides-How-We-See-Objects-NGSS-1-PS4-2-18850612",
+        "nativePreviewRoute": "/Preview/1st-Grade-Light-and-Light-Sources-Slides-How-We-See-Objects-NGSS-1-PS4-2-18850612",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "c432c4d3a6388a41ce1a0e14584e398f4343a05d7b91bb6903f08ec47658023d",
+        "verifiedAt": "2026-12-30"
+      }
     }
   ]
 }
