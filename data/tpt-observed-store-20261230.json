@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-30",
-  "expectedCount": 1687,
+  "expectedCount": 1690,
   "pages": 1,
-  "source": "Prior reconciled 29 December inventory plus seven exact active native listings identified by the current Most Recent storefront; native storefront reported 1687 on 30 December 2026.",
+  "source": "Prior reconciled inventory plus ten exact active native listings identified by the current 30 December Most Recent storefront; storefront reported 1690.",
   "priorSnapshot": "tpt-observed-store-20261229.json",
   "duplicateListings": {},
   "products": [
@@ -21435,9 +21435,42 @@
       "isBundle": true,
       "description": "Teach scatter plots, lines of fit, linear models and two-way tables with four teaching decks and four matching printable packs.",
       "text": "8th Grade Math Term 4 Bundle | Statistics & Probability | 8.SP.A\nTeach scatter plots, lines of fit, linear models and two-way tables with four teaching decks and four matching printable packs."
+    },
+    {
+      "productId": "19034629",
+      "title": "9th Grade Solving Quadratic Equations PowerPoint | Algebra 1 | HSA-REI.B.4",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Solving-Quadratic-Equations-PowerPoint-Algebra-1-HSA-REIB4-19034629",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Solving-Quadratic-Equations-PowerPoint-Algebra-1-HSA-REI-B-4-19034629-1798573736/original-19034629-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": false,
+      "description": "Solve quadratic equations by completing the square, factoring and the quadratic formula, with worked models and guided practice.",
+      "text": "9th Grade Solving Quadratic Equations PowerPoint | Algebra 1 | HSA-REI.B.4\nSolve quadratic equations by completing the square, factoring and the quadratic formula, with worked models and guided practice."
+    },
+    {
+      "productId": "19034701",
+      "title": "Kindergarten Habitats Worksheets | Plants, Animals & People | NGSS K-ESS3-1",
+      "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Habitats-Worksheets-Plants-Animals-People-NGSS-K-ESS3-1-19034701",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Habitats-Worksheets-Plants-Animals-People-NGSS-K-ESS3-1-19034701-1798574088/original-19034701-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": false,
+      "description": "Use picture models, guided practice and observation tasks to identify how places provide what plants, animals and people need.",
+      "text": "Kindergarten Habitats Worksheets | Plants, Animals & People | NGSS K-ESS3-1\nUse picture models, guided practice and observation tasks to identify how places provide what plants, animals and people need."
+    },
+    {
+      "productId": "19034849",
+      "title": "Kindergarten Habitats Bundle | Teaching Slides & Worksheets | NGSS K-ESS3-1",
+      "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Habitats-Bundle-Teaching-Slides-Worksheets-NGSS-K-ESS3-1-19034849",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Habitats-Bundle-Teaching-Slides-Worksheets-NGSS-K-ESS3-1-19034849-1798575172/original-19034849-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": true,
+      "description": "Teach how habitats provide what living things need with 32 illustrated teaching slides and 15 printable worksheet pages.",
+      "text": "Kindergarten Habitats Bundle | Teaching Slides & Worksheets | NGSS K-ESS3-1\nTeach how habitats provide what living things need with 32 illustrated teaching slides and 15 printable worksheet pages."
     }
   ],
-  "storefrontReportedCount": 1687,
+  "storefrontReportedCount": 1690,
   "previousSnapshot": "data/tpt-observed-store-20261229.json",
   "pendingReview": []
 }
