@@ -41610,7 +41610,7 @@
     ],
     "description": "Help Year 4 students build confidence with number patterns and algorithms through small, manageable steps. This 72-page supported workbook, aligned to Australian Curriculum v9 AC9M4N09, uses smaller numbers, clear instructions, worked examples and space to show thinking.",
     "url": "/products/tpt-18275695/",
-    "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-4-Number-Patterns-Algorithms-Workbook-AC9M4N09--18275695-1796150111/original-18275695-1.jpg",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-4-Number-Patterns-Algorithms-Workbook-AC9M4N09--18275695-1798592803/original-18275695-1.jpg",
     "currency": "USD",
     "available": true,
     "resourceType": "workbook",
@@ -41620,14 +41620,54 @@
     "hasSlides": false,
     "hasPrintables": true,
     "market": "au",
-    "listingConfirmedAt": "2026-11-15",
-    "tptObservedAt": "2026-12-14",
+    "listingConfirmedAt": "2026-12-30",
+    "tptObservedAt": "2026-12-30",
     "format": "Printable worksheets",
     "verifiedListingFacts": {
-      "pages": 72
+      "pages": 72,
+      "practiceQuestions": 90,
+      "testQuestions": 15
     },
     "seoTitle": "Year 4 Number Patterns & Algorithms Worksheets | AC9M4N09 | SkillrHub",
-    "metaDescription": "Year 4 Number Patterns & Algorithms Workbook (AC9M4N09). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 4 Number Patterns & Algorithms Workbook (AC9M4N09). Preview contents and view the current price on TpT.",
+    "includes": [
+      "Separate 10-page Easy Start worksheet with 18 introductory questions reused from the workbook.",
+      "ZIP download includes both printable PDFs, four thumbnails, a README and licence."
+    ],
+    "previewSource": {
+      "fileName": "SkillrHub_AC9M4N09_Supported_V3_Safe_Preview.pdf",
+      "sha256": "8a11027bcdd5e6cb27218a675e37a4c8cdfe7292dfee7bf07fee34dc64dcf11f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 5,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 72
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18275695/preview-02.webp",
+        "alt": "AC9M4N09 supported workbook preview: Worked model and guided try: keep the same jump by adding 3",
+        "caption": "Worked model and guided try: keep the same jump by adding 3",
+        "width": 1200,
+        "height": 1794,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18275695/preview-03.webp",
+        "alt": "AC9M4N09 supported workbook preview: Starter practice: follow an addition rule and complete number patterns",
+        "caption": "Starter practice: follow an addition rule and complete number patterns",
+        "width": 1200,
+        "height": 1794,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18275695/preview-05.webp",
+        "alt": "AC9M4N09 supported workbook preview: Worked model and guided try: follow a YES or NO decision route",
+        "caption": "Worked model and guided try: follow a YES or NO decision route",
+        "width": 1200,
+        "height": 1794,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-18206266",
@@ -45067,12 +45107,57 @@
     "hasSlides": false,
     "hasPrintables": true,
     "market": "au",
-    "listingConfirmedAt": "2026-11-19",
-    "tptObservedAt": "2026-12-14",
+    "listingConfirmedAt": "2026-12-30",
+    "tptObservedAt": "2026-12-30",
     "format": "Printable worksheets",
     "packCount": 6,
     "seoTitle": "Year 4 Maths Term 4 Bundle | SkillrHub",
-    "metaDescription": "Year 4 Maths Term 4 Worksheets Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 4 Maths Term 4 Worksheets Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18369589",
+      "productId": "18275695",
+      "title": "Year 4 Number Patterns & Algorithms Workbook | AC9M4N09",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-4-Maths-Term-4-Worksheets-Bundle-Data-Chance-Number-Patterns-18369589",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-4-Number-Patterns-Algorithms-Workbook-AC9M4N09-18275695",
+      "nativePreviewRoute": "/Preview/Year-4-Number-Patterns-Algorithms-Workbook-AC9M4N09--18275695",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "8a11027bcdd5e6cb27218a675e37a4c8cdfe7292dfee7bf07fee34dc64dcf11f",
+      "verifiedAt": "2026-12-30"
+    },
+    "previewSource": {
+      "fileName": "SkillrHub_AC9M4N09_Supported_V3_Safe_Preview.pdf",
+      "sha256": "8a11027bcdd5e6cb27218a675e37a4c8cdfe7292dfee7bf07fee34dc64dcf11f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 5,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 72
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18275695/preview-02.webp",
+        "alt": "Included resource: AC9M4N09 supported workbook preview: Worked model and guided try: keep the same jump by adding 3",
+        "caption": "Included resource: Worked model and guided try: keep the same jump by adding 3",
+        "width": 1200,
+        "height": 1794,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18275695/preview-03.webp",
+        "alt": "Included resource: AC9M4N09 supported workbook preview: Starter practice: follow an addition rule and complete number patterns",
+        "caption": "Included resource: Starter practice: follow an addition rule and complete number patterns",
+        "width": 1200,
+        "height": 1794,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18275695/preview-05.webp",
+        "alt": "Included resource: AC9M4N09 supported workbook preview: Worked model and guided try: follow a YES or NO decision route",
+        "caption": "Included resource: Worked model and guided try: follow a YES or NO decision route",
+        "width": 1200,
+        "height": 1794,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "tpt-18369587",
