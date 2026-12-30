@@ -1,7 +1,7 @@
 {
   "auditedAt": "2026-12-30",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1698,
+  "activeProductCount": 1701,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
@@ -13590,6 +13590,30 @@
       "title": "2nd Grade Properties of Materials Bundle | Slides & Worksheets | 2-PS1-1",
       "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Properties-of-Materials-Bundle-Slides-Worksheets-2-PS1-1-19036527",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Properties-of-Materials-Bundle-Slides-Worksheets-2-PS1-1-19036527-1798585597/original-19036527-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19038138",
+      "title": "2nd Grade Matter Slides | Same Pieces, New Objects | NGSS 2-PS1-3",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Matter-Slides-Same-Pieces-New-Objects-NGSS-2-PS1-3-19038138",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Matter-Slides-Same-Pieces-New-Objects-NGSS-2-PS1-3-19038138-1798597887/original-19038138-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19037224",
+      "title": "9th Grade Solving Systems of Linear Equations Slides | HSA-REI.C.6",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Solving-Systems-of-Linear-Equations-Slides-HSA-REIC6-19037224",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Solving-Systems-of-Linear-Equations-Slides-HSA-REI-C-6-19037224-1798592034/original-19037224-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19037249",
+      "title": "9th Grade Systems of Linear Equations Bundle | Slides & Worksheets | HSA-REI.C.6",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Systems-of-Linear-Equations-Bundle-Slides-Worksheets-HSA-REIC6-19037249",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Systems-of-Linear-Equations-Bundle-Slides-Worksheets-HSA-REI-C-6-19037249-1798592672/original-19037249-1.jpg",
       "free": false,
       "observedAt": "2026-12-30"
     }

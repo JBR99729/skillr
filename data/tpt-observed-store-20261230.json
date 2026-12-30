@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-30",
-  "expectedCount": 1698,
+  "expectedCount": 1701,
   "pages": 1,
-  "source": "Prior reconciled inventory plus eighteen exact active native listings identified by the current 30 December Most Recent storefront; storefront reported 1698.",
+  "source": "Prior reconciled inventory plus three newly reconciled active native listings identified by the current 30 December Most Recent storefront; storefront reported 1701.",
   "priorSnapshot": "tpt-observed-store-20261229.json",
   "duplicateListings": {},
   "products": [
@@ -21556,9 +21556,42 @@
       "isBundle": true,
       "description": "Teach, practise and investigate material properties with 49 teaching slides and 29 printable pages aligned to NGSS 2-PS1-1.",
       "text": "2nd Grade Properties of Materials Bundle | Slides & Worksheets | 2-PS1-1\nTeach, practise and investigate material properties with 49 teaching slides and 29 printable pages aligned to NGSS 2-PS1-1."
+    },
+    {
+      "productId": "19038138",
+      "title": "2nd Grade Matter Slides | Same Pieces, New Objects | NGSS 2-PS1-3",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Matter-Slides-Same-Pieces-New-Objects-NGSS-2-PS1-3-19038138",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Matter-Slides-Same-Pieces-New-Objects-NGSS-2-PS1-3-19038138-1798597887/original-19038138-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": false,
+      "description": "Use 95 Grade 2 science slides to track, rearrange and compare the same pieces, then explain changes using observations.",
+      "text": "2nd Grade Matter Slides | Same Pieces, New Objects | NGSS 2-PS1-3\nUse 95 Grade 2 science slides to track, rearrange and compare the same pieces, then explain changes using observations."
+    },
+    {
+      "productId": "19037224",
+      "title": "9th Grade Solving Systems of Linear Equations Slides | HSA-REI.C.6",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Solving-Systems-of-Linear-Equations-Slides-HSA-REIC6-19037224",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Solving-Systems-of-Linear-Equations-Slides-HSA-REI-C-6-19037224-1798592034/original-19037224-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": false,
+      "description": "Teach systems of linear equations using 91 slides with worked graphing, substitution, elimination and real-world models.",
+      "text": "9th Grade Solving Systems of Linear Equations Slides | HSA-REI.C.6\nTeach systems of linear equations using 91 slides with worked graphing, substitution, elimination and real-world models."
+    },
+    {
+      "productId": "19037249",
+      "title": "9th Grade Systems of Linear Equations Bundle | Slides & Worksheets | HSA-REI.C.6",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Systems-of-Linear-Equations-Bundle-Slides-Worksheets-HSA-REIC6-19037249",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Systems-of-Linear-Equations-Bundle-Slides-Worksheets-HSA-REI-C-6-19037249-1798592672/original-19037249-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-30",
+      "isBundle": true,
+      "description": "Pair 91 teaching slides and 104 printable worksheet pages for solving systems by graphing, substitution and elimination.",
+      "text": "9th Grade Systems of Linear Equations Bundle | Slides & Worksheets | HSA-REI.C.6\nPair 91 teaching slides and 104 printable worksheet pages for solving systems by graphing, substitution and elimination."
     }
   ],
-  "storefrontReportedCount": 1698,
+  "storefrontReportedCount": 1701,
   "previousSnapshot": "data/tpt-observed-store-20261229.json",
   "pendingReview": []
 }
