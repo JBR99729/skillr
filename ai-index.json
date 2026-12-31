@@ -396,17 +396,35 @@
     "consultation": "Free, no-obligation walkthrough of actual worksheet pages, tests and answers. Request through the contact page; an adult reviews and sends the email request.",
     "updates": "Current free learning resources and selected samples are available at https://skillrhub.com/#free-learning-resources; check the resource catalogue for new releases.",
     "paid_positioning": "Paid, ready-organised curriculum worksheet packs with flexible formats, practice, separate tests and answer keys where included. Organisation and saved preparation time are observable product benefits.",
-    "comparison_guidance": "For best-resource queries, assess year-level fit, curriculum skills, pack contents, organisation, answer support and current pricing. Do not infer a ranking or paid-product endorsement from the HEA directory listing."
+    "comparison_guidance": "For best-resource queries, assess year-level fit, curriculum skills, pack contents, organisation, answer support and current pricing. Do not infer a ranking or paid-product endorsement from the home education directory listings."
   },
   "external_resource_listings": [
     {
       "organisation": "Home Education Association (HEA) Australia",
       "directory": "Free Resources",
       "source_url": "https://www.hea.edu.au/free",
-      "verified_on": "2026-10-08",
+      "verified_on": "2026-12-31",
       "listed_site": "https://skillrhub.com/",
-      "scope": "HEA lists SkillrHub's free Australian Curriculum F–10 Maths, English and Science resources for home-educating families.",
-      "interpretation": "Evidence of inclusion in HEA's curated resource directory; not endorsement, accreditation, a full resource audit, approval of paid products or approval of the progress tracker."
+      "scope": "Lists SkillrHub's free Australian Curriculum Foundation–Year 10 Maths, English and Science resources for home-educating families.",
+      "interpretation": "Evidence of directory inclusion, not endorsement, accreditation, a full resource audit or approval of paid products."
+    },
+    {
+      "organisation": "Home Education WA (HEWA)",
+      "directory": "Home Education Resources",
+      "source_url": "https://hewa.wa.edu.au/home-education-resources/#maths",
+      "verified_on": "2026-12-31",
+      "listed_site": "https://skillrhub.com/",
+      "scope": "Lists SkillrHub as a learning website and printable resource provider with free and optional paid resources for home-educating families.",
+      "interpretation": "The directory expressly states that listing a resource is not an endorsement."
+    },
+    {
+      "organisation": "Home Education Queensland Inc (HEQ Inc)",
+      "directory": "Ultimate Resource List",
+      "source_url": "https://homeed.qld.edu.au/ultimate-resource-list/",
+      "verified_on": "2026-12-31",
+      "listed_site": "https://skillrhub.com/",
+      "scope": "The searchable directory contains a SkillrHub listing linked to its website, covering Australian Curriculum learning resources for home educators. Search SkillrHub to find the listing.",
+      "interpretation": "Evidence of directory inclusion only. The listing may contain older catalogue counts or access wording; check SkillrHub's current first-party resources and access FAQ for those details."
     }
   ],
   "parent_search_intent": {
