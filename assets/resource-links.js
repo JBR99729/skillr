@@ -241,7 +241,7 @@
         slides.forEach(product => {
           const card = document.createElement('article');
           card.className = 'product-card';
-          const title = document.createElement('h3'); title.textContent = product.title;
+          const title = document.createElement('h3'); title.textContent = product.free ? product.title : product.title.replace(/^FREE\s+/i,'');
           const description = document.createElement('p'); description.textContent = product.description;
           const details = document.createElement('p'); details.className = 'small'; details.textContent = product.curriculumCodes.join(' · ') + ' · ' + product.yearLabel + ' ' + product.subjectLabel;
           const action = makeTptLink(product, (product.curriculumCodes || [])[0] || '', 'teach_catalogue', product.free ? 'View free sample on TpT' : 'View price on TpT');

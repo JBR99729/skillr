@@ -51,7 +51,7 @@
     const a=node('article','','rl-product');a.dataset.productId=(p.tptUrl || '').match(/\d+$/)?.[0] || p.id;
     const link=node('a','','rl-cover');link.href=p.tptUrl;link.target='_blank';link.rel='noopener noreferrer';
     const image=node('img');image.src=p.image;image.alt=p.title+' cover';image.width=525;image.height=525;image.loading='lazy';link.append(image);
-    const copy=node('div','','rl-product-copy');const title=node('h3');const titleLink=node('a',p.title);titleLink.href=p.tptUrl;titleLink.target='_blank';titleLink.rel='noopener noreferrer';title.append(titleLink);
+    const copy=node('div','','rl-product-copy');const title=node('h3');const titleLink=node('a',p.free ? p.title : p.title.replace(/^FREE\s+/i,''));titleLink.href=p.tptUrl;titleLink.target='_blank';titleLink.rel='noopener noreferrer';title.append(titleLink);
     const meta=node('p',yearLabel(p.year,p.usCurriculumCodes?.length && state.market === 'us' ? 'us' : p.market)+' · '+formatLabel(formatOf(p)),'rl-product-meta');
     const buy=node('a',p.free ? 'Free sample on TpT ↗' : 'View price on TpT ↗','rl-product-link');buy.href=p.tptUrl;buy.target='_blank';buy.rel='noopener noreferrer';
     copy.append(meta,title);

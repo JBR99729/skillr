@@ -62,7 +62,7 @@ def clean_commerce_text(source):
 
 
 def phrase(p):
-    base = re.sub(r'^AU\s+', '', p['title'].split('|')[0].strip(), flags=re.I)
+    base = re.sub(r'^AU\s+', '', display_title(p).split('|')[0].strip(), flags=re.I)
     base = AC.sub('', US.sub('', base)).strip(' ,:;|–-')
     part = re.search(r'\bPart\s+\d+\b', p['title'], re.I)
     if part and part[0].lower() not in base.lower(): base += ' ' + part[0]
@@ -111,10 +111,14 @@ def metadata(p):
     return title, resource_variant_description(stem.rstrip('.') + suffix, detail) if detail else stem.rstrip('.') + suffix
 
 
+def display_title(p):
+    return re.sub(r'^FREE\s+', '', p['title'], flags=re.I) if p.get('free') is False else p['title']
+
+
 def learn_schema(p, url, old_id=None):
     framework = curriculum_framework(p, structured=True)
     value = {'@context': 'https://schema.org', '@type': 'LearningResource', '@id': old_id or url + '#resource',
-             'name': p['title'], 'description': p['description'], 'url': url, 'identifier': p['id'],
+             'name': display_title(p), 'description': p['description'], 'url': url, 'identifier': p['id'],
              'image': [p['image'] if p['image'].startswith('https://') else SITE + p['image']],
              'inLanguage': 'en-US' if p['market'] == 'us' else 'en-AU',
              'educationalLevel': p['yearLabel'], 'learningResourceType': p['format'],
@@ -142,7 +146,7 @@ def curriculum_framework(product, structured=False):
 
 def breadcrumb(p):
     parent = '/products/?' + urlencode({'market': p['market'], 'year': p['year'], 'subject': p['subject']})
-    return [('Home', '/'), ('Resource library', '/products/'), (p['yearLabel']+' '+p['subjectLabel'], parent), (p['title'], p['url'])]
+    return [('Home', '/'), ('Resource library', '/products/'), (p['yearLabel']+' '+p['subjectLabel'], parent), (display_title(p), p['url'])]
 
 
 def breadcrumb_schema(p):
@@ -175,7 +179,7 @@ def set_attr(tag, name, value):
 def patch_metadata(source, p):
     title, description = metadata(p)
     source = re.sub(r'<title>.*?</title>', lambda _: '<title>' + esc(title) + '</title>', source, count=1, flags=re.I | re.S)
-    source = re.sub(r'<h1\b[^>]*>.*?</h1>', lambda m: m[0][:m[0].find('>') + 1] + esc(p['title']) + '</h1>', source, count=1, flags=re.I | re.S)
+    source = re.sub(r'<h1\b[^>]*>.*?</h1>', lambda m: m[0][:m[0].find('>') + 1] + esc(display_title(p)) + '</h1>', source, count=1, flags=re.I | re.S)
     source = re.sub(r'<html\b[^>]*>', lambda m: set_attr(m[0], 'lang', 'en-US' if p['market'] == 'us' else 'en-AU'), source, count=1, flags=re.I)
     def meta(m):
         tag = m[0]; s = BeautifulSoup(tag, 'html.parser').find('meta')
@@ -190,7 +194,7 @@ def patch_metadata(source, p):
     # Replace only this listing's checkout URL, preserving related resource links.
     source = re.sub(r'https://www\.teacherspayteachers\.com/Product/[^\s"\'<>]+-' + pid(p) + r'(?=[\s"\'<>])', lambda _: p['tptUrl'], source)
     source = re.sub(r'(<div\b[^>]*class=["\'][^"\']*\bproduct-detail\b[^"\']*["\'][^>]*>\s*)(<img\b[^>]*>)',
-                    lambda m: m[1] + set_attr(set_attr(m[2], 'src', p['image']), 'alt', p['title'] + ' cover'), source, count=1, flags=re.I)
+                    lambda m: m[1] + set_attr(set_attr(m[2], 'src', p['image']), 'alt', display_title(p) + ' cover'), source, count=1, flags=re.I)
     source = re.sub(r'(<p class="eyebrow">).*?(</p>)', lambda m: m[1] + esc(p['yearLabel'] + ' · ' + p['subjectLabel']) + m[2], source, count=1, flags=re.S)
     label = 'US Common Core' if p['market'] == 'us' else 'Australian Curriculum'
     source = re.sub(r'<p class="small">Australian Curriculum:.*?</p>', lambda _: '<p class="small">' + label + ': ' + esc(' · '.join(p.get('curriculumCodes', []))) + '</p>', source, count=1, flags=re.S)
@@ -263,7 +267,7 @@ def new_page(p, units):
     title, description = p['seoTitle'], p['metaDescription']
     url = SITE + p['url']
     parent = '/products/?' + urlencode({'market': p['market'], 'year': p['year'], 'subject': p['subject']})
-    crumbs = [('Home', '/'), ('Resource library', '/products/'), (p['yearLabel'] + ' ' + p['subjectLabel'], parent), (p['title'], p['url'])]
+    crumbs = [('Home', '/'), ('Resource library', '/products/'), (p['yearLabel'] + ' ' + p['subjectLabel'], parent), (display_title(p), p['url'])]
     breadcrumb = {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': name, 'item': SITE + href} for i, (name, href) in enumerate(crumbs)]}
     graph = {'@context': 'https://schema.org', '@graph': [learn_schema(p, url), breadcrumb]}
     nav = '<nav class="breadcrumbs" aria-label="Breadcrumb">' + ' · '.join('<span aria-current="page">' + esc(name) + '</span>' if i == len(crumbs)-1 else '<a href="' + esc(href) + '">' + esc(name) + '</a>' for i,(name,href) in enumerate(crumbs)) + '</nav>'
@@ -285,7 +289,7 @@ def new_page(p, units):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:image" content="{esc(p['image'])}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icons/skillrhub-mark.svg"><link rel="stylesheet" href="/assets/print-and-go.css?v=5"><script defer src="/assets/site-analytics.js?v=20261112-coverage"></script><script type="application/ld+json">{json.dumps(graph,ensure_ascii=False,separators=(',',':')).replace('<', chr(92)+'u003c')}</script>
 </head><body><header><nav class="top-nav" aria-label="Main navigation"><a class="brand" href="/">SkillrHub</a><div class="nav-links"><a href="/learn/">Topic guides</a><a href="/products/">Resource library</a><a href="/us-resources/">US resources</a></div></nav></header>
-<main>{nav}<section aria-label="Product details"><div class="product-detail"><img src="{esc(p['image'])}" alt="{esc(p['title'])} cover" width="525" height="525" style="width:100%;height:auto;object-fit:contain"><div><p class="eyebrow">{esc(p['yearLabel']+' · '+p['subjectLabel']+' · '+p['format'])}</p><h1>{esc(p['title'])}</h1><p>{esc(p['description'])}</p><p>{framework}: {esc(' · '.join(p['curriculumCodes']))}</p><p>Check the actual listing for the complete preview, included files, answers and access conditions.</p><a class="button" href="{esc(p['tptUrl'])}" target="_blank" rel="noopener noreferrer">{'View free sample on TpT' if p.get('free') else 'View price on TpT'}</a><p>Teachers Pay Teachers handles checkout and file delivery. A bundle may include resources also sold individually.</p></div></div></section>{related}<section class="support"><h2>Online learning is separate</h2><p>SkillrHub topic explanations and available online practice are separate from these printable and teaching resources. Check the relevant curriculum and product preview before choosing.</p><p><a href="{esc(parent)}">Browse this resource folder</a> · <a href="/learn/">Explore topic guides</a></p></section></main><footer><a href="/products/">Resource library</a> · <a href="/contact.html">Contact</a></footer></body></html>
+<main>{nav}<section aria-label="Product details"><div class="product-detail"><img src="{esc(p['image'])}" alt="{esc(display_title(p))} cover" width="525" height="525" style="width:100%;height:auto;object-fit:contain"><div><p class="eyebrow">{esc(p['yearLabel']+' · '+p['subjectLabel']+' · '+p['format'])}</p><h1>{esc(display_title(p))}</h1><p>{esc(p['description'])}</p><p>{framework}: {esc(' · '.join(p['curriculumCodes']))}</p><p>Check the actual listing for the complete preview, included files, answers and access conditions.</p><a class="button" href="{esc(p['tptUrl'])}" target="_blank" rel="noopener noreferrer">{'View free sample on TpT' if p.get('free') else 'View price on TpT'}</a><p>Teachers Pay Teachers handles checkout and file delivery. A bundle may include resources also sold individually.</p></div></div></section>{related}<section class="support"><h2>Online learning is separate</h2><p>SkillrHub topic explanations and available online practice are separate from these printable and teaching resources. Check the relevant curriculum and product preview before choosing.</p><p><a href="{esc(parent)}">Browse this resource folder</a> · <a href="/learn/">Explore topic guides</a></p></section></main><footer><a href="/products/">Resource library</a> · <a href="/contact.html">Contact</a></footer></body></html>
 '''
 
 
@@ -314,7 +318,7 @@ def update_topic_discovery(products, units, verified_au_bundles):
         anchor = standard_anchor(code)
         items = sorted(matches.values(), key=lambda product: (folders.resource_format(product), product['title']))
         links = ''.join(
-            '<li><a href="' + esc(product['url']) + '">' + esc(product['title']) + '</a></li>'
+            '<li><a href="' + esc(product['url']) + '">' + esc(display_title(product)) + '</a></li>'
             for product in items
         )
         sections.append('<details id="' + anchor + '"><summary>' + esc(code) + '</summary><ul>' + links + '</ul></details>')
@@ -346,7 +350,7 @@ def update_topic_discovery(products, units, verified_au_bundles):
         ]
         if matches and '</main>' in current:
             items = ''.join(
-                '<li><a href="' + esc(product['url']) + '">' + esc(product['title']) + '</a></li>'
+                '<li><a href="' + esc(product['url']) + '">' + esc(display_title(product)) + '</a></li>'
                 for product in sorted(matches, key=lambda product: (folders.resource_format(product), product['title']))
             )
             block = ('<!-- skillr-topic-resource-links:start --><aside class="support" aria-label="Matching teaching resources">'

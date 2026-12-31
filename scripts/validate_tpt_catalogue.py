@@ -132,7 +132,8 @@ def validate():
         path=ROOT/p['url'].lstrip('/')/'index.html'
         if not path.is_file():errors.append(p['id']+': missing static product page');continue
         page=Page(path.read_text());static.append((p,page))
-        if page.h1!=p['title'] or page.title!=p['seoTitle'] or page.meta.get('description')!=p['metaDescription']:errors.append(p['id']+': page/data metadata mismatch')
+        display_title = re.sub(r'^FREE\s+', '', p['title'], flags=re.I) if p.get('free') is False else p['title']
+        if page.h1!=display_title or page.title!=p['seoTitle'] or page.meta.get('description')!=p['metaDescription']:errors.append(p['id']+': page/data metadata mismatch')
         if len(page.title)>=70 or len(page.meta.get('description',''))>159:errors.append(p['id']+': overlong search metadata')
         if page.canonical!='https://skillrhub.com'+p['url'] or page.canonical not in sitemap:errors.append(p['id']+': canonical/sitemap mismatch')
         if 'noindex' in page.meta.get('robots',''):errors.append(p['id']+': active product is noindex')
@@ -142,7 +143,8 @@ def validate():
         resources=[n for n in all_nodes if n.get('@type')=='LearningResource' and n.get('url')==page.canonical]
         crumbs=[n for n in all_nodes if n.get('@type')=='BreadcrumbList']
         if len(resources)!=1 or resources[0].get('sameAs')!=p['tptUrl']:errors.append(p['id']+': missing/mismatched LearningResource')
-        if len(crumbs)!=1 or crumbs[0].get('itemListElement',[])[-1].get('name')!=p['title']:errors.append(p['id']+': missing/mismatched breadcrumbs')
+        if len(resources)==1 and resources[0].get('isAccessibleForFree') is not p.get('free'):errors.append(p['id']+': stale free access schema')
+        if len(crumbs)!=1 or crumbs[0].get('itemListElement',[])[-1].get('name')!=display_title:errors.append(p['id']+': missing/mismatched breadcrumbs')
         if any(PRICE_KEYS & n.keys() or n.get('@type') in ('Product','Offer','AggregateOffer') for n in all_nodes):errors.append(p['id']+': stale retail/price schema')
         if page.price_nodes or any(k.startswith('product:price') for k in page.meta):errors.append(p['id']+': visible/metadata price remains')
         for href in page.links:
