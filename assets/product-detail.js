@@ -8,11 +8,11 @@
     if (!product) throw new Error();
     const detailUrl = product.previewUrl || product.url;
     if (detailUrl && detailUrl.startsWith('/products/')) { location.replace(detailUrl); return; }
-    document.title = product.title + ' | SkillrHub';
+    document.title = (product.free ? product.title : product.title.replace(/^FREE\s+/i,'')) + ' | SkillrHub';
     document.querySelector('[data-crumb]').textContent = product.title;
     const detail = el('div', '', 'product-detail');
     const image = el('img'); image.src = product.image; image.alt = product.title + ' cover'; image.width = 637; image.height = 900;
-    const copy = el('div'); copy.append(el('p', product.yearLabel + ' · ' + product.subjectLabel, 'eyebrow'), el('h1', product.title), el('p', product.description));
+    const copy = el('div'); copy.append(el('p', product.yearLabel + ' · ' + product.subjectLabel, 'eyebrow'), el('h1', product.free ? product.title : product.title.replace(/^FREE\s+/i,'')), el('p', product.description));
     if (product.curriculumCodes && product.curriculumCodes.length) copy.append(el('p', (product.market === 'us' ? 'US Common Core: ' : 'Australian Curriculum: ') + product.curriculumCodes.join(' · '), 'small'));
     if (product.curriculumPlanningNote) { const planning = el('section', '', 'curriculum-planning'); planning.setAttribute('aria-label', 'Australian curriculum planning'); planning.append(el('h2', 'Australian curriculum planning'), el('p', product.curriculumPlanningNote)); copy.append(planning); }
     const factLabels = {pages: 'Pages', slides: 'Slides', practiceQuestions: 'Practice questions', testQuestions: 'Separate test questions', answers: 'Answers', fileFormat: 'File format'};

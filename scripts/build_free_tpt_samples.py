@@ -22,7 +22,7 @@ def resources():
     result = []
     for row in rows:
         p = catalogue[row['productId']]
-        assert p.get('available') and p['tptUrl'] == row['url']
+        assert p.get('available') and p.get('free') is True and p['tptUrl'] == row['url']
         assert '\nFREE\n' in row['text'], f"{row['productId']}: missing live FREE label"
         kind = 'slides' if not p.get('hasPrintables') else 'worksheets'
         # The reading starter is explicitly a PowerPoint in its observed listing.

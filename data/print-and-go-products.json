@@ -5776,7 +5776,6 @@
       "australian",
       "biological",
       "curriculum",
-      "free",
       "living",
       "science",
       "things",
@@ -5784,23 +5783,27 @@
       "year"
     ],
     "curriculumCodes": [],
-    "description": "A free introductory chapter about living things through observation, exploration and inquiry.",
+    "description": "A 16-page introductory unit about living things through observation, exploration and inquiry. This listing is currently paid on TpT, despite the original listing title.",
     "url": "/products/year-1-biological-sciences-free/",
     "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-1-Biological-Sciences-Chapter-1-Introduction-to-Biological-Sciences-17204521-1791540377/original-17204521-1.jpg",
     "currency": "USD",
     "available": true,
     "resourceType": "unit",
-    "free": true,
+    "free": false,
     "tptUrl": "https://www.teacherspayteachers.com/Product/FREE-Year-1-Living-Things-Unit-Biological-Science-Australian-Curriculum-v9-17204521",
-    "tptObservedAt": "2026-12-14",
+    "tptObservedAt": "2026-12-31",
     "isBundle": false,
     "hasSlides": false,
     "hasPrintables": true,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "pages": 16,
+      "fileFormat": "PDF"
+    },
     "format": "Printable worksheets",
-    "seoTitle": "FREE Year 1 Living Things Unit Worksheets | SkillrHub",
-    "metaDescription": "FREE Year 1 Living Things Unit Worksheets (Australian Curriculum v9). Preview contents and view the current price on TpT."
+    "seoTitle": "Year 1 Living Things Unit Worksheets | SkillrHub",
+    "metaDescription": "Year 1 Living Things Unit (Australian Curriculum v9). This optional 16-page printable resource is currently paid on TpT; check the current listing.",
+    "listingConfirmedAt": "2026-12-31"
   },
   {
     "id": "year-2-numbers-1000-free",
@@ -12778,10 +12781,10 @@
     "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-1-Speaking-Listening-Slides-Turn-Taking-AC9E1LY02-17745962-1791538756/original-17745962-1.jpg",
     "currency": "USD",
     "available": true,
-    "resourceType": "teaching-sample",
+    "resourceType": "teaching-slides",
     "tptUrl": "https://www.teacherspayteachers.com/Product/Year-1-Speaking-Listening-Slides-Turn-Taking-AC9E1LY02-17745962",
-    "free": true,
-    "tptObservedAt": "2026-12-14",
+    "free": false,
+    "tptObservedAt": "2026-12-31",
     "includes": [
       "Teaching resource; preview the complete contents on TpT"
     ],
@@ -12794,10 +12797,12 @@
     "hasPrintables": false,
     "market": "au",
     "verifiedListingFacts": {
-      "slides": 61
+      "slides": 61,
+      "fileFormat": "PPTX"
     },
     "seoTitle": "Year 1 Speaking & Listening Slides | AC9E1LY02 | SkillrHub",
-    "metaDescription": "Year 1 Speaking & Listening Slides (AC9E1LY02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 1 Speaking & Listening Slides (AC9E1LY02). Preview contents and view the current price on TpT.",
+    "listingConfirmedAt": "2026-12-31"
   },
   {
     "id": "tpt-17728088",

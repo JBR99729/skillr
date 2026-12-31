@@ -5,7 +5,7 @@ from urllib.parse import urlparse, unquote
 import unittest
 from pathlib import Path
 
-from build_free_tpt_samples import ROOT, resources, build
+from build_free_tpt_samples import ROOT, SNAPSHOT, resources, build
 from normalize_resource_messaging import transform
 
 
@@ -44,10 +44,18 @@ class FreeSampleTests(unittest.TestCase):
         expected = [p['listingId'] for p in resources()]
         self.assertEqual(set(ids), set(expected))
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(len(ids), 91)
+        observed = json.loads(SNAPSHOT.read_text())
+        inventory = json.loads((ROOT / 'data/tpt-active-product-inventory.json').read_text())['products']
+        catalogue = json.loads((ROOT / 'data/print-and-go-products.json').read_text())
+        native_free = {p['productId'] for p in inventory if p.get('free') is True}
+        catalogue_free = {p['tptUrl'].rsplit('-', 1)[-1] for p in catalogue if p.get('available') and p.get('free') is True}
+        self.assertEqual(len(ids), observed['expectedCount'])
+        self.assertEqual(set(ids), native_free)
+        self.assertEqual(set(ids), catalogue_free)
+        self.assertTrue(all(p.get('free') is True for p in resources()))
         self.assertTrue({"19021888", "19021907", "19021922", "19021927", "19021933", "19021944", "19021950"}.issubset(ids))
-        self.assertEqual(sum(p['kind'] == 'worksheets' for p in resources()), 88)
-        self.assertEqual(sum(p['kind'] == 'slides' for p in resources()), 3)
+        self.assertEqual(sum(p['kind'] == 'worksheets' for p in resources()), sum(p['hasPrintables'] for p in catalogue if p.get('available') and p.get('free') is True))
+        self.assertEqual(sum(p['kind'] == 'slides' for p in resources()), sum(not p['hasPrintables'] for p in catalogue if p.get('available') and p.get('free') is True))
         self.assertNotIn('.pdf', block)
 
     def test_cleanup_preserves_real_samples_and_existing_paid_policy(self):
@@ -75,6 +83,9 @@ class FreeSampleTests(unittest.TestCase):
         full = (ROOT / 'llms-full.txt').read_text().split('<!-- free-tpt-resources:start -->')[1].split('<!-- free-tpt-resources:end -->')[0]
         for item in items:
             self.assertIn(item['tptUrl'], full)
+        free_urls = {item['tptUrl'] for item in items}
+        observed_urls = set(re.findall(r'https://www\.teacherspayteachers\.com/Product/[^\s)]+', full))
+        self.assertEqual(observed_urls, free_urls)
         for name in ['llms.txt', 'llms-full.txt']:
             text = (ROOT / name).read_text()
             self.assertIn('TpT requires an account to download', text)

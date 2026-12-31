@@ -102,7 +102,7 @@
     const link = element('a'); link.href = product.tptUrl; link.target = '_blank'; link.rel = 'noopener noreferrer';
     const image = element('img'); image.src = product.image; image.alt = product.title + ' cover'; image.width = 525; image.height = 525; image.loading = 'lazy';
     image.style.cssText = 'height:auto;aspect-ratio:1;object-fit:contain';
-    link.append(image, element('h3', product.title));
+    link.append(image, element('h3', product.free ? product.title : product.title.replace(/^FREE\s+/i,'')));
     const kind = product.isBundle && product.hasSlides && product.hasPrintables ? 'Slides + worksheets bundle' : product.isBundle ? 'Bundle' : product.hasSlides ? 'Teaching slides' : 'Printable pack';
     const action = element('a', product.free ? 'Free sample on TpT ↗' : 'View price on TpT ↗', 'button');
     action.href = product.tptUrl; action.target = '_blank'; action.rel = 'noopener noreferrer';

@@ -135,7 +135,7 @@
       ? (product.year ? 'Grade ' + product.year : 'Kindergarten') : product.yearLabel;
     const meta = [region, level, product.free ? 'Free sample' : type].filter(Boolean).join(' · ');
     const title = make('h3');
-    title.append(marketplaceLink(product.title));
+    title.append(marketplaceLink(product.free ? product.title : product.title.replace(/^FREE\s+/i,'')));
     body.append(make('p', meta, 'shop-card-meta'), title);
     if (product.description) body.append(make('p', product.description, 'shop-card-description'));
     const actions = make('div', '', 'shop-card-actions');
