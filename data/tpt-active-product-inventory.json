@@ -1,7 +1,7 @@
 {
   "auditedAt": "2026-12-31",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1710,
+  "activeProductCount": 1714,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
@@ -13688,6 +13688,38 @@
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Equations-Graphs-Bundle-Slides-Worksheets-HSA-REI-D-10-19039570-1798608965/original-19039570-1.jpg",
       "free": false,
       "observedAt": "2026-12-30"
+    },
+    {
+      "productId": "19050682",
+      "title": "9th Grade Solving Equations by Graphing Slides | Algebra I | HSA-REI.D.11",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Solving-Equations-by-Graphing-Slides-Algebra-I-HSA-REID11-19050682",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Solving-Equations-by-Graphing-Slides-Algebra-I-HSA-REI-D-11-19050682-1798664120/original-19050682-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31"
+    },
+    {
+      "productId": "19050390",
+      "title": "2nd Grade Plant Needs Slides | Sunlight & Water Investigations | 2-LS2-1",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Plant-Needs-Slides-Sunlight-Water-Investigations-2-LS2-1-19050390",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Plant-Needs-Slides-Sunlight-Water-Investigations-2-LS2-1-19050390-1798662802/original-19050390-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31"
+    },
+    {
+      "productId": "19050435",
+      "title": "2nd Grade Plant Needs Worksheets | Sunlight & Water Fair Tests | 2-LS2-1",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Plant-Needs-Worksheets-Sunlight-Water-Fair-Tests-2-LS2-1-19050435",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Plant-Needs-Worksheets-Sunlight-Water-Fair-Tests-2-LS2-1-19050435-1798662994/original-19050435-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31"
+    },
+    {
+      "productId": "19050547",
+      "title": "2nd Grade What Plants Need to Grow Bundle | Slides & Worksheets | 2-LS2-1",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-What-Plants-Need-to-Grow-Bundle-Slides-Worksheets-2-LS2-1-19050547",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-What-Plants-Need-to-Grow-Bundle-Slides-Worksheets-2-LS2-1-19050547-1798663466/original-19050547-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31"
     }
   ],
   "duplicateListings": {

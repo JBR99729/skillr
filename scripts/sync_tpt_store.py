@@ -15,6 +15,7 @@ from urllib.parse import urlencode, urlsplit
 from bs4 import BeautifulSoup
 import sync_missing_tpt_products as folders
 from topic_search_copy import resource_variant_description
+from product_detail_url import new_product_detail_url
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://skillrhub.com'
@@ -409,7 +410,7 @@ def main():
             desc = ' '.join(sentences[:2])
             if len(desc)>500: desc = desc[:450].rsplit(' ',1)[0].rstrip(' ,:;') + '… Preview the complete contents on TpT.'
             p = {'id':'tpt-'+ident,'year':year,'subject':units[ac[0]]['subjectSlug'] if ac else 'maths','curriculumCodes':ac or us,'market':market,
-                 'url':'/products/tpt-'+ident+'/', 'description':clean_copy(desc), 'resourceType':'bundle' if row['isBundle'] else 'teaching-slides' if slides else 'worksheet',
+                 'url':new_product_detail_url(row['title'], ident, ac or us), 'description':clean_copy(desc), 'resourceType':'bundle' if row['isBundle'] else 'teaching-slides' if slides else 'worksheet',
                  'isBundle':row['isBundle'],'hasSlides':slides,'hasPrintables':printables,'available':True,'listingConfirmedAt':date,
                  'topics':sorted(set(re.findall(r'\b[a-z]{3,}\b',row['title'].lower())))}
             if row.get('packCount'): p['packCount']=row['packCount']

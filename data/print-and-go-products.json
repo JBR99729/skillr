@@ -21121,7 +21121,42 @@
       "pages": 168
     },
     "seoTitle": "Year 1 Maths Yearly Worksheets | SkillrHub",
-    "metaDescription": "Worksheets. Build Year 1 maths understanding with clear teaching, visual worked examples and manageable daily practice."
+    "metaDescription": "Worksheets. Build Year 1 maths understanding with clear teaching, visual worked examples and manageable daily practice.",
+    "previewSource": {
+      "fileName": "demoYear1MathsYearlyWorkbookAustralianCurriculumv9168Pages18029471.pdf",
+      "sha256": "4928909d8d0c241f42aed2918d11123827d2f9e4743b12c6a2844c670e2eb95f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 168
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18029471/preview-02.webp",
+        "alt": "Year 1 Maths yearly workbook resource preview: Year 1 workbook overview: fifteen curriculum units",
+        "caption": "Year 1 workbook overview: fifteen curriculum units",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18029471/preview-05.webp",
+        "alt": "Year 1 Maths yearly workbook resource preview: Numbers to 120 (AC9M1N01): representations and worked models",
+        "caption": "Numbers to 120 (AC9M1N01): representations and worked models",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/18029471/preview-06.webp",
+        "alt": "Year 1 Maths yearly workbook resource preview: Numbers to 120 (AC9M1N01): chart patterns and practice",
+        "caption": "Numbers to 120 (AC9M1N01): chart patterns and practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 6
+      }
+    ],
+    "previewUrl": "/products/tpt-18029471/"
   },
   {
     "id": "tpt-18035388",
@@ -49707,7 +49742,44 @@
     "tptObservedAt": "2026-12-14",
     "format": "Printable worksheets",
     "seoTitle": "Year 6 Fractions, Decimals & Percentages Worksheets | SkillrHub",
-    "metaDescription": "Year 6 Fractions, Decimals & Percentages Worksheets (AC9M6N07). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 6 Fractions, Decimals & Percentages Worksheets (AC9M6N07). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear6FractionsDecimalsPercentagesDiscountsQuantitiesAC9M6N0718403149.pdf",
+      "sha256": "19ddcf162cf06af9ce6a3fd82e2c3ecb2d9cb6e70ed6a162f585d89736d22434",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 5,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 97
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18403149/preview-02.webp",
+        "alt": "AC9M6N07 resource preview: Equivalent representations: shaded fraction, decimal and percentage bars",
+        "caption": "Equivalent representations: shaded fraction, decimal and percentage bars",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18403149/preview-03.webp",
+        "alt": "AC9M6N07 resource preview: Worked model: non-unit fractions of quantities",
+        "caption": "Worked model: non-unit fractions of quantities",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18403149/preview-04.webp",
+        "alt": "AC9M6N07 resource preview: Worked model: familiar percentages of quantities",
+        "caption": "Worked model: familiar percentages of quantities",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 97
+    }
   },
   {
     "id": "tpt-18402606",
@@ -50264,7 +50336,44 @@
     "tptObservedAt": "2026-12-14",
     "format": "Printable worksheets",
     "seoTitle": "Year 6 Prime, Composite & Square Numbers Worksheets | SkillrHub",
-    "metaDescription": "Year 6 Prime, Composite & Square Numbers Worksheets (AC9M6N02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 6 Prime, Composite & Square Numbers Worksheets (AC9M6N02). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear6PrimeCompositeSquareNumbersWorksheetsFactorsAC9M6N0218401893.pdf",
+      "sha256": "d1bb1a297631393ebbda265a1b92642a0256d32a28d27fcd0fc30ba21b5b0af5",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 5,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 116
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18401893/preview-02.webp",
+        "alt": "AC9M6N02 resource preview: Worked model: identify exactly two factors",
+        "caption": "Worked model: identify exactly two factors",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18401893/preview-03.webp",
+        "alt": "AC9M6N02 resource preview: Worked model: prime factor tree",
+        "caption": "Worked model: prime factor tree",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18401893/preview-04.webp",
+        "alt": "AC9M6N02 resource preview: Worked model: square arrays",
+        "caption": "Worked model: square arrays",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 116
+    }
   },
   {
     "id": "tpt-18401479",
@@ -56043,7 +56152,44 @@
     "subjectLabel": "Maths",
     "format": "Printable worksheets",
     "seoTitle": "Year 6 Statistical Claims & Misleading Graphs Worksheets | SkillrHub",
-    "metaDescription": "Year 6 Statistical Claims & Misleading Graphs Worksheets (AC9M6ST02). Preview contents and view the current price on TpT."
+    "metaDescription": "Year 6 Statistical Claims & Misleading Graphs Worksheets (AC9M6ST02). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "demoYear6StatisticalClaimsMisleadingGraphsMediaDataAC9M6ST0218416809.pdf",
+      "sha256": "7567203276b45cb3fab774f7c7e2f8f6e618a0bf84c62f51e21295ce3a39be90",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 5,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 118
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18416809/preview-02.webp",
+        "alt": "AC9M6ST02 resource preview: Worked model: check media claims against counts",
+        "caption": "Worked model: check media claims against counts",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18416809/preview-03.webp",
+        "alt": "AC9M6ST02 resource preview: Worked model: inspect graph axes and scales",
+        "caption": "Worked model: inspect graph axes and scales",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/18416809/preview-04.webp",
+        "alt": "AC9M6ST02 resource preview: Worked model: verify percentages and pie charts",
+        "caption": "Worked model: verify percentages and pie charts",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 118
+    }
   },
   {
     "id": "tpt-18414192",
@@ -128455,6 +128601,306 @@
     "verifiedListingFacts": {
       "slides": 76,
       "pages": 125
+    }
+  },
+  {
+    "id": "tpt-19050682",
+    "title": "9th Grade Solving Equations by Graphing Slides | Algebra I | HSA-REI.D.11",
+    "url": "/products/9th-grade-solving-equations-by-graphing-slides-hsa-rei-d-11-19050682/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Solving-Equations-by-Graphing-Slides-Algebra-I-HSA-REID11-19050682",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Solving-Equations-by-Graphing-Slides-Algebra-I-HSA-REI-D-11-19050682-1798664120/original-19050682-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSA.REI.D.11"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Explain why graph intersections solve equations with 98 Algebra I PowerPoint slides, worked models and guided practice across six teaching focuses.",
+    "seoTitle": "Grade 9 Solve Equations by Graphing Slides | HSA-REI.D.11 | SkillrHub",
+    "metaDescription": "Explain why graph intersections solve equations with 98 Algebra I PowerPoint slides, worked models and guided practice across six teaching focuses.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "equations",
+      "graphing",
+      "hsa",
+      "rei",
+      "solve"
+    ],
+    "listingConfirmedAt": "2026-12-31",
+    "tptObservedAt": "2026-12-31",
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo9thGradeSolvingEquationsbyGraphingSlidesAlgebraIHSAREID1119050682.pdf",
+      "sha256": "9463417f37ae47f012b3f2d25d6144874003f39eba904beb9c0d04e6ac11c4a8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 98
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19050682/preview-03.webp",
+        "alt": "HSA.REI.D.11 teaching slides preview: Worked model: find the shared input from a linear intersection",
+        "caption": "Worked model: find the shared input from a linear intersection",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19050682/preview-04.webp",
+        "alt": "HSA.REI.D.11 teaching slides preview: Worked model: two graphs can touch at a solution",
+        "caption": "Worked model: two graphs can touch at a solution",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/19050682/preview-05.webp",
+        "alt": "HSA.REI.D.11 teaching slides preview: Worked model: inspect both sides of a rational graph break",
+        "caption": "Worked model: inspect both sides of a rational graph break",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 98
+    }
+  },
+  {
+    "id": "tpt-19050390",
+    "title": "2nd Grade Plant Needs Slides | Sunlight & Water Investigations | 2-LS2-1",
+    "url": "/products/2nd-grade-plant-needs-slides-2-ls2-1-19050390/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Plant-Needs-Slides-Sunlight-Water-Investigations-2-LS2-1-19050390",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Plant-Needs-Slides-Sunlight-Water-Investigations-2-LS2-1-19050390-1798662802/original-19050390-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-LS2-1"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Investigate sunlight and water with 102 PowerPoint teaching slides, plant vocabulary, fair tests, observations and worked examples.",
+    "seoTitle": "Grade 2 What Plants Need to Grow Slides | 2-LS2-1 | SkillrHub",
+    "metaDescription": "Investigate sunlight and water with 102 PowerPoint teaching slides, plant vocabulary, fair tests, observations and worked examples.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "grow",
+      "need",
+      "plants",
+      "what"
+    ],
+    "listingConfirmedAt": "2026-12-31",
+    "tptObservedAt": "2026-12-31",
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo2ndGradePlantNeedsSlidesSunlightWaterInvestigations2LS2119050390.pdf",
+      "sha256": "9ad4989066377527dfe37a88b70222c050df91a7d2ed9d3df652f47ad6eee80d",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 102
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19050390/preview-02.webp",
+        "alt": "2-LS2-1 teaching slides preview: Plant vocabulary: daylight, water added, and open leaves",
+        "caption": "Plant vocabulary: daylight, water added, and open leaves",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19050390/preview-06.webp",
+        "alt": "2-LS2-1 teaching slides preview: Investigation planning: four pots and two fair tests",
+        "caption": "Investigation planning: four pots and two fair tests",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/19050390/preview-07.webp",
+        "alt": "2-LS2-1 teaching slides preview: Measurement model: ruler at the soil line and count open leaves",
+        "caption": "Measurement model: ruler at the soil line and count open leaves",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 7
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 102
+    }
+  },
+  {
+    "id": "tpt-19050435",
+    "title": "2nd Grade Plant Needs Worksheets | Sunlight & Water Fair Tests | 2-LS2-1",
+    "url": "/products/2nd-grade-plant-needs-worksheets-2-ls2-1-19050435/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Plant-Needs-Worksheets-Sunlight-Water-Fair-Tests-2-LS2-1-19050435",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Plant-Needs-Worksheets-Sunlight-Water-Fair-Tests-2-LS2-1-19050435-1798662994/original-19050435-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-LS2-1"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Plan fair sunlight and water tests with 47 printable US Letter pages, worked examples, observation records, practice and an end check.",
+    "seoTitle": "Grade 2 Plant Needs Worksheets | NGSS 2-LS2-1 | SkillrHub",
+    "metaDescription": "Plan fair sunlight and water tests with 47 printable US Letter pages, worked examples, observation records, practice and an end check.",
+    "resourceType": "worksheet",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable worksheets",
+    "topics": [
+      "needs",
+      "ngss",
+      "plant"
+    ],
+    "listingConfirmedAt": "2026-12-31",
+    "tptObservedAt": "2026-12-31",
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo2ndGradePlantNeedsWorksheetsSunlightWaterFairTests2LS2119050435.pdf",
+      "sha256": "c2277f7ce1d93ffad295d97ba515e09b9731d34a45f1965edf9b9dc84119b6bd",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 8,
+      "reviewedAt": "2026-12-31",
+      "resourcePageCount": 47
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19050435/preview-02.webp",
+        "alt": "2-LS2-1 resource preview: Worked models and guided try: design a fair sunlight test",
+        "caption": "Worked models and guided try: design a fair sunlight test",
+        "width": 1200,
+        "height": 1567,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19050435/preview-04.webp",
+        "alt": "2-LS2-1 resource preview: Blank observation record for all four plants",
+        "caption": "Blank observation record for all four plants",
+        "width": 1200,
+        "height": 1567,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/19050435/preview-07.webp",
+        "alt": "2-LS2-1 resource preview: Day 3 practice: start a fair water test",
+        "caption": "Day 3 practice: start a fair water test",
+        "width": 1200,
+        "height": 1567,
+        "sourcePage": 7
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 47
+    }
+  },
+  {
+    "id": "tpt-19050547",
+    "title": "2nd Grade What Plants Need to Grow Bundle | Slides & Worksheets | 2-LS2-1",
+    "url": "/products/2nd-grade-what-plants-need-to-grow-bundle-2-ls2-1-19050547/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-What-Plants-Need-to-Grow-Bundle-Slides-Worksheets-2-LS2-1-19050547",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-What-Plants-Need-to-Grow-Bundle-Slides-Worksheets-2-LS2-1-19050547-1798663466/original-19050547-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-LS2-1"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach plant needs with 102 teaching slides and 47 US Letter worksheets, fair investigations, observation records and practice.",
+    "seoTitle": "Grade 2 Plant Needs Bundle | NGSS 2-LS2-1 | SkillrHub",
+    "metaDescription": "Teach plant needs with 102 teaching slides and 47 US Letter worksheets, fair investigations, observation records and practice.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "needs",
+      "ngss",
+      "plant"
+    ],
+    "listingConfirmedAt": "2026-12-31",
+    "tptObservedAt": "2026-12-31",
+    "packCount": 2,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "19050547",
+      "productId": "19050390",
+      "title": "2nd Grade Plant Needs Slides | Sunlight & Water Investigations | 2-LS2-1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-What-Plants-Need-to-Grow-Bundle-Slides-Worksheets-2-LS2-1-19050547",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Plant-Needs-Slides-Sunlight-Water-Investigations-2-LS2-1-19050390",
+      "nativePreviewRoute": "/Preview/2nd-Grade-Plant-Needs-Slides-Sunlight-Water-Investigations-2-LS2-1-19050390",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "9ad4989066377527dfe37a88b70222c050df91a7d2ed9d3df652f47ad6eee80d",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo2ndGradePlantNeedsSlidesSunlightWaterInvestigations2LS2119050390.pdf",
+      "sha256": "9ad4989066377527dfe37a88b70222c050df91a7d2ed9d3df652f47ad6eee80d",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 102
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19050390/preview-02.webp",
+        "alt": "Included resource: 2-LS2-1 teaching slides preview: Plant vocabulary: daylight, water added, and open leaves",
+        "caption": "Included resource: Plant vocabulary: daylight, water added, and open leaves",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19050390/preview-06.webp",
+        "alt": "Included resource: 2-LS2-1 teaching slides preview: Investigation planning: four pots and two fair tests",
+        "caption": "Included resource: Investigation planning: four pots and two fair tests",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/19050390/preview-07.webp",
+        "alt": "Included resource: 2-LS2-1 teaching slides preview: Measurement model: ruler at the soil line and count open leaves",
+        "caption": "Included resource: Measurement model: ruler at the soil line and count open leaves",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 7
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 102,
+      "pages": 47
     }
   }
 ]

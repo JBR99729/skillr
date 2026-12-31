@@ -1,6 +1,6 @@
 ## Product sitemap maintenance — 31 December 2026
 
-Keep all canonical product detail URLs under `/products/<slug>/` in `sitemap-products.xml` only (the `/products/` catalogue hub remains in `sitemap-site.xml`). Preserve their actual lastmod dates, update the product sitemap index lastmod to the newest child after each sync, and never reinsert detail URLs into the general sitemap. Do not rerun the November 19 one-off reconciliation workflow.
+Keep all canonical product detail URLs under `/products/<slug>/` in `sitemap-products.xml` only (the `/products/` catalogue hub remains in `sitemap-site.xml`). Preserve their actual lastmod dates, update the product sitemap index lastmod to the newest child after each sync, and never reinsert detail URLs into the general sitemap. Do not rerun the November 19 one-off reconciliation workflow. For genuinely new products, generate a readable URL from the exact verified product title and single curriculum code (when available), with its stable numeric TpT ID suffix using scripts/product_detail_url.py. Preserve previously published URLs and separate previewUrl fields; do not create aliases or bulk migrations.
 
 ## Product sync includes real product previews — owner instruction, 28 December 2026
 
