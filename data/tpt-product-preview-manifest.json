@@ -70412,6 +70412,233 @@
         "sourceOrigin": "seller-owned OneDrive promotional PDF",
         "nativeListingCoverSha256": "15e4b9e31d0df1d2cb36aadb85657b3a0bbd48d952e96072a2fff7f8d7519bd2"
       }
+    },
+    {
+      "productId": "19053797",
+      "code": "HSF.IF.A.2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo9thGradeEvaluatingFunctionsSlidesFunctionNotationHSFIFA219053797.pdf",
+        "sha256": "8d16f4f3e77d3aa114e11f8ef92e17c46e047cfc15f07e67af2735d7565755e9",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 92
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19053797/preview-03.webp",
+          "alt": "HSF.IF.A.2 teaching slides preview: Worked model: evaluate a formula with signed inputs",
+          "caption": "Worked model: evaluate a formula with signed inputs",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19053797/preview-05.webp",
+          "alt": "HSF.IF.A.2 teaching slides preview: Worked boundary model: choose the rule using its condition",
+          "caption": "Worked boundary model: choose the rule using its condition",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19053797/preview-06.webp",
+          "alt": "HSF.IF.A.2 teaching slides preview: Guided try: interpret temperature and change",
+          "caption": "Guided try: interpret temperature and change",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/9th-grade-evaluating-functions-slides-hsf-if-a-2-19053797/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19053578",
+      "code": "2-LS4-1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeHabitatsandBiodiversityPowerPointSlides2LS4119053578.pdf",
+        "sha256": "bd28d7d35804d6a1c73faece65a8aea2ca14a569674ea567f4a047764b165c47",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 93
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19053578/preview-02.webp",
+          "alt": "2-LS4-1 teaching slides preview: Observe a woodland edge and a pond habitat",
+          "caption": "Observe a woodland edge and a pond habitat",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19053578/preview-03.webp",
+          "alt": "2-LS4-1 teaching slides preview: Model: name a living thing and record a visible clue",
+          "caption": "Model: name a living thing and record a visible clue",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19053578/preview-07.webp",
+          "alt": "2-LS4-1 teaching slides preview: Investigate a pond edge using a classroom drawing",
+          "caption": "Investigate a pond edge using a classroom drawing",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-habitats-and-biodiversity-powerpoint-slides-2-ls4-1-19053578/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19053706",
+      "code": "2-LS4-1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeHabitatsandBiodiversityWorksheets2LS4119053706.pdf",
+        "sha256": "a1d46e9777ef94338825e0971f0b1e39ef4b6868305dc6aacdf892935f7b7753",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourcePageCount": 47
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19053706/preview-05.webp",
+          "alt": "2-LS4-1 resource preview: Vocabulary and dictation: identify habitat words",
+          "caption": "Vocabulary and dictation: identify habitat words",
+          "width": 1200,
+          "height": 1567,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19053706/preview-06.webp",
+          "alt": "2-LS4-1 resource preview: Worked model: group animals by kind and compare",
+          "caption": "Worked model: group animals by kind and compare",
+          "width": 1200,
+          "height": 1567,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/19053706/preview-07.webp",
+          "alt": "2-LS4-1 resource preview: Daily practice: repair a comparing mistake",
+          "caption": "Daily practice: repair a comparing mistake",
+          "width": 1200,
+          "height": 1567,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-habitats-and-biodiversity-worksheets-2-ls4-1-19053706/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19053839",
+      "code": "HSF.IF.A.2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo9thGradeEvaluatingFunctionsSlidesFunctionNotationHSFIFA219053797.pdf",
+        "sha256": "8d16f4f3e77d3aa114e11f8ef92e17c46e047cfc15f07e67af2735d7565755e9",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 92
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19053797/preview-03.webp",
+          "alt": "Included resource: HSF.IF.A.2 teaching slides preview: Worked model: evaluate a formula with signed inputs",
+          "caption": "Included resource: Worked model: evaluate a formula with signed inputs",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19053797/preview-05.webp",
+          "alt": "Included resource: HSF.IF.A.2 teaching slides preview: Worked boundary model: choose the rule using its condition",
+          "caption": "Included resource: Worked boundary model: choose the rule using its condition",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19053797/preview-06.webp",
+          "alt": "Included resource: HSF.IF.A.2 teaching slides preview: Guided try: interpret temperature and change",
+          "caption": "Included resource: Guided try: interpret temperature and change",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/9th-grade-evaluating-functions-bundle-hsf-if-a-2-19053839/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19053839",
+        "productId": "19053797",
+        "title": "9th Grade Evaluating Functions Slides | Function Notation | HSF-IF.A.2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Evaluating-Functions-Bundle-Slides-Worksheets-HSF-IFA2-19053839",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Evaluating-Functions-Slides-Function-Notation-HSF-IFA2-19053797",
+        "nativePreviewRoute": "/Preview/9th-Grade-Evaluating-Functions-Slides-Function-Notation-HSF-IF-A-2-19053797",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "8d16f4f3e77d3aa114e11f8ef92e17c46e047cfc15f07e67af2735d7565755e9",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "19053743",
+      "code": "2-LS4-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeHabitatsandBiodiversityPowerPointSlides2LS4119053578.pdf",
+        "sha256": "bd28d7d35804d6a1c73faece65a8aea2ca14a569674ea567f4a047764b165c47",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 93
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19053578/preview-02.webp",
+          "alt": "Included resource: 2-LS4-1 teaching slides preview: Observe a woodland edge and a pond habitat",
+          "caption": "Included resource: Observe a woodland edge and a pond habitat",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19053578/preview-03.webp",
+          "alt": "Included resource: 2-LS4-1 teaching slides preview: Model: name a living thing and record a visible clue",
+          "caption": "Included resource: Model: name a living thing and record a visible clue",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19053578/preview-07.webp",
+          "alt": "Included resource: 2-LS4-1 teaching slides preview: Investigate a pond edge using a classroom drawing",
+          "caption": "Included resource: Investigate a pond edge using a classroom drawing",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-habitats-biodiversity-bundle-2-ls4-1-19053743/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19053743",
+        "productId": "19053578",
+        "title": "2nd Grade Habitats and Biodiversity PowerPoint Slides | 2-LS4-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Habitats-Biodiversity-Bundle-Slides-Worksheets-2-LS4-1-19053743",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Habitats-and-Biodiversity-PowerPoint-Slides-2-LS4-1-19053578",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Habitats-and-Biodiversity-PowerPoint-Slides-2-LS4-1-19053578",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "bd28d7d35804d6a1c73faece65a8aea2ca14a569674ea567f4a047764b165c47",
+        "verifiedAt": "2026-12-31"
+      }
     }
   ]
 }
