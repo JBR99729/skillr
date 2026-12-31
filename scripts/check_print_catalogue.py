@@ -44,7 +44,8 @@ class Page(HTMLParser):
             self.schema = None
 
 
-sitemap = {node.text for node in ET.parse(ROOT / 'sitemap-site.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
+from audit_seo import authoritative_urls
+sitemap = set(authoritative_urls(require_children=True))
 legacy = Page((ROOT / 'print-and-go.html').read_text())
 assert legacy.canonicals == ['https://skillrhub.com/products/']
 assert legacy.refreshes == ['0; url=/products/']

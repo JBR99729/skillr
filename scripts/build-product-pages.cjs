@@ -45,13 +45,18 @@ catalogue=catalogue.replace(/(<section[^>]*id="year-1-maths-worksheet-bundles"[\
 }));
 catalogue=catalogue.replace(/print-and-go-search\.js\?v=[^" ]+/g,'print-and-go-search.js?v=20261008-sync');
 write('print-and-go.html',catalogue);
-let sitemap=read('sitemap-site.xml');
+let sitemap=read('sitemap-products.xml');
+const oldProductSitemap=sitemap;
 const date=new Date().toISOString().slice(0,10);
 for (const p of products.filter(p=>p.available && p.url.startsWith('/products/'))) {
  const url='https://skillrhub.com'+p.url;
  if(!sitemap.includes(`<loc>${url}</loc>`))sitemap=sitemap.replace('</urlset>',`  <url><loc>${url}</loc><lastmod>${date}</lastmod></url>\n</urlset>`);
 }
-write('sitemap-site.xml',sitemap);
+write('sitemap-products.xml',sitemap);
+if(sitemap!==oldProductSitemap) {
+  const newest=[...sitemap.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map(m=>m[1]).sort().at(-1);
+  write('sitemap.xml',read('sitemap.xml').replace(/(<loc>https:\/\/skillrhub\.com\/sitemap-products\.xml<\/loc>\s*<lastmod>)[^<]+/, (_, prefix)=>prefix+newest));
+}
 console.log(`Rendered ${products.filter(p=>p.available).length} product pages, catalogue cards and sitemap entries.`);
 
 // Preserve verified contents and on-site previews after catalogue rebuilds.

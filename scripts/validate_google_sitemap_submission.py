@@ -14,6 +14,7 @@ BASE = "https://skillrhub.com"
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 EXPECTED_CHILDREN = [
     "sitemap-site.xml",
+    "sitemap-products.xml",
     "sitemap-foundation.xml",
     *[f"sitemap-year{i}.xml" for i in range(1, 11)],
     "sitemap-practice.xml",
@@ -83,6 +84,9 @@ def main() -> None:
                 errors.append(f"{name}: unexpected URL host: {url}")
             if url_parsed.query or url_parsed.fragment:
                 errors.append(f"{name}: query/fragment URL is not canonical: {url}")
+            product_detail = url_parsed.path.startswith("/products/") and url_parsed.path != "/products/"
+            if product_detail != (name == "sitemap-products.xml"):
+                errors.append(f"{name}: product-detail URL assigned to wrong child sitemap: {url}")
             lowered = url_parsed.path.lower()
             if any(part in lowered for part in FORBIDDEN_URL_PARTS) or lowered.endswith("/teacher-slides.html"):
                 errors.append(f"{name}: utility/noindex route leaked into Google sitemap: {url}")

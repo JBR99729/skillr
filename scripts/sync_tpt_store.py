@@ -475,7 +475,7 @@ def main():
                'products':[{k:r[k] for k in ['productId','title','url','image','free','observedAt']} for r in rows]}
     save(ROOT/'data/tpt-active-product-inventory.json',inventory)
     (ROOT/'data/tpt-observed-listings.tsv').write_text('\n'.join(r['title']+'\t'+r['url'].split('/Product/')[1] for r in rows)+'\n')
-    site=ROOT/'sitemap-site.xml';source=site.read_text()
+    site=ROOT/'sitemap-products.xml';source=site.read_text()
     for p in new:
         needle='<loc>'+SITE+p['url']+'</loc>'
         assert needle not in source,p['id'];source=source.replace('</urlset>','<url>'+needle+'<lastmod>'+date+'</lastmod></url>\n</urlset>',1)
@@ -483,7 +483,7 @@ def main():
     if new:
         sitemap = ROOT / 'sitemap.xml'
         source, replacements = re.subn(
-            r'(<loc>https://skillrhub\.com/sitemap-site\.xml</loc>\s*<lastmod>)[^<]+',
+            r'(<loc>https://skillrhub\.com/sitemap-products\.xml</loc>\s*<lastmod>)[^<]+',
             lambda match: match[1] + date, sitemap.read_text(), count=1
         )
         assert replacements == 1
