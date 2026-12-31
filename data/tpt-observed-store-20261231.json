@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-31",
-  "expectedCount": 1714,
+  "expectedCount": 1718,
   "pages": 1,
-  "source": "Prior reconciled 31 December inventory plus four exact new active listings independently verified from the current Most Recent storefront (1,714 resources).",
+  "source": "Prior reconciled 31 December inventory plus four exact new active listings independently verified from the current Most Recent storefront (1,718 resources).",
   "priorSnapshot": "tpt-observed-store-20261230.json",
   "duplicateListings": {},
   "products": [
@@ -21732,9 +21732,53 @@
       "isBundle": true,
       "description": "Teach plant needs with 102 teaching slides and 47 US Letter worksheets, fair investigations, observation records and practice.",
       "text": "2nd Grade What Plants Need to Grow Bundle | Slides & Worksheets | 2-LS2-1\nTeach plant needs with 102 teaching slides and 47 US Letter worksheets, fair investigations, observation records and practice."
+    },
+    {
+      "productId": "19051838",
+      "title": "2nd Grade Pollination & Seed Dispersal Slides | 2-LS2-2",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Pollination-Seed-Dispersal-Slides-2-LS2-2-19051838",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Pollination-Seed-Dispersal-Slides-2-LS2-2-19051838-1798670062/original-19051838-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31",
+      "isBundle": false,
+      "description": "Learn how animals help plants with 100 teaching slides, pollination and seed dispersal models, diagrams and guided practice.",
+      "text": "2nd Grade Pollination & Seed Dispersal Slides | 2-LS2-2\nLearn how animals help plants with 100 teaching slides, pollination and seed dispersal models, diagrams and guided practice."
+    },
+    {
+      "productId": "19051572",
+      "title": "9th Grade Graphing Linear Inequalities & Systems Slides | HSA-REI.D.12",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Linear-Inequalities-Systems-Slides-HSA-REID12-19051572",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Graphing-Linear-Inequalities-Systems-Slides-HSA-REI-D-12-19051572-1798668711/original-19051572-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31",
+      "isBundle": false,
+      "description": "Teach linear inequalities, solid and dashed boundary lines, half-plane shading and overlapping solution regions with 92 PowerPoint slides.",
+      "text": "9th Grade Graphing Linear Inequalities & Systems Slides | HSA-REI.D.12\nTeach linear inequalities, solid and dashed boundary lines, half-plane shading and overlapping solution regions with 92 PowerPoint slides."
+    },
+    {
+      "productId": "19051380",
+      "title": "9th Grade Solve by Graphing Bundle | Slides & Worksheets | HSA-REI.D.11",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Solve-by-Graphing-Bundle-Slides-Worksheets-HSA-REID11-19051380",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Solve-by-Graphing-Bundle-Slides-Worksheets-HSA-REI-D-11-19051380-1798667653/original-19051380-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31",
+      "isBundle": true,
+      "description": "Model solutions at graph intersections with 98 Algebra I teaching slides and 102 US Letter worksheet pages, including guided practice and checks.",
+      "text": "9th Grade Solve by Graphing Bundle | Slides & Worksheets | HSA-REI.D.11\nModel solutions at graph intersections with 98 Algebra I teaching slides and 102 US Letter worksheet pages, including guided practice and checks."
+    },
+    {
+      "productId": "19051637",
+      "title": "9th Grade Graphing Inequalities Bundle | Slides & Worksheets | HSA-REI.D.12",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Inequalities-Bundle-Slides-Worksheets-HSA-REID12-19051637",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Graphing-Inequalities-Bundle-Slides-Worksheets-HSA-REI-D-12-19051637-1798668967/original-19051637-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31",
+      "isBundle": true,
+      "description": "Teach linear inequality graphs and systems with 92 Algebra I slides and 127 printable worksheet pages, worked models and guided practice.",
+      "text": "9th Grade Graphing Inequalities Bundle | Slides & Worksheets | HSA-REI.D.12\nTeach linear inequality graphs and systems with 92 Algebra I slides and 127 printable worksheet pages, worked models and guided practice."
     }
   ],
-  "storefrontReportedCount": 1714,
+  "storefrontReportedCount": 1718,
   "previousSnapshot": "data/tpt-observed-store-20261230.json",
   "pendingReview": []
 }

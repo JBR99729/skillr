@@ -1,7 +1,7 @@
 {
   "auditedAt": "2026-12-31",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1714,
+  "activeProductCount": 1718,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
@@ -13718,6 +13718,38 @@
       "title": "2nd Grade What Plants Need to Grow Bundle | Slides & Worksheets | 2-LS2-1",
       "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-What-Plants-Need-to-Grow-Bundle-Slides-Worksheets-2-LS2-1-19050547",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-What-Plants-Need-to-Grow-Bundle-Slides-Worksheets-2-LS2-1-19050547-1798663466/original-19050547-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31"
+    },
+    {
+      "productId": "19051838",
+      "title": "2nd Grade Pollination & Seed Dispersal Slides | 2-LS2-2",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Pollination-Seed-Dispersal-Slides-2-LS2-2-19051838",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Pollination-Seed-Dispersal-Slides-2-LS2-2-19051838-1798670062/original-19051838-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31"
+    },
+    {
+      "productId": "19051572",
+      "title": "9th Grade Graphing Linear Inequalities & Systems Slides | HSA-REI.D.12",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Linear-Inequalities-Systems-Slides-HSA-REID12-19051572",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Graphing-Linear-Inequalities-Systems-Slides-HSA-REI-D-12-19051572-1798668711/original-19051572-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31"
+    },
+    {
+      "productId": "19051380",
+      "title": "9th Grade Solve by Graphing Bundle | Slides & Worksheets | HSA-REI.D.11",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Solve-by-Graphing-Bundle-Slides-Worksheets-HSA-REID11-19051380",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Solve-by-Graphing-Bundle-Slides-Worksheets-HSA-REI-D-11-19051380-1798667653/original-19051380-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31"
+    },
+    {
+      "productId": "19051637",
+      "title": "9th Grade Graphing Inequalities Bundle | Slides & Worksheets | HSA-REI.D.12",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Inequalities-Bundle-Slides-Worksheets-HSA-REID12-19051637",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Graphing-Inequalities-Bundle-Slides-Worksheets-HSA-REI-D-12-19051637-1798668967/original-19051637-1.jpg",
       "free": false,
       "observedAt": "2026-12-31"
     }
