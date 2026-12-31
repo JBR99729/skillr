@@ -70639,6 +70639,230 @@
         "sourceSha256": "bd28d7d35804d6a1c73faece65a8aea2ca14a569674ea567f4a047764b165c47",
         "verifiedAt": "2026-12-31"
       }
+    },
+    {
+      "productId": "19021888",
+      "code": "K.CC.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "Free_Math_Review.pdf",
+        "sha256": "35d9c2c8f30fd039f14c4d4f4dce26cbeaada8978ef6e174b5ab5eec579592b3",
+        "sourceType": "seller-authorized-free-resource-excerpt",
+        "sourceOrigin": "seller-authorized-upload-archive",
+        "sourcePageCount": 4,
+        "resourcePageCount": 4,
+        "archiveSha256": "2bfe3ef950363ac05befc322a43a38e18ae49f6b339574e9d0887fbed6c40222",
+        "nativeFileByteCount": 702693,
+        "nativeListingCoverSha256": "a524aa89184071e842bdb92b25a2ec84339301db824800dc79737341c2257853",
+        "nativeListingEvidence": "active-free-pdf-matching-byte-count-and-cover",
+        "nativeProductId": "19021888",
+        "nativeListingTitle": "FREE Kindergarten Back to School Math Review | Counting to 100 | K.CC.A.1",
+        "reviewedAt": "2026-12-31"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19021888/preview-01.webp",
+          "alt": "K.CC.A.1 free worksheet preview: Counting by ones and tens: teacher modelling guide",
+          "caption": "Counting by ones and tens: teacher modelling guide — selected free-resource excerpt.",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 1
+        }
+      ],
+      "detailUrl": "/products/tpt-19021888/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19021907",
+      "code": "1.NBT.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "Free_Math_Review.pdf",
+        "sha256": "39e993a5f752d1c3f5dac518980db9f332ce828fab81cf958d41842404b41b43",
+        "sourceType": "seller-authorized-free-resource-excerpt",
+        "sourceOrigin": "seller-authorized-upload-archive",
+        "sourcePageCount": 4,
+        "resourcePageCount": 4,
+        "archiveSha256": "2bfe3ef950363ac05befc322a43a38e18ae49f6b339574e9d0887fbed6c40222",
+        "nativeFileByteCount": 946516,
+        "nativeListingCoverSha256": "8244ebdeafcc138ead5d3b32e8ba93c5d8713dd5674983c675606e5dd3cbe1c8",
+        "nativeListingEvidence": "active-free-pdf-matching-byte-count-and-cover",
+        "nativeProductId": "19021907",
+        "nativeListingTitle": "FREE 1st Grade Numbers to 120 Worksheets | Back to School | 1.NBT.A.1",
+        "reviewedAt": "2026-12-31"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19021907/preview-01.webp",
+          "alt": "1.NBT.A.1 free worksheet preview: Count forward to 120: worked model and selected practice",
+          "caption": "Count forward to 120: worked model and selected practice — selected free-resource excerpt.",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 1
+        }
+      ],
+      "detailUrl": "/products/tpt-19021907/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19021922",
+      "code": "2.OA.B.2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "Free_Math_Review.pdf",
+        "sha256": "780dde8d6f7475fb05bdbeeaee710ceacf5e56fbc299b1ad6baa34a09b36dd79",
+        "sourceType": "seller-authorized-free-resource-excerpt",
+        "sourceOrigin": "seller-authorized-upload-archive",
+        "sourcePageCount": 4,
+        "resourcePageCount": 4,
+        "archiveSha256": "2bfe3ef950363ac05befc322a43a38e18ae49f6b339574e9d0887fbed6c40222",
+        "nativeFileByteCount": 547078,
+        "nativeListingCoverSha256": "26525bf6764134102b7bbc416f93494c88b7a1c6e593abd610cf5aded2fcb493",
+        "nativeListingEvidence": "active-free-pdf-matching-byte-count-and-cover",
+        "nativeProductId": "19021922",
+        "nativeListingTitle": "FREE 2nd Grade Addition & Subtraction to 20 | Back to School | 2.OA.B.2",
+        "reviewedAt": "2026-12-31"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19021922/preview-01.webp",
+          "alt": "2.OA.B.2 free worksheet preview: Addition and subtraction within 20: make-ten worked models",
+          "caption": "Addition and subtraction within 20: make-ten worked models — selected free-resource excerpt.",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 1
+        }
+      ],
+      "detailUrl": "/products/tpt-19021922/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19021927",
+      "code": "3.OA.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "Free_Math_Review.pdf",
+        "sha256": "13b8c769268232bd4fc3e592d373c5003d23407905d100b59739c720d6e33783",
+        "sourceType": "seller-authorized-free-resource-excerpt",
+        "sourceOrigin": "seller-authorized-upload-archive",
+        "sourcePageCount": 4,
+        "resourcePageCount": 4,
+        "archiveSha256": "2bfe3ef950363ac05befc322a43a38e18ae49f6b339574e9d0887fbed6c40222",
+        "nativeFileByteCount": 780696,
+        "nativeListingCoverSha256": "8f557971a33788c87aee736b4c921e79733e284141b74b093ebf9fc16b28e022",
+        "nativeListingEvidence": "active-free-pdf-matching-byte-count-and-cover",
+        "nativeProductId": "19021927",
+        "nativeListingTitle": "FREE 3rd Grade Equal Groups & Multiplication | Back to School | 3.OA.A.1",
+        "reviewedAt": "2026-12-31"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19021927/preview-01.webp",
+          "alt": "3.OA.A.1 free worksheet preview: Equal groups: worked multiplication model and guided try",
+          "caption": "Equal groups: worked multiplication model and guided try — selected free-resource excerpt.",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 1
+        }
+      ],
+      "detailUrl": "/products/tpt-19021927/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19021933",
+      "code": "4.NBT.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "Free_Math_Review.pdf",
+        "sha256": "9eab7a710388248b5858f1bad25604a1fb36cd64e663f5c14feb2a58b895efc2",
+        "sourceType": "seller-authorized-free-resource-excerpt",
+        "sourceOrigin": "seller-authorized-upload-archive",
+        "sourcePageCount": 4,
+        "resourcePageCount": 4,
+        "archiveSha256": "2bfe3ef950363ac05befc322a43a38e18ae49f6b339574e9d0887fbed6c40222",
+        "nativeFileByteCount": 514372,
+        "nativeListingCoverSha256": "c5ee9eb090b3fcfcaa93c3ac5fda352a4c4d3647d0e357f7f7c5ce570b59d2d8",
+        "nativeListingEvidence": "active-free-pdf-matching-byte-count-and-cover",
+        "nativeProductId": "19021933",
+        "nativeListingTitle": "FREE 4th Grade Place Value Worksheets | Back to School | 4.NBT.A.1",
+        "reviewedAt": "2026-12-31"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19021933/preview-01.webp",
+          "alt": "4.NBT.A.1 free worksheet preview: Place value: trade adjacent units worked model",
+          "caption": "Place value: trade adjacent units worked model — selected free-resource excerpt.",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 1
+        }
+      ],
+      "detailUrl": "/products/tpt-19021933/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19021944",
+      "code": "5.NBT.A.1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "Free_Math_Review.pdf",
+        "sha256": "bd53791295d3dd9cba910804c195c57518a76a7bc16f1ba0077ccf7728d7e70c",
+        "sourceType": "seller-authorized-free-resource-excerpt",
+        "sourceOrigin": "seller-authorized-upload-archive",
+        "sourcePageCount": 4,
+        "resourcePageCount": 4,
+        "archiveSha256": "2bfe3ef950363ac05befc322a43a38e18ae49f6b339574e9d0887fbed6c40222",
+        "nativeFileByteCount": 470732,
+        "nativeListingCoverSha256": "c750de89514633e41902915f9c9202d081e00ae3542c66a3d5e3102ed37d5693",
+        "nativeListingEvidence": "active-free-pdf-matching-byte-count-and-cover",
+        "nativeProductId": "19021944",
+        "nativeListingTitle": "FREE 5th Grade Place Value Worksheets | Back to School | 5.NBT.A.1",
+        "reviewedAt": "2026-12-31"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19021944/preview-01.webp",
+          "alt": "5.NBT.A.1 free worksheet preview: Place value: ten times and one tenth worked model",
+          "caption": "Place value: ten times and one tenth worked model — selected free-resource excerpt.",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 1
+        }
+      ],
+      "detailUrl": "/products/tpt-19021944/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19021950",
+      "code": "6.NS.C.6",
+      "format": "worksheet",
+      "source": {
+        "fileName": "Free_Math_Review.pdf",
+        "sha256": "fa13789ffe3d4e1bfd4166d89faa911e5d34c782048a0e00447507718c7cdd09",
+        "sourceType": "seller-authorized-free-resource-excerpt",
+        "sourceOrigin": "seller-authorized-upload-archive",
+        "sourcePageCount": 4,
+        "resourcePageCount": 4,
+        "archiveSha256": "2bfe3ef950363ac05befc322a43a38e18ae49f6b339574e9d0887fbed6c40222",
+        "nativeFileByteCount": 697371,
+        "nativeListingCoverSha256": "e020d8fe4fa4adf01353920eaf61a7b7275e17e8384a98c875ab30749f90122c",
+        "nativeListingEvidence": "active-free-pdf-matching-byte-count-and-cover",
+        "nativeProductId": "19021950",
+        "nativeListingTitle": "FREE 6th Grade Rational Numbers Review | Back to School | 6.NS.C.6",
+        "reviewedAt": "2026-12-31"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19021950/preview-01.webp",
+          "alt": "6.NS.C.6 free worksheet preview: Rational numbers: number line and coordinate reflection models",
+          "caption": "Rational numbers: number line and coordinate reflection models — selected free-resource excerpt.",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 1
+        }
+      ],
+      "detailUrl": "/products/tpt-19021950/",
+      "topicPreviewUrl": null
     }
   ]
 }
