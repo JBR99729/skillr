@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-31",
-  "expectedCount": 1722,
+  "expectedCount": 1727,
   "pages": 1,
-  "source": "Prior reconciled 31 December inventory plus four exact new active listings independently verified from the current Most Recent storefront (1,722 resources).",
+  "source": "Prior reconciled 31 December inventory plus five exact new active listings independently verified from the current Most Recent storefront (1,727 resources).",
   "priorSnapshot": "tpt-observed-store-20261230.json",
   "duplicateListings": {},
   "products": [
@@ -21820,9 +21820,64 @@
       "isBundle": true,
       "description": "Teach how animals move pollen and seeds with 100 teaching slides and 47 printable worksheet pages, models, practice and a model workshop.",
       "text": "2nd Grade Pollination & Seed Dispersal Bundle | Slides & Worksheets | 2-LS2-2\nTeach how animals move pollen and seeds with 100 teaching slides and 47 printable worksheet pages, models, practice and a model workshop."
+    },
+    {
+      "productId": "19053797",
+      "title": "9th Grade Evaluating Functions Slides | Function Notation | HSF-IF.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Evaluating-Functions-Slides-Function-Notation-HSF-IFA2-19053797",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Evaluating-Functions-Slides-Function-Notation-HSF-IF-A-2-19053797-1798680744/original-19053797-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31",
+      "isBundle": false,
+      "description": "Teach function notation and evaluate functions from formulas, tables and graphs with 92 PowerPoint slides, worked models and guided practice.",
+      "text": "9th Grade Evaluating Functions Slides | Function Notation | HSF-IF.A.2\nTeach function notation and evaluate functions from formulas, tables and graphs with 92 PowerPoint slides, worked models and guided practice."
+    },
+    {
+      "productId": "19053839",
+      "title": "9th Grade Evaluating Functions Bundle | Slides & Worksheets | HSF-IF.A.2",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Evaluating-Functions-Bundle-Slides-Worksheets-HSF-IFA2-19053839",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Evaluating-Functions-Bundle-Slides-Worksheets-HSF-IF-A-2-19053839-1798681033/original-19053839-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31",
+      "isBundle": true,
+      "description": "Teach evaluating functions and interpreting function notation with 92 teaching slides and 92 printable worksheet pages.",
+      "text": "9th Grade Evaluating Functions Bundle | Slides & Worksheets | HSF-IF.A.2\nTeach evaluating functions and interpreting function notation with 92 teaching slides and 92 printable worksheet pages."
+    },
+    {
+      "productId": "19053578",
+      "title": "2nd Grade Habitats and Biodiversity PowerPoint Slides | 2-LS4-1",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Habitats-and-Biodiversity-PowerPoint-Slides-2-LS4-1-19053578",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Habitats-and-Biodiversity-PowerPoint-Slides-2-LS4-1-19053578-1798680063/original-19053578-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31",
+      "isBundle": false,
+      "description": "Compare plants and animals in different habitats using 93 teaching slides, observation drawings, evidence records and class investigations.",
+      "text": "2nd Grade Habitats and Biodiversity PowerPoint Slides | 2-LS4-1\nCompare plants and animals in different habitats using 93 teaching slides, observation drawings, evidence records and class investigations."
+    },
+    {
+      "productId": "19053706",
+      "title": "2nd Grade Habitats and Biodiversity Worksheets | 2-LS4-1",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Habitats-and-Biodiversity-Worksheets-2-LS4-1-19053706",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Habitats-and-Biodiversity-Worksheets-2-LS4-1-19053706-1798679976/original-19053706-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31",
+      "isBundle": false,
+      "description": "Compare living things in habitats with 47 printable worksheet pages, vocabulary, worked models, daily practice and an observation workshop.",
+      "text": "2nd Grade Habitats and Biodiversity Worksheets | 2-LS4-1\nCompare living things in habitats with 47 printable worksheet pages, vocabulary, worked models, daily practice and an observation workshop."
+    },
+    {
+      "productId": "19053743",
+      "title": "2nd Grade Habitats & Biodiversity Bundle | Slides & Worksheets | 2-LS4-1",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Habitats-Biodiversity-Bundle-Slides-Worksheets-2-LS4-1-19053743",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Habitats-Biodiversity-Bundle-Slides-Worksheets-2-LS4-1-19053743-1798680242/original-19053743-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31",
+      "isBundle": true,
+      "description": "Compare biodiversity across habitats with 93 teaching slides and 47 printable worksheet pages, observations, evidence and practice.",
+      "text": "2nd Grade Habitats & Biodiversity Bundle | Slides & Worksheets | 2-LS4-1\nCompare biodiversity across habitats with 93 teaching slides and 47 printable worksheet pages, observations, evidence and practice."
     }
   ],
-  "storefrontReportedCount": 1722,
+  "storefrontReportedCount": 1727,
   "previousSnapshot": "data/tpt-observed-store-20261230.json",
   "pendingReview": []
 }
