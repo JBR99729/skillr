@@ -28,6 +28,19 @@ class PrioritySEOTests(unittest.TestCase):
         self.assertEqual(transform(source, 'example.html'), source)
         self.assertNotEqual(transform('<p>Free worksheets</p>', 'example.html'), '<p>Free worksheets</p>')
 
+    def test_exact_curriculum_keyword_product_route_preserves_verified_copy(self):
+        from normalize_resource_messaging import transform
+        source = '<p>SkillrHub topic guides and available online practice are free. Complete teaching resources and paid printable packs are optional purchases on TpT.</p>'
+        product_route = 'products/9th-grade-evaluating-functions-slides-hsf-if-a-2-19053797/index.html'
+        self.assertEqual(transform(source, product_route), source)
+        self.assertNotEqual(transform(source, 'products/unverified-product/index.html'), source)
+
+    def test_reviewed_mixed_access_copy_and_resource_link_are_preserved(self):
+        from normalize_resource_messaging import transform
+        source = '<a class="cta-link" href="/worksheets/">Free samples and paid packs</a>'
+        self.assertEqual(transform(source, 'how-to-use-skillr.html'), source)
+        self.assertNotEqual(transform('<a href="/worksheets/">Free worksheets</a>', 'example.html'), '<a href="/worksheets/">Free worksheets</a>')
+
     def test_all_worksheet_rows_match_published_bank_availability(self):
         banks = {b['code']: b for b in json.loads((ROOT / 'data/app-question-banks.json').read_text())['codes']}
         rows = 0

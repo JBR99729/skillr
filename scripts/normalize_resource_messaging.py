@@ -26,6 +26,14 @@ SAMPLE_ROUTES = {p['url'].rstrip('/') + '/index.html' for p in CATALOGUE
                  if p.get('free') or str(p.get('price', '')) == '0'}
 FREE_SAMPLE_URLS = {urlparse(p.get('url', '')).path.rstrip('/') for p in CATALOGUE
                     if p.get('available') and p.get('free') and p.get('url', '').startswith('/products/')}
+# Canonical catalogue detail URLs now include curriculum-keyword slugs.
+# Preserve exactly those verified product routes, not arbitrary URLs beneath /products/.
+PRODUCT_DETAIL_ROUTES = {
+    route.rstrip('/') + '/index.html'
+    for p in CATALOGUE if p.get('available')
+    for route in (p.get('url', ''), p.get('previewUrl', ''))
+    if route and route.startswith('/products/') and route.endswith('/') and route != '/products/'
+}
 PRODUCT_COPY = {html.unescape(p.get(k, '')).strip() for p in CATALOGUE
                 for k in ('title', 'description') if p.get(k)}
 TOKEN = re.compile(r'<!--[\s\S]*?-->|<script\b[^>]*>[\s\S]*?</script>|<style\b[^>]*>[\s\S]*?</style>|<[^>]+>', re.I)
@@ -66,6 +74,16 @@ def wording(value):
     sample_copy = {
         'Free TpT Samples & Paid Worksheets | SkillrHub',
         'Free TpT samples',
+        # Exact hand-reviewed free/paid distinctions from the December trust-copy release.
+        'SkillrHub is an affordable option for Australian Curriculum-based learning. Public topic guides are free without login. Guests can try up to 20 questions daily on supported skills. A free adult account saves progress; paid printable packs are optional. SkillrHub does not claim to be the cheapest provider.',
+        'Learn how to use SkillrHub for Foundation to Year 10 Maths, English and Science practice, optional paid printable packs, online quizzes, homework and classroom revision.',
+        'Free topic guides and supported online practice, with optional paid printable packs for teachers, parents and students.',
+        'How teachers, parents, students and tutors can use SkillrHub for Foundation to Year 10 Maths, English and Science practice, optional paid printable packs, revision and home learning.',
+        'Free samples and paid packs',
+        'Use an online practice activity when available, or choose a free sample or optional paid printable pack for screen-free learning, written working and classroom use.',
+        'Yes. Separately listed free samples and optional paid printable packs are available for classroom, tutoring and home use. Check the listing for its contents and page count.',
+        'Page counts vary. Separately listed free samples are short; complete paid printable packs can contain many pages of explanations, practice, assessment and answers as described in each listing. Print the pages that suit your learner.',
+        'printable sample or optional paid worksheet pack',
         'Try a free TpT sample',
         'See free worksheet samples on TpT',
         # Exact, hand-reviewed homepage copy for verified free PDF/TpT samples.
@@ -190,7 +208,7 @@ def transform(source, name):
         return source
     is_sample = '/' + name in SAMPLE_ROUTES
     # Preserve real product names, prices, pack contents and sample claims.
-    is_product = name.startswith('products/tpt-') or name.startswith('products/year-')
+    is_product = name.startswith('products/tpt-') or name.startswith('products/year-') or '/' + name in PRODUCT_DETAIL_ROUTES
     protected = []
     def protect(m):
         protected.append(m[0]); return f'<!-- RESOURCE-CATALOGUE-COPY-{len(protected)-1} -->'
@@ -256,6 +274,11 @@ def transform(source, name):
             target = pack_url(topic_code[0].upper())
             start = m[1][:a.start(3)] + html.escape(target, quote=True) + m[1][a.end(3):]
             return start + 'View paid worksheets' + m[3]
+        if name == 'how-to-use-skillr.html' and u.path == '/worksheets/' and m[2] in {
+            'Free samples and paid packs', 'printable sample or optional paid worksheet pack'
+        }:
+            # This hub includes both separately verified free samples and paid printables.
+            return m[0]
         if u.path == '/worksheets/' and u.fragment == 'free-tpt-samples':
             return m[0]
         if u.path == '/worksheets/' and re.search(r'free|worksheet|homework', m[2], re.I):

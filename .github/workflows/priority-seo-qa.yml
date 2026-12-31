@@ -10,6 +10,7 @@ on:
       - scripts/validate_product_preview_sync.py
       - scripts/test_validate_free_preview_excerpt.py
       - scripts/qa_priority_seo.cjs
+      - scripts/normalize_resource_messaging.py
 permissions:
   contents: read
 jobs:
