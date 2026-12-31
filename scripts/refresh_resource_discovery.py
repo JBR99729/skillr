@@ -39,14 +39,15 @@ def main():
             seen.add(p['url'])
         added_urls.append(sitemap.BASE + p['url'])
     index_path.write_text(json.dumps(obj, ensure_ascii=False, separators=(',', ':')) + '\n')
-    path = ROOT / 'sitemap-site.xml'; source = path.read_text()
+    path = ROOT / 'sitemap-products.xml'; source = path.read_text()
     ns = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
     existing = {loc.text for loc in ET.fromstring(source).iter(ns + 'loc')}
     insert = ''.join('  <url><loc>' + url + '</loc><lastmod>2026-11-15</lastmod></url>\n' for url in added_urls if url not in existing)
     if insert:
         path.write_text(source.replace('</urlset>', insert + '</urlset>'))
         path = ROOT / 'sitemap.xml'; source = path.read_text()
-        source = re.sub(r'(<loc>https://skillrhub\.com/sitemap-site\.xml</loc>\s*<lastmod>)[^<]+', r'\g<1>2026-11-15', source)
+        newest = max(loc.text for loc in ET.parse(ROOT / 'sitemap-products.xml').iter(ns + 'lastmod'))
+        source = re.sub(r'(<loc>https://skillrhub\.com/sitemap-products\.xml</loc>\s*<lastmod>)[^<]+', lambda m: m[1] + newest, source)
         path.write_text(source)
     retired_count = 0
     for path in ROOT.glob('sitemap-*.xml'):

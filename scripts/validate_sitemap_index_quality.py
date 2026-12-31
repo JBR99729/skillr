@@ -17,6 +17,7 @@ SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 IGNORED_PARTS = {".git", "node_modules", "playwright-report", "test-results"}
 GENERATED_SITEMAP_NAMES = {
     "sitemap-site.xml",
+    "sitemap-products.xml",
     "sitemap-foundation.xml",
     "sitemap-year1.xml",
     "sitemap-year2.xml",

@@ -187,7 +187,7 @@ def git_dates():
  # A shallow boundary looks like every file was newly added. Its commit date
  # is not evidence of a page update: retain the previously published date.
  previous={}
- for key in ["site","foundation",*[f"year{i}" for i in range(1,11)],"practice","worksheets"]:
+ for key in ["site","products","foundation",*[f"year{i}" for i in range(1,11)],"practice","worksheets"]:
   sitemap=ROOT/f"sitemap-{key}.xml"
   if not sitemap.exists():continue
   for node in ET.parse(sitemap).getroot().findall("{*}url"):
@@ -212,6 +212,7 @@ def git_dates():
 def modified(path,dates,dirty):return today_iso() if path.as_posix() in dirty else dates.get(path.as_posix(),today_iso())
 def bucket(url):
  first=url.strip("/").split("/",1)[0] or "site"
+ if url.startswith("/products/") and url!="/products/": return "products"
  if first=="quiz": return "practice"
  if first=="worksheets": return "worksheets"
  if first in {"foundation",*[f"year{i}" for i in range(1,11)]}: return first
@@ -245,7 +246,7 @@ def main():
   seen.add(url);pages.append((url,page_title(source,rel),modified(rel,dates,dirty),source))
  groups=defaultdict(list)
  for item in pages:groups[bucket(item[0])].append(item[:3])
- order=["site","foundation"]+[f"year{i}" for i in range(1,11)]+["practice","worksheets"]
+ order=["site","products","foundation"]+[f"year{i}" for i in range(1,11)]+["practice","worksheets"]
  sitemap_files=[]
  for key in order:
   if not groups[key]:continue
