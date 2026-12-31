@@ -3413,7 +3413,8 @@
       "year"
     ],
     "curriculumCodes": [
-      "AC9M1A01"
+      "AC9M1A01",
+      "AC9M1A02"
     ],
     "description": "2 complete Year 1 Maths worksheet packs with 152 questions: 120 practice + 32 separate test questions. Strands → Practice → Test, with vocabulary, teacher guidance and answer keys.",
     "url": "/products/year-1-maths-algebra-worksheet-bundle/",
@@ -3447,8 +3448,53 @@
       "fileFormat": "PDF"
     },
     "format": "Printable worksheets",
-    "seoTitle": "Year 1 Maths Algebra Bundle | AC9M1A01 | SkillrHub",
-    "metaDescription": "Year 1 Maths Algebra Worksheets Bundle (AC9M1A01). Preview contents and view the current price on TpT."
+    "seoTitle": "Year 1 Maths Algebra Bundle | AC9M1A01–A02 | SkillrHub",
+    "metaDescription": "Year 1 Maths Algebra Worksheets Bundle (AC9M1A01). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17870120",
+      "productId": "17865943",
+      "title": "Year 1 Maths Repeating Patterns Worksheets | AC9M1A02 | VIC VC2M1A02",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Algebra-Worksheets-Bundle-AC9M1A01A02-VIC-VC2M1A01A02-17870120",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Repeating-Patterns-Worksheets-AC9M1A02-VIC-VC2M1A02-17865943",
+      "nativePreviewRoute": "/Preview/Year-1-Maths-Repeating-Patterns-6-Day-Worksheets-Test-AC9M1A02-17865943",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "1c527367b6a4f61118354e8f38a2f15c7466fc94108ae30b45f8418ecde8da66",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "AC9M1A02_Flattened_Preview.pdf",
+      "sha256": "1c527367b6a4f61118354e8f38a2f15c7466fc94108ae30b45f8418ecde8da66",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 5,
+      "reviewedAt": "2026-12-29",
+      "resourcePageCount": 48
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17865943/preview-03.webp",
+        "alt": "Included resource: AC9M1A02 resource preview: Continue, create and repair repeating patterns",
+        "caption": "Included resource: Continue, create and repair repeating patterns",
+        "width": 1200,
+        "height": 1820,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/17865943/preview-04.webp",
+        "alt": "Included resource: AC9M1A02 resource preview: Identify the smallest repeating unit",
+        "caption": "Included resource: Identify the smallest repeating unit",
+        "width": 1200,
+        "height": 1820,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/17865943/preview-05.webp",
+        "alt": "Included resource: AC9M1A02 resource preview: Repair and compare repeating and growing patterns",
+        "caption": "Included resource: Repair and compare repeating and growing patterns",
+        "width": 1200,
+        "height": 1820,
+        "sourcePage": 5
+      }
+    ]
   },
   {
     "id": "year-1-maths-measurement-worksheet-bundle",
@@ -22796,13 +22842,70 @@
     "hasPrintables": true,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "curriculumCodes": [],
+    "curriculumCodes": [
+      "AC9E1LA01",
+      "AC9E1LA02",
+      "AC9E1LA04",
+      "AC9E1LA05",
+      "AC9E1LA06",
+      "AC9E1LA10",
+      "AC9E1LE01",
+      "AC9E1LE02"
+    ],
     "verifiedListingFacts": {
-      "answers": "Answer keys included"
+      "answers": "Answer keys included",
+      "pages": 485
     },
     "format": "Printable worksheets",
     "seoTitle": "Year 1 English Term 1 & Tests Bundle | SkillrHub",
-    "metaDescription": "Start Year 1 English with eight print-and-go code packs selected from the available worksheet range."
+    "metaDescription": "Start Year 1 English with eight print-and-go code packs selected from the available worksheet range.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17893535",
+      "productId": "17882216",
+      "title": "Year 1 English Words, Faces & Gestures Worksheets | AC9E1LA01 | VIC VC2E1LA01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-1-English-Term-1-Worksheets-Tests-Bundle-AC-v9-VIC-17893535",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-1-English-Words-Faces-Gestures-Worksheets-AC9E1LA01-VIC-VC2E1LA01-17882216",
+      "nativePreviewRoute": "/Preview/Year-1-English-Words-Faces-Gestures-Worksheets-Test-AC9E1LA01-17882216",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "a072bb772d60fbc0cca30f80697a4bd51178e8374265ac92256688b5096b5895",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "SkillrHub_AC9E1LA01_Product_Preview.pdf",
+      "sha256": "a072bb772d60fbc0cca30f80697a4bd51178e8374265ac92256688b5096b5895",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "reviewedAt": "2026-12-28",
+      "resourcePageCount": 49
+    },
+    "previewImages": [
+      {
+        "sourcePage": 6,
+        "caption": "Included resource: Explain how words, faces and hands communicate",
+        "src": "/assets/product-previews/17882216/preview-06.webp",
+        "alt": "Included resource: AC9E1LA01 worksheet preview: Explain how words, faces and hands communicate",
+        "width": 1200,
+        "height": 1698
+      },
+      {
+        "sourcePage": 8,
+        "caption": "Included resource: Practise interpreting faces and gestures",
+        "src": "/assets/product-previews/17882216/preview-08.webp",
+        "alt": "Included resource: AC9E1LA01 worksheet preview: Practise interpreting faces and gestures",
+        "width": 1200,
+        "height": 1698
+      },
+      {
+        "sourcePage": 9,
+        "caption": "Included resource: Choose question words for asking information",
+        "src": "/assets/product-previews/17882216/preview-09.webp",
+        "alt": "Included resource: AC9E1LA01 worksheet preview: Choose question words for asking information",
+        "width": 1200,
+        "height": 1698
+      }
+    ],
+    "packCount": 8,
+    "previewUrl": "/products/tpt-17893535/"
   },
   {
     "id": "tpt-17990435",
@@ -23815,11 +23918,62 @@
     "hasPrintables": true,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "curriculumCodes": [],
+    "curriculumCodes": [
+      "AC9M2A01",
+      "AC9M2A02",
+      "AC9M2A03"
+    ],
     "verifiedListingFacts": {},
     "format": "Printable worksheets",
     "seoTitle": "Year 2 Algebra Bundle | SkillrHub",
-    "metaDescription": "Help children recognise patterns, build facts to 20 and connect doubling with halving through this SkillrHub Year 2 worksheet bundle."
+    "metaDescription": "Help children recognise patterns, build facts to 20 and connect doubling with halving through this SkillrHub Year 2 worksheet bundle.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17990437",
+      "productId": "17971978",
+      "title": "Year 2 Maths Growing & Shrinking Patterns | AC9M2A01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Algebra-Worksheets-Bundle-Patterns-Facts-to-20-Doubling-17990437",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Growing-Shrinking-Patterns-AC9M2A01-17971978",
+      "nativePreviewRoute": "/Preview/Year-2-Maths-Growing-Shrinking-Patterns-AC9M2A01-60-Practice-15-Test-17971978",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "2657bd76c9b63631825e9c329f2a6bc537e7bee6de362c22f24f44396e6b326a",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoYear2MathsGrowingShrinkingPatternsAC9M2A0160Practice15Test17971978.pdf",
+      "sha256": "2657bd76c9b63631825e9c329f2a6bc537e7bee6de362c22f24f44396e6b326a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 37
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17971978/preview-05.webp",
+        "alt": "Included resource: AC9M2A01 resource preview: Learn additive patterns that grow and shrink",
+        "caption": "Included resource: Learn additive patterns that grow and shrink",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17971978/preview-07.webp",
+        "alt": "Included resource: AC9M2A01 resource preview: Practice: build growing patterns with blocks",
+        "caption": "Included resource: Practice: build growing patterns with blocks",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/17971978/preview-08.webp",
+        "alt": "Included resource: AC9M2A01 resource preview: Practice: continue shrinking number and dot patterns",
+        "caption": "Included resource: Practice: continue shrinking number and dot patterns",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 8
+      }
+    ],
+    "packCount": 3,
+    "previewUrl": "/products/tpt-17990437/"
   },
   {
     "id": "tpt-17991421",
@@ -23937,11 +24091,62 @@
     "hasPrintables": true,
     "market": "au",
     "tptObservedAt": "2026-12-14",
-    "curriculumCodes": [],
+    "curriculumCodes": [
+      "AC9MFN01",
+      "AC9MFN02",
+      "AC9MFA01"
+    ],
     "verifiedListingFacts": {},
     "format": "Printable worksheets",
     "seoTitle": "Foundation Maths Unit 1 Bundle | SkillrHub",
-    "metaDescription": "Build early number confidence and pattern understanding with three coordinated Foundation Maths worksheet and test packs."
+    "metaDescription": "Build early number confidence and pattern understanding with three coordinated Foundation Maths worksheet and test packs.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "17957626",
+      "productId": "17943670",
+      "title": "Foundation Maths Numbers to 20 Worksheets & Test | Prep | AC9MFN01",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Unit-1-Worksheets-Bundle-Numbers-Subitising-Patterns-17957626",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Numbers-to-20-Worksheets-Test-Prep-AC9MFN01-17943670",
+      "nativePreviewRoute": "/Preview/Foundation-Maths-Numbers-to-20-Worksheets-Test-AC9MFN01-Prep-17943670",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "19990c21e5e2387c4b94f4038ba511ac499fa9abffa3fbde2963d37e21ab8c46",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demoFoundationMathsNumbersto20WorksheetsTestAC9MFN01Prep17943670.pdf",
+      "sha256": "19990c21e5e2387c4b94f4038ba511ac499fa9abffa3fbde2963d37e21ab8c46",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-30",
+      "resourcePageCount": 58
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17943670/preview-05.webp",
+        "alt": "Included resource: AC9MFN01 resource preview: Learn number order and ten-frame representations",
+        "caption": "Included resource: Learn number order and ten-frame representations",
+        "width": 1200,
+        "height": 1699,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/17943670/preview-06.webp",
+        "alt": "Included resource: AC9MFN01 resource preview: Practise vocabulary for number order and counting",
+        "caption": "Included resource: Practise vocabulary for number order and counting",
+        "width": 1200,
+        "height": 1699,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/17943670/preview-07.webp",
+        "alt": "Included resource: AC9MFN01 resource preview: Practice: recognise the number zero in a collection",
+        "caption": "Included resource: Practice: recognise the number zero in a collection",
+        "width": 1200,
+        "height": 1699,
+        "sourcePage": 7
+      }
+    ],
+    "packCount": 3,
+    "previewUrl": "/products/tpt-17957626/"
   },
   {
     "id": "tpt-18068807",
@@ -81143,6 +81348,7 @@
     "year": 4,
     "subject": "maths",
     "curriculumCodes": [
+      "4.G.A.1",
       "4.G.A.2",
       "4.G.A.3"
     ],
@@ -81176,7 +81382,56 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "4th Grade Geometry Bundle | SkillrHub",
-    "metaDescription": "4th Grade Geometry Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT."
+    "metaDescription": "4th Grade Geometry Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18711771",
+      "productId": "18710238",
+      "title": "4th Grade Lines & Angles Teaching Slides | Parallel & Perpendicular | 4.G.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Geometry-Bundle-Term-4-Slides-and-Worksheets-4G-18711771",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Lines-Angles-Teaching-Slides-Parallel-Perpendicular-4GA1-18710238",
+      "nativePreviewRoute": "/Preview/4th-Grade-Lines-Angles-Teaching-Slides-Parallel-Perpendicular-4-G-A-1-18710238",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "3962153601ee8b4320e819c816b6b9929be58415d569e21292e596b49881da8f",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "SkillrHub_US_Grade4_4GA1_Teaching_Slides_Product_Preview.pdf",
+      "sha256": "3962153601ee8b4320e819c816b6b9929be58415d569e21292e596b49881da8f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-28",
+      "resourceSlideCount": 125
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18710238/preview-02.webp",
+        "alt": "Included resource: 4.G.A.1 teaching slides preview: Name an angle and its vertex",
+        "caption": "Included resource: Name an angle and its vertex",
+        "width": 1200,
+        "height": 813,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18710238/preview-04.webp",
+        "alt": "Included resource: 4.G.A.1 teaching slides preview: Compare angles close to a right angle",
+        "caption": "Included resource: Compare angles close to a right angle",
+        "width": 1200,
+        "height": 813,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18710238/preview-06.webp",
+        "alt": "Included resource: 4.G.A.1 teaching slides preview: Draw a right angle with a square corner",
+        "caption": "Included resource: Draw a right angle with a square corner",
+        "width": 1200,
+        "height": 813,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {
+      "pages": 550,
+      "slides": 394
+    }
   },
   {
     "id": "tpt-18711736",
@@ -81952,14 +82207,15 @@
     "year": 4,
     "subject": "maths",
     "curriculumCodes": [
+      "4.MD.A.1",
       "4.MD.A.2",
       "4.MD.A.3",
       "4.MD.B.4",
       "4.MD.C.5",
-      "4.MD.C.5a",
-      "4.MD.C.5b",
       "4.MD.C.6",
-      "4.MD.C.7"
+      "4.MD.C.7",
+      "4.MD.C.5a",
+      "4.MD.C.5b"
     ],
     "market": "us",
     "url": "/products/tpt-18709935/",
@@ -81992,7 +82248,53 @@
     "subjectLabel": "Math",
     "format": "Teaching slides and printable worksheets",
     "seoTitle": "4th Grade Measurement & Data Bundle | SkillrHub",
-    "metaDescription": "4th Grade Measurement & Data Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT."
+    "metaDescription": "4th Grade Measurement & Data Bundle — Slides & Worksheets (Common Core math). Preview contents and view the current price on TpT.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "18709935",
+      "productId": "18705995",
+      "title": "4th Grade Measurement Conversion Slides | Metric, US Customary & Time | 4.MD.A.1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Measurement-Data-Bundle-Term-3-Slides-and-Worksheets-4MD-18709935",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/4th-Grade-Measurement-Conversion-Slides-Metric-US-Customary-Time-4MDA1-18705995",
+      "nativePreviewRoute": "/Preview/4th-Grade-Measurement-Conversion-Slides-Metric-US-Customary-Time-4-MD-A-1-18705995",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "497be11194cc0d88e8747383bd92e4af875b18043a14e1539852742ed8749fe9",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "SkillrHub_US_Grade4_4MDA1_Teaching_Slides_Product_Preview.pdf",
+      "sha256": "497be11194cc0d88e8747383bd92e4af875b18043a14e1539852742ed8749fe9",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-28",
+      "resourceSlideCount": 85
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/18705995/preview-02.webp",
+        "alt": "Included resource: 4.MD.A.1 teaching slides preview: Convert meters to centimeters",
+        "caption": "Included resource: Convert meters to centimeters",
+        "width": 1200,
+        "height": 813,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/18705995/preview-04.webp",
+        "alt": "Included resource: 4.MD.A.1 teaching slides preview: Split a mass to convert kilograms to grams",
+        "caption": "Included resource: Split a mass to convert kilograms to grams",
+        "width": 1200,
+        "height": 813,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/18705995/preview-06.webp",
+        "alt": "Included resource: 4.MD.A.1 teaching slides preview: Convert pounds to ounces",
+        "caption": "Included resource: Convert pounds to ounces",
+        "width": 1200,
+        "height": 813,
+        "sourcePage": 6
+      }
+    ],
+    "verifiedListingFacts": {}
   },
   {
     "id": "tpt-18709821",
@@ -128901,6 +129203,320 @@
     "verifiedListingFacts": {
       "slides": 102,
       "pages": 47
+    }
+  },
+  {
+    "id": "tpt-19051838",
+    "title": "2nd Grade Pollination & Seed Dispersal Slides | 2-LS2-2",
+    "url": "/products/2nd-grade-pollination-seed-dispersal-slides-2-ls2-2-19051838/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Pollination-Seed-Dispersal-Slides-2-LS2-2-19051838",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Pollination-Seed-Dispersal-Slides-2-LS2-2-19051838-1798670062/original-19051838-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-LS2-2"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Learn how animals help plants with 100 teaching slides, pollination and seed dispersal models, diagrams and guided practice.",
+    "seoTitle": "Grade 2 Pollination and Seed Dispersal Slides | 2-LS2-2 | SkillrHub",
+    "metaDescription": "Learn how animals help plants with 100 teaching slides, pollination and seed dispersal models, diagrams and guided practice.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "and",
+      "dispersal",
+      "pollination",
+      "seed"
+    ],
+    "listingConfirmedAt": "2026-12-31",
+    "tptObservedAt": "2026-12-31",
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo2ndGradePollinationSeedDispersalSlides2LS2219051838.pdf",
+      "sha256": "9804ff6f1bbc6bbf9cb20f24d69d55b19a321117b76e912f9b861482e0a1cc61",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 100
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19051838/preview-02.webp",
+        "alt": "2-LS2-2 teaching slides preview: Introduce pollination: how pollen reaches the receiving part of a flower",
+        "caption": "Introduce pollination: how pollen reaches the receiving part of a flower",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19051838/preview-03.webp",
+        "alt": "2-LS2-2 teaching slides preview: Worked model: track pickup, carry and release of pollen",
+        "caption": "Worked model: track pickup, carry and release of pollen",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19051838/preview-04.webp",
+        "alt": "2-LS2-2 teaching slides preview: Seed dispersal model: trace a burr caught on animal fur",
+        "caption": "Seed dispersal model: trace a burr caught on animal fur",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 4
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 100
+    }
+  },
+  {
+    "id": "tpt-19051572",
+    "title": "9th Grade Graphing Linear Inequalities & Systems Slides | HSA-REI.D.12",
+    "url": "/products/9th-grade-graphing-linear-inequalities-systems-slides-hsa-rei-d-12-19051572/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Linear-Inequalities-Systems-Slides-HSA-REID12-19051572",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Graphing-Linear-Inequalities-Systems-Slides-HSA-REI-D-12-19051572-1798668711/original-19051572-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSA.REI.D.12"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach linear inequalities, solid and dashed boundary lines, half-plane shading and overlapping solution regions with 92 PowerPoint slides.",
+    "seoTitle": "Grade 9 Graphing Inequalities Slides | HSA-REI.D.12 | SkillrHub",
+    "metaDescription": "Teach linear inequalities, solid and dashed boundary lines, half-plane shading and overlapping solution regions with 92 PowerPoint slides.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "graphing",
+      "hsa",
+      "inequalities",
+      "rei"
+    ],
+    "listingConfirmedAt": "2026-12-31",
+    "tptObservedAt": "2026-12-31",
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo9thGradeGraphingLinearInequalitiesSystemsSlidesHSAREID1219051572.pdf",
+      "sha256": "bf99ff8ea4c85f6a300460574b8429c3d4c47fac9a8661d34189462d35cca9b0",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 92
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19051572/preview-03.webp",
+        "alt": "HSA.REI.D.12 teaching slides preview: Four-step graphing method for a linear half-plane",
+        "caption": "Four-step graphing method for a linear half-plane",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19051572/preview-04.webp",
+        "alt": "HSA.REI.D.12 teaching slides preview: Worked model: check a strict boundary and shade y < 2x + 1",
+        "caption": "Worked model: check a strict boundary and shade y < 2x + 1",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/19051572/preview-05.webp",
+        "alt": "HSA.REI.D.12 teaching slides preview: Worked system: decide if a boundary intersection belongs to the overlap",
+        "caption": "Worked system: decide if a boundary intersection belongs to the overlap",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 92
+    }
+  },
+  {
+    "id": "tpt-19051380",
+    "title": "9th Grade Solve by Graphing Bundle | Slides & Worksheets | HSA-REI.D.11",
+    "url": "/products/9th-grade-solve-by-graphing-bundle-hsa-rei-d-11-19051380/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Solve-by-Graphing-Bundle-Slides-Worksheets-HSA-REID11-19051380",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Solve-by-Graphing-Bundle-Slides-Worksheets-HSA-REI-D-11-19051380-1798667653/original-19051380-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSA.REI.D.11"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Model solutions at graph intersections with 98 Algebra I teaching slides and 102 US Letter worksheet pages, including guided practice and checks.",
+    "seoTitle": "Grade 9 Solving by Graphing Bundle | HSA-REI.D.11 | SkillrHub",
+    "metaDescription": "Model solutions at graph intersections with 98 Algebra I teaching slides and 102 US Letter worksheet pages, including guided practice and checks.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "graphing",
+      "hsa",
+      "rei",
+      "solving"
+    ],
+    "listingConfirmedAt": "2026-12-31",
+    "tptObservedAt": "2026-12-31",
+    "packCount": 2,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "19051380",
+      "productId": "19050682",
+      "title": "9th Grade Solving Equations by Graphing Slides | Algebra I | HSA-REI.D.11",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Solve-by-Graphing-Bundle-Slides-Worksheets-HSA-REID11-19051380",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Solving-Equations-by-Graphing-Slides-Algebra-I-HSA-REID11-19050682",
+      "nativePreviewRoute": "/Preview/9th-Grade-Solving-Equations-by-Graphing-Slides-Algebra-I-HSA-REI-D-11-19050682",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "9463417f37ae47f012b3f2d25d6144874003f39eba904beb9c0d04e6ac11c4a8",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo9thGradeSolvingEquationsbyGraphingSlidesAlgebraIHSAREID1119050682.pdf",
+      "sha256": "9463417f37ae47f012b3f2d25d6144874003f39eba904beb9c0d04e6ac11c4a8",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 98
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19050682/preview-03.webp",
+        "alt": "Included resource: HSA.REI.D.11 teaching slides preview: Worked model: find the shared input from a linear intersection",
+        "caption": "Included resource: Worked model: find the shared input from a linear intersection",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19050682/preview-04.webp",
+        "alt": "Included resource: HSA.REI.D.11 teaching slides preview: Worked model: two graphs can touch at a solution",
+        "caption": "Included resource: Worked model: two graphs can touch at a solution",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/19050682/preview-05.webp",
+        "alt": "Included resource: HSA.REI.D.11 teaching slides preview: Worked model: inspect both sides of a rational graph break",
+        "caption": "Included resource: Worked model: inspect both sides of a rational graph break",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 98,
+      "pages": 102
+    }
+  },
+  {
+    "id": "tpt-19051637",
+    "title": "9th Grade Graphing Inequalities Bundle | Slides & Worksheets | HSA-REI.D.12",
+    "url": "/products/9th-grade-graphing-inequalities-bundle-hsa-rei-d-12-19051637/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Inequalities-Bundle-Slides-Worksheets-HSA-REID12-19051637",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Graphing-Inequalities-Bundle-Slides-Worksheets-HSA-REI-D-12-19051637-1798668967/original-19051637-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSA.REI.D.12"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach linear inequality graphs and systems with 92 Algebra I slides and 127 printable worksheet pages, worked models and guided practice.",
+    "seoTitle": "Grade 9 Graphing Inequalities Bundle | HSA-REI.D.12 | SkillrHub",
+    "metaDescription": "Teach linear inequality graphs and systems with 92 Algebra I slides and 127 printable worksheet pages, worked models and guided practice.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "graphing",
+      "hsa",
+      "inequalities",
+      "rei"
+    ],
+    "listingConfirmedAt": "2026-12-31",
+    "tptObservedAt": "2026-12-31",
+    "packCount": 2,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "19051637",
+      "productId": "19051572",
+      "title": "9th Grade Graphing Linear Inequalities & Systems Slides | HSA-REI.D.12",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Inequalities-Bundle-Slides-Worksheets-HSA-REID12-19051637",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Linear-Inequalities-Systems-Slides-HSA-REID12-19051572",
+      "nativePreviewRoute": "/Preview/9th-Grade-Graphing-Linear-Inequalities-Systems-Slides-HSA-REI-D-12-19051572",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "bf99ff8ea4c85f6a300460574b8429c3d4c47fac9a8661d34189462d35cca9b0",
+      "verifiedAt": "2026-12-31"
+    },
+    "previewSource": {
+      "fileName": "demo9thGradeGraphingLinearInequalitiesSystemsSlidesHSAREID1219051572.pdf",
+      "sha256": "bf99ff8ea4c85f6a300460574b8429c3d4c47fac9a8661d34189462d35cca9b0",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2026-12-31",
+      "resourceSlideCount": 92
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19051572/preview-03.webp",
+        "alt": "Included resource: HSA.REI.D.12 teaching slides preview: Four-step graphing method for a linear half-plane",
+        "caption": "Included resource: Four-step graphing method for a linear half-plane",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19051572/preview-04.webp",
+        "alt": "Included resource: HSA.REI.D.12 teaching slides preview: Worked model: check a strict boundary and shade y < 2x + 1",
+        "caption": "Included resource: Worked model: check a strict boundary and shade y < 2x + 1",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/19051572/preview-05.webp",
+        "alt": "Included resource: HSA.REI.D.12 teaching slides preview: Worked system: decide if a boundary intersection belongs to the overlap",
+        "caption": "Included resource: Worked system: decide if a boundary intersection belongs to the overlap",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ],
+    "verifiedListingFacts": {
+      "slides": 92,
+      "pages": 127
     }
   }
 ]
