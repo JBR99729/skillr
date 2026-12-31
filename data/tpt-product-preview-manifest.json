@@ -69944,6 +69944,474 @@
         "sourceSha256": "497be11194cc0d88e8747383bd92e4af875b18043a14e1539852742ed8749fe9",
         "verifiedAt": "2026-12-31"
       }
+    },
+    {
+      "productId": "19053130",
+      "code": "HSF.IF.A.1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo9thGradeFunctionsSlidesDomainRangeFunctionNotationHSFIFA119053130.pdf",
+        "sha256": "21d2b7f5e1412ba8d853704b05fd810376b6160751e10bd6ed98e093c64a4277",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 92
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19053130/preview-03.webp",
+          "alt": "HSF.IF.A.1 teaching slides preview: Worked model: different inputs can share the same output",
+          "caption": "Worked model: different inputs can share the same output",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19053130/preview-04.webp",
+          "alt": "HSF.IF.A.1 teaching slides preview: Worked graph: use the vertical line test",
+          "caption": "Worked graph: use the vertical line test",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/19053130/preview-05.webp",
+          "alt": "HSF.IF.A.1 teaching slides preview: Worked model: identify four inputs and one output",
+          "caption": "Worked model: identify four inputs and one output",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/9th-grade-functions-slides-hsf-if-a-1-19053130/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19052073",
+      "code": "2-LS2-2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradePollinationSeedDispersalWorksheets2LS2219052073.pdf",
+        "sha256": "20eb29632127998dbee4695bb64952c96a3fd2a098eb0ffd569b2010c4cc7b90",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourcePageCount": 47
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19052073/preview-06.webp",
+          "alt": "2-LS2-2 resource preview: Worked models and guided try: trace pollen moving between flowers",
+          "caption": "Worked models and guided try: trace pollen moving between flowers",
+          "width": 1200,
+          "height": 1567,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/19052073/preview-07.webp",
+          "alt": "2-LS2-2 resource preview: Daily practice sample: follow an acorn carried by an animal",
+          "caption": "Daily practice sample: follow an acorn carried by an animal",
+          "width": 1200,
+          "height": 1567,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/19052073/preview-08.webp",
+          "alt": "2-LS2-2 resource preview: Model workshop: record two trials and explain the result",
+          "caption": "Model workshop: record two trials and explain the result",
+          "width": 1200,
+          "height": 1567,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-pollination-seed-dispersal-worksheets-2-ls2-2-19052073/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19053205",
+      "code": "HSF.IF.A.1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo9thGradeFunctionsSlidesDomainRangeFunctionNotationHSFIFA119053130.pdf",
+        "sha256": "21d2b7f5e1412ba8d853704b05fd810376b6160751e10bd6ed98e093c64a4277",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 92
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19053130/preview-03.webp",
+          "alt": "Included resource: HSF.IF.A.1 teaching slides preview: Worked model: different inputs can share the same output",
+          "caption": "Included resource: Worked model: different inputs can share the same output",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19053130/preview-04.webp",
+          "alt": "Included resource: HSF.IF.A.1 teaching slides preview: Worked graph: use the vertical line test",
+          "caption": "Included resource: Worked graph: use the vertical line test",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/19053130/preview-05.webp",
+          "alt": "Included resource: HSF.IF.A.1 teaching slides preview: Worked model: identify four inputs and one output",
+          "caption": "Included resource: Worked model: identify four inputs and one output",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/9th-grade-functions-bundle-hsf-if-a-1-19053205/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19053205",
+        "productId": "19053130",
+        "title": "9th Grade Functions Slides | Domain, Range & Function Notation | HSF-IF.A.1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Functions-Bundle-Domain-Range-Slides-Worksheets-HSF-IFA1-19053205",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Functions-Slides-Domain-Range-Function-Notation-HSF-IFA1-19053130",
+        "nativePreviewRoute": "/Preview/9th-Grade-Functions-Slides-Domain-Range-Function-Notation-HSF-IF-A-1-19053130",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "21d2b7f5e1412ba8d853704b05fd810376b6160751e10bd6ed98e093c64a4277",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "19052124",
+      "code": "2-LS2-2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradePollinationSeedDispersalSlides2LS2219051838.pdf",
+        "sha256": "9804ff6f1bbc6bbf9cb20f24d69d55b19a321117b76e912f9b861482e0a1cc61",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 100
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19051838/preview-02.webp",
+          "alt": "Included resource: 2-LS2-2 teaching slides preview: Introduce pollination: how pollen reaches the receiving part of a flower",
+          "caption": "Included resource: Introduce pollination: how pollen reaches the receiving part of a flower",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19051838/preview-03.webp",
+          "alt": "Included resource: 2-LS2-2 teaching slides preview: Worked model: track pickup, carry and release of pollen",
+          "caption": "Included resource: Worked model: track pickup, carry and release of pollen",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19051838/preview-04.webp",
+          "alt": "Included resource: 2-LS2-2 teaching slides preview: Seed dispersal model: trace a burr caught on animal fur",
+          "caption": "Included resource: Seed dispersal model: trace a burr caught on animal fur",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-pollination-seed-dispersal-bundle-2-ls2-2-19052124/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19052124",
+        "productId": "19051838",
+        "title": "2nd Grade Pollination & Seed Dispersal Slides | 2-LS2-2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Pollination-Seed-Dispersal-Bundle-Slides-Worksheets-2-LS2-2-19052124",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Pollination-Seed-Dispersal-Slides-2-LS2-2-19051838",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Pollination-Seed-Dispersal-Slides-2-LS2-2-19051838",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "9804ff6f1bbc6bbf9cb20f24d69d55b19a321117b76e912f9b861482e0a1cc61",
+        "verifiedAt": "2026-12-31"
+      }
+    },
+    {
+      "productId": "18028589",
+      "code": "AC9M3N07",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_AC9M3N07_Worksheet_Product_Preview.pdf",
+        "sha256": "0c9030dee6d1dbb6f16d0083e2d293cced683904db9985b3e19badf069a71b7f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 16,
+        "resourcePageCount": 63,
+        "reviewedAt": "2026-12-29",
+        "sourceOrigin": "seller-owned OneDrive promotional PDF",
+        "nativePreviewArchiveSha256": "f1830beed43fade8bd43f4aa975942db69a6463e9fb7a9ded29e4ac658a2aecb"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18004349/preview-06.webp",
+          "alt": "Included resource: AC9M3N07 resource preview: Follow a decision path in an algorithm",
+          "caption": "Included resource: Follow a decision path in an algorithm",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/18004349/preview-10.webp",
+          "alt": "Included resource: AC9M3N07 resource preview: Follow number decisions",
+          "caption": "Included resource: Follow number decisions",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        },
+        {
+          "src": "/assets/product-previews/18004349/preview-11.webp",
+          "alt": "Included resource: AC9M3N07 resource preview: Create and test algorithms",
+          "caption": "Included resource: Create and test algorithms",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/tpt-18028589/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18028589",
+        "productId": "18004349",
+        "title": "Year 3 Maths Algorithms & Patterns Worksheets | AC9M3N07",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Term-4-Worksheets-Tests-Bundle-Data-Chance-Patterns-18028589",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Algorithms-Patterns-Worksheets-AC9M3N07-18004349",
+        "nativePreviewRoute": "/Preview/Year-3-Maths-Algorithms-Patterns-Worksheets-AC9M3N07-72-Practice-15-Test-18004349",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "0c9030dee6d1dbb6f16d0083e2d293cced683904db9985b3e19badf069a71b7f",
+        "verifiedAt": "2026-12-31",
+        "nativePreviewEvidenceSha256": "f1830beed43fade8bd43f4aa975942db69a6463e9fb7a9ded29e4ac658a2aecb",
+        "sourceOrigin": "seller-owned OneDrive promotional PDF"
+      }
+    },
+    {
+      "productId": "17992995",
+      "code": "AC9M2N05",
+      "format": "bundle",
+      "source": {
+        "fileName": "AC9M2N05_Watermarked_Preview.pdf",
+        "sha256": "98dcc0593159bb1f8719a4ce1757c59c5b4fd0961ce650f55da2a9a4ed71a25e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourcePageCount": 60,
+        "reviewedAt": "2026-12-29",
+        "sourceOrigin": "seller-owned OneDrive promotional PDF",
+        "nativePreviewCoverSha256": "b5125b2f02d306a86b58668fa06c572f1ec5a4bf75218ba68157c16dfb843987"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17968975/preview-06.webp",
+          "alt": "Included resource: AC9M2N05 resource preview: Represent equal groups and quantities",
+          "caption": "Included resource: Represent equal groups and quantities",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/17968975/preview-08.webp",
+          "alt": "Included resource: AC9M2N05 resource preview: Explore arrays, rows and columns",
+          "caption": "Included resource: Explore arrays, rows and columns",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/17968975/preview-10.webp",
+          "alt": "Included resource: AC9M2N05 resource preview: Practise division by equal sharing",
+          "caption": "Included resource: Practise division by equal sharing",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-17992995/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "17992995",
+        "productId": "17968975",
+        "title": "Year 2 Multiplication & Division Worksheets | AC9M2N05",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Term-3-Worksheets-Bundle-Multiplication-Money-Shapes-Maps-17992995",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Multiplication-Division-Worksheets-AC9M2N05-17968975",
+        "nativePreviewRoute": "/Preview/Year-2-Multiplication-Division-Worksheets-60-Practice-15-Test-AC9M2N05-17968975",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "98dcc0593159bb1f8719a4ce1757c59c5b4fd0961ce650f55da2a9a4ed71a25e",
+        "verifiedAt": "2026-12-31",
+        "nativePreviewEvidenceSha256": "b5125b2f02d306a86b58668fa06c572f1ec5a4bf75218ba68157c16dfb843987",
+        "sourceOrigin": "seller-owned OneDrive promotional PDF"
+      }
+    },
+    {
+      "productId": "17991422",
+      "code": "AC9M2N05",
+      "format": "bundle",
+      "source": {
+        "fileName": "AC9M2N05_Watermarked_Preview.pdf",
+        "sha256": "98dcc0593159bb1f8719a4ce1757c59c5b4fd0961ce650f55da2a9a4ed71a25e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourcePageCount": 60,
+        "reviewedAt": "2026-12-29",
+        "sourceOrigin": "seller-owned OneDrive promotional PDF",
+        "nativePreviewCoverSha256": "b5125b2f02d306a86b58668fa06c572f1ec5a4bf75218ba68157c16dfb843987"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17968975/preview-06.webp",
+          "alt": "Included resource: AC9M2N05 resource preview: Represent equal groups and quantities",
+          "caption": "Included resource: Represent equal groups and quantities",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/17968975/preview-08.webp",
+          "alt": "Included resource: AC9M2N05 resource preview: Explore arrays, rows and columns",
+          "caption": "Included resource: Explore arrays, rows and columns",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/17968975/preview-10.webp",
+          "alt": "Included resource: AC9M2N05 resource preview: Practise division by equal sharing",
+          "caption": "Included resource: Practise division by equal sharing",
+          "width": 1200,
+          "height": 1756,
+          "sourcePage": 10
+        }
+      ],
+      "detailUrl": "/products/tpt-17991422/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "17991422",
+        "productId": "17968975",
+        "title": "Year 2 Multiplication & Division Worksheets | AC9M2N05",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Multiplication-Division-Worksheets-Unit-Bundle-Doubling-Halving-17991422",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-2-Multiplication-Division-Worksheets-AC9M2N05-17968975",
+        "nativePreviewRoute": "/Preview/Year-2-Multiplication-Division-Worksheets-60-Practice-15-Test-AC9M2N05-17968975",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "98dcc0593159bb1f8719a4ce1757c59c5b4fd0961ce650f55da2a9a4ed71a25e",
+        "verifiedAt": "2026-12-31",
+        "nativePreviewEvidenceSha256": "b5125b2f02d306a86b58668fa06c572f1ec5a4bf75218ba68157c16dfb843987",
+        "sourceOrigin": "seller-owned OneDrive promotional PDF"
+      }
+    },
+    {
+      "productId": "18178858",
+      "code": "AC9M3M03",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_AC9M3M03_Product_Preview_.pdf",
+        "sha256": "f29ee186f5ceccb214baee732db4b666ba0e5a27be319c55d707ed291fcd572c",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "resourceSlideCount": 50,
+        "reviewedAt": "2026-12-29",
+        "sourceOrigin": "seller-owned OneDrive promotional PDF",
+        "nativeListingCoverSha256": "0e74945c328aff42d7683276f42bee6565862ac3929fc620db76edeb2cc857a4"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18035810/preview-02.webp",
+          "alt": "Included resource: AC9M3M03 resource preview: Choose a unit that fits the likely duration",
+          "caption": "Included resource: Choose a unit that fits the likely duration",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18035810/preview-04.webp",
+          "alt": "Included resource: AC9M3M03 resource preview: Convert 172 seconds to minutes and seconds",
+          "caption": "Included resource: Convert 172 seconds to minutes and seconds",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/18035810/preview-09.webp",
+          "alt": "Included resource: AC9M3M03 resource preview: Calculate used time and remaining time",
+          "caption": "Included resource: Calculate used time and remaining time",
+          "width": 1200,
+          "height": 733,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/tpt-18178858/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18178858",
+        "productId": "18035810",
+        "title": "Year 3 Time Units & Duration PowerPoint | AC9M3M03",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Time-Units-Duration-Bundle-Slides-Worksheets-AC9M3M03-18178858",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Time-Units-Duration-PowerPoint-AC9M3M03-18035810",
+        "nativePreviewRoute": "/Preview/Time-Units-Duration-PowerPoint-Year-3-Maths-AC9M3M03-50-Slides-18035810",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "f29ee186f5ceccb214baee732db4b666ba0e5a27be319c55d707ed291fcd572c",
+        "verifiedAt": "2026-12-31",
+        "nativePreviewEvidenceSha256": "f6460e158cd375029cedcf9b7cd7a4e7c1c45f27fcbdb93cd99bcfe0a20f424c",
+        "sourceOrigin": "seller-owned OneDrive promotional PDF",
+        "nativeListingCoverSha256": "0e74945c328aff42d7683276f42bee6565862ac3929fc620db76edeb2cc857a4"
+      }
+    },
+    {
+      "productId": "18178467",
+      "code": "AC9M3P02",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_AC9M3P02_Product_Preview_.pdf",
+        "sha256": "f0ee6e0b7192f163a9aab9e34647e87f1e1961f5a5810fb5b879e1835aaf832d",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 11,
+        "resourceSlideCount": 83,
+        "reviewedAt": "2026-12-29",
+        "sourceOrigin": "seller-owned OneDrive promotional PDF",
+        "nativeListingCoverSha256": "15e4b9e31d0df1d2cb36aadb85657b3a0bbd48d952e96072a2fff7f8d7519bd2"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18060614/preview-02.webp",
+          "alt": "Included resource: AC9M3P02 resource preview: Recognise three possible outcomes among six tokens",
+          "caption": "Included resource: Recognise three possible outcomes among six tokens",
+          "width": 1200,
+          "height": 808,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18060614/preview-03.webp",
+          "alt": "Included resource: AC9M3P02 resource preview: Distinguish a valid spinner result and a boundary stop",
+          "caption": "Included resource: Distinguish a valid spinner result and a boundary stop",
+          "width": 1200,
+          "height": 808,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18060614/preview-07.webp",
+          "alt": "Included resource: AC9M3P02 resource preview: Combine the class results from repeated tosses",
+          "caption": "Included resource: Combine the class results from repeated tosses",
+          "width": 1200,
+          "height": 808,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/tpt-18178467/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "18178467",
+        "productId": "18060614",
+        "title": "Year 3 Chance Experiments Teaching Slides | PowerPoint & PDF | AC9M3P02",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Chance-Experiments-Bundle-Slides-Worksheets-AC9M3P02-18178467",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Year-3-Chance-Experiments-Teaching-Slides-PowerPoint-PDF-AC9M3P02-18060614",
+        "nativePreviewRoute": "/Preview/Year-3-Chance-Experiments-Teaching-Slides-AC9M3P02-PowerPoint-PDF-18060614",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "f0ee6e0b7192f163a9aab9e34647e87f1e1961f5a5810fb5b879e1835aaf832d",
+        "verifiedAt": "2026-12-31",
+        "nativePreviewEvidenceSha256": "3bdc251a7a1bc42786cb17821c93782378e38b1ffe98c098101a7920d1dc6a68",
+        "sourceOrigin": "seller-owned OneDrive promotional PDF",
+        "nativeListingCoverSha256": "15e4b9e31d0df1d2cb36aadb85657b3a0bbd48d952e96072a2fff7f8d7519bd2"
+      }
     }
   ]
 }

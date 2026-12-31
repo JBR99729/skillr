@@ -1,7 +1,7 @@
 {
   "auditedAt": "2026-12-31",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1718,
+  "activeProductCount": 1722,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
@@ -13750,6 +13750,38 @@
       "title": "9th Grade Graphing Inequalities Bundle | Slides & Worksheets | HSA-REI.D.12",
       "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Inequalities-Bundle-Slides-Worksheets-HSA-REID12-19051637",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Graphing-Inequalities-Bundle-Slides-Worksheets-HSA-REI-D-12-19051637-1798668967/original-19051637-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31"
+    },
+    {
+      "productId": "19053130",
+      "title": "9th Grade Functions Slides | Domain, Range & Function Notation | HSF-IF.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Functions-Slides-Domain-Range-Function-Notation-HSF-IFA1-19053130",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Functions-Slides-Domain-Range-Function-Notation-HSF-IF-A-1-19053130-1798676224/original-19053130-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31"
+    },
+    {
+      "productId": "19053205",
+      "title": "9th Grade Functions Bundle | Domain & Range Slides & Worksheets | HSF-IF.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Functions-Bundle-Domain-Range-Slides-Worksheets-HSF-IFA1-19053205",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Functions-Bundle-Domain-Range-Slides-Worksheets-HSF-IF-A-1-19053205-1798676531/original-19053205-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31"
+    },
+    {
+      "productId": "19052073",
+      "title": "2nd Grade Pollination & Seed Dispersal Worksheets | 2-LS2-2",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Pollination-Seed-Dispersal-Worksheets-2-LS2-2-19052073",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Pollination-Seed-Dispersal-Worksheets-2-LS2-2-19052073-1798671473/original-19052073-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31"
+    },
+    {
+      "productId": "19052124",
+      "title": "2nd Grade Pollination & Seed Dispersal Bundle | Slides & Worksheets | 2-LS2-2",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Pollination-Seed-Dispersal-Bundle-Slides-Worksheets-2-LS2-2-19052124",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Pollination-Seed-Dispersal-Bundle-Slides-Worksheets-2-LS2-2-19052124-1798671724/original-19052124-1.jpg",
       "free": false,
       "observedAt": "2026-12-31"
     }
