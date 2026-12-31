@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2026-12-31",
-  "expectedCount": 1718,
+  "expectedCount": 1722,
   "pages": 1,
-  "source": "Prior reconciled 31 December inventory plus four exact new active listings independently verified from the current Most Recent storefront (1,718 resources).",
+  "source": "Prior reconciled 31 December inventory plus four exact new active listings independently verified from the current Most Recent storefront (1,722 resources).",
   "priorSnapshot": "tpt-observed-store-20261230.json",
   "duplicateListings": {},
   "products": [
@@ -21776,9 +21776,53 @@
       "isBundle": true,
       "description": "Teach linear inequality graphs and systems with 92 Algebra I slides and 127 printable worksheet pages, worked models and guided practice.",
       "text": "9th Grade Graphing Inequalities Bundle | Slides & Worksheets | HSA-REI.D.12\nTeach linear inequality graphs and systems with 92 Algebra I slides and 127 printable worksheet pages, worked models and guided practice."
+    },
+    {
+      "productId": "19053130",
+      "title": "9th Grade Functions Slides | Domain, Range & Function Notation | HSF-IF.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Functions-Slides-Domain-Range-Function-Notation-HSF-IFA1-19053130",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Functions-Slides-Domain-Range-Function-Notation-HSF-IF-A-1-19053130-1798676224/original-19053130-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31",
+      "isBundle": false,
+      "description": "Teach domain, range, function notation and the vertical line test with 92 PowerPoint slides, worked models and guided practice.",
+      "text": "9th Grade Functions Slides | Domain, Range & Function Notation | HSF-IF.A.1\nTeach domain, range, function notation and the vertical line test with 92 PowerPoint slides, worked models and guided practice."
+    },
+    {
+      "productId": "19053205",
+      "title": "9th Grade Functions Bundle | Domain & Range Slides & Worksheets | HSF-IF.A.1",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Functions-Bundle-Domain-Range-Slides-Worksheets-HSF-IFA1-19053205",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Functions-Bundle-Domain-Range-Slides-Worksheets-HSF-IF-A-1-19053205-1798676531/original-19053205-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31",
+      "isBundle": true,
+      "description": "Teach functions, domain, range and notation with 92 Algebra I teaching slides and 96 printable worksheet pages, worked models and guided practice.",
+      "text": "9th Grade Functions Bundle | Domain & Range Slides & Worksheets | HSF-IF.A.1\nTeach functions, domain, range and notation with 92 Algebra I teaching slides and 96 printable worksheet pages, worked models and guided practice."
+    },
+    {
+      "productId": "19052073",
+      "title": "2nd Grade Pollination & Seed Dispersal Worksheets | 2-LS2-2",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Pollination-Seed-Dispersal-Worksheets-2-LS2-2-19052073",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Pollination-Seed-Dispersal-Worksheets-2-LS2-2-19052073-1798671473/original-19052073-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31",
+      "isBundle": false,
+      "description": "Explore how animals help plants with 47 printable worksheet pages, pollen and seed models, six sets of practice and a model workshop.",
+      "text": "2nd Grade Pollination & Seed Dispersal Worksheets | 2-LS2-2\nExplore how animals help plants with 47 printable worksheet pages, pollen and seed models, six sets of practice and a model workshop."
+    },
+    {
+      "productId": "19052124",
+      "title": "2nd Grade Pollination & Seed Dispersal Bundle | Slides & Worksheets | 2-LS2-2",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Pollination-Seed-Dispersal-Bundle-Slides-Worksheets-2-LS2-2-19052124",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Pollination-Seed-Dispersal-Bundle-Slides-Worksheets-2-LS2-2-19052124-1798671724/original-19052124-1.jpg",
+      "free": false,
+      "observedAt": "2026-12-31",
+      "isBundle": true,
+      "description": "Teach how animals move pollen and seeds with 100 teaching slides and 47 printable worksheet pages, models, practice and a model workshop.",
+      "text": "2nd Grade Pollination & Seed Dispersal Bundle | Slides & Worksheets | 2-LS2-2\nTeach how animals move pollen and seeds with 100 teaching slides and 47 printable worksheet pages, models, practice and a model workshop."
     }
   ],
-  "storefrontReportedCount": 1718,
+  "storefrontReportedCount": 1722,
   "previousSnapshot": "data/tpt-observed-store-20261230.json",
   "pendingReview": []
 }
