@@ -2,7 +2,7 @@
 import copy
 import json
 import unittest
-from validate_product_preview_sync import ROOT, FREE_EXCERPT_PROOFS, FREE_EXCERPT_SOURCE, validate_free_excerpt
+from validate_product_preview_sync import ROOT, FREE_EXCERPT_PROOFS, FREE_SITE_EXCERPT_ID, FREE_EXCERPT_SOURCE, validate_free_excerpt
 
 
 class FreeExcerptTests(unittest.TestCase):
@@ -32,7 +32,7 @@ class FreeExcerptTests(unittest.TestCase):
             validate_free_excerpt(self.record, self.product, self.native_row)
 
     def test_reviewed_exact_free_sources(self):
-        for pid in FREE_EXCERPT_PROOFS:
+        for pid in set(FREE_EXCERPT_PROOFS) | {FREE_SITE_EXCERPT_ID}:
             with self.subTest(pid=pid):
                 validate_free_excerpt(self.manifest[pid], self.catalogue[pid], self.inventory[pid])
 
@@ -80,10 +80,28 @@ class FreeExcerptTests(unittest.TestCase):
         self.record["source"]["nativeListingTitle"] = "Unrelated worksheet"
         self.reject()
 
+    def test_site_source_rejects_other_pages_and_unmatched_provenance(self):
+        pid = FREE_SITE_EXCERPT_ID
+        for field, value in (("sourcePage", 6), ("sourcePage", 1)):
+            with self.subTest(field=field, value=value):
+                record = copy.deepcopy(self.manifest[pid])
+                record["images"][0][field] = value
+                with self.assertRaises(AssertionError):
+                    validate_free_excerpt(record, self.catalogue[pid], self.inventory[pid])
+        for field, value in (("nativeFileName", "other.pdf"), ("siteHostedSourcePath", "/unrelated.pdf"), ("ownerOriginalSha256", "0" * 64), ("nativeFileByteCount", 55042)):
+            with self.subTest(field=field):
+                record = copy.deepcopy(self.manifest[pid])
+                record["source"][field] = value
+                with self.assertRaises(AssertionError):
+                    validate_free_excerpt(record, self.catalogue[pid], self.inventory[pid])
+        paid = dict(self.catalogue[pid], free=False)
+        with self.assertRaises(AssertionError):
+            validate_free_excerpt(self.manifest[pid], paid, self.inventory[pid])
+
     def test_other_galleries_keep_paid_rules(self):
         for pid, record in self.manifest.items():
             if record["source"]["sourceType"] == FREE_EXCERPT_SOURCE:
-                self.assertIn(pid, FREE_EXCERPT_PROOFS)
+                self.assertIn(pid, set(FREE_EXCERPT_PROOFS) | {FREE_SITE_EXCERPT_ID})
             else:
                 self.assertEqual(record["source"]["sourceType"], "seller-product-preview-pdf")
                 self.assertGreaterEqual(len(record["images"]), 3)

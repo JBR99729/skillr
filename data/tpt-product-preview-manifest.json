@@ -70863,6 +70863,41 @@
       ],
       "detailUrl": "/products/tpt-19021950/",
       "topicPreviewUrl": null
+    },
+    {
+      "productId": "17492537",
+      "code": "AC9M3M04",
+      "format": "worksheet",
+      "source": {
+        "fileName": "skillr-free-year-3-telling-time-mini-pack.pdf",
+        "sha256": "4a3e3bfb61bab5dc5365e4f46888af4dcd459f8f6c39392d1867954232198572",
+        "sourceType": "seller-authorized-free-resource-excerpt",
+        "sourceOrigin": "seller-authorized-site-original",
+        "sourcePageCount": 7,
+        "resourcePageCount": 7,
+        "siteHostedSourcePath": "/downloads/free-resources/skillr-free-year-3-telling-time-mini-pack.pdf",
+        "siteHostedSourceSha256": "4a3e3bfb61bab5dc5365e4f46888af4dcd459f8f6c39392d1867954232198572",
+        "ownerOriginalSha256": "4a3e3bfb61bab5dc5365e4f46888af4dcd459f8f6c39392d1867954232198572",
+        "nativeFileByteCount": 55043,
+        "nativeListingCoverSha256": "4b233dcc900d5e29d94cb9ba5d77d3dd3e1c354fe8c1c56ad6030be95a953f83",
+        "nativeListingEvidence": "active-free-pdf-matching-title-code-file-name-page-count-and-byte-count",
+        "nativeFileName": "Year3TellingTimeFREEWorksheetsAnalogClocksAC9M3M04.pdf",
+        "nativeProductId": "17492537",
+        "nativeListingTitle": "FREE Year 3 Telling Time Worksheets | Analogue Clocks | AC9M3M04",
+        "reviewedAt": "2026-12-31"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/17492537/preview-03.webp",
+          "alt": "AC9M3M04 free worksheet preview: four guided analogue clock examples",
+          "caption": "Four guided analogue clock examples — selected free-resource excerpt.",
+          "width": 1200,
+          "height": 1698,
+          "sourcePage": 3
+        }
+      ],
+      "detailUrl": "/products/year-3-telling-time-free/",
+      "topicPreviewUrl": null
     }
   ]
 }

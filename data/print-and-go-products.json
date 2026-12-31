@@ -5870,16 +5870,48 @@
     "resourceType": "worksheet",
     "free": true,
     "tptUrl": "https://www.teacherspayteachers.com/Product/FREE-Year-3-Telling-Time-Worksheets-Analogue-Clocks-AC9M3M04-17492537",
-    "tptObservedAt": "2026-12-14",
+    "tptObservedAt": "2026-12-31",
     "curriculumPlanningNote": "Australian primary teachers can use this Australian Curriculum v9 (ACARA) Year 3 Mathematics resource for local planning, including NSW teachers using the NSW Curriculum / NSW Mathematics Syllabus (NESA Stage 2) and Victorian teachers using Victorian Curriculum 2.0 Mathematics (VCAA Level 3). Retain the listed AC9 code as the curriculum reference. Check the relevant local syllabus content and achievement standards when selecting activities; this planning guidance does not establish a code-by-code equivalence.",
     "isBundle": false,
     "hasSlides": false,
     "hasPrintables": true,
     "market": "au",
-    "verifiedListingFacts": {},
+    "verifiedListingFacts": {
+      "pages": 7,
+      "fileFormat": "PDF"
+    },
     "format": "Printable worksheets",
     "seoTitle": "FREE Year 3 Telling Time Worksheets | AC9M3M04 | SkillrHub",
-    "metaDescription": "FREE Year 3 Telling Time Worksheets (AC9M3M04). Preview contents and view the current price on TpT."
+    "metaDescription": "FREE Year 3 Telling Time Worksheets (AC9M3M04). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "skillr-free-year-3-telling-time-mini-pack.pdf",
+      "sha256": "4a3e3bfb61bab5dc5365e4f46888af4dcd459f8f6c39392d1867954232198572",
+      "sourceType": "seller-authorized-free-resource-excerpt",
+      "sourceOrigin": "seller-authorized-site-original",
+      "sourcePageCount": 7,
+      "resourcePageCount": 7,
+      "siteHostedSourcePath": "/downloads/free-resources/skillr-free-year-3-telling-time-mini-pack.pdf",
+      "siteHostedSourceSha256": "4a3e3bfb61bab5dc5365e4f46888af4dcd459f8f6c39392d1867954232198572",
+      "ownerOriginalSha256": "4a3e3bfb61bab5dc5365e4f46888af4dcd459f8f6c39392d1867954232198572",
+      "nativeFileByteCount": 55043,
+      "nativeListingCoverSha256": "4b233dcc900d5e29d94cb9ba5d77d3dd3e1c354fe8c1c56ad6030be95a953f83",
+      "nativeListingEvidence": "active-free-pdf-matching-title-code-file-name-page-count-and-byte-count",
+      "nativeFileName": "Year3TellingTimeFREEWorksheetsAnalogClocksAC9M3M04.pdf",
+      "nativeProductId": "17492537",
+      "nativeListingTitle": "FREE Year 3 Telling Time Worksheets | Analogue Clocks | AC9M3M04",
+      "reviewedAt": "2026-12-31"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/17492537/preview-03.webp",
+        "alt": "AC9M3M04 free worksheet preview: four guided analogue clock examples",
+        "caption": "Four guided analogue clock examples — selected free-resource excerpt.",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 3
+      }
+    ],
+    "listingConfirmedAt": "2026-12-31"
   },
   {
     "id": "year-4-fractions-free",
