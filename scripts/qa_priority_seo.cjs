@@ -17,7 +17,7 @@ const server = spawn('python3', ['-m', 'http.server', '8768', '--bind', '127.0.0
     fs.mkdirSync(path.join(root, 'artifacts/priority-seo'), {recursive: true});
     for (const width of [390, 1440]) {
       const page = await browser.newPage({viewport: {width, height: 1000}, javaScriptEnabled: false});
-      for (const route of ['/', '/about.html', '/faq.html', '/products/tpt-18319518/', '/products/tpt-18318601/', '/products/tpt-19021907/', '/worksheets/year4/english/', '/worksheets/year4/maths/']) {
+      for (const route of ['/', '/about.html', '/faq.html', '/products/tpt-18319518/', '/products/tpt-18318601/', '/products/tpt-19021907/', '/products/year-3-telling-time-free/', '/worksheets/year4/english/', '/worksheets/year4/maths/']) {
         const response = await page.goto('http://127.0.0.1:8768' + route, {waitUntil: 'domcontentloaded'});
         if (response.status() !== 200) throw Error('HTTP failure: ' + route);
         if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)) {
@@ -40,6 +40,10 @@ const server = spawn('python3', ['-m', 'http.server', '8768', '--bind', '127.0.0
             if (!(await previews.first().getAttribute('src')).endsWith('/19021907/preview-01.webp')) throw Error('Wrong free starter excerpt');
             const freeLink = page.getByRole('link', {name: 'Download the full free four-page pack on TpT →', exact: true});
             if (await freeLink.count() !== 1 || !(await freeLink.getAttribute('href')).endsWith('-19021907')) throw Error('Free pack link does not match the original listing');
+          } else if (route === '/products/year-3-telling-time-free/') {
+            if (await previews.count() !== 1 || !(await previews.first().getAttribute('src')).endsWith('/17492537/preview-03.webp')) throw Error('Wrong telling time free excerpt');
+            const freeLink = page.getByRole('link', {name: 'Download the full free seven-page pack on TpT →', exact: true});
+            if (await freeLink.count() !== 1 || !(await freeLink.getAttribute('href')).endsWith('-17492537')) throw Error('Free telling time link does not match the listing');
           } else if (await previews.count() !== 3) throw Error('Three actual page previews required');
           await page.screenshot({path: path.join(root, 'artifacts/priority-seo', route.split('/')[2] + '-' + width + '.png'), fullPage: true});
         }

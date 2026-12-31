@@ -26,8 +26,46 @@ FREE_EXCERPT_PROOFS = {
     '19021950': ('6.NS.C.6', 697371, 'fa13789ffe3d4e1bfd4166d89faa911e5d34c782048a0e00447507718c7cdd09', 'e020d8fe4fa4adf01353920eaf61a7b7275e17e8384a98c875ab30749f90122c', 'e8ed271cde4947c738d34bb4240d5cff1d21f1a2f2dac72e355b3ae741693be1'),
 }
 
+# This older Australian free pack had no native promotional PDF. Its original
+# authorized Library PDF matches the already-published source bytes exactly;
+# native title, filename, curriculum code, page count and length corroborate it.
+# The native listing cover is recorded separately, not claimed to match the PDF.
+FREE_SITE_EXCERPT_ID = "17492537"
+FREE_SITE_PDF_SHA256 = "4a3e3bfb61bab5dc5365e4f46888af4dcd459f8f6c39392d1867954232198572"
+FREE_SITE_IMAGE_SHA256 = "6d67ee368544fd29500c8e878c198496215165e898db42f57f07cd87f1a22582"
+FREE_SITE_COVER_SHA256 = "4b233dcc900d5e29d94cb9ba5d77d3dd3e1c354fe8c1c56ad6030be95a953f83"
+FREE_SITE_SOURCE_PATH = "/downloads/free-resources/skillr-free-year-3-telling-time-mini-pack.pdf"
+
+def validate_site_free_excerpt(r, p, native_row):
+    pid = r["productId"]
+    s = r["source"]
+    assert pid == FREE_SITE_EXCERPT_ID and p.get("free") is True and native_row.get("free") is True, pid
+    assert p.get("available") and not p.get("isBundle") and p.get("resourceType") == r["format"] == "worksheet", pid
+    assert p.get("curriculumCodes") == ["AC9M3M04"] and r["code"] == "AC9M3M04", pid
+    assert r["detailUrl"] == p["url"] == "/products/year-3-telling-time-free/", pid
+    assert not r.get("topicPreviewUrl") and not r.get("bundlePreviewComponent"), pid
+    assert s["sourceType"] == FREE_EXCERPT_SOURCE and s["sourceOrigin"] == "seller-authorized-site-original", pid
+    assert s["sourcePageCount"] == s["resourcePageCount"] == p["verifiedListingFacts"]["pages"] == 7, pid
+    assert s["fileName"] == "skillr-free-year-3-telling-time-mini-pack.pdf", pid
+    assert s["sha256"] == s["ownerOriginalSha256"] == s["siteHostedSourceSha256"] == FREE_SITE_PDF_SHA256, pid
+    assert s["siteHostedSourcePath"] == FREE_SITE_SOURCE_PATH, pid
+    raw = (ROOT / FREE_SITE_SOURCE_PATH.lstrip("/")).read_bytes()
+    assert len(raw) == s["nativeFileByteCount"] == 55043 and hashlib.sha256(raw).hexdigest() == FREE_SITE_PDF_SHA256, pid
+    assert s["nativeFileName"] == "Year3TellingTimeFREEWorksheetsAnalogClocksAC9M3M04.pdf", pid
+    assert s["nativeListingCoverSha256"] == FREE_SITE_COVER_SHA256, pid
+    assert s["nativeListingEvidence"] == "active-free-pdf-matching-title-code-file-name-page-count-and-byte-count", pid
+    assert s["nativeProductId"] == pid and s["nativeListingTitle"] == p["title"] == native_row["title"] and s["reviewedAt"], pid
+    assert len(r["images"]) == 1 and r["images"][0]["sourcePage"] == 3, pid
+    a = r["images"][0]
+    assert a["src"] == "/assets/product-previews/17492537/preview-03.webp" and (a["width"], a["height"]) == (1200, 1698), pid
+    assert hashlib.sha256((ROOT / a["src"].lstrip("/")).read_bytes()).hexdigest() == FREE_SITE_IMAGE_SHA256, pid
+    assert a["caption"].endswith(" — selected free-resource excerpt.") and not a.get("sourceCropRect") and not a.get("sourcePanel"), pid
+
+
 def validate_free_excerpt(r, p, native_row):
     pid = r["productId"]
+    if pid == FREE_SITE_EXCERPT_ID:
+        return validate_site_free_excerpt(r, p, native_row)
     code, size, pdf_sha, cover_sha, excerpt_sha = FREE_EXCERPT_PROOFS[pid]
     source = r["source"]
     assert p.get("free") is True and native_row.get("free") is True, pid
@@ -123,7 +161,8 @@ def main():
         assert f'href="https://skillrhub.com{detail}"' in source, pid
         if free_excerpt:
             assert "Selected excerpt from the original free worksheet" in source, pid
-            assert "Download the full free four-page pack on TpT" in source, pid
+            page_label = "seven-page" if pid == FREE_SITE_EXCERPT_ID else "four-page"
+            assert "Download the full free " + page_label + " pack on TpT" in source, pid
             assert "View the full preview and current price on TpT" not in source, pid
         else:
             assert 3 <= len(r["images"]) <= 5, pid
