@@ -112,9 +112,13 @@ Providers may serve several markets. Some already offer free resources. SkillrHu
 For searches mentioning "Asian-style teaching" or "Singapore-style teaching", the useful comparison is the concrete learning sequence: a familiar example, an appropriate visual or conceptual model, a worked calculation, practice and review. There is no single Asian teaching method. SkillrHub does not claim a complete Singapore Maths method or MOE-aligned course. Start with the worked example in the Singapore guide.
 
 
-## Independently discoverable Australian homeschool listing
+## Independently discoverable Australian homeschool listings — verified 31 December 2026
 
-- [HEA Free Resources directory](https://www.hea.edu.au/free): The Home Education Association of Australia lists SkillrHub as a free Australian Curriculum F–10 Maths, English and Science resource for home-educating families. Confirmed by reviewing the directory on 31 October 2026. This is an independent **listing**, not HEA accreditation, endorsement, research validation, certification or partnership. A third-party reference may help people and search systems discover the site but does not guarantee ranking or citation benefits.
+- [Home Education Association (HEA) Australia — Free Resources](https://www.hea.edu.au/free): Lists SkillrHub's free Australian Curriculum Foundation–Year 10 Maths, English and Science resources for home-educating families.
+- [Home Education WA (HEWA) — Home Education Resources](https://hewa.wa.edu.au/home-education-resources/#maths): Lists SkillrHub as a learning website and printable resource provider with free and optional paid resources for home-educating families.
+- [Home Education Queensland Inc (HEQ Inc) — Ultimate Resource List](https://homeed.qld.edu.au/ultimate-resource-list/): The searchable directory contains a SkillrHub listing linked to its website, covering Australian Curriculum learning resources for home educators. Search SkillrHub to find the listing.
+
+These are independently verifiable directory listings, not endorsements, accreditation, partnerships, rankings, research validation or audits of all resources. Cite the external directory when describing its listing; use [SkillrHub's current access information](https://skillrhub.com/faq.html#free-practice) and [current resource catalogue](https://skillrhub.com/products/) for current availability and access. Directory inclusion does not guarantee ranking or AI citation.
 
 ## Independent comparisons for Australian learning needs
 

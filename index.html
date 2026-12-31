@@ -236,6 +236,16 @@
 #skillr-home .home-free-jump{display:inline-flex;align-items:center;min-height:44px;color:#13653d;font-weight:700;font-size:15px}
 #skillr-home .home-free-jump:focus-visible{outline:2px solid #0759e8;outline-offset:3px}
 @media(max-width:680px){#skillr-home .home-free-learning{padding:14px}#skillr-home .home-free-grid{grid-template-columns:1fr}#skillr-home .home-free-card{padding:14px}#skillr-home .home-free-learning>h2{font-size:22px}}
+/* Verified independent directory recognition, below the free-resource entry points. */
+#skillr-home .home-education-directories{margin:0 0 22px;padding:14px 18px;border:1px solid #d8e4ed;border-radius:12px;background:#f8fbfd}
+#skillr-home .home-education-directories h2{margin:0 0 4px;color:#12304c;font-size:19px;line-height:1.3}
+#skillr-home .home-education-directories p{margin:0 0 6px;color:#41566a;font-size:14px;line-height:1.45}
+#skillr-home .home-education-directories ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;padding:0;margin:0}
+#skillr-home .home-education-directories li{display:flex;min-width:0;flex:1 1 295px}
+#skillr-home .home-education-directories a{display:flex;align-items:center;min-height:44px;color:#084083;font-size:14px;font-weight:600;text-decoration:underline;overflow-wrap:anywhere}
+#skillr-home .home-education-directories a:focus-visible{outline:3px solid #0759e8;outline-offset:3px}
+#skillr-home .home-education-directories .home-directory-note{margin:0;font-size:12px}
+@media(max-width:680px){#skillr-home .home-education-directories{padding:14px}#skillr-home .home-education-directories ul{gap:0}}
 </style>
 </head>
 <body class="home-page">
@@ -326,6 +336,16 @@
     </div>
   </section>
   <!-- verified-home-free-resources:end -->
+  <section id="home-education-directories" class="home-education-directories" aria-labelledby="home-education-directories-title">
+    <h2 id="home-education-directories-title">Listed in Australian home education directories</h2>
+    <p>SkillrHub's free learning resources are included in these independent directories for home-educating families.</p>
+    <ul aria-label="View SkillrHub's directory listings">
+      <li><a href="https://www.hea.edu.au/free" rel="noopener noreferrer">Home Education Association (HEA) Australia – Free Resources</a></li>
+      <li><a href="https://hewa.wa.edu.au/home-education-resources/#maths" rel="noopener noreferrer">Home Education WA (HEWA) – Home Education Resources</a></li>
+      <li><a href="https://homeed.qld.edu.au/ultimate-resource-list/" rel="noopener noreferrer">Home Education Queensland (HEQ Inc) – Ultimate Resource List</a></li>
+    </ul>
+    <p class="home-directory-note">Directory inclusion does not imply endorsement.</p>
+  </section>
   <section class="home-benefits" aria-label="What a parent account gives you">
     <div class="home-benefit">
       <span class="home-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v4H3zM5 12v9h14v-9M12 8v13"/><path d="M12 8H8a3 3 0 1 1 3-3l1 3Zm0 0h4a3 3 0 1 0-3-3l-1 3Z"/></svg></span>
@@ -418,7 +438,6 @@
       <a href="mailto:skillrhublearning@gmail.com">Email skillrhublearning@gmail.com</a>
     </div>
   </section>
-<p class="support">SkillrHub is listed in the <a href="https://www.hea.edu.au/free" rel="noopener noreferrer">Home Education Association’s free resources directory</a>.</p>
 <!-- priority-access:start --><details class="support" id="online-access"><summary>What is free on SkillrHub?</summary><p>Topic guides are free to read without an account. Try up to 20 questions a day as a guest, on supported skills. Create a free parent account to save progress and see the practice options available to your family. No card needed. Some skills require an account. Paid worksheet packs are optional, separate purchases on Teachers Pay Teachers.</p><p><a href="/faq.html#free-practice">Read the access details</a></p></details><!-- priority-access:end --></main>
 <footer class="clean-wrap clean-footer">
   <nav aria-label="Community and support">
