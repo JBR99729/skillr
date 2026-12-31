@@ -81,18 +81,22 @@ def product_block(p, source):
     if includes:
         body += '<ul>' + ''.join('<li>' + ESC(x) + '</li>' for x in includes) + '</ul>'
     previews = p.get('previewImages', [])
+    free_excerpt = (p.get('previewSource') or {}).get('sourceType') == 'seller-authorized-free-resource-excerpt'
     if previews:
         component = p.get('bundlePreviewComponent')
         if component:
             assert p.get('isBundle') and component['bundleProductId'] == p['tptUrl'].rsplit('-', 1)[-1]
             body += '<h3>Look inside one included resource</h3><p>Selected promotional samples from <strong>' + ESC(component['title']) + '</strong>, one included resource in this bundle. The examples do not show every item in the bundle.</p><div class="product-page-previews">'
+        elif free_excerpt:
+            assert p.get('free') is True and not p.get('isBundle') and len(previews) == 1
+            body += '<h3>Look inside the free sample</h3><p>Selected excerpt from the original free worksheet. Download the full free four-page pack on TpT (sign-in may be required).</p><div class="product-page-previews">'
         else:
             body += '<h3>Look inside</h3><p>Selected promotional samples from this resource. The complete resource is available on TpT.</p><div class="product-page-previews">'
         for image in previews:
             assert (ROOT / image['src'].lstrip('/')).is_file(), image
             body += '<figure><a href="' + ESC(image['src'], quote=True) + '"><img src="' + ESC(image['src'], quote=True) + '" alt="' + ESC(image['alt'], quote=True) + '" width="' + str(int(image.get('width', 620))) + '" height="' + str(int(image.get('height', 877))) + '" loading="lazy" decoding="async"></a><figcaption>' + ESC(image.get('caption', image['alt'])) + '</figcaption></figure>'
         body += '</div>'
-    destination = 'View full bundle details and current price on TpT →' if p.get('bundlePreviewComponent') else 'View the full preview and current price on TpT →'
+    destination = 'Download the full free four-page pack on TpT →' if free_excerpt else ('View full bundle details and current price on TpT →' if p.get('bundlePreviewComponent') else 'View the full preview and current price on TpT →')
     body += '<p><a href="' + ESC(p['tptUrl'], quote=True) + '" target="_blank" rel="noopener noreferrer">' + destination + '</a></p></section>'
     return '<!-- priority-product-details:start -->' + body + '<!-- priority-product-details:end -->'
 

@@ -7,7 +7,10 @@ on:
     paths:
       - scripts/repair_priority_seo.py
       - scripts/test_priority_seo.py
+      - scripts/validate_product_preview_sync.py
+      - scripts/test_validate_free_preview_excerpt.py
       - scripts/qa_priority_seo.cjs
+      - scripts/normalize_resource_messaging.py
 permissions:
   contents: read
 jobs:
@@ -26,6 +29,8 @@ jobs:
           node-version: '22'
       - run: |
           python scripts/test_priority_seo.py
+          python scripts/test_validate_free_preview_excerpt.py
+          python scripts/validate_product_preview_sync.py
           python scripts/test_retire_legacy_quiz_routes.py
           python scripts/validate_tpt_product_sync.py
           python scripts/validate_discovery_navigation.py
