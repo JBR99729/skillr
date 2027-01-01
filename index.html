@@ -232,9 +232,10 @@
 #skillr-home .home-free-secondary{display:flex;align-items:center;min-height:44px;color:#084083;font-size:14px;font-weight:600}
 #skillr-home .home-free-learning a:focus-visible{outline:3px solid #0a4aa2;outline-offset:3px}
 #skillr-home .home-free-learning a:hover{text-decoration:underline}
-#skillr-home .home-free-jump-wrap{text-align:center;margin:-14px 0 10px}
+#skillr-home .home-free-jump-wrap{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;column-gap:20px;text-align:center;margin:-14px 0 10px}
 #skillr-home .home-free-jump{display:inline-flex;align-items:center;min-height:44px;color:#13653d;font-weight:700;font-size:15px}
 #skillr-home .home-free-jump:focus-visible{outline:2px solid #0759e8;outline-offset:3px}
+#skillr-home .home-free-jump--us{color:#084083}
 @media(max-width:680px){#skillr-home .home-free-learning{padding:14px}#skillr-home .home-free-grid{grid-template-columns:1fr}#skillr-home .home-free-card{padding:14px}#skillr-home .home-free-learning>h2{font-size:22px}}
 /* Verified independent directory recognition, below the free-resource entry points. */
 #skillr-home .home-education-directories{margin:0 0 22px;padding:14px 18px;border:1px solid #d8e4ed;border-radius:12px;background:#f8fbfd}
@@ -263,10 +264,10 @@
   <p class="clean-hero-intro">Free Australian Curriculum topic guides, printable worksheet samples and online practice for students, parents, teachers and homeschool families. Practise Maths, English and Science, then take a free topic assessment where available.</p>
   <div class="clean-start">
     <a class="clean-chat" href="https://app.skillrhub.com/?try=1&amp;skill=AC9M3M04&amp;starter=5" data-home-conversion="practice_trial" data-home-placement="hero" aria-describedby="home-sample-note">Try 5 sample questions</a>
-    <a href="https://app.skillrhub.com/?try=1">Choose a year or topic <span aria-hidden="true">→</span></a>
+    <a href="#topic-search" data-home-conversion="topic_search_jump" data-home-placement="hero">Find your year and topic <span aria-hidden="true">↓</span></a>
   </div>
   <p id="home-sample-note" class="clean-sample-note">Year 3 telling-time sample · No account needed</p>
-  <p class="home-free-jump-wrap"><a class="home-free-jump" href="#free-learning-resources" data-home-conversion="free_resources_jump" data-home-placement="hero">Free printable worksheets and homeschool practice ↓</a></p>
+  <nav class="home-free-jump-wrap" aria-label="Find the right resources"><a class="home-free-jump" href="#free-learning-resources" data-home-conversion="free_resources_jump" data-home-placement="hero">Free worksheets &amp; homeschool practice ↓</a><a class="home-free-jump home-free-jump--us" href="/us-resources/" data-home-conversion="us_resources" data-home-placement="hero">US teaching resources →</a></nav>
   <section id="topic-search" class="clean-search" role="search" aria-label="Curriculum search">
     <form id="home-topic-search" action="/" method="get">
       <label for="site-search-input">Find practice by topic or code</label>
@@ -456,8 +457,66 @@
 </a>
 </div>
 <script>
-(function(){function loadDeferred(){if(window.__skillrDeferredScriptsLoaded)return;window.__skillrDeferredScriptsLoaded=true;window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};window.gtag("js",new Date());window.gtag("config","G-8P22BET45N");var s=document.createElement("script");s.src="https://www.googletagmanager.com/gtag/js?id=G-8P22BET45N";s.async=true;document.head.appendChild(s)}if(document.readyState==="complete"||document.readyState==="interactive")setTimeout(loadDeferred,1200);else window.addEventListener("load",function(){setTimeout(loadDeferred,1200)},{once:true})})();
-document.addEventListener('click',function(event){var link=event.target.closest&&event.target.closest('a[data-home-conversion]');if(!link)return;var details={action:link.dataset.homeConversion,placement:link.dataset.homePlacement,destination:link.href};window.dataLayer=window.dataLayer||[];if(typeof window.gtag==='function')window.gtag('event','homepage_conversion_click',details);else window.dataLayer.push(Object.assign({event:'homepage_conversion_click'},details))});
+/* SkillrHub homepage growth tracking */
+(function(){
+  "use strict";
+  var measurementId = "G-8P22BET45N";
+  var current = new URL(window.location.href);
+  var qaFlags = ["qa", "qa_preview", "qa_review", "qa_session", "review", "analytics_off"];
+  var nav = window.navigator || {};
+  if (!["skillrhub.com", "www.skillrhub.com"].includes(current.hostname) ||
+      qaFlags.some(function(flag){return current.searchParams.has(flag)}) ||
+      window["ga-disable-" + measurementId] || nav.globalPrivacyControl ||
+      nav.doNotTrack === "1" || window.doNotTrack === "1") return;
+
+  function publicURL(url, keys) {
+    var clean = new URL(url.origin + url.pathname);
+    keys.forEach(function(key){if(url.searchParams.has(key))clean.searchParams.set(key,url.searchParams.get(key))});
+    return clean.href;
+  }
+  var campaignKeys = ["utm_source","utm_medium","utm_campaign","utm_id","utm_content","utm_term","year","subject"];
+  var referrer = "";
+  try {
+    var previous = new URL(document.referrer);
+    if (["https:", "http:"].includes(previous.protocol)) referrer = previous.origin + previous.pathname;
+  } catch (_) {}
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function(){window.dataLayer.push(arguments)};
+  window.gtag("js", new Date());
+  window.gtag("config", measurementId, {
+    page_location: publicURL(current,campaignKeys),
+    page_referrer: referrer,
+    page_title: document.title,
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false
+  });
+  function loadDeferred(){
+    if(window.__skillrDeferredScriptsLoaded || window["ga-disable-" + measurementId])return;
+    window.__skillrDeferredScriptsLoaded=true;
+    var tag=document.createElement("script");
+    tag.src="https://www.googletagmanager.com/gtag/js?id="+measurementId;
+    tag.async=true;
+    document.head.appendChild(tag);
+  }
+  if(document.readyState==="complete"||document.readyState==="interactive")setTimeout(loadDeferred,1200);
+  else window.addEventListener("load",function(){setTimeout(loadDeferred,1200)},{once:true});
+  document.addEventListener("click",function(event){
+    var link=event.target.closest&&event.target.closest("a[data-home-conversion]");
+    if(!link || window["ga-disable-" + measurementId])return;
+    try {
+      var target=new URL(link.href,current.origin);
+      if(!["https:","http:"].includes(target.protocol))return;
+      var destination=publicURL(target,campaignKeys.concat(["try","skill","starter","signup","login"]));
+      if(target.origin===current.origin && ["#topic-search","#free-learning-resources"].includes(target.hash)) destination+=target.hash;
+      window.gtag("event","homepage_conversion_click",{
+        action:link.dataset.homeConversion,
+        placement:link.dataset.homePlacement,
+        destination:destination
+      });
+      loadDeferred();
+    } catch (_) {}
+  });
+})();
 </script>
 <script src="/pwa-register.js?v=7"></script>
 <script src="/share-button.js?v=20260912-5"></script>
