@@ -940,11 +940,11 @@
   ],
   "free_tpt_resources": {
     "verified_at": "2027-01-01",
-    "total_resources": 91,
-    "printable_worksheet_resources": 89,
+    "total_resources": 93,
+    "printable_worksheet_resources": 91,
     "teaching_resources": 2,
     "australian_printable_resources": 77,
-    "us_printable_resources": 12,
+    "us_printable_resources": 14,
     "collection_url": "https://skillrhub.com/worksheets/#free-tpt-samples",
     "observed_listing_manifest": "https://skillrhub.com/data/tpt-free-resources-20261116.json",
     "access": "Separately listed resources at no cost on Teachers Pay Teachers. TpT account required to download; verify current listing availability. Complete paid packs and online practice access are separate."
@@ -1501,10 +1501,10 @@
     "official_tpt_store": "https://www.teacherspayteachers.com/store/skillrhub",
     "snapshot": {
       "observed_at": "2027-01-01",
-      "active_catalogue_products": 1757,
-      "canonical_product_detail_urls": 1695,
-      "genuine_inside_preview_galleries": 1619,
-      "free_tpt_listings": 91
+      "active_catalogue_products": 1781,
+      "canonical_product_detail_urls": 1719,
+      "genuine_inside_preview_galleries": 1641,
+      "free_tpt_listings": 93
     },
     "audiences": [
       "teachers",

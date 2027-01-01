@@ -72225,6 +72225,1051 @@
         "sourceSha256": "a5a7fe8ee8e51eaff9ea4414ba94b1d68d5741037e2576e78bdeb40dea80a545",
         "verifiedAt": "2027-01-01"
       }
+    },
+    {
+      "productId": "19070212",
+      "code": "K-2-ETS1-1",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeEngineeringDesignSlidesFindtheProblemK2ETS1119070212.pdf",
+        "sha256": "509e90816a494f54c2dced5ac1f5ed6a79f6e9b3f538ad2ee1d549a00a5b342b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2027-01-01",
+        "resourceSlideCount": 72
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19070212/preview-02.webp",
+          "alt": "K-2-ETS1-1 resource preview: Four-step observation routine",
+          "caption": "Four-step observation routine",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19070212/preview-03.webp",
+          "alt": "K-2-ETS1-1 resource preview: Model an observation and a need",
+          "caption": "Model an observation and a need",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19070212/preview-07.webp",
+          "alt": "K-2-ETS1-1 resource preview: Use evidence to name a tool’s job",
+          "caption": "Use evidence to name a tool’s job",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-engineering-design-slides-k-2-ets1-1-19070212/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19070342",
+      "code": "K-2-ETS1-1",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeEngineeringDesignWorksheetsFindtheProblemNGSSK2ETS1119070342.pdf",
+        "sha256": "faeec51e17ec4e8827921c59b7d7812c6d4eb48d8cb0f8d49d04beb5d84148bc",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 11,
+        "reviewedAt": "2027-01-01",
+        "resourcePageCount": 51
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19070342/preview-04.webp",
+          "alt": "K-2-ETS1-1 resource preview: Teacher guidance and misconceptions",
+          "caption": "Teacher guidance and misconceptions",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/19070342/preview-05.webp",
+          "alt": "K-2-ETS1-1 resource preview: Ask, then find out",
+          "caption": "Ask, then find out",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19070342/preview-08.webp",
+          "alt": "K-2-ETS1-1 resource preview: Use art cart evidence",
+          "caption": "Use art cart evidence",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-engineering-design-worksheets-k-2-ets1-1-19070342/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19070846",
+      "code": "HSF.IF.C.7c",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo9thGradeGraphingPolynomialFunctionsSlidesHSFIFC7c19070846.pdf",
+        "sha256": "1bc8e6f66fa50b456cd5eae61f0a093a153afcd3400dd40ed12a50977b39fafd",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2027-01-01",
+        "resourceSlideCount": 64
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19070846/preview-03.webp",
+          "alt": "HSF.IF.C.7c resource preview: Find zeros from linear factors",
+          "caption": "Find zeros from linear factors",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19070846/preview-06.webp",
+          "alt": "HSF.IF.C.7c resource preview: Predict end behavior",
+          "caption": "Predict end behavior",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/19070846/preview-08.webp",
+          "alt": "HSF.IF.C.7c resource preview: Distinguish touch from crossing",
+          "caption": "Distinguish touch from crossing",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/9th-grade-graphing-polynomial-functions-slides-hsf-if-c-7c-19070846/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19071219",
+      "code": "K-2-ETS1-2",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeEngineeringDesignSlidesShowHowtheShapeHelpsNGSSK2ETS1219071219.pdf",
+        "sha256": "fc09127086f546caa7c444cf921fd8eaf166b419599530a630580bbf0e66ce75",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2027-01-01",
+        "resourceSlideCount": 70
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19071219/preview-03.webp",
+          "alt": "K-2-ETS1-2 resource preview: Show how a thin edge helps",
+          "caption": "Show how a thin edge helps",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19071219/preview-04.webp",
+          "alt": "K-2-ETS1-2 resource preview: Explain what the gap does",
+          "caption": "Explain what the gap does",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/19071219/preview-07.webp",
+          "alt": "K-2-ETS1-2 resource preview: Fold a small paper model",
+          "caption": "Fold a small paper model",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-engineering-design-slides-k-2-ets1-2-19071219/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19071437",
+      "code": "K-2-ETS1-2",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeEngineeringDesignWorksheetsShowHowtheShapeHelpsK2ETS1219071437.pdf",
+        "sha256": "35d6ae1fac53c559d3b9074ac9bfa11978d78ffe2608f9ee2978a3c133bc615e",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2027-01-01",
+        "resourcePageCount": 52
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19071437/preview-03.webp",
+          "alt": "K-2-ETS1-2 resource preview: Learn from a worked model",
+          "caption": "Learn from a worked model",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19071437/preview-05.webp",
+          "alt": "K-2-ETS1-2 resource preview: Draw a useful view",
+          "caption": "Draw a useful view",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19071437/preview-06.webp",
+          "alt": "K-2-ETS1-2 resource preview: Show what a fold does",
+          "caption": "Show what a fold does",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-engineering-design-worksheets-k-2-ets1-2-19071437/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19071753",
+      "code": "HSF.IF.C.7d",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo9thGradeGraphingRationalFunctionsSlidesHolesAsymptotesHSFIFC7d19071753.pdf",
+        "sha256": "bced31c6a4d6eb51732988808b2a2e4bb6036cc803048bced098e6c19132030f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2027-01-01",
+        "resourceSlideCount": 74
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19071753/preview-02.webp",
+          "alt": "HSF.IF.C.7d resource preview: Transform the reciprocal parent graph",
+          "caption": "Transform the reciprocal parent graph",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19071753/preview-03.webp",
+          "alt": "HSF.IF.C.7d resource preview: Find allowable zeros and exclusions",
+          "caption": "Find allowable zeros and exclusions",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19071753/preview-05.webp",
+          "alt": "HSF.IF.C.7d resource preview: Read both sides of vertical guides",
+          "caption": "Read both sides of vertical guides",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/9th-grade-graphing-rational-functions-slides-hsf-if-c-7d-19071753/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19072316",
+      "code": "K-2-ETS1-3",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo2ndGradeEngineeringDesignSlidesWhichDesignWorksBetterK2ETS1319072316.pdf",
+        "sha256": "23e968c6b7308016b78ba1091c322ae39e051f2a557543a99a44ba78c7499709",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2027-01-01",
+        "resourceSlideCount": 76
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19072316/preview-03.webp",
+          "alt": "K-2-ETS1-3 resource preview: Record the cart-label results",
+          "caption": "Record the cart-label results",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19072316/preview-05.webp",
+          "alt": "K-2-ETS1-3 resource preview: Compare against a goal",
+          "caption": "Compare against a goal",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19072316/preview-09.webp",
+          "alt": "K-2-ETS1-3 resource preview: Check whether a test is fair",
+          "caption": "Check whether a test is fair",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-engineering-design-slides-k-2-ets1-3-19072316/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19072483",
+      "code": "K-2-ETS1-3",
+      "format": "worksheet",
+      "source": {
+        "fileName": "demo2ndGradeEngineeringWorksheetsWhichDesignWorksBetterK2ETS1319072483.pdf",
+        "sha256": "0052a32fa373b4eba9ebdf9283232766f6b0c57fa04555caf3f214624c91c06f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2027-01-01",
+        "resourcePageCount": 52
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19072483/preview-03.webp",
+          "alt": "K-2-ETS1-3 resource preview: Record what happened",
+          "caption": "Record what happened",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19072483/preview-05.webp",
+          "alt": "K-2-ETS1-3 resource preview: Compare with a goal",
+          "caption": "Compare with a goal",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19072483/preview-06.webp",
+          "alt": "K-2-ETS1-3 resource preview: Compare two measures",
+          "caption": "Compare two measures",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-engineering-worksheets-k-2-ets1-3-19072483/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19072449",
+      "code": "HSF.IF.C.7e",
+      "format": "teaching-slides",
+      "source": {
+        "fileName": "demo9thGradeExponentialLogarithmicTrigGraphingSlidesHSFIFC7e19072449.pdf",
+        "sha256": "e66777f631975ad290d4b3956be9335486a27cab39809c257aa2229359ee5c12",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2027-01-01",
+        "resourceSlideCount": 78
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19072449/preview-02.webp",
+          "alt": "HSF.IF.C.7e resource preview: Build a growth graph from a table",
+          "caption": "Build a growth graph from a table",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19072449/preview-05.webp",
+          "alt": "HSF.IF.C.7e resource preview: Find the domain before sketching",
+          "caption": "Find the domain before sketching",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19072449/preview-07.webp",
+          "alt": "HSF.IF.C.7e resource preview: Measure a full sine cycle",
+          "caption": "Measure a full sine cycle",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/9th-grade-exponential-logarithmic-trig-graphing-slides-hsf-if-c-7e-19072449/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19070374",
+      "code": "K-2-ETS1-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeEngineeringDesignSlidesFindtheProblemK2ETS1119070212.pdf",
+        "sha256": "509e90816a494f54c2dced5ac1f5ed6a79f6e9b3f538ad2ee1d549a00a5b342b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2027-01-01",
+        "resourceSlideCount": 72
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19070212/preview-02.webp",
+          "alt": "Included resource: K-2-ETS1-1 resource preview: Four-step observation routine",
+          "caption": "Included resource: Four-step observation routine",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19070212/preview-03.webp",
+          "alt": "Included resource: K-2-ETS1-1 resource preview: Model an observation and a need",
+          "caption": "Included resource: Model an observation and a need",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19070212/preview-07.webp",
+          "alt": "Included resource: K-2-ETS1-1 resource preview: Use evidence to name a tool’s job",
+          "caption": "Included resource: Use evidence to name a tool’s job",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-find-the-problem-bundle-k-2-ets1-1-19070374/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19070374",
+        "productId": "19070212",
+        "title": "2nd Grade Engineering Design Slides | Find the Problem | K-2-ETS1-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Find-the-Problem-Bundle-Slides-Worksheets-K-2-ETS1-1-19070374",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Engineering-Design-Slides-Find-the-Problem-K-2-ETS1-1-19070212",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Engineering-Design-Slides-Find-the-Problem-K-2-ETS1-1-19070212",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "509e90816a494f54c2dced5ac1f5ed6a79f6e9b3f538ad2ee1d549a00a5b342b",
+        "verifiedAt": "2027-01-01"
+      }
+    },
+    {
+      "productId": "19070875",
+      "code": "HSF.IF.C.7c",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo9thGradeGraphingPolynomialFunctionsSlidesHSFIFC7c19070846.pdf",
+        "sha256": "1bc8e6f66fa50b456cd5eae61f0a093a153afcd3400dd40ed12a50977b39fafd",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2027-01-01",
+        "resourceSlideCount": 64
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19070846/preview-03.webp",
+          "alt": "Included resource: HSF.IF.C.7c resource preview: Find zeros from linear factors",
+          "caption": "Included resource: Find zeros from linear factors",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19070846/preview-06.webp",
+          "alt": "Included resource: HSF.IF.C.7c resource preview: Predict end behavior",
+          "caption": "Included resource: Predict end behavior",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/19070846/preview-08.webp",
+          "alt": "Included resource: HSF.IF.C.7c resource preview: Distinguish touch from crossing",
+          "caption": "Included resource: Distinguish touch from crossing",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/9th-grade-polynomial-graphing-bundle-hsf-if-c-7c-19070875/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19070875",
+        "productId": "19070846",
+        "title": "9th Grade Graphing Polynomial Functions Slides | HSF-IF.C.7c",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Polynomial-Graphing-Bundle-Slides-Worksheets-HSF-IFC7c-19070875",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Polynomial-Functions-Slides-HSF-IFC7c-19070846",
+        "nativePreviewRoute": "/Preview/9th-Grade-Graphing-Polynomial-Functions-Slides-HSF-IF-C-7c-19070846",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "1bc8e6f66fa50b456cd5eae61f0a093a153afcd3400dd40ed12a50977b39fafd",
+        "verifiedAt": "2027-01-01"
+      }
+    },
+    {
+      "productId": "19071491",
+      "code": "K-2-ETS1-2",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeEngineeringDesignSlidesShowHowtheShapeHelpsNGSSK2ETS1219071219.pdf",
+        "sha256": "fc09127086f546caa7c444cf921fd8eaf166b419599530a630580bbf0e66ce75",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2027-01-01",
+        "resourceSlideCount": 70
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19071219/preview-03.webp",
+          "alt": "Included resource: K-2-ETS1-2 resource preview: Show how a thin edge helps",
+          "caption": "Included resource: Show how a thin edge helps",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19071219/preview-04.webp",
+          "alt": "Included resource: K-2-ETS1-2 resource preview: Explain what the gap does",
+          "caption": "Included resource: Explain what the gap does",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 4
+        },
+        {
+          "src": "/assets/product-previews/19071219/preview-07.webp",
+          "alt": "Included resource: K-2-ETS1-2 resource preview: Fold a small paper model",
+          "caption": "Included resource: Fold a small paper model",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-show-how-the-shape-helps-bundle-k-2-ets1-2-19071491/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19071491",
+        "productId": "19071219",
+        "title": "2nd Grade Engineering Design Slides | Show How the Shape Helps | NGSS K-2-ETS1-2",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Show-How-the-Shape-Helps-Bundle-Slides-Worksheets-K-2-ETS1-2-19071491",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Engineering-Design-Slides-Show-How-the-Shape-Helps-NGSS-K-2-ETS1-2-19071219",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Engineering-Design-Slides-Show-How-the-Shape-Helps-NGSS-K-2-ETS1-2-19071219",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "fc09127086f546caa7c444cf921fd8eaf166b419599530a630580bbf0e66ce75",
+        "verifiedAt": "2027-01-01"
+      }
+    },
+    {
+      "productId": "19071801",
+      "code": "HSF.IF.C.7d",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo9thGradeGraphingRationalFunctionsSlidesHolesAsymptotesHSFIFC7d19071753.pdf",
+        "sha256": "bced31c6a4d6eb51732988808b2a2e4bb6036cc803048bced098e6c19132030f",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2027-01-01",
+        "resourceSlideCount": 74
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19071753/preview-02.webp",
+          "alt": "Included resource: HSF.IF.C.7d resource preview: Transform the reciprocal parent graph",
+          "caption": "Included resource: Transform the reciprocal parent graph",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19071753/preview-03.webp",
+          "alt": "Included resource: HSF.IF.C.7d resource preview: Find allowable zeros and exclusions",
+          "caption": "Included resource: Find allowable zeros and exclusions",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19071753/preview-05.webp",
+          "alt": "Included resource: HSF.IF.C.7d resource preview: Read both sides of vertical guides",
+          "caption": "Included resource: Read both sides of vertical guides",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 5
+        }
+      ],
+      "detailUrl": "/products/9th-grade-rational-functions-bundle-hsf-if-c-7d-19071801/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19071801",
+        "productId": "19071753",
+        "title": "9th Grade Graphing Rational Functions Slides | Holes & Asymptotes | HSF-IF.C.7d",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Rational-Functions-Bundle-Slides-Worksheets-HSF-IFC7d-19071801",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Rational-Functions-Slides-Holes-Asymptotes-HSF-IFC7d-19071753",
+        "nativePreviewRoute": "/Preview/9th-Grade-Graphing-Rational-Functions-Slides-Holes-Asymptotes-HSF-IF-C-7d-19071753",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "bced31c6a4d6eb51732988808b2a2e4bb6036cc803048bced098e6c19132030f",
+        "verifiedAt": "2027-01-01"
+      }
+    },
+    {
+      "productId": "19072528",
+      "code": "K-2-ETS1-3",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeEngineeringDesignSlidesWhichDesignWorksBetterK2ETS1319072316.pdf",
+        "sha256": "23e968c6b7308016b78ba1091c322ae39e051f2a557543a99a44ba78c7499709",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2027-01-01",
+        "resourceSlideCount": 76
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19072316/preview-03.webp",
+          "alt": "Included resource: K-2-ETS1-3 resource preview: Record the cart-label results",
+          "caption": "Included resource: Record the cart-label results",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19072316/preview-05.webp",
+          "alt": "Included resource: K-2-ETS1-3 resource preview: Compare against a goal",
+          "caption": "Included resource: Compare against a goal",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19072316/preview-09.webp",
+          "alt": "Included resource: K-2-ETS1-3 resource preview: Check whether a test is fair",
+          "caption": "Included resource: Check whether a test is fair",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 9
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-which-design-works-better-slides-worksheets-bundle-k-2-ets1-3-19072528/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19072528",
+        "productId": "19072316",
+        "title": "2nd Grade Engineering Design Slides | Which Design Works Better? | K-2-ETS1-3",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Which-Design-Works-Better-Slides-Worksheets-Bundle-K-2-ETS1-3-19072528",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Engineering-Design-Slides-Which-Design-Works-Better-K-2-ETS1-3-19072316",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Engineering-Design-Slides-Which-Design-Works-Better-K-2-ETS1-3-19072316",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "23e968c6b7308016b78ba1091c322ae39e051f2a557543a99a44ba78c7499709",
+        "verifiedAt": "2027-01-01"
+      }
+    },
+    {
+      "productId": "19072488",
+      "code": "HSF.IF.C.7e",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo9thGradeExponentialLogarithmicTrigGraphingSlidesHSFIFC7e19072449.pdf",
+        "sha256": "e66777f631975ad290d4b3956be9335486a27cab39809c257aa2229359ee5c12",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2027-01-01",
+        "resourceSlideCount": 78
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19072449/preview-02.webp",
+          "alt": "Included resource: HSF.IF.C.7e resource preview: Build a growth graph from a table",
+          "caption": "Included resource: Build a growth graph from a table",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19072449/preview-05.webp",
+          "alt": "Included resource: HSF.IF.C.7e resource preview: Find the domain before sketching",
+          "caption": "Included resource: Find the domain before sketching",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19072449/preview-07.webp",
+          "alt": "Included resource: HSF.IF.C.7e resource preview: Measure a full sine cycle",
+          "caption": "Included resource: Measure a full sine cycle",
+          "width": 1200,
+          "height": 823,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/9th-grade-exponential-log-trig-bundle-hsf-if-c-7e-19072488/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19072488",
+        "productId": "19072449",
+        "title": "9th Grade Exponential, Logarithmic & Trig Graphing Slides | HSF-IF.C.7e",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Exponential-Log-Trig-Bundle-Slides-Worksheets-HSF-IFC7e-19072488",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Exponential-Logarithmic-Trig-Graphing-Slides-HSF-IFC7e-19072449",
+        "nativePreviewRoute": "/Preview/9th-Grade-Exponential-Logarithmic-Trig-Graphing-Slides-HSF-IF-C-7e-19072449",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "e66777f631975ad290d4b3956be9335486a27cab39809c257aa2229359ee5c12",
+        "verifiedAt": "2027-01-01"
+      }
+    },
+    {
+      "productId": "19072693",
+      "code": "2-PS1-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradePropertiesofMaterialsPowerPointSlidesNGSS2PS1119036348.pdf",
+        "sha256": "7c40dc2898d9c88bbf819182f8c0ef81759a63e16a529a518cfe6bb3fc18d9ee",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 49
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19036348/preview-03.webp",
+          "alt": "Included resource: 2-PS1-1 teaching slides preview: Worked model: describe a silicone coaster using observed properties",
+          "caption": "Included resource: Worked model: describe a silicone coaster using observed properties",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19036348/preview-05.webp",
+          "alt": "Included resource: 2-PS1-1 teaching slides preview: Worked model: sort the same samples using a different rule",
+          "caption": "Included resource: Worked model: sort the same samples using a different rule",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19036348/preview-07.webp",
+          "alt": "Included resource: 2-PS1-1 teaching slides preview: Class investigation: plan a fair material-property test",
+          "caption": "Included resource: Class investigation: plan a fair material-property test",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-physical-science-bundle-19072693/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19072693",
+        "productId": "19036348",
+        "title": "2nd Grade Properties of Materials PowerPoint Slides | NGSS 2-PS1-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Physical-Science-Bundle-Matter-Materials-NGSS-19072693",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Properties-of-Materials-PowerPoint-Slides-NGSS-2-PS1-1-19036348",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Properties-of-Materials-PowerPoint-Slides-NGSS-2-PS1-1-19036348",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "7c40dc2898d9c88bbf819182f8c0ef81759a63e16a529a518cfe6bb3fc18d9ee",
+        "verifiedAt": "2027-01-01"
+      }
+    },
+    {
+      "productId": "19072694",
+      "code": "2-LS2-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradePlantNeedsSlidesSunlightWaterInvestigations2LS2119050390.pdf",
+        "sha256": "9ad4989066377527dfe37a88b70222c050df91a7d2ed9d3df652f47ad6eee80d",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 102
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19050390/preview-02.webp",
+          "alt": "Included resource: 2-LS2-1 teaching slides preview: Plant vocabulary: daylight, water added, and open leaves",
+          "caption": "Included resource: Plant vocabulary: daylight, water added, and open leaves",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19050390/preview-06.webp",
+          "alt": "Included resource: 2-LS2-1 teaching slides preview: Investigation planning: four pots and two fair tests",
+          "caption": "Included resource: Investigation planning: four pots and two fair tests",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/19050390/preview-07.webp",
+          "alt": "Included resource: 2-LS2-1 teaching slides preview: Measurement model: ruler at the soil line and count open leaves",
+          "caption": "Included resource: Measurement model: ruler at the soil line and count open leaves",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-life-science-bundle-19072694/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19072694",
+        "productId": "19050390",
+        "title": "2nd Grade Plant Needs Slides | Sunlight & Water Investigations | 2-LS2-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Life-Science-Bundle-Plants-Habitats-NGSS-19072694",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Plant-Needs-Slides-Sunlight-Water-Investigations-2-LS2-1-19050390",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Plant-Needs-Slides-Sunlight-Water-Investigations-2-LS2-1-19050390",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "9ad4989066377527dfe37a88b70222c050df91a7d2ed9d3df652f47ad6eee80d",
+        "verifiedAt": "2027-01-01"
+      }
+    },
+    {
+      "productId": "19072696",
+      "code": "2-ESS1-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeEarthChangesSlidesFastandSlowNGSS2ESS1119065944.pdf",
+        "sha256": "ed0aea04b4917c982ec69bd8845b44dbbb2a4b449d82952a3d96a22207b9c946",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2027-01-01",
+        "resourceSlideCount": 96
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19065944/preview-02.webp",
+          "alt": "Included resource: 2-ESS1-1 resource preview: Model an observation",
+          "caption": "Included resource: Model an observation",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19065944/preview-03.webp",
+          "alt": "Included resource: 2-ESS1-1 resource preview: Work through a slow change",
+          "caption": "Included resource: Work through a slow change",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19065944/preview-06.webp",
+          "alt": "Included resource: 2-ESS1-1 resource preview: Repair a misconception",
+          "caption": "Included resource: Repair a misconception",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 6
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-earth-space-science-bundle-19072696/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19072696",
+        "productId": "19065944",
+        "title": "2nd Grade Earth Changes Slides | Fast and Slow | NGSS 2-ESS1-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Earth-Space-Science-Bundle-Land-Water-NGSS-19072696",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Earth-Changes-Slides-Fast-and-Slow-NGSS-2-ESS1-1-19065944",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Earth-Changes-Slides-Fast-and-Slow-NGSS-2-ESS1-1-19065944",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "ed0aea04b4917c982ec69bd8845b44dbbb2a4b449d82952a3d96a22207b9c946",
+        "verifiedAt": "2027-01-01"
+      }
+    },
+    {
+      "productId": "19072697",
+      "code": "K-2-ETS1-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradeEngineeringDesignSlidesFindtheProblemK2ETS1119070212.pdf",
+        "sha256": "509e90816a494f54c2dced5ac1f5ed6a79f6e9b3f538ad2ee1d549a00a5b342b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 9,
+        "reviewedAt": "2027-01-01",
+        "resourceSlideCount": 72
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19070212/preview-02.webp",
+          "alt": "Included resource: K-2-ETS1-1 resource preview: Four-step observation routine",
+          "caption": "Included resource: Four-step observation routine",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19070212/preview-03.webp",
+          "alt": "Included resource: K-2-ETS1-1 resource preview: Model an observation and a need",
+          "caption": "Included resource: Model an observation and a need",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19070212/preview-07.webp",
+          "alt": "Included resource: K-2-ETS1-1 resource preview: Use evidence to name a tool’s job",
+          "caption": "Included resource: Use evidence to name a tool’s job",
+          "width": 1200,
+          "height": 825,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-engineering-design-bundle-19072697/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19072697",
+        "productId": "19070212",
+        "title": "2nd Grade Engineering Design Slides | Find the Problem | K-2-ETS1-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Engineering-Design-Bundle-Define-Model-Test-NGSS-19072697",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Engineering-Design-Slides-Find-the-Problem-K-2-ETS1-1-19070212",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Engineering-Design-Slides-Find-the-Problem-K-2-ETS1-1-19070212",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "509e90816a494f54c2dced5ac1f5ed6a79f6e9b3f538ad2ee1d549a00a5b342b",
+        "verifiedAt": "2027-01-01"
+      }
+    },
+    {
+      "productId": "19072743",
+      "code": "2-PS1-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demo2ndGradePropertiesofMaterialsPowerPointSlidesNGSS2PS1119036348.pdf",
+        "sha256": "7c40dc2898d9c88bbf819182f8c0ef81759a63e16a529a518cfe6bb3fc18d9ee",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "reviewedAt": "2026-12-30",
+        "resourceSlideCount": 49
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19036348/preview-03.webp",
+          "alt": "Included resource: 2-PS1-1 teaching slides preview: Worked model: describe a silicone coaster using observed properties",
+          "caption": "Included resource: Worked model: describe a silicone coaster using observed properties",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19036348/preview-05.webp",
+          "alt": "Included resource: 2-PS1-1 teaching slides preview: Worked model: sort the same samples using a different rule",
+          "caption": "Included resource: Worked model: sort the same samples using a different rule",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19036348/preview-07.webp",
+          "alt": "Included resource: 2-PS1-1 teaching slides preview: Class investigation: plan a fair material-property test",
+          "caption": "Included resource: Class investigation: plan a fair material-property test",
+          "width": 1200,
+          "height": 675,
+          "sourcePage": 7
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-science-full-year-bundle-19072743/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19072743",
+        "productId": "19036348",
+        "title": "2nd Grade Properties of Materials PowerPoint Slides | NGSS 2-PS1-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Science-Full-Year-Bundle-Slides-Worksheets-All-14-NGSS-Standards-19072743",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Properties-of-Materials-PowerPoint-Slides-NGSS-2-PS1-1-19036348",
+        "nativePreviewRoute": "/Preview/2nd-Grade-Properties-of-Materials-PowerPoint-Slides-NGSS-2-PS1-1-19036348",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "7c40dc2898d9c88bbf819182f8c0ef81759a63e16a529a518cfe6bb3fc18d9ee",
+        "verifiedAt": "2027-01-01"
+      }
+    },
+    {
+      "productId": "19072817",
+      "code": "K-PS2-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "demoKindergartenPushesandPullsTeachingSlidesNGSSKPS2118813120.pdf",
+        "sha256": "6005af08cd62a5ce6eab5b9a881ae7ff0d2f1955e989e93ffccfa3581583e43b",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 7,
+        "reviewedAt": "2026-12-31",
+        "resourceSlideCount": 28
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/18813120/preview-02.webp",
+          "alt": "Included resource: K-PS2-1 teaching slides preview: Picture-based model: see how a push works",
+          "caption": "Included resource: Picture-based model: see how a push works",
+          "width": 1200,
+          "height": 817,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/18813120/preview-03.webp",
+          "alt": "Included resource: K-PS2-1 teaching slides preview: Guided practice: point to a pull",
+          "caption": "Included resource: Guided practice: point to a pull",
+          "width": 1200,
+          "height": 817,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/18813120/preview-04.webp",
+          "alt": "Included resource: K-PS2-1 teaching slides preview: Worked model: compare the stops",
+          "caption": "Included resource: Worked model: compare the stops",
+          "width": 1200,
+          "height": 817,
+          "sourcePage": 4
+        }
+      ],
+      "detailUrl": "/products/kindergarten-science-full-year-bundle-19072817/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19072817",
+        "productId": "18813120",
+        "title": "Kindergarten Pushes and Pulls Teaching Slides | NGSS K-PS2-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Science-Full-Year-Bundle-Slides-Worksheets-NGSS-19072817",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Pushes-and-Pulls-Teaching-Slides-NGSS-K-PS2-1-18813120",
+        "nativePreviewRoute": "/Preview/Kindergarten-Pushes-and-Pulls-Teaching-Slides-NGSS-K-PS2-1-18813120",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "6005af08cd62a5ce6eab5b9a881ae7ff0d2f1955e989e93ffccfa3581583e43b",
+        "verifiedAt": "2027-01-01"
+      }
+    },
+    {
+      "productId": "19072818",
+      "code": "1-LS3-1",
+      "format": "bundle",
+      "source": {
+        "fileName": "SkillrHub_1LS31_Young_Plants_and_Animals_Product_Preview.pdf",
+        "sha256": "b47dc802acc053db7539a393c4e06c6a670d063bc6e05c40dbb3331255b21525",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 4,
+        "reviewedAt": "2026-12-28",
+        "resourceSlideCount": 44
+      },
+      "images": [
+        {
+          "sourcePage": 1,
+          "caption": "Included resource: Overview of young plants and animals",
+          "src": "/assets/product-previews/18864672/preview-01.webp",
+          "alt": "Included resource: 1-LS3-1 teaching slides preview: Overview of young plants and animals",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 2,
+          "caption": "Included resource: Model comparing animals and plant leaves",
+          "src": "/assets/product-previews/18864672/preview-02.webp",
+          "alt": "Included resource: 1-LS3-1 teaching slides preview: Model comparing animals and plant leaves",
+          "width": 1200,
+          "height": 1553
+        },
+        {
+          "sourcePage": 3,
+          "caption": "Included resource: Guided comparison of leaves and sheep",
+          "src": "/assets/product-previews/18864672/preview-03.webp",
+          "alt": "Included resource: 1-LS3-1 teaching slides preview: Guided comparison of leaves and sheep",
+          "width": 1200,
+          "height": 1553
+        }
+      ],
+      "detailUrl": "/products/1st-grade-science-full-year-bundle-19072818/",
+      "topicPreviewUrl": null,
+      "bundlePreviewComponent": {
+        "bundleProductId": "19072818",
+        "productId": "18864672",
+        "title": "1st Grade Parents & Offspring Teaching Slides | Animal & Plant Traits | 1-LS3-1",
+        "listingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Science-Full-Year-Bundle-Slides-Worksheets-NGSS-19072818",
+        "componentListingUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Parents-Offspring-Teaching-Slides-Animal-Plant-Traits-1-LS3-1-18864672",
+        "nativePreviewRoute": "/Preview/1st-Grade-Parents-Offspring-Teaching-Slides-Animal-Plant-Traits-1-LS3-1-18864672",
+        "membershipSource": "native-tpt-public-main-preview-product",
+        "sourceSha256": "b47dc802acc053db7539a393c4e06c6a670d063bc6e05c40dbb3331255b21525",
+        "verifiedAt": "2027-01-01"
+      }
     }
   ]
 }
