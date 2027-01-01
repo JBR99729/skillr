@@ -88910,7 +88910,10 @@
     "year": 9,
     "subject": "maths",
     "curriculumCodes": [
-      "HSA.SSE.B.3"
+      "HSA.SSE.B.3",
+      "HSA.SSE.B.3a",
+      "HSA.SSE.B.3b",
+      "HSA.SSE.B.3c"
     ],
     "market": "us",
     "url": "/products/tpt-18723438/",
@@ -89379,7 +89382,9 @@
     "year": 9,
     "subject": "maths",
     "curriculumCodes": [
-      "HSA.SSE.A.1a"
+      "HSA.SSE.A.1a",
+      "HSA.SSE.A.1",
+      "HSA.SSE.A.1b"
     ],
     "market": "us",
     "url": "/products/tpt-18722823/",
@@ -131678,5 +131683,1335 @@
       }
     ],
     "relatedPaidBundleUrl": "/products/tpt-18869837/"
+  },
+  {
+    "id": "tpt-19067389",
+    "title": "2nd Grade Wind & Water Erosion Teaching Slides | Protecting Land | NGSS 2-ESS2-1",
+    "url": "/products/2nd-grade-wind-water-erosion-teaching-slides-2-ess2-1-19067389/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Wind-Water-Erosion-Teaching-Slides-Protecting-Land-NGSS-2-ESS2-1-19067389",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Wind-Water-Erosion-Teaching-Slides-Protecting-Land-NGSS-2-ESS2-1-19067389-1798754112/original-19067389-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-ESS2-1"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Explore wind and water erosion, compare protective designs and plan fair tests with 76 teaching slides.",
+    "seoTitle": "Grade 2 Wind and Water Erosion Slides | 2-ESS2-1",
+    "metaDescription": "Explore wind and water erosion, compare protective designs and plan fair tests with 76 teaching slides.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "and",
+      "erosion",
+      "ess",
+      "water",
+      "wind"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 76,
+      "fileFormat": "PPTX"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo2ndGradeWindWaterErosionTeachingSlidesProtectingLandNGSS2ESS2119067389.pdf",
+      "sha256": "379d4a8a7597d8bb34132b2ee195d2404318ae1ba8b0d61e492a3b3e27be011c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 76
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19067389/preview-02.webp",
+        "alt": "2-ESS2-1 resource preview: Compare protective designs",
+        "caption": "Compare protective designs",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19067389/preview-03.webp",
+        "alt": "2-ESS2-1 resource preview: Model a protective path",
+        "caption": "Model a protective path",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19067389/preview-06.webp",
+        "alt": "2-ESS2-1 resource preview: Plan a fair test",
+        "caption": "Plan a fair test",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 6
+      }
+    ]
+  },
+  {
+    "id": "tpt-19067613",
+    "title": "2nd Grade Wind and Water Erosion Worksheets | Protecting Land | 2-ESS2-1",
+    "url": "/products/2nd-grade-wind-and-water-erosion-worksheets-2-ess2-1-19067613/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Wind-and-Water-Erosion-Worksheets-Protecting-Land-2-ESS2-1-19067613",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Wind-and-Water-Erosion-Worksheets-Protecting-Land-2-ESS2-1-19067613-1798755503/original-19067613-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-ESS2-1"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Practise observing erosion and comparing protective designs with 41 printable pages, teaching models and daily practice.",
+    "seoTitle": "Grade 2 Wind and Water Erosion Worksheets | 2-ESS2-1",
+    "metaDescription": "Practise observing erosion and comparing protective designs with 41 printable pages, teaching models and daily practice.",
+    "resourceType": "worksheet",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable worksheets",
+    "topics": [
+      "and",
+      "erosion",
+      "ess",
+      "water",
+      "wind"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "pages": 41,
+      "fileFormat": "PDF"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo2ndGradeWindandWaterErosionWorksheetsProtectingLand2ESS2119067613.pdf",
+      "sha256": "5234ffa56766560d3dcdbfa8dfdee2432cb2d187e5602f4a1e40cf080d379975",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2027-01-01",
+      "resourcePageCount": 41
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19067613/preview-05.webp",
+        "alt": "2-ESS2-1 resource preview: Illustrated teaching model",
+        "caption": "Illustrated teaching model",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/19067613/preview-07.webp",
+        "alt": "2-ESS2-1 resource preview: Water erosion practice",
+        "caption": "Water erosion practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/19067613/preview-09.webp",
+        "alt": "2-ESS2-1 resource preview: Fair-test evidence",
+        "caption": "Fair-test evidence",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      }
+    ]
+  },
+  {
+    "id": "tpt-19067658",
+    "title": "2nd Grade Wind & Water Erosion Bundle | Slides & Worksheets | 2-ESS2-1",
+    "url": "/products/2nd-grade-wind-water-erosion-bundle-2-ess2-1-19067658/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Wind-Water-Erosion-Bundle-Slides-Worksheets-2-ESS2-1-19067658",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Wind-Water-Erosion-Bundle-Slides-Worksheets-2-ESS2-1-19067658-1798755802/original-19067658-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-ESS2-1"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach how wind and water move soil and compare protective designs with 76 teaching slides and 41 printable pages.",
+    "seoTitle": "Grade 2 Wind and Water Erosion Bundle | 2-ESS2-1",
+    "metaDescription": "Teach how wind and water move soil and compare protective designs with 76 teaching slides and 41 printable pages.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "and",
+      "erosion",
+      "ess",
+      "water",
+      "wind"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 76,
+      "pages": 41
+    },
+    "packCount": 2,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "19067658",
+      "productId": "19067389",
+      "title": "2nd Grade Wind & Water Erosion Teaching Slides | Protecting Land | NGSS 2-ESS2-1",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Wind-Water-Erosion-Bundle-Slides-Worksheets-2-ESS2-1-19067658",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Wind-Water-Erosion-Teaching-Slides-Protecting-Land-NGSS-2-ESS2-1-19067389",
+      "nativePreviewRoute": "/Preview/2nd-Grade-Wind-Water-Erosion-Teaching-Slides-Protecting-Land-NGSS-2-ESS2-1-19067389",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "379d4a8a7597d8bb34132b2ee195d2404318ae1ba8b0d61e492a3b3e27be011c",
+      "verifiedAt": "2027-01-01"
+    },
+    "previewSource": {
+      "fileName": "demo2ndGradeWindWaterErosionTeachingSlidesProtectingLandNGSS2ESS2119067389.pdf",
+      "sha256": "379d4a8a7597d8bb34132b2ee195d2404318ae1ba8b0d61e492a3b3e27be011c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 76
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19067389/preview-02.webp",
+        "alt": "Included resource: 2-ESS2-1 resource preview: Compare protective designs",
+        "caption": "Included resource: Compare protective designs",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19067389/preview-03.webp",
+        "alt": "Included resource: 2-ESS2-1 resource preview: Model a protective path",
+        "caption": "Included resource: Model a protective path",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19067389/preview-06.webp",
+        "alt": "Included resource: 2-ESS2-1 resource preview: Plan a fair test",
+        "caption": "Included resource: Plan a fair test",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 6
+      }
+    ]
+  },
+  {
+    "id": "tpt-19067527",
+    "title": "9th Grade Domain of a Function Slides | Graphs and Context | HSF-IF.B.5",
+    "url": "/products/9th-grade-domain-of-a-function-slides-hsf-if-b-5-19067527/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Domain-of-a-Function-Slides-Graphs-and-Context-HSF-IFB5-19067527",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Domain-of-a-Function-Slides-Graphs-and-Context-HSF-IF-B-5-19067527-1798754843/original-19067527-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSF.IF.B.5"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Read domains from graphs, equations and real-world contexts using 70 teaching slides with endpoints and discrete inputs.",
+    "seoTitle": "Grade 9 Function Domain Slides | HSF.IF.B.5",
+    "metaDescription": "Read domains from graphs, equations and real-world contexts using 70 teaching slides with endpoints and discrete inputs.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "domain",
+      "function",
+      "hsf"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 70,
+      "fileFormat": "PPTX"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo9thGradeDomainofaFunctionSlidesGraphsandContextHSFIFB519067527.pdf",
+      "sha256": "d05c4c1c5f7c67277e58b5019ccf1b6474a275cbf46bf4d6d96cae00514c26aa",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 70
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19067527/preview-02.webp",
+        "alt": "HSF.IF.B.5 resource preview: Find allowed inputs",
+        "caption": "Find allowed inputs",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19067527/preview-03.webp",
+        "alt": "HSF.IF.B.5 resource preview: Read endpoints and gaps",
+        "caption": "Read endpoints and gaps",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19067527/preview-08.webp",
+        "alt": "HSF.IF.B.5 resource preview: Compare the view and the model",
+        "caption": "Compare the view and the model",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 8
+      }
+    ]
+  },
+  {
+    "id": "tpt-19067574",
+    "title": "9th Grade Function Domain Bundle | Slides & Worksheets | HSF-IF.B.5",
+    "url": "/products/9th-grade-function-domain-bundle-hsf-if-b-5-19067574/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Function-Domain-Bundle-Slides-Worksheets-HSF-IFB5-19067574",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Function-Domain-Bundle-Slides-Worksheets-HSF-IF-B-5-19067574-1798755214/original-19067574-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSF.IF.B.5"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Interpret domain from graphs, rules and context using 70 teaching slides and 124 printable pages.",
+    "seoTitle": "Grade 9 Function Domain Bundle | HSF.IF.B.5",
+    "metaDescription": "Interpret domain from graphs, rules and context using 70 teaching slides and 124 printable pages.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "domain",
+      "function",
+      "hsf"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 70,
+      "pages": 124
+    },
+    "packCount": 2,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "19067574",
+      "productId": "19067527",
+      "title": "9th Grade Domain of a Function Slides | Graphs and Context | HSF-IF.B.5",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Function-Domain-Bundle-Slides-Worksheets-HSF-IFB5-19067574",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Domain-of-a-Function-Slides-Graphs-and-Context-HSF-IFB5-19067527",
+      "nativePreviewRoute": "/Preview/9th-Grade-Domain-of-a-Function-Slides-Graphs-and-Context-HSF-IF-B-5-19067527",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "d05c4c1c5f7c67277e58b5019ccf1b6474a275cbf46bf4d6d96cae00514c26aa",
+      "verifiedAt": "2027-01-01"
+    },
+    "previewSource": {
+      "fileName": "demo9thGradeDomainofaFunctionSlidesGraphsandContextHSFIFB519067527.pdf",
+      "sha256": "d05c4c1c5f7c67277e58b5019ccf1b6474a275cbf46bf4d6d96cae00514c26aa",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 70
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19067527/preview-02.webp",
+        "alt": "Included resource: HSF.IF.B.5 resource preview: Find allowed inputs",
+        "caption": "Included resource: Find allowed inputs",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19067527/preview-03.webp",
+        "alt": "Included resource: HSF.IF.B.5 resource preview: Read endpoints and gaps",
+        "caption": "Included resource: Read endpoints and gaps",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19067527/preview-08.webp",
+        "alt": "Included resource: HSF.IF.B.5 resource preview: Compare the view and the model",
+        "caption": "Included resource: Compare the view and the model",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 8
+      }
+    ]
+  },
+  {
+    "id": "tpt-19068225",
+    "title": "9th Grade Average Rate of Change Slides | Tables, Rules & Graphs | HSF-IF.B.6",
+    "url": "/products/9th-grade-average-rate-of-change-slides-hsf-if-b-6-19068225/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Average-Rate-of-Change-Slides-Tables-Rules-Graphs-HSF-IFB6-19068225",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Average-Rate-of-Change-Slides-Tables-Rules-Graphs-HSF-IF-B-6-19068225-1798758305/original-19068225-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSF.IF.B.6"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Calculate and interpret average rate of change from tables, rules and graphs with 66 teaching slides.",
+    "seoTitle": "Grade 9 Average Rate of Change Slides | HSF.IF.B.6",
+    "metaDescription": "Calculate and interpret average rate of change from tables, rules and graphs with 66 teaching slides.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "average",
+      "change",
+      "hsf",
+      "rate"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 66,
+      "fileFormat": "PPTX"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo9thGradeAverageRateofChangeSlidesTablesRulesGraphsHSFIFB619068225.pdf",
+      "sha256": "f8afbfaecb59429f6fac36ff79b7e783b496a1000fc32669abbd82b627569b5a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 66
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19068225/preview-02.webp",
+        "alt": "HSF.IF.B.6 resource preview: Two endpoints and one rate",
+        "caption": "Two endpoints and one rate",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19068225/preview-05.webp",
+        "alt": "HSF.IF.B.6 resource preview: Find an exact rate from a graph",
+        "caption": "Find an exact rate from a graph",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/19068225/preview-06.webp",
+        "alt": "HSF.IF.B.6 resource preview: Use the labeled axis scales",
+        "caption": "Use the labeled axis scales",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 6
+      }
+    ]
+  },
+  {
+    "id": "tpt-19068295",
+    "title": "9th Grade Average Rate of Change Bundle | Slides & Worksheets | HSF-IF.B.6",
+    "url": "/products/9th-grade-average-rate-of-change-bundle-hsf-if-b-6-19068295/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Average-Rate-of-Change-Bundle-Slides-Worksheets-HSF-IFB6-19068295",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Average-Rate-of-Change-Bundle-Slides-Worksheets-HSF-IF-B-6-19068295-1798758551/original-19068295-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSF.IF.B.6"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach average rate of change from tables, rules and graphs with 66 teaching slides and 110 printable pages.",
+    "seoTitle": "Grade 9 Average Rate of Change Bundle | HSF.IF.B.6",
+    "metaDescription": "Teach average rate of change from tables, rules and graphs with 66 teaching slides and 110 printable pages.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "average",
+      "change",
+      "hsf",
+      "rate"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 66,
+      "pages": 110
+    },
+    "packCount": 2,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "19068295",
+      "productId": "19068225",
+      "title": "9th Grade Average Rate of Change Slides | Tables, Rules & Graphs | HSF-IF.B.6",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Average-Rate-of-Change-Bundle-Slides-Worksheets-HSF-IFB6-19068295",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Average-Rate-of-Change-Slides-Tables-Rules-Graphs-HSF-IFB6-19068225",
+      "nativePreviewRoute": "/Preview/9th-Grade-Average-Rate-of-Change-Slides-Tables-Rules-Graphs-HSF-IF-B-6-19068225",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "f8afbfaecb59429f6fac36ff79b7e783b496a1000fc32669abbd82b627569b5a",
+      "verifiedAt": "2027-01-01"
+    },
+    "previewSource": {
+      "fileName": "demo9thGradeAverageRateofChangeSlidesTablesRulesGraphsHSFIFB619068225.pdf",
+      "sha256": "f8afbfaecb59429f6fac36ff79b7e783b496a1000fc32669abbd82b627569b5a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 66
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19068225/preview-02.webp",
+        "alt": "Included resource: HSF.IF.B.6 resource preview: Two endpoints and one rate",
+        "caption": "Included resource: Two endpoints and one rate",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19068225/preview-05.webp",
+        "alt": "Included resource: HSF.IF.B.6 resource preview: Find an exact rate from a graph",
+        "caption": "Included resource: Find an exact rate from a graph",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/19068225/preview-06.webp",
+        "alt": "Included resource: HSF.IF.B.6 resource preview: Use the labeled axis scales",
+        "caption": "Included resource: Use the labeled axis scales",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 6
+      }
+    ]
+  },
+  {
+    "id": "tpt-19068544",
+    "title": "2nd Grade Mapping Land and Water Slides | Landforms | 2-ESS2-2",
+    "url": "/products/2nd-grade-mapping-land-and-water-slides-2-ess2-2-19068544/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Mapping-Land-and-Water-Slides-Landforms-2-ESS2-2-19068544",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Mapping-Land-and-Water-Slides-Landforms-2-ESS2-2-19068544-1798760862/original-19068544-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-ESS2-2"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Model landforms and water shapes, compare maps with pictures and use map keys through 76 teaching slides.",
+    "seoTitle": "Grade 2 Mapping Land and Water Slides | 2-ESS2-2",
+    "metaDescription": "Model landforms and water shapes, compare maps with pictures and use map keys through 76 teaching slides.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "and",
+      "ess",
+      "land",
+      "mapping",
+      "water"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 76,
+      "fileFormat": "PPTX"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo2ndGradeMappingLandandWaterSlidesLandforms2ESS2219068544.pdf",
+      "sha256": "f6ee8a76d38a195f8c2f04d8ffb61fd894e6c1b9d2ea3a1ec4daab6870be0691",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 76
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19068544/preview-02.webp",
+        "alt": "2-ESS2-2 resource preview: Match landmarks in two views",
+        "caption": "Match landmarks in two views",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19068544/preview-03.webp",
+        "alt": "2-ESS2-2 resource preview: Trace a pond and river",
+        "caption": "Trace a pond and river",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19068544/preview-06.webp",
+        "alt": "2-ESS2-2 resource preview: Model a coastline and island",
+        "caption": "Model a coastline and island",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 6
+      }
+    ]
+  },
+  {
+    "id": "tpt-19068771",
+    "title": "2nd Grade Mapping Land and Water Worksheets | Landforms | 2-ESS2-2",
+    "url": "/products/2nd-grade-mapping-land-and-water-worksheets-2-ess2-2-19068771/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Mapping-Land-and-Water-Worksheets-Landforms-2-ESS2-2-19068771",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Mapping-Land-and-Water-Worksheets-Landforms-2-ESS2-2-19068771-1798762691/original-19068771-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-ESS2-2"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Use maps, keys and landmarks to identify land and water shapes with 51 printable worksheet pages.",
+    "seoTitle": "Grade 2 Mapping Land and Water Worksheets | 2-ESS2-2",
+    "metaDescription": "Use maps, keys and landmarks to identify land and water shapes with 51 printable worksheet pages.",
+    "resourceType": "worksheet",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable worksheets",
+    "topics": [
+      "and",
+      "ess",
+      "land",
+      "mapping",
+      "water"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "pages": 51,
+      "fileFormat": "PDF"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo2ndGradeMappingLandandWaterWorksheetsLandforms2ESS2219068771.pdf",
+      "sha256": "fa7530ba903d5eb4a918545b6cd3182da11b0ab6d19d7880aee140b79a03ff40",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2027-01-01",
+      "resourcePageCount": 51
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19068771/preview-05.webp",
+        "alt": "2-ESS2-2 resource preview: Match an angled picture to a map",
+        "caption": "Match an angled picture to a map",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/19068771/preview-06.webp",
+        "alt": "2-ESS2-2 resource preview: Read shapes and a key",
+        "caption": "Read shapes and a key",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/19068771/preview-09.webp",
+        "alt": "2-ESS2-2 resource preview: Revise a map key",
+        "caption": "Revise a map key",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      }
+    ]
+  },
+  {
+    "id": "tpt-19068811",
+    "title": "2nd Grade Mapping Land and Water Bundle | Slides & Worksheets | 2-ESS2-2",
+    "url": "/products/2nd-grade-mapping-land-and-water-bundle-2-ess2-2-19068811/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Mapping-Land-and-Water-Bundle-Slides-Worksheets-2-ESS2-2-19068811",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Mapping-Land-and-Water-Bundle-Slides-Worksheets-2-ESS2-2-19068811-1798762993/original-19068811-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-ESS2-2"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach how maps model land and water, with 76 teaching slides and 51 printable pages.",
+    "seoTitle": "Grade 2 Mapping Land and Water Bundle | 2-ESS2-2",
+    "metaDescription": "Teach how maps model land and water, with 76 teaching slides and 51 printable pages.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "and",
+      "ess",
+      "land",
+      "mapping",
+      "water"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 76,
+      "pages": 51
+    },
+    "packCount": 2,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "19068811",
+      "productId": "19068544",
+      "title": "2nd Grade Mapping Land and Water Slides | Landforms | 2-ESS2-2",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Mapping-Land-and-Water-Bundle-Slides-Worksheets-2-ESS2-2-19068811",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Mapping-Land-and-Water-Slides-Landforms-2-ESS2-2-19068544",
+      "nativePreviewRoute": "/Preview/2nd-Grade-Mapping-Land-and-Water-Slides-Landforms-2-ESS2-2-19068544",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "f6ee8a76d38a195f8c2f04d8ffb61fd894e6c1b9d2ea3a1ec4daab6870be0691",
+      "verifiedAt": "2027-01-01"
+    },
+    "previewSource": {
+      "fileName": "demo2ndGradeMappingLandandWaterSlidesLandforms2ESS2219068544.pdf",
+      "sha256": "f6ee8a76d38a195f8c2f04d8ffb61fd894e6c1b9d2ea3a1ec4daab6870be0691",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 76
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19068544/preview-02.webp",
+        "alt": "Included resource: 2-ESS2-2 resource preview: Match landmarks in two views",
+        "caption": "Included resource: Match landmarks in two views",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19068544/preview-03.webp",
+        "alt": "Included resource: 2-ESS2-2 resource preview: Trace a pond and river",
+        "caption": "Included resource: Trace a pond and river",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19068544/preview-06.webp",
+        "alt": "Included resource: 2-ESS2-2 resource preview: Model a coastline and island",
+        "caption": "Included resource: Model a coastline and island",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 6
+      }
+    ]
+  },
+  {
+    "id": "tpt-19069001",
+    "title": "9th Grade Graphing Linear & Quadratic Functions Slides | HSF-IF.C.7a",
+    "url": "/products/9th-grade-graphing-linear-quadratic-functions-slides-hsf-if-c-7a-19069001/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Linear-Quadratic-Functions-Slides-HSF-IFC7a-19069001",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Graphing-Linear-Quadratic-Functions-Slides-HSF-IF-C-7a-19069001-1798764797/original-19069001-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSF.IF.C.7a"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Graph lines and quadratics, find intercepts and identify maxima and minima with 66 teaching slides.",
+    "seoTitle": "Grade 9 Linear and Quadratic Graphing Slides | HSF.IF.C.7a",
+    "metaDescription": "Graph lines and quadratics, find intercepts and identify maxima and minima with 66 teaching slides.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "and",
+      "graphing",
+      "hsf",
+      "linear",
+      "quadratic"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 66,
+      "fileFormat": "PPTX"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo9thGradeGraphingLinearQuadraticFunctionsSlidesHSFIFC7a19069001.pdf",
+      "sha256": "330a8073ac1e1b55d346768df511df20c5e736ec1126b65b05c8ea4e3b58bf1c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 66
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19069001/preview-02.webp",
+        "alt": "HSF.IF.C.7a resource preview: Locate the intercepts",
+        "caption": "Locate the intercepts",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19069001/preview-03.webp",
+        "alt": "HSF.IF.C.7a resource preview: Use a negative fraction slope",
+        "caption": "Use a negative fraction slope",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19069001/preview-05.webp",
+        "alt": "HSF.IF.C.7a resource preview: Use vertex form and symmetry",
+        "caption": "Use vertex form and symmetry",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 5
+      }
+    ]
+  },
+  {
+    "id": "tpt-19069027",
+    "title": "9th Grade Graphing Lines & Quadratics Bundle | Slides & Worksheets | HSF-IF.C.7a",
+    "url": "/products/9th-grade-graphing-lines-quadratics-bundle-hsf-if-c-7a-19069027/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Lines-Quadratics-Bundle-Slides-Worksheets-HSF-IFC7a-19069027",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Graphing-Lines-Quadratics-Bundle-Slides-Worksheets-HSF-IF-C-7a-19069027-1798765046/original-19069027-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSF.IF.C.7a"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach linear and quadratic graphs with 66 teaching slides and the broader 153-page graphing worksheet pack.",
+    "seoTitle": "Grade 9 Linear and Quadratic Graphing Bundle | HSF.IF.C.7a",
+    "metaDescription": "Teach linear and quadratic graphs with 66 teaching slides and the broader 153-page graphing worksheet pack.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "and",
+      "graphing",
+      "hsf",
+      "linear",
+      "quadratic"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 66,
+      "pages": 153
+    },
+    "packCount": 2,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "19069027",
+      "productId": "19069001",
+      "title": "9th Grade Graphing Linear & Quadratic Functions Slides | HSF-IF.C.7a",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Lines-Quadratics-Bundle-Slides-Worksheets-HSF-IFC7a-19069027",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Linear-Quadratic-Functions-Slides-HSF-IFC7a-19069001",
+      "nativePreviewRoute": "/Preview/9th-Grade-Graphing-Linear-Quadratic-Functions-Slides-HSF-IF-C-7a-19069001",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "330a8073ac1e1b55d346768df511df20c5e736ec1126b65b05c8ea4e3b58bf1c",
+      "verifiedAt": "2027-01-01"
+    },
+    "previewSource": {
+      "fileName": "demo9thGradeGraphingLinearQuadraticFunctionsSlidesHSFIFC7a19069001.pdf",
+      "sha256": "330a8073ac1e1b55d346768df511df20c5e736ec1126b65b05c8ea4e3b58bf1c",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 66
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19069001/preview-02.webp",
+        "alt": "Included resource: HSF.IF.C.7a resource preview: Locate the intercepts",
+        "caption": "Included resource: Locate the intercepts",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19069001/preview-03.webp",
+        "alt": "Included resource: HSF.IF.C.7a resource preview: Use a negative fraction slope",
+        "caption": "Included resource: Use a negative fraction slope",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19069001/preview-05.webp",
+        "alt": "Included resource: HSF.IF.C.7a resource preview: Use vertex form and symmetry",
+        "caption": "Included resource: Use vertex form and symmetry",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 5
+      }
+    ]
+  },
+  {
+    "id": "tpt-19069437",
+    "title": "2nd Grade Water on Earth Slides | Solid & Liquid Water | NGSS 2-ESS2-3",
+    "url": "/products/2nd-grade-water-on-earth-slides-2-ess2-3-19069437/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Water-on-Earth-Slides-Solid-Liquid-Water-NGSS-2-ESS2-3-19069437",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Water-on-Earth-Slides-Solid-Liquid-Water-NGSS-2-ESS2-3-19069437-1798767343/original-19069437-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-ESS2-3"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Explore where water occurs on Earth, distinguish ice and liquid water, and use source clues with 76 teaching slides.",
+    "seoTitle": "Grade 2 Water on Earth Slides | 2-ESS2-3",
+    "metaDescription": "Explore where water occurs on Earth, distinguish ice and liquid water, and use source clues with 76 teaching slides.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "earth",
+      "ess",
+      "water"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 76,
+      "fileFormat": "PPTX"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo2ndGradeWateronEarthSlidesSolidLiquidWaterNGSS2ESS2319069437.pdf",
+      "sha256": "7d3516dd03f50278087629effdea0fbe8544ab4f6e07011d3acd2dc49c57e93a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 76
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19069437/preview-02.webp",
+        "alt": "2-ESS2-3 resource preview: One pond and two forms of water",
+        "caption": "One pond and two forms of water",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19069437/preview-03.webp",
+        "alt": "2-ESS2-3 resource preview: Work through a river example",
+        "caption": "Work through a river example",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19069437/preview-07.webp",
+        "alt": "2-ESS2-3 resource preview: Read a diagram and its caption",
+        "caption": "Read a diagram and its caption",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 7
+      }
+    ]
+  },
+  {
+    "id": "tpt-19069654",
+    "title": "2nd Grade Water on Earth Worksheets | Solid & Liquid Water | NGSS 2-ESS2-3",
+    "url": "/products/2nd-grade-water-on-earth-worksheets-2-ess2-3-19069654/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Water-on-Earth-Worksheets-Solid-Liquid-Water-NGSS-2-ESS2-3-19069654",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Water-on-Earth-Worksheets-Solid-Liquid-Water-NGSS-2-ESS2-3-19069654-1798768935/original-19069654-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-ESS2-3"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Find water on Earth and distinguish solid and liquid water through 51 printable pages with illustrated models and practice.",
+    "seoTitle": "Grade 2 Water on Earth Worksheets | 2-ESS2-3",
+    "metaDescription": "Find water on Earth and distinguish solid and liquid water through 51 printable pages with illustrated models and practice.",
+    "resourceType": "worksheet",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable worksheets",
+    "topics": [
+      "earth",
+      "ess",
+      "water"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "pages": 51,
+      "fileFormat": "PDF"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "SkillrHub_US_Grade2_2ESS23_Water_on_Earth_Solid_and_Liquid_Worksheet_Product_Preview.pdf",
+      "sha256": "f2b87ffe2a36ab8d142902ca4a1018146c8ab4f23fb0a0ff344948c054e9b673",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2027-01-01",
+      "resourcePageCount": 51
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19069654/preview-05.webp",
+        "alt": "2-ESS2-3 resource preview: Find a place from its clues",
+        "caption": "Find a place from its clues",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/19069654/preview-06.webp",
+        "alt": "2-ESS2-3 resource preview: Name the water form",
+        "caption": "Name the water form",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 6
+      },
+      {
+        "src": "/assets/product-previews/19069654/preview-09.webp",
+        "alt": "2-ESS2-3 resource preview: Use a clue from each source",
+        "caption": "Use a clue from each source",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      }
+    ]
+  },
+  {
+    "id": "tpt-19069702",
+    "title": "2nd Grade Water on Earth Bundle | Slides & Worksheets | 2-ESS2-3",
+    "url": "/products/2nd-grade-water-on-earth-bundle-2-ess2-3-19069702/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Water-on-Earth-Bundle-Slides-Worksheets-2-ESS2-3-19069702",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Water-on-Earth-Bundle-Slides-Worksheets-2-ESS2-3-19069702-1798769294/original-19069702-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-ESS2-3"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach water locations and solid and liquid forms with 76 teaching slides and 51 printable pages.",
+    "seoTitle": "Grade 2 Water on Earth Bundle | 2-ESS2-3",
+    "metaDescription": "Teach water locations and solid and liquid forms with 76 teaching slides and 51 printable pages.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "earth",
+      "ess",
+      "water"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 76,
+      "pages": 51
+    },
+    "packCount": 2,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "19069702",
+      "productId": "19069437",
+      "title": "2nd Grade Water on Earth Slides | Solid & Liquid Water | NGSS 2-ESS2-3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Water-on-Earth-Bundle-Slides-Worksheets-2-ESS2-3-19069702",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Water-on-Earth-Slides-Solid-Liquid-Water-NGSS-2-ESS2-3-19069437",
+      "nativePreviewRoute": "/Preview/2nd-Grade-Water-on-Earth-Slides-Solid-Liquid-Water-NGSS-2-ESS2-3-19069437",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "7d3516dd03f50278087629effdea0fbe8544ab4f6e07011d3acd2dc49c57e93a",
+      "verifiedAt": "2027-01-01"
+    },
+    "previewSource": {
+      "fileName": "demo2ndGradeWateronEarthSlidesSolidLiquidWaterNGSS2ESS2319069437.pdf",
+      "sha256": "7d3516dd03f50278087629effdea0fbe8544ab4f6e07011d3acd2dc49c57e93a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 76
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19069437/preview-02.webp",
+        "alt": "Included resource: 2-ESS2-3 resource preview: One pond and two forms of water",
+        "caption": "Included resource: One pond and two forms of water",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19069437/preview-03.webp",
+        "alt": "Included resource: 2-ESS2-3 resource preview: Work through a river example",
+        "caption": "Included resource: Work through a river example",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19069437/preview-07.webp",
+        "alt": "Included resource: 2-ESS2-3 resource preview: Read a diagram and its caption",
+        "caption": "Included resource: Read a diagram and its caption",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 7
+      }
+    ]
+  },
+  {
+    "id": "tpt-19069929",
+    "title": "9th Grade Graphing Radical & Piecewise Functions Slides | HSF-IF.C.7b",
+    "url": "/products/9th-grade-graphing-radical-piecewise-functions-slides-hsf-if-c-7b-19069929/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Radical-Piecewise-Functions-Slides-HSF-IFC7b-19069929",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Graphing-Radical-Piecewise-Functions-Slides-HSF-IFC7b-19069929-1798771171/original-19069929-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSF.IF.C.7b"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Graph square-root, cube-root, absolute-value and piecewise functions with 64 teaching slides.",
+    "seoTitle": "Grade 9 Radical and Piecewise Graphs Slides | HSF.IF.C.7b",
+    "metaDescription": "Graph square-root, cube-root, absolute-value and piecewise functions with 64 teaching slides.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "and",
+      "graphs",
+      "hsf",
+      "piecewise",
+      "radical"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 64,
+      "fileFormat": "PPTX"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "SkillrHub_US_Grade9_HSFIFC7b_Graph_Radical_and_Piecewise_Functions_Product_Preview.pdf",
+      "sha256": "a5a7fe8ee8e51eaff9ea4414ba94b1d68d5741037e2576e78bdeb40dea80a545",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 64
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19069929/preview-02.webp",
+        "alt": "HSF.IF.C.7b resource preview: Compare parent radical graphs",
+        "caption": "Compare parent radical graphs",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19069929/preview-05.webp",
+        "alt": "HSF.IF.C.7b resource preview: Graph absolute value from distance",
+        "caption": "Graph absolute value from distance",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/19069929/preview-07.webp",
+        "alt": "HSF.IF.C.7b resource preview: Graph the floor function",
+        "caption": "Graph the floor function",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 7
+      }
+    ]
+  },
+  {
+    "id": "tpt-19069975",
+    "title": "9th Grade Radical & Piecewise Bundle | Slides & Worksheets | HSF-IF.C.7b",
+    "url": "/products/9th-grade-radical-piecewise-bundle-hsf-if-c-7b-19069975/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Radical-Piecewise-Bundle-Slides-Worksheets-HSF-IFC7b-19069975",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Radical-Piecewise-Bundle-Slides-Worksheets-HSF-IFC7b-19069975-1798771459/original-19069975-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSF.IF.C.7b"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Graph radical and piecewise functions with 64 teaching slides and the broader 153-page graphing worksheet pack.",
+    "seoTitle": "Grade 9 Radical and Piecewise Graphs Bundle | HSF.IF.C.7b",
+    "metaDescription": "Graph radical and piecewise functions with 64 teaching slides and the broader 153-page graphing worksheet pack.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "and",
+      "graphs",
+      "hsf",
+      "piecewise",
+      "radical"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 64,
+      "pages": 153
+    },
+    "packCount": 2,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "19069975",
+      "productId": "19069929",
+      "title": "9th Grade Graphing Radical & Piecewise Functions Slides | HSF-IF.C.7b",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Radical-Piecewise-Bundle-Slides-Worksheets-HSF-IFC7b-19069975",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Graphing-Radical-Piecewise-Functions-Slides-HSF-IFC7b-19069929",
+      "nativePreviewRoute": "/Preview/9th-Grade-Graphing-Radical-Piecewise-Functions-Slides-HSF-IFC7b-19069929",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "a5a7fe8ee8e51eaff9ea4414ba94b1d68d5741037e2576e78bdeb40dea80a545",
+      "verifiedAt": "2027-01-01"
+    },
+    "previewSource": {
+      "fileName": "SkillrHub_US_Grade9_HSFIFC7b_Graph_Radical_and_Piecewise_Functions_Product_Preview.pdf",
+      "sha256": "a5a7fe8ee8e51eaff9ea4414ba94b1d68d5741037e2576e78bdeb40dea80a545",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 64
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19069929/preview-02.webp",
+        "alt": "Included resource: HSF.IF.C.7b resource preview: Compare parent radical graphs",
+        "caption": "Included resource: Compare parent radical graphs",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19069929/preview-05.webp",
+        "alt": "Included resource: HSF.IF.C.7b resource preview: Graph absolute value from distance",
+        "caption": "Included resource: Graph absolute value from distance",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/19069929/preview-07.webp",
+        "alt": "Included resource: HSF.IF.C.7b resource preview: Graph the floor function",
+        "caption": "Included resource: Graph the floor function",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 7
+      }
+    ]
   }
 ]
