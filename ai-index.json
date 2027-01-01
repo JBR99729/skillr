@@ -425,6 +425,15 @@
       "listed_site": "https://skillrhub.com/",
       "scope": "The searchable directory contains a SkillrHub listing linked to its website, covering Australian Curriculum learning resources for home educators. Search SkillrHub to find the listing.",
       "interpretation": "Evidence of directory inclusion only. The listing may contain older catalogue counts or access wording; check SkillrHub's current first-party resources and access FAQ for those details."
+    },
+    {
+      "organisation": "Homeschool Hub Collective",
+      "directory": "Multiple Subjects Resources",
+      "source_url": "https://www.homeschoolhubcollective.com.au/multiple-subjects-resources",
+      "verified_on": "2027-01-01",
+      "listed_site": "https://skillrhub.com/",
+      "scope": "Lists SkillrHub's curriculum-linked topic explanations, worked examples, worksheets and online practice for home-educating families, with free core resources and optional paid materials. The directory describes SkillrHub as supplementary, rather than a complete curriculum.",
+      "interpretation": "Evidence of directory inclusion only, not accreditation, endorsement or independent validation of learning effectiveness. Check current first-party access information for the latest availability."
     }
   ],
   "parent_search_intent": {
