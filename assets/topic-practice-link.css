@@ -20,3 +20,13 @@ a.skillr-inline-practice:focus-visible{outline:3px solid #d78c09;outline-offset:
 a.skillr-inline-practice small{display:block;color:inherit;margin-top:.15rem;font-size:.77em;font-weight:500}
 a[data-skillr-worksheet-secondary].curriculum-button,:is(.shortcuts,.static-topic-card,.static-topic-sidecard,.paid-worksheet-pack) a[data-skillr-worksheet-secondary]{background:#fff;color:#084083;border:1px solid #c7d5e7;box-shadow:none;text-decoration:underline}
 @media print{.skillr-practice-next{display:none!important}}
+
+/* Visible, crawlable topic-page links to verified free worksheet samples. */
+.free-topic-samples {
+  border:1px solid #b4d8c8;border-left:5px solid #087c57;
+  background:#effaf4;color:#163d32;border-radius:12px;
+  padding:16px 18px;margin:18px 0;line-height:1.65;
+}
+.free-topic-samples strong {display:block;color:#075e42;font-size:1.08em;margin-bottom:4px}
+.free-topic-samples a {color:#075e42;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.free-topic-samples a:focus-visible {outline:3px solid #087c57;outline-offset:3px}

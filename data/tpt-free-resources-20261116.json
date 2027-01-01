@@ -1,7 +1,7 @@
 {
   "observedAt": "2027-01-01",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub/free",
-  "expectedCount": 91,
+  "expectedCount": 93,
   "products": [
     {
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-3-Time-Teaching-Slides-Sample-Pack-Analogue-Clocks-Duration-17593083-1792937327/original-17593083-1.jpg",
@@ -660,7 +660,23 @@
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-1st-Grade-Sound-Vibrations-Science-Mini-Lesson-NGSS-1-PS4-1-19066380-1798747545/original-19066380-1.jpg",
       "text": "FREE 1st Grade Sound & Vibrations Science Mini-Lesson | NGSS 1-PS4-1\nCreated by\nSkillrhub\nTry four free printable pages with a sound and vibrations teaching model, four questions and answer guidance.\nFREE\n",
       "free": true
+    },
+    {
+      "productId": "19072907",
+      "title": "FREE 2nd Grade Properties of Materials Worksheet | NGSS 2-PS1-1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-2nd-Grade-Properties-of-Materials-Worksheet-NGSS-2-PS1-1-19072907",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-2nd-Grade-Properties-of-Materials-Worksheet-NGSS-2-PS1-1-19072907-1798794379/original-19072907-1.jpg",
+      "text": "FREE 2nd Grade Properties of Materials Worksheet | NGSS 2-PS1-1\nCreated by\nSkillrhub\nFree six-page printable mini-lesson: observe properties, distinguish objects from materials, practise 10 questions and check the answer key.\nFREE\n",
+      "free": true
+    },
+    {
+      "productId": "19072925",
+      "title": "FREE 2nd Grade Plant Needs Worksheet | Sunlight Test | NGSS 2-LS2-1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-2nd-Grade-Plant-Needs-Worksheet-Sunlight-Test-NGSS-2-LS2-1-19072925",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-2nd-Grade-Plant-Needs-Worksheet-Sunlight-Test-NGSS-2-LS2-1-19072925-1798794509/original-19072925-1.jpg",
+      "text": "FREE 2nd Grade Plant Needs Worksheet | Sunlight Test | NGSS 2-LS2-1\nCreated by\nSkillrhub\nFree six-page printable mini-lesson: plan a fair sunlight test, practise 10 questions and check the answer key.\nFREE\n",
+      "free": true
     }
   ],
-  "verificationNote": "All 89 native free storefront listing IDs reconciled on 31 December 2026. Two prior free IDs are now active paid listings; seller prices and titles unchanged by SkillrHub website sync."
+  "verificationNote": "Previous verified free collection plus two individually verified native active free Grade 2 NGSS listings on 1 January 2027 UTC."
 }
