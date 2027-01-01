@@ -2,7 +2,7 @@
 import copy
 import json
 import unittest
-from validate_product_preview_sync import ROOT, FREE_EXCERPT_PROOFS, FREE_SITE_EXCERPT_ID, FREE_EXCERPT_SOURCE, validate_free_excerpt
+from validate_product_preview_sync import ROOT, FREE_EXCERPT_PROOFS, FREE_SITE_EXCERPT_ID, FREE_EXCERPT_SOURCE, NGSS_FREE_PROOFS, NATIVE_BUNDLE_PREVIEW_PROOFS, validate_free_excerpt, validate_native_bundle_preview
 
 
 class FreeExcerptTests(unittest.TestCase):
@@ -32,7 +32,7 @@ class FreeExcerptTests(unittest.TestCase):
             validate_free_excerpt(self.record, self.product, self.native_row)
 
     def test_reviewed_exact_free_sources(self):
-        for pid in set(FREE_EXCERPT_PROOFS) | {FREE_SITE_EXCERPT_ID}:
+        for pid in set(FREE_EXCERPT_PROOFS) | {FREE_SITE_EXCERPT_ID} | set(NGSS_FREE_PROOFS):
             with self.subTest(pid=pid):
                 validate_free_excerpt(self.manifest[pid], self.catalogue[pid], self.inventory[pid])
 
@@ -98,10 +98,25 @@ class FreeExcerptTests(unittest.TestCase):
         with self.assertRaises(AssertionError):
             validate_free_excerpt(self.manifest[pid], paid, self.inventory[pid])
 
+    def test_ngss_only_model_page_two(self):
+        for pid in NGSS_FREE_PROOFS:
+            for page in (1,3,4):
+                record=copy.deepcopy(self.manifest[pid])
+                record['images'][0]['sourcePage']=page
+                with self.assertRaises(AssertionError):
+                    validate_free_excerpt(record,self.catalogue[pid],self.inventory[pid])
+            with self.assertRaises(AssertionError):
+                validate_free_excerpt(self.manifest[pid],dict(self.catalogue[pid],free=False),self.inventory[pid])
+    def test_exact_native_bundle_promos(self):
+        for pid in NATIVE_BUNDLE_PREVIEW_PROOFS:
+            validate_native_bundle_preview(self.manifest[pid],self.catalogue[pid],self.inventory[pid])
+            record=copy.deepcopy(self.manifest[pid]);record['source']['sha256']='0'*64
+            with self.assertRaises(AssertionError):
+                validate_native_bundle_preview(record,self.catalogue[pid],self.inventory[pid])
     def test_other_galleries_keep_paid_rules(self):
         for pid, record in self.manifest.items():
             if record["source"]["sourceType"] == FREE_EXCERPT_SOURCE:
-                self.assertIn(pid, set(FREE_EXCERPT_PROOFS) | {FREE_SITE_EXCERPT_ID})
+                self.assertIn(pid, set(FREE_EXCERPT_PROOFS) | {FREE_SITE_EXCERPT_ID} | set(NGSS_FREE_PROOFS))
             else:
                 self.assertEqual(record["source"]["sourceType"], "seller-product-preview-pdf")
                 self.assertGreaterEqual(len(record["images"]), 3)
