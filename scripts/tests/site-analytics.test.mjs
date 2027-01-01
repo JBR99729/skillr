@@ -105,7 +105,7 @@ test('home analytics retains campaign and conversion events, redacts irrelevant 
   assert.equal(JSON.stringify(result.window.dataLayer).includes('secret'),false);
 });
 test('homepage exposes the actual topic search, free resources and US entry links before browsing', () => {
-  assert.match(homeSource, /href="#topic-search" data-home-conversion="topic_search_jump"/);
+  assert.match(homeSource, /href="https:\/\/app\.skillrhub\.com\/\?try=1" data-home-conversion="practice_picker_click"/);
   assert.match(homeSource, /id="topic-search"/);
   assert.match(homeSource, /href="#free-learning-resources" data-home-conversion="free_resources_jump"/);
   assert.match(homeSource, /href="\/us-resources\/" data-home-conversion="us_resources"/);
