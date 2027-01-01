@@ -1,7 +1,7 @@
 {
-  "observedAt": "2026-12-31",
+  "observedAt": "2027-01-01",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub/free",
-  "expectedCount": 89,
+  "expectedCount": 91,
   "products": [
     {
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-3-Time-Teaching-Slides-Sample-Pack-Analogue-Clocks-Duration-17593083-1792937327/original-17593083-1.jpg",
@@ -644,6 +644,22 @@
       "title": "FREE 4th Grade Place Value Worksheets | Back to School | 4.NBT.A.1",
       "url": "https://www.teacherspayteachers.com/Product/FREE-4th-Grade-Place-Value-Worksheets-Back-to-School-4NBTA1-19021933",
       "observedAt": "2026-12-29"
+    },
+    {
+      "productId": "19066490",
+      "title": "FREE Kindergarten Pushes & Pulls Science Mini-Lesson | NGSS K-PS2-1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Kindergarten-Pushes-Pulls-Science-Mini-Lesson-NGSS-K-PS2-1-19066490",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Kindergarten-Pushes-Pulls-Science-Mini-Lesson-NGSS-K-PS2-1-19066490-1798748127/original-19066490-1.jpg",
+      "text": "FREE Kindergarten Pushes & Pulls Science Mini-Lesson | NGSS K-PS2-1\nCreated by\nSkillrhub\nTry four free printable pages: a short teaching model, push and pull observations, four questions and answer guidance.\nFREE\n",
+      "free": true
+    },
+    {
+      "productId": "19066380",
+      "title": "FREE 1st Grade Sound & Vibrations Science Mini-Lesson | NGSS 1-PS4-1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-1st-Grade-Sound-Vibrations-Science-Mini-Lesson-NGSS-1-PS4-1-19066380",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-1st-Grade-Sound-Vibrations-Science-Mini-Lesson-NGSS-1-PS4-1-19066380-1798747545/original-19066380-1.jpg",
+      "text": "FREE 1st Grade Sound & Vibrations Science Mini-Lesson | NGSS 1-PS4-1\nCreated by\nSkillrhub\nTry four free printable pages with a sound and vibrations teaching model, four questions and answer guidance.\nFREE\n",
+      "free": true
     }
   ],
   "verificationNote": "All 89 native free storefront listing IDs reconciled on 31 December 2026. Two prior free IDs are now active paid listings; seller prices and titles unchanged by SkillrHub website sync."

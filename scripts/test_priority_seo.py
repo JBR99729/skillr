@@ -62,9 +62,23 @@ class PrioritySEOTests(unittest.TestCase):
         old = json.loads(subprocess.check_output(['git', 'show', 'origin/main:data/print-and-go-products.json'], cwd=ROOT, text=True))
         previous = {p['id']: p for p in old}
         checked = 0
+        current = {p['id']: p for p in products}
+        self.assertTrue(set(previous).issubset(current), 'Existing product disappeared')
+        inventory = {r['productId']:r for r in json.loads((ROOT / 'data/tpt-active-product-inventory.json').read_text())['products']}
         for product in products:
-            for field in ['id', 'title', 'price', 'currency', 'tptUrl', 'url', 'curriculumCodes', 'available']:
-                self.assertEqual(product.get(field), previous[product['id']].get(field), (product['id'], field))
+            if product['id'] in previous:
+                for field in ['id', 'title', 'price', 'currency', 'tptUrl', 'url', 'curriculumCodes', 'available']:
+                    self.assertEqual(product.get(field), previous[product['id']].get(field), (product['id'], field))
+            else:
+                pid = product['tptUrl'].rsplit('-',1)[-1]
+                self.assertEqual(product['id'], 'tpt-'+pid)
+                row = inventory[pid]
+                self.assertTrue(product.get('available'))
+                self.assertEqual((product['title'],product['tptUrl'],product['image'],product['free']), (row['title'],row['url'],row['image'],row['free']))
+                self.assertNotIn('price', product)
+                self.assertNotIn('currency', product)
+                self.assertTrue(product['curriculumCodes'])
+                self.assertTrue(product['previewImages'])
             # Gallery-bearing resources may retain a different original resource URL.
             # Test the actual published gallery route, not the legacy landing page.
             path = ROOT / (product.get('previewUrl') or product['url']).lstrip('/') / 'index.html'

@@ -130686,5 +130686,997 @@
       "slides": 93,
       "pages": 47
     }
+  },
+  {
+    "id": "tpt-19065599",
+    "title": "9th Grade Sequences as Functions Teaching Slides | Recursive Rules | HSF-IF.A.3",
+    "url": "/products/9th-grade-sequences-as-functions-teaching-slides-hsf-if-a-3-19065599/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Sequences-as-Functions-Teaching-Slides-Recursive-Rules-HSF-IFA3-19065599",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Sequences-as-Functions-Teaching-Slides-Recursive-Rules-HSF-IF-A-3-19065599-1798743488/original-19065599-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSF.IF.A.3"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Read and plot integer-index sequences, evaluate explicit and recursive rules, and interpret sequences in context with 82 teaching slides.",
+    "seoTitle": "Grade 9 Sequences as Functions Slides | HSF.IF.A.3 | SkillrHub",
+    "metaDescription": "Read and plot integer-index sequences, evaluate explicit and recursive rules, and interpret sequences in context with 82 teaching slides.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "functions",
+      "hsf",
+      "sequences"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 82,
+      "fileFormat": "PPTX"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo9thGradeSequencesasFunctionsTeachingSlidesRecursiveRulesHSFIFA319065599.pdf",
+      "sha256": "e23ccf954350df0092c10904c9a678a672b93e690295249d135b005f3bbcc9f7",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 82
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19065599/preview-03.webp",
+        "alt": "HSF.IF.A.3 resource preview: Plot integer-index domains",
+        "caption": "Plot integer-index domains",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19065599/preview-04.webp",
+        "alt": "HSF.IF.A.3 resource preview: Evaluate explicit rules",
+        "caption": "Evaluate explicit rules",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/19065599/preview-05.webp",
+        "alt": "HSF.IF.A.3 resource preview: Find a term from the previous value",
+        "caption": "Find a term from the previous value",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ]
+  },
+  {
+    "id": "tpt-19065698",
+    "title": "9th Grade Sequences as Functions Bundle | Slides & Worksheets | HSF-IF.A.3",
+    "url": "/products/9th-grade-sequences-as-functions-bundle-hsf-if-a-3-19065698/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Sequences-as-Functions-Bundle-Slides-Worksheets-HSF-IFA3-19065698",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Sequences-as-Functions-Bundle-Slides-Worksheets-HSF-IF-A-3-19065698-1798744014/original-19065698-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSF.IF.A.3"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach explicit and recursive rules, discrete domains and sequences using 82 teaching slides and 91 printable worksheet pages.",
+    "seoTitle": "Grade 9 Sequences as Functions Bundle | HSF.IF.A.3 | SkillrHub",
+    "metaDescription": "Teach explicit and recursive rules, discrete domains and sequences using 82 teaching slides and 91 printable worksheet pages.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "functions",
+      "hsf",
+      "sequences"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 82,
+      "pages": 91
+    },
+    "packCount": 2,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "19065698",
+      "productId": "19065599",
+      "title": "9th Grade Sequences as Functions Teaching Slides | Recursive Rules | HSF-IF.A.3",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Sequences-as-Functions-Bundle-Slides-Worksheets-HSF-IFA3-19065698",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Sequences-as-Functions-Teaching-Slides-Recursive-Rules-HSF-IFA3-19065599",
+      "nativePreviewRoute": "/Preview/9th-Grade-Sequences-as-Functions-Teaching-Slides-Recursive-Rules-HSF-IF-A-3-19065599",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "e23ccf954350df0092c10904c9a678a672b93e690295249d135b005f3bbcc9f7",
+      "verifiedAt": "2027-01-01"
+    },
+    "previewSource": {
+      "fileName": "demo9thGradeSequencesasFunctionsTeachingSlidesRecursiveRulesHSFIFA319065599.pdf",
+      "sha256": "e23ccf954350df0092c10904c9a678a672b93e690295249d135b005f3bbcc9f7",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 82
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19065599/preview-03.webp",
+        "alt": "Included resource: HSF.IF.A.3 resource preview: Plot integer-index domains",
+        "caption": "Included resource: Plot integer-index domains",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19065599/preview-04.webp",
+        "alt": "Included resource: HSF.IF.A.3 resource preview: Evaluate explicit rules",
+        "caption": "Included resource: Evaluate explicit rules",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/19065599/preview-05.webp",
+        "alt": "Included resource: HSF.IF.A.3 resource preview: Find a term from the previous value",
+        "caption": "Included resource: Find a term from the previous value",
+        "width": 1200,
+        "height": 675,
+        "sourcePage": 5
+      }
+    ]
+  },
+  {
+    "id": "tpt-19066647",
+    "title": "9th Grade Key Features of Functions Slides | Graphs & Tables | HSF-IF.B.4",
+    "url": "/products/9th-grade-key-features-of-functions-slides-hsf-if-b-4-19066647/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Key-Features-of-Functions-Slides-Graphs-Tables-HSF-IFB4-19066647",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Key-Features-of-Functions-Slides-Graphs-Tables-HSF-IF-B-4-19066647-1798749369/original-19066647-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSF.IF.B.4"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Interpret intercepts, increasing and decreasing intervals, positive and negative values, symmetry and extrema in 90 teaching slides.",
+    "seoTitle": "Grade 9 Key Features of Functions Slides | HSF.IF.B.4 | SkillrHub",
+    "metaDescription": "Interpret intercepts, increasing and decreasing intervals, positive and negative values, symmetry and extrema in 90 teaching slides.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "features",
+      "functions",
+      "hsf",
+      "key"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 90,
+      "fileFormat": "PPTX"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo9thGradeKeyFeaturesofFunctionsSlidesGraphsTablesHSFIFB419066647.pdf",
+      "sha256": "5ab05a9a631a13825c40f069e476a1a95e053552379e4dc29a8e1d99b822f336",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 90
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19066647/preview-02.webp",
+        "alt": "HSF.IF.B.4 resource preview: Read intercepts from axes",
+        "caption": "Read intercepts from axes",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19066647/preview-03.webp",
+        "alt": "HSF.IF.B.4 resource preview: Read direction, sign and zeros",
+        "caption": "Read direction, sign and zeros",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19066647/preview-06.webp",
+        "alt": "HSF.IF.B.4 resource preview: Compare equal distances from the center",
+        "caption": "Compare equal distances from the center",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 6
+      }
+    ]
+  },
+  {
+    "id": "tpt-19066694",
+    "title": "9th Grade Key Features of Functions Bundle | Slides & Worksheets | HSF-IF.B.4",
+    "url": "/products/9th-grade-key-features-of-functions-bundle-hsf-if-b-4-19066694/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Key-Features-of-Functions-Bundle-Slides-Worksheets-HSF-IFB4-19066694",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Key-Features-of-Functions-Bundle-Slides-Worksheets-HSF-IF-B-4-19066694-1798749755/original-19066694-1.jpg",
+    "year": 9,
+    "yearLabel": "Grade 9",
+    "subject": "maths",
+    "subjectLabel": "Math",
+    "market": "us",
+    "usGrade": "9",
+    "curriculumCodes": [
+      "HSF.IF.B.4"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Interpret key features from graphs and tables with 90 teaching slides and 146 printable worksheet pages.",
+    "seoTitle": "Grade 9 Key Features of Functions Bundle | HSF.IF.B.4 | SkillrHub",
+    "metaDescription": "Interpret key features from graphs and tables with 90 teaching slides and 146 printable worksheet pages.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "features",
+      "functions",
+      "hsf",
+      "key"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 90,
+      "pages": 146
+    },
+    "packCount": 2,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "bundlePreviewComponent": {
+      "bundleProductId": "19066694",
+      "productId": "19066647",
+      "title": "9th Grade Key Features of Functions Slides | Graphs & Tables | HSF-IF.B.4",
+      "listingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Key-Features-of-Functions-Bundle-Slides-Worksheets-HSF-IFB4-19066694",
+      "componentListingUrl": "https://www.teacherspayteachers.com/Product/9th-Grade-Key-Features-of-Functions-Slides-Graphs-Tables-HSF-IFB4-19066647",
+      "nativePreviewRoute": "/Preview/9th-Grade-Key-Features-of-Functions-Slides-Graphs-Tables-HSF-IF-B-4-19066647",
+      "membershipSource": "native-tpt-public-main-preview-product",
+      "sourceSha256": "5ab05a9a631a13825c40f069e476a1a95e053552379e4dc29a8e1d99b822f336",
+      "verifiedAt": "2027-01-01"
+    },
+    "previewSource": {
+      "fileName": "demo9thGradeKeyFeaturesofFunctionsSlidesGraphsTablesHSFIFB419066647.pdf",
+      "sha256": "5ab05a9a631a13825c40f069e476a1a95e053552379e4dc29a8e1d99b822f336",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 10,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 90
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19066647/preview-02.webp",
+        "alt": "Included resource: HSF.IF.B.4 resource preview: Read intercepts from axes",
+        "caption": "Included resource: Read intercepts from axes",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19066647/preview-03.webp",
+        "alt": "Included resource: HSF.IF.B.4 resource preview: Read direction, sign and zeros",
+        "caption": "Included resource: Read direction, sign and zeros",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19066647/preview-06.webp",
+        "alt": "Included resource: HSF.IF.B.4 resource preview: Compare equal distances from the center",
+        "caption": "Included resource: Compare equal distances from the center",
+        "width": 1200,
+        "height": 823,
+        "sourcePage": 6
+      }
+    ]
+  },
+  {
+    "id": "tpt-19065944",
+    "title": "2nd Grade Earth Changes Slides | Fast and Slow | NGSS 2-ESS1-1",
+    "url": "/products/2nd-grade-earth-changes-slides-2-ess1-1-19065944/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Earth-Changes-Slides-Fast-and-Slow-NGSS-2-ESS1-1-19065944",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Earth-Changes-Slides-Fast-and-Slow-NGSS-2-ESS1-1-19065944-1798745447/original-19065944-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-ESS1-1"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Use 96 slides to compare fast and slow Earth changes, interpret time clues, model observations and evaluate evidence.",
+    "seoTitle": "Grade 2 Fast and Slow Earth Changes Slides | 2-ESS1-1 | SkillrHub",
+    "metaDescription": "Use 96 slides to compare fast and slow Earth changes, interpret time clues, model observations and evaluate evidence.",
+    "resourceType": "teaching-slides",
+    "isBundle": false,
+    "hasSlides": true,
+    "hasPrintables": false,
+    "format": "Teaching slides",
+    "topics": [
+      "and",
+      "changes",
+      "earth",
+      "ess",
+      "fast",
+      "slow"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 96,
+      "fileFormat": "PPTX"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo2ndGradeEarthChangesSlidesFastandSlowNGSS2ESS1119065944.pdf",
+      "sha256": "ed0aea04b4917c982ec69bd8845b44dbbb2a4b449d82952a3d96a22207b9c946",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 9,
+      "reviewedAt": "2027-01-01",
+      "resourceSlideCount": 96
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19065944/preview-02.webp",
+        "alt": "2-ESS1-1 resource preview: Model an observation",
+        "caption": "Model an observation",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19065944/preview-03.webp",
+        "alt": "2-ESS1-1 resource preview: Work through a slow change",
+        "caption": "Work through a slow change",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19065944/preview-06.webp",
+        "alt": "2-ESS1-1 resource preview: Repair a misconception",
+        "caption": "Repair a misconception",
+        "width": 1200,
+        "height": 825,
+        "sourcePage": 6
+      }
+    ]
+  },
+  {
+    "id": "tpt-19066164",
+    "title": "2nd Grade Fast and Slow Earth Changes Worksheets | NGSS 2-ESS1-1",
+    "url": "/products/2nd-grade-fast-and-slow-earth-changes-worksheets-2-ess1-1-19066164/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Fast-and-Slow-Earth-Changes-Worksheets-NGSS-2-ESS1-1-19066164",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Fast-and-Slow-Earth-Changes-Worksheets-NGSS-2-ESS1-1-19066164-1798746429/original-19066164-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-ESS1-1"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Compare changes to Earth using 41 printable worksheet pages, illustrated teaching models, daily practice and evidence investigations.",
+    "seoTitle": "Grade 2 Fast and Slow Earth Changes Worksheets | 2-ESS1-1 | SkillrHub",
+    "metaDescription": "Compare changes to Earth using 41 printable worksheet pages, illustrated teaching models, daily practice and evidence investigations.",
+    "resourceType": "worksheet",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable worksheets",
+    "topics": [
+      "and",
+      "changes",
+      "earth",
+      "ess",
+      "fast",
+      "slow"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "pages": 41,
+      "fileFormat": "PDF"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo2ndGradeFastandSlowEarthChangesWorksheetsNGSS2ESS1119066164.pdf",
+      "sha256": "7ff2de7f45f9d5a536c802d469049fe20fe5a8db61d29a58dd7053307825fe63",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 12,
+      "reviewedAt": "2027-01-01",
+      "resourcePageCount": 41
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19066164/preview-05.webp",
+        "alt": "2-ESS1-1 resource preview: Illustrated teaching model",
+        "caption": "Illustrated teaching model",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5
+      },
+      {
+        "src": "/assets/product-previews/19066164/preview-07.webp",
+        "alt": "2-ESS1-1 resource preview: Match the same place",
+        "caption": "Match the same place",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 7
+      },
+      {
+        "src": "/assets/product-previews/19066164/preview-09.webp",
+        "alt": "2-ESS1-1 resource preview: Drawing and reasoning",
+        "caption": "Drawing and reasoning",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 9
+      }
+    ]
+  },
+  {
+    "id": "tpt-19066213",
+    "title": "2nd Grade Fast & Slow Earth Changes Bundle | Slides & Worksheets | 2-ESS1-1",
+    "url": "/products/2nd-grade-fast-slow-earth-changes-bundle-2-ess1-1-19066213/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Fast-Slow-Earth-Changes-Bundle-Slides-Worksheets-2-ESS1-1-19066213",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Fast-Slow-Earth-Changes-Bundle-Slides-Worksheets-2-ESS1-1-19066213-1798746703/original-19066213-1.jpg",
+    "year": 2,
+    "yearLabel": "Grade 2",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "2",
+    "curriculumCodes": [
+      "2-ESS1-1"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach Earth changes, time clues and evidence with 96 teaching slides and 41 printable worksheet pages.",
+    "seoTitle": "Grade 2 Fast and Slow Earth Changes Bundle | 2-ESS1-1 | SkillrHub",
+    "metaDescription": "Teach Earth changes, time clues and evidence with 96 teaching slides and 41 printable worksheet pages.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "and",
+      "changes",
+      "earth",
+      "ess",
+      "fast",
+      "slow"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 96,
+      "pages": 41
+    },
+    "packCount": 2,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demo2ndGradeFastSlowEarthChangesBundleSlidesWorksheets2ESS1119066213.pdf",
+      "sha256": "dec1f8a7f558f0a98f9e67253274fd0ee8e138463280f396f2df5977fa0c1dca",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 7,
+      "reviewedAt": "2027-01-01",
+      "resourceCombinedPageCount": 137
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19066213/preview-02.webp",
+        "alt": "2-ESS1-1 resource preview: Model an observation",
+        "caption": "Model an observation",
+        "width": 1200,
+        "height": 975,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19066213/preview-03.webp",
+        "alt": "2-ESS1-1 resource preview: Work through a slow change",
+        "caption": "Work through a slow change",
+        "width": 1200,
+        "height": 975,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19066213/preview-05.webp",
+        "alt": "2-ESS1-1 resource preview: Daily worksheet practice",
+        "caption": "Daily worksheet practice",
+        "width": 1200,
+        "height": 975,
+        "sourcePage": 5
+      }
+    ]
+  },
+  {
+    "id": "tpt-19066413",
+    "title": "Kindergarten Science Term 1 Bundle | Pushes, Pulls & Motion | NGSS",
+    "url": "/products/kindergarten-science-term-1-bundle-19066413/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Science-Term-1-Bundle-Pushes-Pulls-Motion-NGSS-19066413",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Science-Term-1-Bundle-Pushes-Pulls-Motion-NGSS-19066413-1798747719/original-19066413-1.jpg",
+    "year": 0,
+    "yearLabel": "Kindergarten",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "K",
+    "curriculumCodes": [
+      "K-PS2-1",
+      "K-PS2-2"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach pushes, pulls and motion with two teaching decks (56 slides) and two printable packs (30 pages).",
+    "seoTitle": "Kindergarten Science Term 1 Bundle | SkillrHub",
+    "metaDescription": "Teach pushes, pulls and motion with two teaching decks (56 slides) and two printable packs (30 pages).",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "kindergarten",
+      "science",
+      "term"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 56,
+      "pages": 30
+    },
+    "packCount": 4,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demoKindergartenScienceTerm1BundlePushesPullsMotionNGSS19066413.pdf",
+      "sha256": "c507b45fc9a68b61fbe75782f2bb193cf311eef96dadf4451c71d308a6acfa68",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 3,
+      "reviewedAt": "2027-01-01",
+      "resourceCombinedPageCount": 86
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19066413/preview-01.webp",
+        "alt": "K-PS2-1 resource preview: Term 1 teaching and worksheet overview",
+        "caption": "Term 1 teaching and worksheet overview",
+        "width": 1200,
+        "height": 834,
+        "sourcePage": 1
+      },
+      {
+        "src": "/assets/product-previews/19066413/preview-02.webp",
+        "alt": "K-PS2-1 resource preview: Investigate push and pull effects",
+        "caption": "Investigate push and pull effects",
+        "width": 1200,
+        "height": 834,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19066413/preview-03.webp",
+        "alt": "K-PS2-1 resource preview: Compare design changes in motion",
+        "caption": "Compare design changes in motion",
+        "width": 1200,
+        "height": 834,
+        "sourcePage": 3
+      }
+    ]
+  },
+  {
+    "id": "tpt-19066436",
+    "title": "Kindergarten Science Term 2 Bundle | Sunlight, Shade & Weather | NGSS",
+    "url": "/products/kindergarten-science-term-2-bundle-19066436/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Science-Term-2-Bundle-Sunlight-Shade-Weather-NGSS-19066436",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Science-Term-2-Bundle-Sunlight-Shade-Weather-NGSS-19066436-1798747868/original-19066436-1.jpg",
+    "year": 0,
+    "yearLabel": "Kindergarten",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "K",
+    "curriculumCodes": [
+      "K-PS3-1",
+      "K-PS3-2",
+      "K-ESS2-1",
+      "K-ESS3-2"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach sunlight, shade, local weather patterns and weather safety with 154 teaching slides and 67 printable pages.",
+    "seoTitle": "Kindergarten Science Term 2 Bundle | SkillrHub",
+    "metaDescription": "Teach sunlight, shade, local weather patterns and weather safety with 154 teaching slides and 67 printable pages.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "kindergarten",
+      "science",
+      "term"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 154,
+      "pages": 67
+    },
+    "packCount": 8,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demoKindergartenScienceTerm2BundleSunlightShadeWeatherNGSS19066436.pdf",
+      "sha256": "924e3b8b9b488247dea07b096bc6a45d8c168713fb0fbf6f153a6dfe0b5089c5",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 5,
+      "reviewedAt": "2027-01-01",
+      "resourceCombinedPageCount": 221
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19066436/preview-02.webp",
+        "alt": "K-PS3-1 resource preview: Observe sunlight and warmth",
+        "caption": "Observe sunlight and warmth",
+        "width": 1200,
+        "height": 834,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19066436/preview-03.webp",
+        "alt": "K-PS3-1 resource preview: Build and test shade",
+        "caption": "Build and test shade",
+        "width": 1200,
+        "height": 834,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19066436/preview-04.webp",
+        "alt": "K-PS3-1 resource preview: Record local weather patterns",
+        "caption": "Record local weather patterns",
+        "width": 1200,
+        "height": 834,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/19066436/preview-05.webp",
+        "alt": "K-PS3-1 resource preview: Forecasts and weather safety",
+        "caption": "Forecasts and weather safety",
+        "width": 1200,
+        "height": 834,
+        "sourcePage": 5
+      }
+    ]
+  },
+  {
+    "id": "tpt-19066457",
+    "title": "Kindergarten Science Term 3 Bundle | Living Things & Our Environment | NGSS",
+    "url": "/products/kindergarten-science-term-3-bundle-19066457/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Science-Term-3-Bundle-Living-Things-Our-Environment-NGSS-19066457",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Science-Term-3-Bundle-Living-Things-Our-Environment-NGSS-19066457-1798747959/original-19066457-1.jpg",
+    "year": 0,
+    "yearLabel": "Kindergarten",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "K",
+    "curriculumCodes": [
+      "K-LS1-1",
+      "K-ESS2-2",
+      "K-ESS3-1",
+      "K-ESS3-3"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Explore living things, habitats and caring for the environment with 121 teaching slides and 60 printable pages.",
+    "seoTitle": "Kindergarten Science Term 3 Bundle | SkillrHub",
+    "metaDescription": "Explore living things, habitats and caring for the environment with 121 teaching slides and 60 printable pages.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "kindergarten",
+      "science",
+      "term"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 121,
+      "pages": 60
+    },
+    "packCount": 8,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demoKindergartenScienceTerm3BundleLivingThingsOurEnvironmentNGSS19066457.pdf",
+      "sha256": "88b15980420c424df970121afa30235523443ee1fea4406a36732a9582102145",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 5,
+      "reviewedAt": "2027-01-01",
+      "resourceCombinedPageCount": 181
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19066457/preview-02.webp",
+        "alt": "K-LS1-1 resource preview: Observe what living things need",
+        "caption": "Observe what living things need",
+        "width": 1200,
+        "height": 834,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19066457/preview-03.webp",
+        "alt": "K-LS1-1 resource preview: How living things change places",
+        "caption": "How living things change places",
+        "width": 1200,
+        "height": 834,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19066457/preview-04.webp",
+        "alt": "K-LS1-1 resource preview: Model needs and habitats",
+        "caption": "Model needs and habitats",
+        "width": 1200,
+        "height": 834,
+        "sourcePage": 4
+      },
+      {
+        "src": "/assets/product-previews/19066457/preview-05.webp",
+        "alt": "K-LS1-1 resource preview: Communicate ways to help places",
+        "caption": "Communicate ways to help places",
+        "width": 1200,
+        "height": 834,
+        "sourcePage": 5
+      }
+    ]
+  },
+  {
+    "id": "tpt-19066467",
+    "title": "Kindergarten Science Term 4 Bundle | Engineering Design | NGSS",
+    "url": "/products/kindergarten-science-term-4-bundle-19066467/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Science-Term-4-Bundle-Engineering-Design-NGSS-19066467",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Science-Term-4-Bundle-Engineering-Design-NGSS-19066467-1798748028/original-19066467-1.jpg",
+    "year": 0,
+    "yearLabel": "Kindergarten",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "K",
+    "curriculumCodes": [
+      "K-2-ETS1-1",
+      "K-2-ETS1-2",
+      "K-2-ETS1-3"
+    ],
+    "available": true,
+    "free": false,
+    "description": "Teach engineering design: define a problem, sketch a solution and compare tests with 181 teaching slides and 51 printable pages.",
+    "seoTitle": "Kindergarten Science Term 4 Bundle | SkillrHub",
+    "metaDescription": "Teach engineering design: define a problem, sketch a solution and compare tests with 181 teaching slides and 51 printable pages.",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": true,
+    "hasPrintables": true,
+    "format": "Teaching slides and printable worksheets",
+    "topics": [
+      "kindergarten",
+      "science",
+      "term"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "slides": 181,
+      "pages": 51
+    },
+    "packCount": 6,
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "demoKindergartenScienceTerm4BundleEngineeringDesignNGSS19066467.pdf",
+      "sha256": "b02612d4d30bed5b970d75bc8ac3b2a26993a3e80cb222b5441a1b4db837a46b",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 4,
+      "reviewedAt": "2027-01-01",
+      "resourceCombinedPageCount": 232
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19066467/preview-02.webp",
+        "alt": "K-2-ETS1-1 resource preview: Find and define the problem",
+        "caption": "Find and define the problem",
+        "width": 1200,
+        "height": 834,
+        "sourcePage": 2
+      },
+      {
+        "src": "/assets/product-previews/19066467/preview-03.webp",
+        "alt": "K-2-ETS1-1 resource preview: Sketch or model a solution",
+        "caption": "Sketch or model a solution",
+        "width": 1200,
+        "height": 834,
+        "sourcePage": 3
+      },
+      {
+        "src": "/assets/product-previews/19066467/preview-04.webp",
+        "alt": "K-2-ETS1-1 resource preview: Test and compare two designs",
+        "caption": "Test and compare two designs",
+        "width": 1200,
+        "height": 834,
+        "sourcePage": 4
+      }
+    ]
+  },
+  {
+    "id": "tpt-19066490",
+    "title": "FREE Kindergarten Pushes & Pulls Science Mini-Lesson | NGSS K-PS2-1",
+    "url": "/products/free-kindergarten-pushes-pulls-science-mini-lesson-k-ps2-1-19066490/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/FREE-Kindergarten-Pushes-Pulls-Science-Mini-Lesson-NGSS-K-PS2-1-19066490",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Kindergarten-Pushes-Pulls-Science-Mini-Lesson-NGSS-K-PS2-1-19066490-1798748127/original-19066490-1.jpg",
+    "year": 0,
+    "yearLabel": "Kindergarten",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "K",
+    "curriculumCodes": [
+      "K-PS2-1"
+    ],
+    "available": true,
+    "free": true,
+    "description": "Try four free printable pages: a short teaching model, push and pull observations, four questions and answer guidance.",
+    "seoTitle": "FREE Kindergarten Pushes and Pulls Mini-Lesson | K-PS2-1 | SkillrHub",
+    "metaDescription": "Try four free printable pages: a short teaching model, push and pull observations, four questions and answer guidance.",
+    "resourceType": "worksheet",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable worksheets",
+    "topics": [
+      "and",
+      "free",
+      "kindergarten",
+      "lesson",
+      "mini",
+      "pulls",
+      "pushes"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "pages": 4,
+      "fileFormat": "PDF"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "SkillrHub_Free_KPS21_Pushes_and_Pulls_Mini_Lesson.pdf",
+      "sha256": "05f2b2b3d153e70deb0146709b018af49108a121eece5a0444c932d062238218",
+      "sourceType": "seller-authorized-free-resource-excerpt",
+      "sourceOrigin": "seller-authorized-upload-original",
+      "sourcePageCount": 4,
+      "resourcePageCount": 4,
+      "nativeFileByteCount": 1383366,
+      "nativeListingCoverSha256": "292db76c022e3dfdadf9ae7ce59f1ba162d9dd6497792c3b5ceed3628fe6722c",
+      "nativeListingEvidence": "active-free-pdf-matching-title-code-page-count-and-byte-count",
+      "nativeFileName": "FREEKindergartenPushesPullsScienceMiniLessonNGSSKPS21.pdf",
+      "nativeProductId": "19066490",
+      "nativeListingTitle": "FREE Kindergarten Pushes & Pulls Science Mini-Lesson | NGSS K-PS2-1",
+      "reviewedAt": "2027-01-01"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19066490/preview-02.webp",
+        "alt": "K-PS2-1 resource preview: Compare push strength and direction — selected free-resource excerpt.",
+        "caption": "Compare push strength and direction — selected free-resource excerpt.",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      }
+    ],
+    "relatedPaidBundleUrl": "/products/kindergarten-science-term-1-bundle-19066413/"
+  },
+  {
+    "id": "tpt-19066380",
+    "title": "FREE 1st Grade Sound & Vibrations Science Mini-Lesson | NGSS 1-PS4-1",
+    "url": "/products/free-1st-grade-sound-vibrations-science-mini-lesson-1-ps4-1-19066380/",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/FREE-1st-Grade-Sound-Vibrations-Science-Mini-Lesson-NGSS-1-PS4-1-19066380",
+    "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-1st-Grade-Sound-Vibrations-Science-Mini-Lesson-NGSS-1-PS4-1-19066380-1798747545/original-19066380-1.jpg",
+    "year": 1,
+    "yearLabel": "Grade 1",
+    "subject": "science",
+    "subjectLabel": "Science",
+    "market": "us",
+    "usGrade": "1",
+    "curriculumCodes": [
+      "1-PS4-1"
+    ],
+    "available": true,
+    "free": true,
+    "description": "Try four free printable pages with a sound and vibrations teaching model, four questions and answer guidance.",
+    "seoTitle": "FREE Grade 1 Sound and Vibrations Mini-Lesson | 1-PS4-1 | SkillrHub",
+    "metaDescription": "Try four free printable pages with a sound and vibrations teaching model, four questions and answer guidance.",
+    "resourceType": "worksheet",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable worksheets",
+    "topics": [
+      "and",
+      "free",
+      "lesson",
+      "mini",
+      "sound",
+      "vibrations"
+    ],
+    "listingConfirmedAt": "2027-01-01",
+    "tptObservedAt": "2027-01-01",
+    "verifiedListingFacts": {
+      "pages": 4,
+      "fileFormat": "PDF"
+    },
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "previewSource": {
+      "fileName": "SkillrHub_Free_1PS41_Sound_and_Vibrations_Mini_Lesson.pdf",
+      "sha256": "77eb6f116925239b41ff8d8577e5f5a9f9ee5b0d7e3131c137bdeb720cc878b2",
+      "sourceType": "seller-authorized-free-resource-excerpt",
+      "sourceOrigin": "seller-authorized-upload-original",
+      "sourcePageCount": 4,
+      "resourcePageCount": 4,
+      "nativeFileByteCount": 846148,
+      "nativeListingCoverSha256": "4bf255aa0ef8c0c88a9b7286ced8098666a7d3ddc6dc2b119bc5a2255501a948",
+      "nativeListingEvidence": "active-free-pdf-matching-title-code-page-count-and-byte-count",
+      "nativeFileName": "FREE1stGradeSoundVibrationsScienceMiniLessonNGSS1PS41.pdf",
+      "nativeProductId": "19066380",
+      "nativeListingTitle": "FREE 1st Grade Sound & Vibrations Science Mini-Lesson | NGSS 1-PS4-1",
+      "reviewedAt": "2027-01-01"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19066380/preview-02.webp",
+        "alt": "1-PS4-1 resource preview: Observe how a moving strip makes sound — selected free-resource excerpt.",
+        "caption": "Observe how a moving strip makes sound — selected free-resource excerpt.",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 2
+      }
+    ],
+    "relatedPaidBundleUrl": "/products/tpt-18869837/"
   }
 ]

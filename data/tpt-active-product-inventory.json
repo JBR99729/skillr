@@ -1,7 +1,7 @@
 {
-  "auditedAt": "2026-12-31",
+  "auditedAt": "2027-01-01",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1727,
+  "activeProductCount": 1740,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
@@ -13824,6 +13824,110 @@
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Habitats-Biodiversity-Bundle-Slides-Worksheets-2-LS4-1-19053743-1798680242/original-19053743-1.jpg",
       "free": false,
       "observedAt": "2026-12-31"
+    },
+    {
+      "productId": "19065599",
+      "title": "9th Grade Sequences as Functions Teaching Slides | Recursive Rules | HSF-IF.A.3",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Sequences-as-Functions-Teaching-Slides-Recursive-Rules-HSF-IFA3-19065599",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Sequences-as-Functions-Teaching-Slides-Recursive-Rules-HSF-IF-A-3-19065599-1798743488/original-19065599-1.jpg",
+      "free": false,
+      "observedAt": "2027-01-01"
+    },
+    {
+      "productId": "19065698",
+      "title": "9th Grade Sequences as Functions Bundle | Slides & Worksheets | HSF-IF.A.3",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Sequences-as-Functions-Bundle-Slides-Worksheets-HSF-IFA3-19065698",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Sequences-as-Functions-Bundle-Slides-Worksheets-HSF-IF-A-3-19065698-1798744014/original-19065698-1.jpg",
+      "free": false,
+      "observedAt": "2027-01-01"
+    },
+    {
+      "productId": "19066647",
+      "title": "9th Grade Key Features of Functions Slides | Graphs & Tables | HSF-IF.B.4",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Key-Features-of-Functions-Slides-Graphs-Tables-HSF-IFB4-19066647",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Key-Features-of-Functions-Slides-Graphs-Tables-HSF-IF-B-4-19066647-1798749369/original-19066647-1.jpg",
+      "free": false,
+      "observedAt": "2027-01-01"
+    },
+    {
+      "productId": "19066694",
+      "title": "9th Grade Key Features of Functions Bundle | Slides & Worksheets | HSF-IF.B.4",
+      "url": "https://www.teacherspayteachers.com/Product/9th-Grade-Key-Features-of-Functions-Bundle-Slides-Worksheets-HSF-IFB4-19066694",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/9th-Grade-Key-Features-of-Functions-Bundle-Slides-Worksheets-HSF-IF-B-4-19066694-1798749755/original-19066694-1.jpg",
+      "free": false,
+      "observedAt": "2027-01-01"
+    },
+    {
+      "productId": "19065944",
+      "title": "2nd Grade Earth Changes Slides | Fast and Slow | NGSS 2-ESS1-1",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Earth-Changes-Slides-Fast-and-Slow-NGSS-2-ESS1-1-19065944",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Earth-Changes-Slides-Fast-and-Slow-NGSS-2-ESS1-1-19065944-1798745447/original-19065944-1.jpg",
+      "free": false,
+      "observedAt": "2027-01-01"
+    },
+    {
+      "productId": "19066164",
+      "title": "2nd Grade Fast and Slow Earth Changes Worksheets | NGSS 2-ESS1-1",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Fast-and-Slow-Earth-Changes-Worksheets-NGSS-2-ESS1-1-19066164",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Fast-and-Slow-Earth-Changes-Worksheets-NGSS-2-ESS1-1-19066164-1798746429/original-19066164-1.jpg",
+      "free": false,
+      "observedAt": "2027-01-01"
+    },
+    {
+      "productId": "19066213",
+      "title": "2nd Grade Fast & Slow Earth Changes Bundle | Slides & Worksheets | 2-ESS1-1",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Fast-Slow-Earth-Changes-Bundle-Slides-Worksheets-2-ESS1-1-19066213",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/2nd-Grade-Fast-Slow-Earth-Changes-Bundle-Slides-Worksheets-2-ESS1-1-19066213-1798746703/original-19066213-1.jpg",
+      "free": false,
+      "observedAt": "2027-01-01"
+    },
+    {
+      "productId": "19066413",
+      "title": "Kindergarten Science Term 1 Bundle | Pushes, Pulls & Motion | NGSS",
+      "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Science-Term-1-Bundle-Pushes-Pulls-Motion-NGSS-19066413",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Science-Term-1-Bundle-Pushes-Pulls-Motion-NGSS-19066413-1798747719/original-19066413-1.jpg",
+      "free": false,
+      "observedAt": "2027-01-01"
+    },
+    {
+      "productId": "19066436",
+      "title": "Kindergarten Science Term 2 Bundle | Sunlight, Shade & Weather | NGSS",
+      "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Science-Term-2-Bundle-Sunlight-Shade-Weather-NGSS-19066436",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Science-Term-2-Bundle-Sunlight-Shade-Weather-NGSS-19066436-1798747868/original-19066436-1.jpg",
+      "free": false,
+      "observedAt": "2027-01-01"
+    },
+    {
+      "productId": "19066457",
+      "title": "Kindergarten Science Term 3 Bundle | Living Things & Our Environment | NGSS",
+      "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Science-Term-3-Bundle-Living-Things-Our-Environment-NGSS-19066457",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Science-Term-3-Bundle-Living-Things-Our-Environment-NGSS-19066457-1798747959/original-19066457-1.jpg",
+      "free": false,
+      "observedAt": "2027-01-01"
+    },
+    {
+      "productId": "19066467",
+      "title": "Kindergarten Science Term 4 Bundle | Engineering Design | NGSS",
+      "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Science-Term-4-Bundle-Engineering-Design-NGSS-19066467",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Science-Term-4-Bundle-Engineering-Design-NGSS-19066467-1798748028/original-19066467-1.jpg",
+      "free": false,
+      "observedAt": "2027-01-01"
+    },
+    {
+      "productId": "19066490",
+      "title": "FREE Kindergarten Pushes & Pulls Science Mini-Lesson | NGSS K-PS2-1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Kindergarten-Pushes-Pulls-Science-Mini-Lesson-NGSS-K-PS2-1-19066490",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Kindergarten-Pushes-Pulls-Science-Mini-Lesson-NGSS-K-PS2-1-19066490-1798748127/original-19066490-1.jpg",
+      "free": true,
+      "observedAt": "2027-01-01"
+    },
+    {
+      "productId": "19066380",
+      "title": "FREE 1st Grade Sound & Vibrations Science Mini-Lesson | NGSS 1-PS4-1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-1st-Grade-Sound-Vibrations-Science-Mini-Lesson-NGSS-1-PS4-1-19066380",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-1st-Grade-Sound-Vibrations-Science-Mini-Lesson-NGSS-1-PS4-1-19066380-1798747545/original-19066380-1.jpg",
+      "free": true,
+      "observedAt": "2027-01-01"
     }
   ],
   "duplicateListings": {
