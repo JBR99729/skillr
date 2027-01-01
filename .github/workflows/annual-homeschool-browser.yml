@@ -1,0 +1,55 @@
+name: Annual homeschool journey
+on:
+  pull_request:
+    paths:
+      - index.html
+      - homeschool-maths/**
+      - blogs/full-year-homeschool-math-workbook.html
+      - assets/annual-math/**
+      - data/annual-homeschool-math.json
+      - scripts/build_annual_homeschool_math.py
+      - .github/workflows/annual-homeschool-browser.yml
+permissions:
+  contents: read
+jobs:
+  journey:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build_annual_homeschool_math.py --check
+      - run: npm install --no-save --package-lock=false playwright && npx playwright install --with-deps chromium
+      - name: Follow the public journey at phone, tablet and desktop widths
+        run: |
+          python3 -m http.server 8080 >/tmp/annual-http.log 2>&1 &
+          node - <<'JS'
+          const {chromium}=require('playwright');
+          const assert=require('node:assert/strict');
+          const books=require('./data/annual-homeschool-math.json');
+          (async()=>{
+            const browser=await chromium.launch();
+            try {
+              for (const width of [375,768,1440]) {
+                const page=await browser.newPage({viewport:{width,height:900},javaScriptEnabled:false});
+                const site='http://127.0.0.1:8080';
+                let result=await page.goto(site);
+                assert.equal(result.status(),200);
+                await page.getByRole('link',{name:'View full-year homeschool Maths workbooks'}).click();
+                assert.equal(page.url(),site+'/homeschool-maths/');
+                assert.equal(await page.locator('main article').count(),books.length);
+                for (const book of books) assert.equal(await page.locator('main a[href="'+book.tpt+'"]').count(),1);
+                assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+                await page.getByRole('link',{name:'See real pages and how to teach from them'}).click();
+                assert.equal(page.url(),site+'/blogs/full-year-homeschool-math-workbook.html');
+                assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+                for (const img of await page.locator('main img').all()) {
+                  await img.scrollIntoViewIfNeeded();
+                  await img.evaluate(el=>el.decode());
+                  assert.ok((await img.getAttribute('alt')).length>12);
+                }
+                await page.getByRole('link',{name:'Choose the US annual Maths workbook for your grade'}).click();
+                assert.equal(page.url(),site+'/homeschool-maths/');
+                await page.close();
+              }
+            } finally {await browser.close();}
+          })().catch(error=>{console.error(error);process.exitCode=1;});
+          JS
