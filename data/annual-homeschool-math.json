@@ -43,5 +43,14 @@
     "standards": 28,
     "sku": "19080873",
     "tpt": "https://www.teacherspayteachers.com/Product/4th-Grade-Math-Homeschool-Curriculum-Full-Year-Workbook-Common-Core-19080873"
+  },
+  {
+    "name": "Grade 5",
+    "slug": "grade-5",
+    "pages": 1811,
+    "days": 180,
+    "standards": 26,
+    "sku": "19081646",
+    "tpt": "https://www.teacherspayteachers.com/Product/5th-Grade-Math-Homeschool-Curriculum-Full-Year-Workbook-Common-Core-19081646"
   }
 ]
