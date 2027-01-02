@@ -11,5 +11,18 @@
     "engineeringExpectations": 3,
     "sku": "19082075",
     "tpt": "https://www.teacherspayteachers.com/Product/Kindergarten-Science-Homeschool-Curriculum-Full-Year-Workbook-NGSS-19082075"
+  },
+  {
+    "name": "Grade 1",
+    "slug": "grade-1",
+    "pages": 154,
+    "weeks": 36,
+    "investigations": 36,
+    "workedModels": 30,
+    "practicePages": 36,
+    "scienceExpectations": 9,
+    "engineeringExpectations": 3,
+    "sku": "19082352",
+    "tpt": "https://www.teacherspayteachers.com/Product/1st-Grade-Science-Homeschool-Curriculum-Full-Year-Workbook-NGSS-19082352"
   }
 ]
