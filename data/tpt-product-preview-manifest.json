@@ -73270,6 +73270,564 @@
         "sourceSha256": "b47dc802acc053db7539a393c4e06c6a670d063bc6e05c40dbb3331255b21525",
         "verifiedAt": "2027-01-01"
       }
+    },
+    {
+      "productId": "19080035",
+      "code": "1.NBT.A.1",
+      "format": "workbook",
+      "scope": "full-year",
+      "source": {
+        "fileName": "SkillrHub_US_Grade1_Homeschool_Math_Preview.pdf",
+        "sha256": "7e357bb0c1f695203dd03c98b1c31311a94134c528e931eaeaad0641e1035022",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 23,
+        "resourcePageCount": 821,
+        "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+        "reviewedAt": "2027-01-02",
+        "nativeProductId": "19080035",
+        "nativeListingTitle": "1st Grade Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+        "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19080035/preview-03.webp",
+          "alt": "Grade 1 Math annual workbook preview: Parent guide and year at a glance",
+          "caption": "Parent guide and year at a glance",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19080035/preview-07.webp",
+          "alt": "Grade 1 Math annual workbook preview: Worked model: count on by ones",
+          "caption": "Worked model: count on by ones",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/19080035/preview-08.webp",
+          "alt": "Grade 1 Math annual workbook preview: Learner practice: count on by ones",
+          "caption": "Learner practice: count on by ones",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/19080035/preview-10.webp",
+          "alt": "Grade 1 Math annual workbook preview: Worked model: joining stories",
+          "caption": "Worked model: joining stories",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 10
+        },
+        {
+          "src": "/assets/product-previews/19080035/preview-11.webp",
+          "alt": "Grade 1 Math annual workbook preview: Learner practice: joining stories",
+          "caption": "Learner practice: joining stories",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/1st-grade-math-homeschool-curriculum-19080035/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19080311",
+      "code": "2.NBT.B.7",
+      "format": "workbook",
+      "scope": "full-year",
+      "source": {
+        "fileName": "SkillrHub_US_Grade2_Homeschool_Math_Preview.pdf",
+        "sha256": "48618cbef60240f3e38787071e4312d16f02687bf98e3c9afe1ad556d721baeb",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 27,
+        "resourcePageCount": 1353,
+        "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+        "reviewedAt": "2027-01-02",
+        "nativeProductId": "19080311",
+        "nativeListingTitle": "2nd Grade Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+        "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19080311/preview-03.webp",
+          "alt": "Grade 2 Math annual workbook preview: Parent guide and year at a glance",
+          "caption": "Parent guide and year at a glance",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19080311/preview-13.webp",
+          "alt": "Grade 2 Math annual workbook preview: Worked model: add each place",
+          "caption": "Worked model: add each place",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 13
+        },
+        {
+          "src": "/assets/product-previews/19080311/preview-14.webp",
+          "alt": "Grade 2 Math annual workbook preview: Learner practice: add each place",
+          "caption": "Learner practice: add each place",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 14
+        },
+        {
+          "src": "/assets/product-previews/19080311/preview-19.webp",
+          "alt": "Grade 2 Math annual workbook preview: Worked model: read analogue clocks",
+          "caption": "Worked model: read analogue clocks",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 19
+        },
+        {
+          "src": "/assets/product-previews/19080311/preview-21.webp",
+          "alt": "Grade 2 Math annual workbook preview: Learner practice: read analogue clocks",
+          "caption": "Learner practice: read analogue clocks",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 21
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-math-homeschool-curriculum-19080311/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19080626",
+      "code": "3.OA.A.1",
+      "format": "workbook",
+      "scope": "full-year",
+      "source": {
+        "fileName": "SkillrHub_US_Grade3_Homeschool_Math_Preview.pdf",
+        "sha256": "6fb851cafa4668acfe00c03725ba237483d6d023be5479860e08389479de65c1",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 36,
+        "resourcePageCount": 2382,
+        "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+        "reviewedAt": "2027-01-02",
+        "nativeProductId": "19080626",
+        "nativeListingTitle": "3rd Grade Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+        "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19080626/preview-03.webp",
+          "alt": "Grade 3 Math annual workbook preview: Parent guide and year at a glance",
+          "caption": "Parent guide and year at a glance",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19080626/preview-10.webp",
+          "alt": "Grade 3 Math annual workbook preview: Worked model: read equal groups",
+          "caption": "Worked model: read equal groups",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 10
+        },
+        {
+          "src": "/assets/product-previews/19080626/preview-12.webp",
+          "alt": "Grade 3 Math annual workbook preview: Learner practice: read equal groups",
+          "caption": "Learner practice: read equal groups",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 12
+        },
+        {
+          "src": "/assets/product-previews/19080626/preview-21.webp",
+          "alt": "Grade 3 Math annual workbook preview: Worked model: equivalent fractions",
+          "caption": "Worked model: equivalent fractions",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 21
+        },
+        {
+          "src": "/assets/product-previews/19080626/preview-24.webp",
+          "alt": "Grade 3 Math annual workbook preview: Learner practice: equivalent fractions",
+          "caption": "Learner practice: equivalent fractions",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 24
+        }
+      ],
+      "detailUrl": "/products/3rd-grade-math-homeschool-curriculum-19080626/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19080873",
+      "code": "4.OA.A.1",
+      "format": "workbook",
+      "scope": "full-year",
+      "source": {
+        "fileName": "SkillrHub_US_Grade4_Homeschool_Math_Preview.pdf",
+        "sha256": "10eb7ceb2f1f700638cc6a579f317877041f0f039043fb67881f55c30522fda6",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 31,
+        "resourcePageCount": 2282,
+        "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+        "reviewedAt": "2027-01-02",
+        "nativeProductId": "19080873",
+        "nativeListingTitle": "4th Grade Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+        "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19080873/preview-03.webp",
+          "alt": "Grade 4 Math annual workbook preview: Parent guide and year at a glance",
+          "caption": "Parent guide and year at a glance",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19080873/preview-10.webp",
+          "alt": "Grade 4 Math annual workbook preview: Worked model: read equations as comparisons",
+          "caption": "Worked model: read equations as comparisons",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 10
+        },
+        {
+          "src": "/assets/product-previews/19080873/preview-13.webp",
+          "alt": "Grade 4 Math annual workbook preview: Learner practice: read equations as comparisons",
+          "caption": "Learner practice: read equations as comparisons",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 13
+        },
+        {
+          "src": "/assets/product-previews/19080873/preview-18.webp",
+          "alt": "Grade 4 Math annual workbook preview: Worked model: compose fractional parts",
+          "caption": "Worked model: compose fractional parts",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 18
+        },
+        {
+          "src": "/assets/product-previews/19080873/preview-21.webp",
+          "alt": "Grade 4 Math annual workbook preview: Learner practice: compose fractional parts",
+          "caption": "Learner practice: compose fractional parts",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 21
+        }
+      ],
+      "detailUrl": "/products/4th-grade-math-homeschool-curriculum-19080873/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19081646",
+      "code": "5.OA.A.1",
+      "format": "workbook",
+      "scope": "full-year",
+      "source": {
+        "fileName": "SkillrHub_US_Grade5_Homeschool_Math_Preview.pdf",
+        "sha256": "23f2353081ce991e8e483e62e5e9654ebecc5871ad15558c12322d9acb650308",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 24,
+        "resourcePageCount": 1811,
+        "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+        "reviewedAt": "2027-01-02",
+        "nativeProductId": "19081646",
+        "nativeListingTitle": "5th Grade Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+        "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19081646/preview-03.webp",
+          "alt": "Grade 5 Math annual workbook preview: Parent guide and year at a glance",
+          "caption": "Parent guide and year at a glance",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 3
+        },
+        {
+          "src": "/assets/product-previews/19081646/preview-08.webp",
+          "alt": "Grade 5 Math annual workbook preview: Worked model: evaluate grouped expressions",
+          "caption": "Worked model: evaluate grouped expressions",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/19081646/preview-10.webp",
+          "alt": "Grade 5 Math annual workbook preview: Learner practice: evaluate grouped expressions",
+          "caption": "Learner practice: evaluate grouped expressions",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 10
+        },
+        {
+          "src": "/assets/product-previews/19081646/preview-13.webp",
+          "alt": "Grade 5 Math annual workbook preview: Worked model: use common fraction units",
+          "caption": "Worked model: use common fraction units",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 13
+        },
+        {
+          "src": "/assets/product-previews/19081646/preview-15.webp",
+          "alt": "Grade 5 Math annual workbook preview: Learner practice: use common fraction units",
+          "caption": "Learner practice: use common fraction units",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 15
+        }
+      ],
+      "detailUrl": "/products/5th-grade-math-homeschool-curriculum-19081646/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19082075",
+      "code": "K-PS3-1",
+      "format": "workbook",
+      "scope": "full-year",
+      "source": {
+        "fileName": "SkillrHub_US_Kindergarten_Science_Annual_Preview.pdf",
+        "sha256": "07d0c1bbfd0d11190d7277792ceee01a197c30646d3a0873e14f651cebc4c668",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 10,
+        "resourcePageCount": 149,
+        "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+        "reviewedAt": "2027-01-02",
+        "nativeProductId": "19082075",
+        "nativeListingTitle": "Kindergarten Science Homeschool Curriculum | Full-Year Workbook | NGSS",
+        "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19082075/preview-02.webp",
+          "alt": "Kindergarten Science annual workbook preview: Parent guide: how to teach a week",
+          "caption": "Parent guide: how to teach a week",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19082075/preview-05.webp",
+          "alt": "Kindergarten Science annual workbook preview: Investigation: sunlight and shade",
+          "caption": "Investigation: sunlight and shade",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19082075/preview-06.webp",
+          "alt": "Kindergarten Science annual workbook preview: Dated science record: compare warmth",
+          "caption": "Dated science record: compare warmth",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/19082075/preview-07.webp",
+          "alt": "Kindergarten Science annual workbook preview: Learner practice: read the after marks",
+          "caption": "Learner practice: read the after marks",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/19082075/preview-08.webp",
+          "alt": "Kindergarten Science annual workbook preview: Engineering investigation: compare two holders",
+          "caption": "Engineering investigation: compare two holders",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/kindergarten-science-homeschool-curriculum-19082075/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19082352",
+      "code": "1-PS4-2",
+      "format": "workbook",
+      "scope": "full-year",
+      "source": {
+        "fileName": "SkillrHub_US_Grade1_Science_Annual_Preview.pdf",
+        "sha256": "239ede0ea40e3f457209887f263c73fa295f566ff11ff939f62d3fb608d99ce4",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 11,
+        "resourcePageCount": 154,
+        "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+        "reviewedAt": "2027-01-02",
+        "nativeProductId": "19082352",
+        "nativeListingTitle": "1st Grade Science Homeschool Curriculum | Full-Year Workbook | NGSS",
+        "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19082352/preview-02.webp",
+          "alt": "Grade 1 Science annual workbook preview: Parent guide: how to teach a week",
+          "caption": "Parent guide: how to teach a week",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19082352/preview-05.webp",
+          "alt": "Grade 1 Science annual workbook preview: Investigation: light helps us see",
+          "caption": "Investigation: light helps us see",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19082352/preview-06.webp",
+          "alt": "Grade 1 Science annual workbook preview: Dated science record: light off and on",
+          "caption": "Dated science record: light off and on",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/19082352/preview-07.webp",
+          "alt": "Grade 1 Science annual workbook preview: Learner practice: follow the light switch",
+          "caption": "Learner practice: follow the light switch",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/19082352/preview-08.webp",
+          "alt": "Grade 1 Science annual workbook preview: Investigation: test and improve a cover",
+          "caption": "Investigation: test and improve a cover",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/1st-grade-science-homeschool-curriculum-19082352/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19082509",
+      "code": "2-PS1-1",
+      "format": "workbook",
+      "scope": "full-year",
+      "source": {
+        "fileName": "SkillrHub_US_Grade2_Science_Annual_Preview.pdf",
+        "sha256": "db36cff8e521054763792fcc89348f49232d9fd46b22cf171d73679341e900e7",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 11,
+        "resourcePageCount": 162,
+        "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+        "reviewedAt": "2027-01-02",
+        "nativeProductId": "19082509",
+        "nativeListingTitle": "2nd Grade Science Homeschool Curriculum | Full-Year Workbook | NGSS",
+        "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19082509/preview-02.webp",
+          "alt": "Grade 2 Science annual workbook preview: Parent guide: how to teach a week",
+          "caption": "Parent guide: how to teach a week",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19082509/preview-05.webp",
+          "alt": "Grade 2 Science annual workbook preview: Investigation: sort by flexibility",
+          "caption": "Investigation: sort by flexibility",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 5
+        },
+        {
+          "src": "/assets/product-previews/19082509/preview-06.webp",
+          "alt": "Grade 2 Science annual workbook preview: Dated science record: sort and record properties",
+          "caption": "Dated science record: sort and record properties",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 6
+        },
+        {
+          "src": "/assets/product-previews/19082509/preview-07.webp",
+          "alt": "Grade 2 Science annual workbook preview: Learner practice: sort by a rule",
+          "caption": "Learner practice: sort by a rule",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 7
+        },
+        {
+          "src": "/assets/product-previews/19082509/preview-08.webp",
+          "alt": "Grade 2 Science annual workbook preview: Engineering investigation: compare test results",
+          "caption": "Engineering investigation: compare test results",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        }
+      ],
+      "detailUrl": "/products/2nd-grade-science-homeschool-curriculum-19082509/",
+      "topicPreviewUrl": null
+    },
+    {
+      "productId": "19079419",
+      "code": "K.CC.B.4",
+      "format": "workbook",
+      "scope": "full-year",
+      "source": {
+        "fileName": "SkillrHub_Kindergarten_Homeschool_Math_Preview.pdf",
+        "sha256": "24f399a48ee86c78b9a26c1fa095599a674d8b5ec53976c97dae420bd97327d2",
+        "sourceType": "seller-product-preview-pdf",
+        "sourcePageCount": 13,
+        "resourcePageCount": 692,
+        "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+        "reviewedAt": "2027-01-02",
+        "nativeProductId": "19079419",
+        "nativeListingTitle": "Kindergarten Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+        "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+      },
+      "images": [
+        {
+          "src": "/assets/product-previews/19079419/preview-02.webp",
+          "alt": "Kindergarten Math annual workbook preview: Parent guide: daily learning routine",
+          "caption": "Parent guide: daily learning routine",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 2
+        },
+        {
+          "src": "/assets/product-previews/19079419/preview-08.webp",
+          "alt": "Kindergarten Math annual workbook preview: Worked model: count each object once",
+          "caption": "Worked model: count each object once",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 8
+        },
+        {
+          "src": "/assets/product-previews/19079419/preview-09.webp",
+          "alt": "Kindergarten Math annual workbook preview: Learner practice: identify mixed flat shapes",
+          "caption": "Learner practice: identify mixed flat shapes",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 9
+        },
+        {
+          "src": "/assets/product-previews/19079419/preview-10.webp",
+          "alt": "Kindergarten Math annual workbook preview: Learner practice: put groups together",
+          "caption": "Learner practice: put groups together",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 10
+        },
+        {
+          "src": "/assets/product-previews/19079419/preview-11.webp",
+          "alt": "Kindergarten Math annual workbook preview: Worked model: read ten and some more",
+          "caption": "Worked model: read ten and some more",
+          "width": 1200,
+          "height": 1553,
+          "sourcePage": 11
+        }
+      ],
+      "detailUrl": "/products/kindergarten-math-homeschool-curriculum-19079419/",
+      "topicPreviewUrl": null
     }
   ]
 }

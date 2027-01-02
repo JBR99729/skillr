@@ -1,7 +1,7 @@
 {
-  "auditedAt": "2027-01-01",
+  "auditedAt": "2027-01-02",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1781,
+  "activeProductCount": 1790,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
@@ -14256,9 +14256,82 @@
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-2nd-Grade-Plant-Needs-Worksheet-Sunlight-Test-NGSS-2-LS2-1-19072925-1798794509/original-19072925-1.jpg",
       "free": true,
       "observedAt": "2027-01-01"
+    },
+    {
+      "productId": "19079419",
+      "title": "Kindergarten Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+      "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Math-Homeschool-Curriculum-Full-Year-Workbook-Common-Core-19079419",
+      "image": "/assets/product-covers/19079419/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19080035",
+      "title": "1st Grade Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+      "url": "https://www.teacherspayteachers.com/Product/1st-Grade-Math-Homeschool-Curriculum-Full-Year-Workbook-Common-Core-19080035",
+      "image": "/assets/product-covers/19080035/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19080311",
+      "title": "2nd Grade Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Math-Homeschool-Curriculum-Full-Year-Workbook-Common-Core-19080311",
+      "image": "/assets/product-covers/19080311/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19080626",
+      "title": "3rd Grade Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+      "url": "https://www.teacherspayteachers.com/Product/3rd-Grade-Math-Homeschool-Curriculum-Full-Year-Workbook-Common-Core-19080626",
+      "image": "/assets/product-covers/19080626/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19080873",
+      "title": "4th Grade Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+      "url": "https://www.teacherspayteachers.com/Product/4th-Grade-Math-Homeschool-Curriculum-Full-Year-Workbook-Common-Core-19080873",
+      "image": "/assets/product-covers/19080873/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19081646",
+      "title": "5th Grade Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+      "url": "https://www.teacherspayteachers.com/Product/5th-Grade-Math-Homeschool-Curriculum-Full-Year-Workbook-Common-Core-19081646",
+      "image": "/assets/product-covers/19081646/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19082075",
+      "title": "Kindergarten Science Homeschool Curriculum | Full-Year Workbook | NGSS",
+      "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Science-Homeschool-Curriculum-Full-Year-Workbook-NGSS-19082075",
+      "image": "/assets/product-covers/19082075/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19082352",
+      "title": "1st Grade Science Homeschool Curriculum | Full-Year Workbook | NGSS",
+      "url": "https://www.teacherspayteachers.com/Product/1st-Grade-Science-Homeschool-Curriculum-Full-Year-Workbook-NGSS-19082352",
+      "image": "/assets/product-covers/19082352/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19082509",
+      "title": "2nd Grade Science Homeschool Curriculum | Full-Year Workbook | NGSS",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Science-Homeschool-Curriculum-Full-Year-Workbook-NGSS-19082509",
+      "image": "/assets/product-covers/19082509/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
     }
   ],
   "duplicateListings": {
     "18863083": "18864209"
-  }
+  },
+  "captureScope": "Prior verified Jan 1 inventory plus nine exact native-verified annual workbooks; not a complete fresh storefront rescan."
 }

@@ -1,0 +1,296 @@
+{
+  "auditedAt": "2027-01-02",
+  "scope": "Nine exact native-verified active annual workbooks, incremental; no fresh full-store scan or deactivation. Previous catalogue preserved byte-for-byte for every product record.",
+  "addedIds": [
+    "19079419",
+    "19080035",
+    "19080311",
+    "19080626",
+    "19080873",
+    "19081646",
+    "19082075",
+    "19082352",
+    "19082509"
+  ],
+  "added": 9,
+  "activeBefore": 1781,
+  "activeAfter": 1790,
+  "realGalleriesAdded": 9,
+  "activeWithRealGalleries": 1650,
+  "productSitemapUrls": 1728,
+  "usStandardGroups": 419,
+  "unchangedExistingActiveRecords": true,
+  "pricePolicy": "Live checkout price on TpT; no prices cached",
+  "products": [
+    {
+      "productId": "19079419",
+      "status": "native active confirmed",
+      "title": "Kindergarten Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+      "detailUrl": "/products/kindergarten-math-homeschool-curriculum-19079419/",
+      "subject": "maths",
+      "grade": "K",
+      "parentCodes": 22,
+      "resourceType": "workbook",
+      "coverOriginalName": "01_Kindergarten_Homeschool_Math_Cover.png",
+      "coverOriginalSha256": "f2e9287b79171c60dccc58e02cbc860cdd566e28567275c44f2d54a8b20816e8",
+      "coverWebpSha256": "f427da07e6678113d3454debf7e605741fccad88a7f5f1734bbbbfa7bd24f975",
+      "expectedNativePreviewSha256": "24f399a48ee86c78b9a26c1fa095599a674d8b5ec53976c97dae420bd97327d2",
+      "exactNativePreviewSourceAvailable": true,
+      "previewSourcePages": [
+        2,
+        8,
+        9,
+        10,
+        11
+      ],
+      "previewImageSha256": [
+        "440890a5f97129e10aeb3ca481d71df4bf77723ef0b0e04f4714cd8c9e972851",
+        "278015bc87f9ad5f7cb8df45bb4465a8165e990808803d26b9cd95b7b37f92c1",
+        "5c810d671e1790a7f5c5fe5293f793d530e84917548fc77b8cd8fbfad8bfea32",
+        "e08c4e4ebb625528e431e07846aa1fcfc6a50a819f49b79f1c3e8b7ec74f3e17",
+        "33c2eb02929540d724ce9a49c2c85e5a07e98bd1613a3fc2a1f71238ad16b286"
+      ],
+      "notes": null
+    },
+    {
+      "productId": "19080035",
+      "status": "native active confirmed",
+      "title": "1st Grade Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+      "detailUrl": "/products/1st-grade-math-homeschool-curriculum-19080035/",
+      "subject": "maths",
+      "grade": "1",
+      "parentCodes": 21,
+      "resourceType": "workbook",
+      "coverOriginalName": "01_Grade1_Homeschool_Cover.png",
+      "coverOriginalSha256": "63c71997c7d655fee8b3e0167ff07c15716e04600f2bdb0b718579d157d41e98",
+      "coverWebpSha256": "764ddaad7616c1ebc88d227ece5c0d2506696f940ee1adaa42842c584294604c",
+      "expectedNativePreviewSha256": "7e357bb0c1f695203dd03c98b1c31311a94134c528e931eaeaad0641e1035022",
+      "exactNativePreviewSourceAvailable": true,
+      "previewSourcePages": [
+        3,
+        7,
+        8,
+        10,
+        11
+      ],
+      "previewImageSha256": [
+        "6e24216c35e26b02edede8f23b657bc6a9d9b2e842aad144716aa0d7dbe9eae8",
+        "866c39535ad803d63a787dc18d590675b16b399dccda8ffaf2e89682cdbdd24f",
+        "8e8033669934ab5bc8e52e6c8830fba63f2d3d10c2ed1507acd15d1856708ac8",
+        "b793a993eb9ce9dbea4562e5bb0cd62db519908c7f14ee47068b1e3aa8658944",
+        "75eaa708d23cc5c6a50629ca521237dce25690d74e1145673b03f3b94f009c0f"
+      ],
+      "notes": null
+    },
+    {
+      "productId": "19080311",
+      "status": "native active confirmed",
+      "title": "2nd Grade Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+      "detailUrl": "/products/2nd-grade-math-homeschool-curriculum-19080311/",
+      "subject": "maths",
+      "grade": "2",
+      "parentCodes": 26,
+      "resourceType": "workbook",
+      "coverOriginalName": "01_Grade2_Homeschool_Cover.png",
+      "coverOriginalSha256": "8f624f77b13c54f259ee250dbcde32a52a89bde85a221a420251755d97fe91e4",
+      "coverWebpSha256": "61fe7bb7da7f8164745356485740ce7c308468db779a2ceafbdfcbbc0858db18",
+      "expectedNativePreviewSha256": "48618cbef60240f3e38787071e4312d16f02687bf98e3c9afe1ad556d721baeb",
+      "exactNativePreviewSourceAvailable": true,
+      "previewSourcePages": [
+        3,
+        13,
+        14,
+        19,
+        21
+      ],
+      "previewImageSha256": [
+        "338aefada24354deae9985876612bb9d3aca19242716d2c1adaecda2faf09894",
+        "9448bccf5c10aeb362787b2e1f1b3a92c07c6d90cd40073b1b42b818a298ed08",
+        "8e09751698909f4476ee81b67523b238f155a9bf8a5a8e38f6548dc6451fb8fb",
+        "20c8ec47c4b03f2dca693b28263d165a3575366c6f009241abf3d1d8280dc7ab",
+        "16e87f81931faff638019343d1038b80949868488722f3c81958da29b9d8e682"
+      ],
+      "notes": null
+    },
+    {
+      "productId": "19080626",
+      "status": "native active confirmed",
+      "title": "3rd Grade Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+      "detailUrl": "/products/3rd-grade-math-homeschool-curriculum-19080626/",
+      "subject": "maths",
+      "grade": "3",
+      "parentCodes": 25,
+      "resourceType": "workbook",
+      "coverOriginalName": "01_Grade3_Homeschool_Cover.png",
+      "coverOriginalSha256": "0a8e575dbcb36d241ef7fdbede8daa15c81e0d761bb8910f63185b6ceb7ef341",
+      "coverWebpSha256": "f1293e5938b3e0df1622317b5846d46795e63e3b80be45f35ad41a386c6a28a8",
+      "expectedNativePreviewSha256": "6fb851cafa4668acfe00c03725ba237483d6d023be5479860e08389479de65c1",
+      "exactNativePreviewSourceAvailable": true,
+      "previewSourcePages": [
+        3,
+        10,
+        12,
+        21,
+        24
+      ],
+      "previewImageSha256": [
+        "e9c500074e1c2ce0e27f5e96e64fd08148f86f1bf6a0084137712ce25931352c",
+        "077533f8fa369d7b7ccf9f62057a5b8479eae913ab1e3d0f189f85c2cd8cb151",
+        "48fed4e4fe8165c8eb70cf1cbc8d803ebb731fc05b7db71e25ded3f40d882037",
+        "a1630e7893159a5ec0536c41ccf52e6e3cec058ec9dec543cdedbb708b8e3ab4",
+        "d009adbc7f669f363e667184ab872fe67e31d2aaa35d6f55c85d7232abf9eba3"
+      ],
+      "notes": null
+    },
+    {
+      "productId": "19080873",
+      "status": "native active confirmed",
+      "title": "4th Grade Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+      "detailUrl": "/products/4th-grade-math-homeschool-curriculum-19080873/",
+      "subject": "maths",
+      "grade": "4",
+      "parentCodes": 28,
+      "resourceType": "workbook",
+      "coverOriginalName": "01_Grade4_Homeschool_Cover.png",
+      "coverOriginalSha256": "cace311d6294e71bba7580875347b807dff22d2c6ec8ab2af9ae8aa580c00f33",
+      "coverWebpSha256": "bd7b258fe8e9da6521cb4738e166159c76980ca6939bacd47bdbd968045e2ecf",
+      "expectedNativePreviewSha256": "10eb7ceb2f1f700638cc6a579f317877041f0f039043fb67881f55c30522fda6",
+      "exactNativePreviewSourceAvailable": true,
+      "previewSourcePages": [
+        3,
+        10,
+        13,
+        18,
+        21
+      ],
+      "previewImageSha256": [
+        "a4aeded3b8eed4d304c6e2d115a4b634c0413c268dc601cc8478fafdec69d609",
+        "127537c6c3c49ad45589aae67e913ffdf3d68aca6ffe95918ffe2cd4dbf4ce6b",
+        "7cfdfb4fc6b602ad070c647e02d89decce93c43525e4d4ea8b629c56b23ac3f9",
+        "e4c67839fcdaee8007a9375f25b0735923c16e940a797e6fc63bfab6e775713a",
+        "d529b7e2b0a874dcb4fec25bc72e795a1d464d4b31eb0ea8644ce51f71eb8e68"
+      ],
+      "notes": null
+    },
+    {
+      "productId": "19081646",
+      "status": "native active confirmed",
+      "title": "5th Grade Math Homeschool Curriculum | Full-Year Workbook | Common Core",
+      "detailUrl": "/products/5th-grade-math-homeschool-curriculum-19081646/",
+      "subject": "maths",
+      "grade": "5",
+      "parentCodes": 26,
+      "resourceType": "workbook",
+      "coverOriginalName": "01_Grade5_Homeschool_Cover.png",
+      "coverOriginalSha256": "c52819ae2983331aadad19154ed1da55993064769d918cc393cf73ac4c8e4577",
+      "coverWebpSha256": "01379ab46716460bba8d5a5e33e4c88bf7a2fe2fe2dabb8a66d91a9360f96ffa",
+      "expectedNativePreviewSha256": "23f2353081ce991e8e483e62e5e9654ebecc5871ad15558c12322d9acb650308",
+      "exactNativePreviewSourceAvailable": true,
+      "previewSourcePages": [
+        3,
+        8,
+        10,
+        13,
+        15
+      ],
+      "previewImageSha256": [
+        "a16cb1f203148865e78e75e1cdf8fcee82e83def7b51754a8b722892b568dc17",
+        "b4c89132427b659c9a2d368755695b4191c7637a1cb4b033652a32335fcc7099",
+        "0c5174a6824e5f4fd2015300f15e136e3041424171465c279c978e668a43af86",
+        "0ccbe952539229e09942a355193b7542f135be98c7fa15aff8814fa198e7cca2",
+        "6c150fca27f62fe2a5a272cf659c8ab0e0841fd6fd1a0633a6588a84f93214a3"
+      ],
+      "notes": null
+    },
+    {
+      "productId": "19082075",
+      "status": "native active confirmed",
+      "title": "Kindergarten Science Homeschool Curriculum | Full-Year Workbook | NGSS",
+      "detailUrl": "/products/kindergarten-science-homeschool-curriculum-19082075/",
+      "subject": "science",
+      "grade": "K",
+      "parentCodes": 13,
+      "resourceType": "workbook",
+      "coverOriginalName": "01_Kindergarten_Science_Cover.png",
+      "coverOriginalSha256": "301b5addbe5defadf660b182cc8584ca2b050c0c88b219320c0aae9b11701279",
+      "coverWebpSha256": "617fc9a65450ce14b041c3b83767d9786a242931d68ac684dda7acc5ec40a3ad",
+      "expectedNativePreviewSha256": "07d0c1bbfd0d11190d7277792ceee01a197c30646d3a0873e14f651cebc4c668",
+      "exactNativePreviewSourceAvailable": true,
+      "previewSourcePages": [
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "previewImageSha256": [
+        "da9004673627a4729b4098522d550fbe9cc13636917ea5d30fc85e3a67138068",
+        "dba01ccd3a24237da58b02be1ad1f89ba9fd1e0140c1d81adc6b4dcb2453e245",
+        "bb6074d7361307497beb82fe57c83e3667438a6b331e0ed0b632ff67a0e49d1e",
+        "8f1259efb14ae7dabcd84053af5afda778d3d18a2ea346e444d5b623469585b0",
+        "caa859476e2f322eea40fda5adcfdb33e4fe84355753c2ef57a195045e9e3061"
+      ],
+      "notes": null
+    },
+    {
+      "productId": "19082352",
+      "status": "native active confirmed",
+      "title": "1st Grade Science Homeschool Curriculum | Full-Year Workbook | NGSS",
+      "detailUrl": "/products/1st-grade-science-homeschool-curriculum-19082352/",
+      "subject": "science",
+      "grade": "1",
+      "parentCodes": 12,
+      "resourceType": "workbook",
+      "coverOriginalName": "01_Grade1_Science_Cover.png",
+      "coverOriginalSha256": "d0670d37e505c48d488b9d70899dc7f1fad133a6901eec378b48e3b4d4f946b3",
+      "coverWebpSha256": "452405d8b8686716f0253cce01a189c25c161363604fa40b2ef3d9b55d247e1d",
+      "expectedNativePreviewSha256": "239ede0ea40e3f457209887f263c73fa295f566ff11ff939f62d3fb608d99ce4",
+      "exactNativePreviewSourceAvailable": true,
+      "previewSourcePages": [
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "previewImageSha256": [
+        "453c3e8d88c75973e89afa5ff710c5ce1f0370515560a14a2183ec2ed6b5dbdf",
+        "7cc0160ae229f7351a64b61b1de9261ef582f2781b46ab441caf3153fd7b6453",
+        "304928f626b630bc36030b894e1360a82e44da7718e68341dcb4107e0f3efc01",
+        "1ab5e497e25c6d84623ccea0a9f9ae0421ed4bc821f97194f8bd2774640544c8",
+        "3e5d121d199c9bc2a64f3a63605ad63eac8b1787a0ace885e4d86e5b33618ede"
+      ],
+      "notes": null
+    },
+    {
+      "productId": "19082509",
+      "status": "native active confirmed",
+      "title": "2nd Grade Science Homeschool Curriculum | Full-Year Workbook | NGSS",
+      "detailUrl": "/products/2nd-grade-science-homeschool-curriculum-19082509/",
+      "subject": "science",
+      "grade": "2",
+      "parentCodes": 14,
+      "resourceType": "workbook",
+      "coverOriginalName": "01_Grade2_Science_Cover.png",
+      "coverOriginalSha256": "79f32f0c51c37a82dcc75b157a18fc58585bad92c1697e9f255087098ab32c45",
+      "coverWebpSha256": "6a66a2f64187348d71fa056b6230779d3a6fa12c966225a8c3f800b05e163947",
+      "expectedNativePreviewSha256": "db36cff8e521054763792fcc89348f49232d9fd46b22cf171d73679341e900e7",
+      "exactNativePreviewSourceAvailable": true,
+      "previewSourcePages": [
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "previewImageSha256": [
+        "b7a248c530023dc956b1dc81721a1c9a83194ad765dad34b5438abc88f06c5d3",
+        "b59e4179898f44263e58740ec084ed714029e4e6b3484066a263b1e15d94ba7a",
+        "f8ed1407662101950c626a360603335caae150b439ffa7f449bdf20f047190a2",
+        "29756dfbb74c2beca0383c720b0219e09a8daef98d076408ed1c63a519b2b5db",
+        "926c9cf9de751575d470a406ea10a9cbd5c7a60f29518271d603de022c76156b"
+      ],
+      "notes": null
+    }
+  ]
+}
