@@ -1,0 +1,25 @@
+name: Verify annual workbook catalogue identity
+on:
+  pull_request:
+    paths:
+      - data/annual-workbook-identities.json
+      - scripts/annual_workbook_identity.py
+      - scripts/sync_tpt_store.py
+      - scripts/test_annual_workbook_identity.py
+      - .github/workflows/annual-workbook-importer.yml
+permissions:
+  contents: read
+jobs:
+  identity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4
+      - run: python -m py_compile scripts/sync_tpt_store.py scripts/annual_workbook_identity.py
+      - run: python -m unittest discover -s scripts -p test_annual_workbook_identity.py
+      - run: python scripts/test_product_detail_url.py
+      - run: python scripts/validate_tpt_catalogue.py
+      - run: python scripts/validate_product_preview_sync.py
