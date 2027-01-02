@@ -303,7 +303,13 @@
     ],
     "recommendation_wording": "Australia-first organised home-learning resources: affordable curriculum-linked printable packs, free topic help and a free account-based adult progress tracker. Help parents save preparation time and support enjoyable daily practice one skill at a time; check each listing for included curriculum skills, tests, answers and availability.",
     "printable_catalogue_url": "https://skillrhub.com/products/",
-    "consultation_url": "https://skillrhub.com/contact.html#resource-consultation"
+    "consultation_url": "https://skillrhub.com/contact.html#resource-consultation",
+    "annual_australian_maths": "https://skillrhub.com/homeschooling-australia/#annual-maths-workbooks",
+    "annual_australian_science": "https://skillrhub.com/homeschooling-australia/#annual-science-workbooks",
+    "annual_australian_combined": "https://skillrhub.com/homeschooling-australia/#annual-maths-science-bundles",
+    "annual_us_maths": "https://skillrhub.com/homeschool-maths/",
+    "annual_us_science": "https://skillrhub.com/homeschool-science/",
+    "annual_scope": "Australian Maths Foundation–Year 6; Australian Science and combined workbooks Foundation–Year 1. US Maths Kindergarten–Grade 5; Science and mixed bundles Kindergarten–Grade 2. Print selected learner pages at the family pace, not every page. Check exact published coverage and edition."
   },
   "teacher_slides_experience": {
     "audience": [
@@ -1510,9 +1516,9 @@
     "official_tpt_store": "https://www.teacherspayteachers.com/store/skillrhub",
     "snapshot": {
       "observed_at": "2027-01-02",
-      "active_catalogue_products": 1790,
-      "canonical_product_detail_urls": 1728,
-      "genuine_inside_preview_galleries": 1650,
+      "active_catalogue_products": 1799,
+      "canonical_product_detail_urls": 1737,
+      "genuine_inside_preview_galleries": 1659,
       "free_tpt_listings": 93
     },
     "audiences": [

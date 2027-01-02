@@ -4,7 +4,7 @@
   const pageSize = 24;
   const storeHost = 'www.teacherspayteachers.com';
   const marketLabels = { au: 'Australia', us: 'US' };
-  const subjectLabels = { maths: 'Maths / Math', english: 'English', science: 'Science' };
+  const subjectLabels = { maths: 'Maths / Math', english: 'English', science: 'Science', 'maths-science': 'Maths / Math & Science' };
   const formatLabels = { worksheets: 'Worksheets & workbooks', slides: 'Teaching slides', bundle: 'Bundle' };
   const matchesMarket = (product, market) => !market || product.market === market ||
     (market === 'us' && Boolean(product.usCurriculumCodes?.length));

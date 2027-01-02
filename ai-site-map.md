@@ -5,7 +5,7 @@
 
 Free topic guides and linked digital practice live on SkillrHub. The following paid printable products are sold separately on TPT; purchase and file delivery take place there.
 
-- [Foundation Maths yearly workbook](https://www.teacherspayteachers.com/Product/Foundation-Maths-Yearly-Workbook-All-12-AC9-Codes-136-Pages-18028311): 136-page PDF: 12 AC9 units, Day 1-5 practice, unit checks, mixed reviews and answers.
+- [Australian full-year homeschool workbooks](https://skillrhub.com/homeschooling-australia/): Foundation–Year 6 Maths, plus Foundation and Year 1 Science and combined bundles. The annual Maths plan is flexible; choose and print learner sheets as needed. Foundation–Year 2 Maths includes revised-scope supplementary bridge activities; individual book pages show the precise coverage.
 - [Year 1 Maths full-year worksheet and test bundle](https://www.teacherspayteachers.com/Product/Year-1-Maths-Full-Year-Worksheet-Test-Bundle-15-Codes-Australian-v9-17870172): 15 code packs with daily practice, separate tests, guidance and answer keys.
 - [Year 3 Maths full-year worksheet and test bundle](https://www.teacherspayteachers.com/Product/Year-3-Maths-Full-Year-Worksheets-Tests-Bundle-All-23-AC-v9-Codes-18028603): 23 code packs with teaching examples, practice, separate tests and explained answers.
 

@@ -6,6 +6,7 @@ on:
       - homeschool-maths/**
       - homeschooling-australia/index.html
       - data/annual-homeschool-au-math.json
+      - data/annual-homeschool-au-science.json
       - scripts/build_annual_homeschool_au_math.py
       - blogs/full-year-homeschool-math-workbook.html
       - assets/annual-math/**
@@ -30,6 +31,7 @@ jobs:
           const assert=require('node:assert/strict');
           const books=require('./data/annual-homeschool-math.json');
           const auBooks=require('./data/annual-homeschool-au-math.json');
+          const auExtras=require('./data/annual-homeschool-au-science.json');
           require('node:fs').mkdirSync('country-path-screenshots',{recursive:true});
           (async()=>{
             const browser=await chromium.launch();
@@ -96,7 +98,36 @@ jobs:
                     assert.ok(details.includes(book.adultAnswerPages.toLocaleString('en-AU')+' adult answer pages'));
                   }
                 }
-                assert.equal(await annual.locator('a[href*="18028311"],a[href*="18029471"]').count(),0);
+                assert.equal(await page.locator('a[href*="18028311"],a[href*="18029471"],a[href*="18035388"],a[href*="18035869"],a[href*="18048259"]').count(),0);
+                const science=page.locator('#annual-science-workbooks'), bundles=page.locator('#annual-maths-science-bundles');
+                assert.equal(await science.locator('article').count(),auExtras.science.length);
+                assert.equal(await bundles.locator('article').count(),auExtras.bundles.length);
+                for(const book of auExtras.science){
+                  const link=science.getByRole('link',{name:'View '+book.grade+' Science workbook on TpT'});
+                  assert.equal(await link.getAttribute('href'),book.tpt);
+                  assert.equal(await page.locator('a[href="'+book.tpt+'"]').count(),1);
+                  assert.ok((await link.boundingBox()).height>=44);
+                  const content=await science.locator('article').filter({has:page.getByRole('link',{name:'View '+book.grade+' Science workbook on TpT'})}).innerText();
+                  assert.ok(content.includes(book.pages+' pages.'));
+                  assert.ok(content.includes(book.originalUnits+' original Australian Curriculum v9 Science content descriptions'));
+                  assert.ok(content.includes('two learner print sheets per week'));
+                }
+                for(const book of auExtras.bundles){
+                  const link=bundles.getByRole('link',{name:'View '+book.grade+' Maths & Science bundle on TpT'});
+                  assert.equal(await link.getAttribute('href'),book.tpt);
+                  assert.equal(await page.locator('a[href="'+book.tpt+'"]').count(),1);
+                  assert.ok((await link.boundingBox()).height>=44);
+                  const content=await bundles.locator('article').filter({has:page.getByRole('link',{name:'View '+book.grade+' Maths & Science bundle on TpT'})}).innerText();
+                  assert.ok(content.includes('Two separate printable workbooks'));
+                  assert.ok(content.includes(book.pages+' total pages.'));
+                  assert.ok(content.includes('already own one of these books'));
+                }
+                assert.equal(await annual.getByRole('link',{name:'Foundation and Year 1 Science workbooks'}).getAttribute('href'),'#annual-science-workbooks');
+                assert.equal(await annual.getByRole('link',{name:'combined Maths & Science bundles'}).getAttribute('href'),'#annual-maths-science-bundles');
+                await science.scrollIntoViewIfNeeded();
+                await page.screenshot({path:'country-path-screenshots/au-science-'+width+'.png'});
+                await bundles.scrollIntoViewIfNeeded();
+                await page.screenshot({path:'country-path-screenshots/au-combined-'+width+'.png'});
                 assert.equal(await annual.getByRole('link',{name:'try free digital practice'}).getAttribute('href'),'https://app.skillrhub.com/?try=1');
                 await annual.scrollIntoViewIfNeeded();
                 await page.screenshot({path:'country-path-screenshots/au-'+width+'.png'});

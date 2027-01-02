@@ -10,7 +10,8 @@
     "revisedDescriptions": 16,
     "bridgeTasks": 33,
     "tpt": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083262",
-    "coverageType": "revised-f2"
+    "coverageType": "revised-f2",
+    "previewSha256": "b851c44a609eae01dd4940fbadff689a8b88cb3f2b9d594a7accc8939cc4e849"
   },
   {
     "grade": "Year 1",
@@ -23,7 +24,8 @@
     "revisedDescriptions": 20,
     "bridgeTasks": 75,
     "tpt": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083470",
-    "coverageType": "revised-f2"
+    "coverageType": "revised-f2",
+    "previewSha256": "3441a01cc1aebeb4fe3cd6df786c3e9b3d484f9aa3e9c1eff7ed285da5a8935a"
   },
   {
     "grade": "Year 2",
@@ -97,6 +99,6 @@
       6
     ],
     "tpt": "https://www.teacherspayteachers.com/Product/Year-6-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084969",
-    "previewSha256": "e178df2008ad1a525b28213421726c918ccd4ec0b9f3698429e82983ed898ccc"
+    "previewSha256": "740eccde2376cea3615c0d35adec1cc7adf0ee51c13e342a325c6f8edead5e1e"
   }
 ]

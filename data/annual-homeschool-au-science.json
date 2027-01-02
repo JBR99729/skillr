@@ -1,0 +1,54 @@
+{
+  "science": [
+    {
+      "grade": "Foundation",
+      "slug": "foundation",
+      "sku": "19085338",
+      "pages": 170,
+      "weeks": 36,
+      "originalUnits": 9,
+      "learnerRecords": 36,
+      "practicePages": 36,
+      "optionalChecks": 3,
+      "suggestedLearnerSheets": 75,
+      "tpt": "https://www.teacherspayteachers.com/Product/Foundation-Science-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19085338",
+      "previewSha256": "acd100f9c86154ea832d57755352b5599ea4ef2d8cec2066c0d64b346b6333d7"
+    },
+    {
+      "grade": "Year 1",
+      "slug": "year-1",
+      "sku": "19085362",
+      "pages": 161,
+      "weeks": 36,
+      "originalUnits": 10,
+      "learnerRecords": 36,
+      "practicePages": 36,
+      "optionalChecks": 0,
+      "suggestedLearnerSheets": 72,
+      "tpt": "https://www.teacherspayteachers.com/Product/Year-1-Science-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19085362",
+      "previewSha256": "594bc940822ac10fddcec544ad2065540c5704a2efdaeeed6c5f24b0ef7df9a2"
+    }
+  ],
+  "bundles": [
+    {
+      "grade": "Foundation",
+      "slug": "foundation",
+      "sku": "19085371",
+      "pages": 841,
+      "mathsSku": "19083262",
+      "scienceSku": "19085338",
+      "tpt": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19085371",
+      "previewSha256": "88322621c00993c58a7832206ac901c5b95b151dc74a2d67424ba2fa4199ecb0"
+    },
+    {
+      "grade": "Year 1",
+      "slug": "year-1",
+      "sku": "19085401",
+      "pages": 875,
+      "mathsSku": "19083470",
+      "scienceSku": "19085362",
+      "tpt": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19085401",
+      "previewSha256": "4965e7399c344b1eacb60cf3d5bc54c2336f79fed8c6ef371a3407173669b76f"
+    }
+  ]
+}

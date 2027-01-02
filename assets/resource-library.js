@@ -17,7 +17,7 @@
   const defaultFormat = root.dataset.format || '';
   const marketLabel = m => m === 'us' ? 'United States' : 'Australia';
   const yearLabel = (y,m) => Number(y) === 0 ? m === 'us' ? 'Kindergarten' : 'Foundation' : (m === 'us' ? 'Grade ' : 'Year ') + y;
-  const subjectLabel = s => ({maths:state.market === 'us' ? 'Math' : 'Maths',english:'English',science:'Science'})[s] || s;
+  const subjectLabel = s => ({maths:state.market === 'us' ? 'Math' : 'Maths',english:'English',science:'Science','maths-science':state.market === 'us' ? 'Math & Science' : 'Maths & Science'})[s] || s;
   const formatLabel = f => ({worksheets:'Worksheets & workbooks',slides:'Teaching slides',bundle:'Bundles',all:'All resources'})[f] || f;
   let state;
   function readState() {
@@ -26,7 +26,7 @@
     const year = q.get('year') ?? '';
     const subject = q.get('subject') || '';
     const format = q.has('format') ? q.get('format') : defaultFormat;
-    state = {market:['au','us'].includes(market) ? market : '',year:/^\d{1,2}$/.test(year) ? year : '',subject:['maths','english','science'].includes(subject) ? subject : '',format:['worksheets','slides','bundle','all'].includes(format) ? format : '',query:(q.get('q') || '').slice(0,160)};
+    state = {market:['au','us'].includes(market) ? market : '',year:/^\d{1,2}$/.test(year) ? year : '',subject:['maths','english','science','maths-science'].includes(subject) ? subject : '',format:['worksheets','slides','bundle','all'].includes(format) ? format : '',query:(q.get('q') || '').slice(0,160)};
     if (!state.market) {state.year='';state.subject='';state.query='';}
     if (!state.subject) state.subject='';
   }
@@ -84,7 +84,7 @@
       const grid=node('div','','rl-folders');const years=[...new Set(scoped.map(p=>String(p.year)))].sort((a,b)=>Number(a)-Number(b));
       for(const year of years){const rows=scoped.filter(p=>String(p.year)===year);grid.append(folder(yearLabel(year,state.market),'Browse subjects',rows.length,{year,subject:'',format:state.format || defaultFormat,query:''}));}root.append(grid);
     } else if(stage==='subject'){
-      const grid=node('div','','rl-folders');for(const subject of ['maths','english','science']){const rows=scoped.filter(p=>p.subject===subject);if(rows.length)grid.append(folder(subjectLabel(subject),state.format==='slides' && defaultFormat==='slides' ? 'Teaching slides' : 'Worksheets, slides & bundles',rows.length,{subject,query:''}));}root.append(grid);
+      const grid=node('div','','rl-folders');for(const subject of ['maths','english','science','maths-science']){const rows=scoped.filter(p=>p.subject===subject);if(rows.length)grid.append(folder(subjectLabel(subject),state.format==='slides' && defaultFormat==='slides' ? 'Teaching slides' : 'Worksheets, slides & bundles',rows.length,{subject,query:''}));}root.append(grid);
     } else if(stage==='format'){
       const grid=node('div','','rl-folders');for(const format of ['worksheets','slides','bundle']){const rows=scoped.filter(p=>formatOf(p)===format);if(rows.length)grid.append(folder(formatLabel(format),format==='worksheets'?'Paper practice & answer keys':format==='slides'?'Visual teaching resources':'Resources sold together',rows.length,{format,query:''}));}root.append(grid);
     } else {

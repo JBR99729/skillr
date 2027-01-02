@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 import sync_missing_tpt_products as folders
 from topic_search_copy import resource_variant_description
 from product_detail_url import new_product_detail_url
-from annual_workbook_identity import load_identities, annual_metadata
+from annual_workbook_identity import load_identities, annual_metadata, NGSS
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://skillrhub.com'
@@ -104,7 +104,9 @@ def metadata(p):
     short = topic if len(topic) <= budget else topic[:budget - 1].rsplit(' ', 1)[0].rstrip(' ,:;&–-') + '…'
     title = short + tail + code_bit + brand
     # US pages name their own framework; no Australian equivalence is inferred.
-    if p['market'] == 'us' and p['subject'] == 'science':
+    if p['market'] == 'us' and p['subject'] == 'maths-science':
+        context = 'Common Core math & NGSS Science'
+    elif p['market'] == 'us' and p['subject'] == 'science':
         context = 'NGSS ' + code if code else 'NGSS Science'
     else:
         context = ('Common Core ' + code if code else 'Common Core math' if codes else 'US math resource') if p['market'] == 'us' else code or 'Australian Curriculum v9'
@@ -120,7 +122,6 @@ def display_title(p):
 
 
 def learn_schema(p, url, old_id=None):
-    framework = curriculum_framework(p, structured=True)
     value = {'@context': 'https://schema.org', '@type': 'LearningResource', '@id': old_id or url + '#resource',
              'name': display_title(p), 'description': p['description'], 'url': url, 'identifier': p['id'],
              'image': [p['image'] if p['image'].startswith('https://') else SITE + p['image']],
@@ -130,7 +131,7 @@ def learn_schema(p, url, old_id=None):
              'publisher': {'@type': 'Organization', 'name': 'SkillrHub', '@id': SITE + '/#organization'}}
     if p.get('curriculumCodes'):
         value['educationalAlignment'] = [{'@type': 'AlignmentObject', 'alignmentType': 'teaches',
-            'educationalFramework': framework, 'targetName': c} for c in p['curriculumCodes']]
+            'educationalFramework': curriculum_framework(p, structured=True, code=c), 'targetName': c} for c in p['curriculumCodes']]
     for code in p.get('usCurriculumCodes', []):
         value.setdefault('educationalAlignment', []).append({
             '@type': 'AlignmentObject', 'alignmentType': 'educationalSubject',
@@ -140,10 +141,14 @@ def learn_schema(p, url, old_id=None):
     return value
 
 
-def curriculum_framework(product, structured=False):
+def curriculum_framework(product, structured=False, code=None):
     if product['market'] == 'au':
         return 'Australian Curriculum v9.0' if structured else 'Australian Curriculum v9'
-    if product['subject'] == 'science':
+    # A mixed bundle's standards have their own framework, not a product-wide
+    # label incorrectly assigning NGSS engineering to Common Core.
+    if product['subject'] == 'maths-science' and code is None:
+        return 'Common Core and Next Generation Science Standards' if structured else 'US Common Core & NGSS'
+    if product['subject'] == 'science' or (product['subject'] == 'maths-science' and NGSS.fullmatch(code or '')):
         return 'Next Generation Science Standards' if structured else 'NGSS'
     return 'Common Core State Standards for Mathematics' if structured else 'US Common Core'
 
@@ -200,7 +205,7 @@ def patch_metadata(source, p):
     source = re.sub(r'(<div\b[^>]*class=["\'][^"\']*\bproduct-detail\b[^"\']*["\'][^>]*>\s*)(<img\b[^>]*>)',
                     lambda m: m[1] + set_attr(set_attr(m[2], 'src', p['image']), 'alt', display_title(p) + ' cover'), source, count=1, flags=re.I)
     source = re.sub(r'(<p class="eyebrow">).*?(</p>)', lambda m: m[1] + esc(p['yearLabel'] + ' · ' + p['subjectLabel']) + m[2], source, count=1, flags=re.S)
-    label = 'NGSS' if p['market'] == 'us' and p['subject'] == 'science' else 'US Common Core' if p['market'] == 'us' else 'Australian Curriculum'
+    label = curriculum_framework(p) if p['market'] == 'us' else 'Australian Curriculum'
     source = re.sub(r'<p class="small">Australian Curriculum:.*?</p>', lambda _: '<p class="small">' + label + ': ' + esc(' · '.join(p.get('curriculumCodes', []))) + '</p>', source, count=1, flags=re.S)
     source = source.replace('href="/print-and-go.html"', 'href="/products/"')
     source = source.replace('https://skillrhub.com/print-and-go.html', 'https://skillrhub.com/products/')
@@ -286,17 +291,36 @@ def new_page(p, units):
         us_note = '<p>' + esc(p['usCurriculumNote']) + '</p>' if p.get('usCurriculumNote') else ''
         related += '<section><h2>Resources by US standard</h2>' + us_note + '<ul>' + links + '</ul></section>'
 
-    if p.get('resourceType') == 'workbook' and p['market'] == 'us':
-        annual_hub = '/homeschool-science/' if p['subject'] == 'science' else '/homeschool-maths/'
-        related += '<section><h2>Annual homeschool learning</h2><p><a href="' + annual_hub + '">Browse full-year homeschool workbooks and real teaching examples</a>.</p></section>'
-    framework = curriculum_framework(p)
+    if p.get('resourceType') == 'workbook' or p.get('subject') == 'maths-science':
+        subjects = p.get('subjects', [p['subject']])
+        annual_links = (
+            {'maths': ('/homeschooling-australia/#annual-maths-workbooks', 'Australian annual maths workbooks'),
+             'science': ('/homeschooling-australia/#annual-science-workbooks', 'Australian annual science workbooks')}
+            if p['market'] == 'au' else
+            {'maths': ('/homeschool-maths/', 'Annual maths workbooks'),
+             'science': ('/homeschool-science/', 'Annual science workbooks')}
+        )
+        if p['market'] == 'au' and p.get('subject') == 'maths-science':
+            subjects = [*subjects, 'maths-science']
+            annual_links['maths-science'] = ('/homeschooling-australia/#annual-maths-science-bundles', 'Australian annual maths and science bundles')
+        related += '<section><h2>Annual homeschool learning</h2><ul>' + ''.join(
+            '<li><a href="' + annual_links[subject][0] + '">' + annual_links[subject][1] + '</a></li>'
+            for subject in subjects if subject in annual_links) + '</ul></section>'
+    framework = esc(curriculum_framework(p))
+    annual_facts = ''
+    if p.get('pageCount'):
+        annual_facts += '<p>' + esc(str(p['pageCount']) + ' printable workbook pages' + (' across two independent workbooks' if p.get('subject') == 'maths-science' else '')) + '.</p>'
+    if p.get('curriculumCoverage'):
+        annual_facts += '<p>' + esc(p['curriculumCoverage']) + '</p>'
+    if p.get('subject') == 'maths-science':
+        annual_facts += '<p>This native bundle contains two separately available annual maths and science workbooks. Check both curriculum scopes and independent schedules before purchase.</p>'
     return f'''<!doctype html>
 <html lang="{'en-US' if p['market']=='us' else 'en-AU'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(description)}"><meta name="robots" content="index,follow"><link rel="canonical" href="{url}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:image" content="{esc(p['image'])}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icons/skillrhub-mark.svg"><link rel="stylesheet" href="/assets/print-and-go.css?v=5"><script defer src="/assets/site-analytics.js?v=20261112-coverage"></script><script type="application/ld+json">{json.dumps(graph,ensure_ascii=False,separators=(',',':')).replace('<', chr(92)+'u003c')}</script>
 </head><body><header><nav class="top-nav" aria-label="Main navigation"><a class="brand" href="/">SkillrHub</a><div class="nav-links"><a href="/learn/">Topic guides</a><a href="/products/">Resource library</a><a href="/us-resources/">US resources</a></div></nav></header>
-<main>{nav}<section aria-label="Product details"><div class="product-detail"><img src="{esc(p['image'])}" alt="{esc(display_title(p))} cover" width="525" height="525" style="width:100%;height:auto;object-fit:contain"><div><p class="eyebrow">{esc(p['yearLabel']+' · '+p['subjectLabel']+' · '+p['format'])}</p><h1>{esc(display_title(p))}</h1><p>{esc(p['description'])}</p><p>{framework}: {esc(' · '.join(p['curriculumCodes']))}</p><p>Check the actual listing for the complete preview, included files, answers and access conditions.</p><a class="button" href="{esc(p['tptUrl'])}" target="_blank" rel="noopener noreferrer">{'View free sample on TpT' if p.get('free') else 'View price on TpT'}</a><p>Teachers Pay Teachers handles checkout and file delivery. {'A bundle may include resources also sold individually.' if p.get('isBundle') else 'This is a standalone printable workbook.' if p.get('resourceType') == 'workbook' else ''}</p></div></div></section>{related}<section class="support"><h2>Online learning is separate</h2><p>SkillrHub topic explanations and available online practice are separate from these printable and teaching resources. Check the relevant curriculum and product preview before choosing.</p><p><a href="{esc(parent)}">Browse this resource folder</a> · <a href="/learn/">Explore topic guides</a></p></section></main><footer><a href="/products/">Resource library</a> · <a href="/contact.html">Contact</a></footer></body></html>
+<main>{nav}<section aria-label="Product details"><div class="product-detail"><img src="{esc(p['image'])}" alt="{esc(display_title(p))} cover" width="525" height="525" style="width:100%;height:auto;object-fit:contain"><div><p class="eyebrow">{esc(p['yearLabel']+' · '+p['subjectLabel']+' · '+p['format'])}</p><h1>{esc(display_title(p))}</h1><p>{esc(p['description'])}</p><p>{framework}: {esc(' · '.join(p['curriculumCodes']))}</p>{annual_facts}<p>Check the actual listing for the complete preview, included files, answers and access conditions.</p><a class="button" href="{esc(p['tptUrl'])}" target="_blank" rel="noopener noreferrer">{'View free sample on TpT' if p.get('free') else 'View price on TpT'}</a><p>Teachers Pay Teachers handles checkout and file delivery. {'A bundle may include resources also sold individually.' if p.get('isBundle') else 'This is a standalone printable workbook.' if p.get('resourceType') == 'workbook' else ''}</p></div></div></section>{related}<section class="support"><h2>Online learning is separate</h2><p>SkillrHub topic explanations and available online practice are separate from these printable and teaching resources. Check the relevant curriculum and product preview before choosing.</p><p><a href="{esc(parent)}">Browse this resource folder</a> · <a href="/learn/">Explore topic guides</a></p></section></main><footer><a href="/products/">Resource library</a> · <a href="/contact.html">Contact</a></footer></body></html>
 '''
 
 
@@ -405,10 +429,10 @@ def main():
         if ident not in existing:
             ac = bundles.get(ident, {}).get('curriculumCodes', ac)
             if annual:
-                ac, us = [], annual['curriculumCodes']
+                ac, us = (annual['curriculumCodes'], []) if annual['market'] == 'au' else ([], annual['curriculumCodes'])
             assert ac or us, ('Missing verified curriculum reference', ident)
             assert not row['free'], ('New free resource requires collection reconciliation', ident)
-            market = 'au' if ac else 'us'
+            market = annual['market'] if annual else ('au' if ac else 'us')
             if annual:
                 year = annual['year']
             elif ac:
@@ -426,7 +450,7 @@ def main():
             sentences = re.split(r'(?<=[.!?])\s+', re.sub(r'\s+', ' ', row['description']).strip())
             desc = ' '.join(sentences[:2])
             if len(desc)>500: desc = desc[:450].rsplit(' ',1)[0].rstrip(' ,:;') + '… Preview the complete contents on TpT.'
-            p = {'id':'tpt-'+ident,'year':year,'subject':units[ac[0]]['subjectSlug'] if ac else 'maths','curriculumCodes':ac or us,'market':market,
+            p = {'id':'tpt-'+ident,'year':year,'subject':annual['subject'] if annual else units[ac[0]]['subjectSlug'] if ac else 'maths','curriculumCodes':ac or us,'market':market,
                  'url':new_product_detail_url(row['title'], ident, ac or us), 'description':clean_copy(desc), 'resourceType':'bundle' if row['isBundle'] else 'teaching-slides' if slides else 'worksheet',
                  'isBundle':row['isBundle'],'hasSlides':slides,'hasPrintables':printables,'available':True,'listingConfirmedAt':date,
                  'topics':sorted(set(re.findall(r'\b[a-z]{3,}\b',row['title'].lower())))}
@@ -445,15 +469,20 @@ def main():
                 p['curriculumCodes'] = sorted({c for c in p.get('curriculumCodes', []) if US.fullmatch(c)} or set(us))
             p['usGrade']='K' if int(p['year'])==0 else str(p['year'])
             p['usUseNote']='US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.'
-        else:
+        elif not annual:
             codes=[c for c in p.get('curriculumCodes',[]) if c in units]
             p['curriculumCodes'] = codes
             if codes:
                 positions={(units[c]['yearNumber'],units[c]['subjectSlug']) for c in codes}
                 if len(positions)==1: p['year'],p['subject']=next(iter(positions))
+        else:
+            # Exact AU annual source scopes are original curriculum codes;
+            # do not discard codes merely because no topic page exists.
+            p.pop('usGrade', None)
+            p.pop('usUseNote', None)
         p['yearLabel']=('Kindergarten' if int(p['year'])==0 else 'Grade '+str(p['year'])) if p['market']=='us' else ('Foundation' if int(p['year'])==0 else 'Year '+str(p['year']))
-        p['subjectLabel']={'maths':'Math' if p['market']=='us' else 'Maths','science':'Science','english':'English'}[p['subject']]
-        p['format']='Printable workbook' if annual else 'Teaching slides and printable worksheets' if p.get('hasSlides') and p.get('hasPrintables') else 'Teaching slides' if p.get('hasSlides') else 'Printable worksheets'
+        p['subjectLabel']=annual['subjectLabel'] if annual else {'maths':'Math' if p['market']=='us' else 'Maths','science':'Science','english':'English'}[p['subject']]
+        p['format']=annual['format'] if annual else 'Teaching slides and printable worksheets' if p.get('hasSlides') and p.get('hasPrintables') else 'Teaching slides' if p.get('hasSlides') else 'Printable worksheets'
         if ident=='17593166':p['verifiedListingFacts']={'slides':60,'fileFormat':'PDF'}
     for p in products:
         p.setdefault('market', 'au')
@@ -489,8 +518,12 @@ def main():
     folders.update_folders(products)
     verified_au_bundles = {
         ident: evidence['curriculumCodes']
-        for ident, evidence in bundles.items() if evidence.get('curriculumCodes')
+        for ident, evidence in bundles.items()
+        if evidence.get('curriculumCodes') and ident not in annual_identities
     }
+    # Annual products already link their relevant codes and homeschool hubs
+    # from their detail pages. Avoid injecting broad annual offers across
+    # every topic page; original vs revised scopes must stay distinct.
     refreshed_topics, us_standards = update_topic_discovery(products, units, verified_au_bundles)
     changed.extend(refreshed_topics)
     inventory={'auditedAt':date,'storefront':snapshot['storefront'],'activeProductCount':len(rows),

@@ -129,7 +129,7 @@ def native_folders(products, market='', format=''):
         years = ''
         for year in sorted(set(p['year'] for p in subset), key=int):
             rows = [p for p in subset if p['year'] == year]; subjects = ''
-            for subject in ['maths', 'english', 'science']:
+            for subject in ['maths', 'english', 'science', 'maths-science']:
                 items = [p for p in rows if p['subject'] == subject]
                 if not items:
                     continue
@@ -138,7 +138,7 @@ def native_folders(products, market='', format=''):
                     group = sorted([p for p in items if resource_format(p) == kind], key=lambda p: p['title'])
                     if group:
                         formats += detail(label + ' (' + str(len(group)) + ')', '<div class="rl-products">' + ''.join(card(p) for p in group) + '</div>')
-                subjects += detail('Math' if country == 'us' and subject == 'maths' else {'maths': 'Maths', 'english': 'English', 'science': 'Science'}[subject], formats)
+                subjects += detail(('Math & Science' if country == 'us' else 'Maths & Science') if subject == 'maths-science' else 'Math' if country == 'us' and subject == 'maths' else {'maths': 'Maths', 'english': 'English', 'science': 'Science'}[subject], formats)
             years += detail(('Kindergarten' if country == 'us' else 'Foundation') if int(year) == 0 else ('Grade ' if country == 'us' else 'Year ') + str(year), subjects)
         body += detail(('United States · Common Core & NGSS' if country == 'us' else 'Australia · Australian Curriculum') + ' (' + str(len(subset)) + ')', years)
     return '<h2 class="rl-heading">Browse resource folders</h2><p class="rl-helper">Choose a curriculum, year or grade, subject and format. Paid worksheets, teaching slides and bundles are separate listings; genuine TpT samples are labelled.</p>' + body
