@@ -1,0 +1,26 @@
+[
+  {
+    "grade": "Foundation",
+    "slug": "foundation",
+    "sku": "19083262",
+    "pages": 671,
+    "days": 200,
+    "weeks": 40,
+    "originalUnits": 12,
+    "revisedDescriptions": 16,
+    "bridgeTasks": 33,
+    "tpt": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083262"
+  },
+  {
+    "grade": "Year 1",
+    "slug": "year-1",
+    "sku": "19083470",
+    "pages": 714,
+    "days": 200,
+    "weeks": 40,
+    "originalUnits": 15,
+    "revisedDescriptions": 20,
+    "bridgeTasks": 75,
+    "tpt": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083470"
+  }
+]

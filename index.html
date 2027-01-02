@@ -247,6 +247,42 @@
 #skillr-home .home-education-directories a:focus-visible{outline:3px solid #0759e8;outline-offset:3px}
 #skillr-home .home-education-directories .home-directory-note{margin:0;font-size:12px}
 @media(max-width:680px){#skillr-home .home-education-directories{padding:14px}#skillr-home .home-education-directories ul{gap:0}}
+/* Independent Australian and US homeschool paths: native links, no script dependency. */
+#skillr-home .home-homeschool-pathways{margin:0 0 18px;padding:16px;border:1px solid #d8e4ed;border-radius:14px;background:#fff;scroll-margin-top:16px}
+#skillr-home .home-homeschool-pathways>h2{margin:0 0 5px;font-size:24px;line-height:1.2;color:#12304c}
+#skillr-home .home-homeschool-pathways>p{margin:0 0 12px;color:#41566a;font-size:14px;line-height:1.45}
+#skillr-home .home-homeschool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#skillr-home .home-homeschool-card{min-width:0;padding:15px;display:flex;flex-direction:column;gap:9px;border:1px solid #d8e4ed;border-top:4px solid #146b44;border-radius:12px;background:#f7fcf9}
+#skillr-home .home-homeschool-card--us{border-top-color:#0759e8;background:#f6f9ff}
+#skillr-home .home-homeschool-card h3{margin:0;color:#142d43;font-size:20px;line-height:1.25}
+#skillr-home .home-homeschool-card p{margin:0;color:#344758;font-size:14px;line-height:1.5}
+#skillr-home .home-homeschool-kicker{font-size:12px;font-weight:700;color:#13653d}
+#skillr-home .home-homeschool-card--us .home-homeschool-kicker{color:#084083}
+#skillr-home .home-homeschool-actions{display:flex;flex-direction:column;gap:8px;margin-top:auto}
+#skillr-home .home-homeschool-actions a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:10px 12px;border:1px solid #b7d4c2;border-radius:9px;color:#0e5b3b;background:#fff;text-align:center;font-size:15px;font-weight:700;line-height:1.35;text-decoration:none;overflow-wrap:anywhere}
+#skillr-home .home-homeschool-actions a.home-homeschool-primary{background:#146b44;color:#fff;border-color:#146b44}
+#skillr-home .home-homeschool-card--us .home-homeschool-actions a{border-color:#b9cff0;color:#084083}
+#skillr-home .home-homeschool-card--us .home-homeschool-actions a.home-homeschool-primary{background:#0759e8;color:#fff;border-color:#0759e8}
+#skillr-home .home-homeschool-actions a:hover{text-decoration:underline}
+#skillr-home .home-homeschool-actions a:focus-visible{outline:3px solid #0759e8;outline-offset:3px}
+#skillr-home .home-homeschool-label-compact{display:none}
+@media(max-width:680px){
+#skillr-home .home-homeschool-grid{grid-template-columns:1fr}
+}
+/* Keep both country choices and the existing quick-practice entry within reach
+   on small phone and short tablet screens. Full detail remains on each hub. */
+@media(max-width:680px),(max-width:1024px) and (max-height:700px){
+#skillr-home .home-homeschool-pathways{padding:8px 9px;margin-bottom:9px}
+#skillr-home .home-homeschool-pathways>h2{font-size:18px;margin-bottom:7px}
+#skillr-home .home-homeschool-pathways>p,#skillr-home .home-homeschool-card p,#skillr-home .home-homeschool-kicker{display:none}
+#skillr-home .home-homeschool-grid{gap:7px}
+#skillr-home .home-homeschool-card{padding:6px 8px;gap:4px;border-top-width:3px;border-radius:9px}
+#skillr-home .home-homeschool-card h3{font-size:15px;line-height:1.25}
+#skillr-home .home-homeschool-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+#skillr-home .home-homeschool-actions a{min-height:44px;padding:5px 6px;font-size:13px;line-height:1.25}
+#skillr-home .home-homeschool-label-full{display:none}
+#skillr-home .home-homeschool-label-compact{display:inline}
+}
 </style>
 </head>
 <body class="home-page">
@@ -262,6 +298,30 @@
 <main id="main-content" class="clean-wrap clean-main" tabindex="-1">
   <h1>Australian Curriculum practice<br>made simple</h1>
   <p class="clean-hero-intro">Free Australian Curriculum topic guides, printable worksheet samples and online practice for students, parents, teachers and homeschool families. Practise Maths, English and Science, then take a free topic assessment where available.</p>
+  <section id="homeschool-pathways" class="home-homeschool-pathways" aria-labelledby="annual-homeschool-heading">
+    <h2 id="annual-homeschool-heading">Homeschooling: choose your curriculum</h2>
+    <p>Optional paid full-year workbooks and learning resources matched to your child's curriculum.</p>
+    <div class="home-homeschool-grid">
+      <article class="home-homeschool-card" aria-labelledby="homeschool-au-title">
+        <span class="home-homeschool-kicker">AUSTRALIA · FOUNDATION TO YEAR 10</span>
+        <h3 id="homeschool-au-title">Australian Curriculum homeschooling</h3>
+        <p>Plan your year with optional full-year Australian Maths workbooks. Find free topic guides, online practice, worksheets and learning records.</p>
+        <div class="home-homeschool-actions">
+          <a class="home-homeschool-primary" href="/homeschooling-australia/#annual-maths-workbooks" data-home-conversion="homeschool_resources" data-home-placement="homeschool_au_annual" aria-label="Browse full-year Australian Maths workbooks (Annual Maths books)"><span class="home-homeschool-label-full">Browse full-year Australian Maths workbooks</span><span class="home-homeschool-label-compact" aria-hidden="true">Annual Maths books</span></a>
+          <a href="/homeschooling-australia/" data-home-conversion="homeschool_resources" data-home-placement="homeschool_au_resources" aria-label="Explore Australian homeschooling (Homeschool resources)"><span class="home-homeschool-label-full">Explore Australian homeschooling →</span><span class="home-homeschool-label-compact" aria-hidden="true">Homeschool resources</span></a>
+        </div>
+      </article>
+      <article class="home-homeschool-card home-homeschool-card--us" aria-labelledby="homeschool-us-title">
+        <span class="home-homeschool-kicker">UNITED STATES · COMMON CORE &amp; NGSS</span>
+        <h3 id="homeschool-us-title">US homeschooling</h3>
+        <p>Choose optional printable full-year workbooks: Common Core Maths (Kindergarten–Grade 5) and NGSS Science (Kindergarten–Grade 2).</p>
+        <div class="home-homeschool-actions">
+          <a class="home-homeschool-primary" href="/homeschool-maths/" data-home-conversion="homeschool_resources" data-home-placement="homeschool_us_math" aria-label="View full-year homeschool Maths workbooks (K–5 Maths books)"><span class="home-homeschool-label-full">View full-year homeschool Maths workbooks</span><span class="home-homeschool-label-compact" aria-hidden="true">K–5 Maths books</span></a>
+          <a href="/homeschool-science/" data-home-conversion="homeschool_resources" data-home-placement="homeschool_us_science" aria-label="View the US Kindergarten through Grade 2 Science workbooks (K–2 Science books)"><span class="home-homeschool-label-full">View the US Kindergarten through Grade 2 Science workbooks</span><span class="home-homeschool-label-compact" aria-hidden="true">K–2 Science books</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
   <div class="clean-start">
     <a class="clean-chat" href="https://app.skillrhub.com/?try=1&amp;skill=AC9M3M04&amp;starter=5" data-home-conversion="practice_trial" data-home-placement="hero" aria-describedby="home-sample-note">Try 5 sample questions</a>
     <a href="https://app.skillrhub.com/?try=1" data-home-conversion="practice_picker_click" data-home-placement="hero">Choose a year or topic <span aria-hidden="true">→</span></a>
@@ -423,7 +483,6 @@
       </ul>
     </details>
   </nav>
-  <section class="clean-resource-discovery" aria-labelledby="annual-homeschool-heading"><h2 id="annual-homeschool-heading">Planning a full year of homeschool Maths?</h2><p>Explore the US Kindergarten through Grade 5 workbooks: 36 weeks of teaching, printable practice and progress records.</p><p><a href="/homeschool-maths/">View full-year homeschool Maths workbooks</a></p><p>Also teaching Science? <a href="/homeschool-science/">View the US Kindergarten through Grade 2 Science workbooks</a>, with 36 weekly investigations and dated learner records.</p></section>
   <section class="clean-resource-discovery" aria-labelledby="resource-discovery-title">
     <h2 id="resource-discovery-title">Topic guides and optional paid worksheets</h2>
     <p>Choose a year and subject for Australian Curriculum topic explanations and worksheet resources. Paid worksheets are optional and labelled separately. <a href="/worksheets/#free-tpt-samples" data-home-conversion="free_tpt_samples" data-home-placement="worksheets">See free worksheet samples on TpT</a>.</p>
@@ -509,7 +568,7 @@
       var target=new URL(link.href,current.origin);
       if(!["https:","http:"].includes(target.protocol))return;
       var destination=publicURL(target,campaignKeys.concat(["try","skill","starter","signup","login"]));
-      if(target.origin===current.origin && ["#topic-search","#free-learning-resources"].includes(target.hash)) destination+=target.hash;
+      if(target.origin===current.origin && ["#topic-search","#free-learning-resources","#annual-maths-workbooks"].includes(target.hash)) destination+=target.hash;
       window.gtag("event","homepage_conversion_click",{
         action:link.dataset.homeConversion,
         placement:link.dataset.homePlacement,

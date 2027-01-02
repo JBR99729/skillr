@@ -4,6 +4,9 @@ on:
     paths:
       - index.html
       - homeschool-maths/**
+      - homeschooling-australia/index.html
+      - data/annual-homeschool-au-math.json
+      - scripts/build_annual_homeschool_au_math.py
       - blogs/full-year-homeschool-math-workbook.html
       - assets/annual-math/**
       - data/annual-homeschool-math.json
@@ -17,6 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/build_annual_homeschool_math.py --check
+      - run: python3 scripts/build_annual_homeschool_au_math.py --check
       - run: npm install --no-save --package-lock=false playwright && npx playwright install --with-deps chromium
       - name: Follow the public journey at phone, tablet and desktop widths
         run: |
@@ -25,6 +29,8 @@ jobs:
           const {chromium}=require('playwright');
           const assert=require('node:assert/strict');
           const books=require('./data/annual-homeschool-math.json');
+          const auBooks=require('./data/annual-homeschool-au-math.json');
+          require('node:fs').mkdirSync('country-path-screenshots',{recursive:true});
           (async()=>{
             const browser=await chromium.launch();
             try {
@@ -33,6 +39,54 @@ jobs:
                 const site='http://127.0.0.1:8080';
                 let result=await page.goto(site);
                 assert.equal(result.status(),200);
+                // Home is the starting view: both distinct country entrances precede practice/search.
+                const entry=page.locator('#homeschool-pathways');
+                const au=entry.locator('article[aria-labelledby="homeschool-au-title"]');
+                const us=entry.locator('article[aria-labelledby="homeschool-us-title"]');
+                assert.equal(await entry.count(),1);
+                assert.equal(await au.count(),1); assert.equal(await us.count(),1);
+                assert.ok(await entry.evaluate(el=>!!(el.compareDocumentPosition(document.querySelector('.clean-start'))&Node.DOCUMENT_POSITION_FOLLOWING) && !!(el.compareDocumentPosition(document.querySelector('#topic-search'))&Node.DOCUMENT_POSITION_FOLLOWING)));
+                const auBox=await au.boundingBox(), usBox=await us.boundingBox();
+                assert.ok(auBox.y>=0 && auBox.y<600, 'Australian path must be near the top');
+                if(width>680){
+                  assert.ok(Math.abs(auBox.y-usBox.y)<3 && auBox.x+auBox.width<=usBox.x, 'two adjacent country cards');
+                  assert.ok(usBox.y+usBox.height<900, 'both country paths visible on tablet/desktop without scrolling');
+                }else{
+                  assert.ok(usBox.y>=auBox.y+auBox.height-1, 'phone stacks the country cards');
+                  assert.ok(usBox.y<900, 'US path must be reachable promptly on phone');
+                }
+                assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+                for(const [link,placement] of [
+                  [au.getByRole('link',{name:'Browse full-year Australian Maths workbooks'}),'homeschool_au_annual'],
+                  [au.getByRole('link',{name:'Explore Australian homeschooling'}),'homeschool_au_resources'],
+                  [us.getByRole('link',{name:'View full-year homeschool Maths workbooks'}),'homeschool_us_math'],
+                  [us.getByRole('link',{name:'View the US Kindergarten through Grade 2 Science workbooks'}),'homeschool_us_science']]){
+                  assert.equal(await link.getAttribute('data-home-conversion'),'homeschool_resources');
+                  assert.equal(await link.getAttribute('data-home-placement'),placement);
+                  assert.ok((await link.boundingBox()).height>=44);
+                }
+                assert.equal(await page.getByRole('link',{name:'Try 5 sample questions'}).getAttribute('href'),'https://app.skillrhub.com/?try=1&skill=AC9M3M04&starter=5');
+                assert.equal(await page.locator('#site-search-input').count(),1);
+                await page.screenshot({path:'country-path-screenshots/home-'+width+'.png'});
+                await au.getByRole('link',{name:'Browse full-year Australian Maths workbooks'}).click();
+                assert.equal(page.url(),site+'/homeschooling-australia/#annual-maths-workbooks');
+                const annual=page.locator('#annual-maths-workbooks');
+                assert.equal(await annual.locator('article').count(),auBooks.length);
+                for(const book of auBooks){
+                  const link=annual.getByRole('link',{name:'View '+book.grade+' Maths workbook on TpT'});
+                  assert.equal(await link.getAttribute('href'),book.tpt);
+                  assert.ok((await link.boundingBox()).height>=44);
+                }
+                assert.equal(await annual.locator('a[href*="18028311"],a[href*="18029471"]').count(),0);
+                assert.equal(await annual.getByRole('link',{name:'try free digital practice'}).getAttribute('href'),'https://app.skillrhub.com/?try=1');
+                assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+                await annual.scrollIntoViewIfNeeded();
+                await page.screenshot({path:'country-path-screenshots/au-'+width+'.png'});
+                await page.goto(site);
+                await page.locator('#homeschool-pathways').getByRole('link',{name:'Explore Australian homeschooling'}).focus();
+                await page.keyboard.press('Enter');
+                await page.waitForURL(site+'/homeschooling-australia/');
+                await page.goto(site);
                 await page.getByRole('link',{name:'View full-year homeschool Maths workbooks'}).click();
                 assert.equal(page.url(),site+'/homeschool-maths/');
                 assert.equal(await page.locator('main article').count(),books.length);
@@ -53,3 +107,8 @@ jobs:
             } finally {await browser.close();}
           })().catch(error=>{console.error(error);process.exitCode=1;});
           JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: homeschool-country-path-screenshots
+          path: country-path-screenshots/
