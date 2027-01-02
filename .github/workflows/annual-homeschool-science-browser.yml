@@ -1,0 +1,56 @@
+name: Annual homeschool Science journey
+on:
+  pull_request:
+    paths:
+      - index.html
+      - homeschool-maths/**
+      - homeschool-science/**
+      - blogs/full-year-homeschool-science-workbook.html
+      - assets/annual-science/**
+      - data/annual-homeschool-science.json
+      - scripts/build_annual_homeschool_science.py
+      - .github/workflows/annual-homeschool-science-browser.yml
+permissions:
+  contents: read
+jobs:
+  journey:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build_annual_homeschool_science.py --check
+      - run: npm install --no-save --package-lock=false playwright && npx playwright install --with-deps chromium
+      - name: Check phone tablet desktop routes without JavaScript
+        run: |
+          python3 -m http.server 8080 >/tmp/annual-science-http.log 2>&1 &
+          node - <<'JS'
+          const {chromium}=require('playwright');
+          const assert=require('node:assert/strict');
+          const books=require('./data/annual-homeschool-science.json');
+          (async()=>{
+            const browser=await chromium.launch();
+            try {
+              for (const width of [375,768,1440]) {
+                const page=await browser.newPage({viewport:{width,height:900},javaScriptEnabled:false});
+                const site='http://127.0.0.1:8080';
+                assert.equal((await page.goto(site)).status(),200);
+                await page.getByRole('link',{name:'View the US Kindergarten Science workbook'}).click();
+                assert.equal(page.url(),site+'/homeschool-science/');
+                assert.equal(await page.locator('main article').count(),books.length);
+                for(const book of books) assert.equal(await page.locator('main a[href="'+book.tpt+'"]').count(),1);
+                assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+                await page.getByRole('link',{name:'Read the practical Science workbook guide'}).click();
+                assert.equal(page.url(),site+'/blogs/full-year-homeschool-science-workbook.html');
+                assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+                const images=await page.locator('main img').all(); assert.ok(images.length>=2);
+                for(const img of images){await img.scrollIntoViewIfNeeded();await img.evaluate(el=>el.decode());assert.ok((await img.getAttribute('alt')).length>12);}
+                await page.getByRole('link',{name:'View the full-year Kindergarten Science workbook and its current product listing'}).click();
+                assert.equal(page.url(),site+'/homeschool-science/');
+                await page.getByRole('link',{name:'Browse the US annual Maths workbooks'}).click();
+                assert.equal(page.url(),site+'/homeschool-maths/');
+                await page.getByRole('link',{name:'Browse US annual Science workbooks'}).click();
+                assert.equal(page.url(),site+'/homeschool-science/');
+                await page.close();
+              }
+            }finally{await browser.close();}
+          })().catch(error=>{console.error(error);process.exitCode=1;});
+          JS
