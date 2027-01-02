@@ -1509,10 +1509,10 @@
     "genuine_preview_manifest": "https://skillrhub.com/data/tpt-product-preview-manifest.json",
     "official_tpt_store": "https://www.teacherspayteachers.com/store/skillrhub",
     "snapshot": {
-      "observed_at": "2027-01-01",
-      "active_catalogue_products": 1781,
-      "canonical_product_detail_urls": 1719,
-      "genuine_inside_preview_galleries": 1641,
+      "observed_at": "2027-01-02",
+      "active_catalogue_products": 1790,
+      "canonical_product_detail_urls": 1728,
+      "genuine_inside_preview_galleries": 1650,
       "free_tpt_listings": 93
     },
     "audiences": [
