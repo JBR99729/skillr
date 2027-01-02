@@ -34,5 +34,14 @@
     "standards": 25,
     "sku": "19080626",
     "tpt": "https://www.teacherspayteachers.com/Product/3rd-Grade-Math-Homeschool-Curriculum-Full-Year-Workbook-Common-Core-19080626"
+  },
+  {
+    "name": "Grade 4",
+    "slug": "grade-4",
+    "pages": 2282,
+    "days": 180,
+    "standards": 28,
+    "sku": "19080873",
+    "tpt": "https://www.teacherspayteachers.com/Product/4th-Grade-Math-Homeschool-Curriculum-Full-Year-Workbook-Common-Core-19080873"
   }
 ]
