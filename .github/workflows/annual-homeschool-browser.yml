@@ -73,6 +73,8 @@ jobs:
                 const annual=page.locator('#annual-maths-workbooks');
                 assert.equal(await annual.locator('article').count(),auBooks.length);
                 assert.equal(await annual.locator('a[href*="19084969"]').count(),1);
+                assert.ok((await annual.locator('.hs-section__heading').innerText()).includes('flexible 200-day learning plan'));
+                assert.ok((await annual.locator('.hs-section__heading').innerText()).includes('Print only the sheets your child needs'));
                 assert.equal(await annual.getByRole('link',{name:'View Year 6 Maths workbook on TpT'}).getAttribute('href'),'https://www.teacherspayteachers.com/Product/Year-6-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084969');
                 for(const book of auBooks){
                   const link=annual.getByRole('link',{name:'View '+book.grade+' Maths workbook on TpT'});
