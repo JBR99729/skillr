@@ -33,7 +33,7 @@ jobs:
                 const page=await browser.newPage({viewport:{width,height:900},javaScriptEnabled:false});
                 const site='http://127.0.0.1:8080';
                 assert.equal((await page.goto(site)).status(),200);
-                await page.getByRole('link',{name:'View the US Kindergarten Science workbook'}).click();
+                await page.getByRole('link',{name:'View the US Kindergarten and Grade 1 Science workbooks'}).click();
                 assert.equal(page.url(),site+'/homeschool-science/');
                 assert.equal(await page.locator('main article').count(),books.length);
                 for(const book of books) assert.equal(await page.locator('main a[href="'+book.tpt+'"]').count(),1);
@@ -43,7 +43,7 @@ jobs:
                 assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
                 const images=await page.locator('main img').all(); assert.ok(images.length>=2);
                 for(const img of images){await img.scrollIntoViewIfNeeded();await img.evaluate(el=>el.decode());assert.ok((await img.getAttribute('alt')).length>12);}
-                await page.getByRole('link',{name:'View the full-year Kindergarten Science workbook and its current product listing'}).click();
+                await page.getByRole('link',{name:'View the full-year Science workbooks and their current product listings'}).click();
                 assert.equal(page.url(),site+'/homeschool-science/');
                 await page.getByRole('link',{name:'Browse the US annual Maths workbooks'}).click();
                 assert.equal(page.url(),site+'/homeschool-maths/');
