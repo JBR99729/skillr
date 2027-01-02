@@ -265,7 +265,14 @@
 #skillr-home .home-homeschool-card--us .home-homeschool-actions a.home-homeschool-primary{background:#0759e8;color:#fff;border-color:#0759e8}
 #skillr-home .home-homeschool-actions a:hover{text-decoration:underline}
 #skillr-home .home-homeschool-actions a:focus-visible{outline:3px solid #0759e8;outline-offset:3px}
-#skillr-home .home-homeschool-label-compact{display:none}
+#skillr-home .home-homeschool-label-compact,#skillr-home .home-hero-copy-compact{display:none}
+@media(max-width:480px){
+#skillr-home .home-hero-copy-full{display:none}
+#skillr-home .home-hero-copy-compact{display:inline}
+#skillr-home .clean-main>h1{font-size:28px;line-height:1.08;letter-spacing:-.7px;margin-bottom:9px}
+#skillr-home .clean-main>h1 br{display:none}
+#skillr-home .clean-main>.clean-hero-intro{font-size:14px;line-height:1.35;margin-bottom:10px}
+}
 @media(max-width:680px){
 #skillr-home .home-homeschool-grid{grid-template-columns:1fr}
 }
@@ -296,16 +303,16 @@
   </nav>
 </header>
 <main id="main-content" class="clean-wrap clean-main" tabindex="-1">
-  <h1>Australian Curriculum practice<br>made simple</h1>
-  <p class="clean-hero-intro">Free Australian Curriculum topic guides, printable worksheet samples and online practice for students, parents, teachers and homeschool families. Practise Maths, English and Science, then take a free topic assessment where available.</p>
+  <h1>Australian Curriculum practice<br> made simple</h1>
+  <p class="clean-hero-intro"><span class="home-hero-copy-full">Free Australian Curriculum topic guides, printable worksheet samples and online practice for students, parents, teachers and homeschool families. Practise Maths, English and Science, then take a free topic assessment where available.</span><span class="home-hero-copy-compact">Free Australian Curriculum topic guides and online practice. Printable samples and optional paid worksheets.</span></p>
   <section id="homeschool-pathways" class="home-homeschool-pathways" aria-labelledby="annual-homeschool-heading">
-    <h2 id="annual-homeschool-heading">Homeschooling: choose your curriculum</h2>
+    <h2 id="annual-homeschool-heading">Homeschooling by curriculum</h2>
     <p>Optional paid full-year workbooks and learning resources matched to your child's curriculum.</p>
     <div class="home-homeschool-grid">
       <article class="home-homeschool-card" aria-labelledby="homeschool-au-title">
         <span class="home-homeschool-kicker">AUSTRALIA · FOUNDATION TO YEAR 10</span>
         <h3 id="homeschool-au-title">Australian Curriculum homeschooling</h3>
-        <p>Plan your year with optional full-year Australian Maths workbooks. Find free topic guides, online practice, worksheets and learning records.</p>
+        <p>Choose optional full-year Australian Maths workbooks and paid worksheet packs. Free topic guides, online practice and learning records are also available.</p>
         <div class="home-homeschool-actions">
           <a class="home-homeschool-primary" href="/homeschooling-australia/#annual-maths-workbooks" data-home-conversion="homeschool_resources" data-home-placement="homeschool_au_annual" aria-label="Browse full-year Australian Maths workbooks (Annual Maths books)"><span class="home-homeschool-label-full">Browse full-year Australian Maths workbooks</span><span class="home-homeschool-label-compact" aria-hidden="true">Annual Maths books</span></a>
           <a href="/homeschooling-australia/" data-home-conversion="homeschool_resources" data-home-placement="homeschool_au_resources" aria-label="Explore Australian homeschooling (Homeschool resources)"><span class="home-homeschool-label-full">Explore Australian homeschooling →</span><span class="home-homeschool-label-compact" aria-hidden="true">Homeschool resources</span></a>

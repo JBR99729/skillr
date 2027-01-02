@@ -79,9 +79,10 @@ jobs:
                 }
                 assert.equal(await annual.locator('a[href*="18028311"],a[href*="18029471"]').count(),0);
                 assert.equal(await annual.getByRole('link',{name:'try free digital practice'}).getAttribute('href'),'https://app.skillrhub.com/?try=1');
-                assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
                 await annual.scrollIntoViewIfNeeded();
                 await page.screenshot({path:'country-path-screenshots/au-'+width+'.png'});
+                const auDimensions=await page.evaluate(()=>({viewport:innerWidth,scrollWidth:document.documentElement.scrollWidth,overflow:[...document.querySelectorAll('body *')].filter(el=>{const r=el.getBoundingClientRect();return r.width>0 && r.right>innerWidth+1 && !el.closest('.hs-planner-table')}).slice(0,12).map(el=>({tag:el.tagName,id:el.id,className:typeof el.className==='string'?el.className:'',right:el.getBoundingClientRect().right}))}));
+                assert.ok(auDimensions.scrollWidth<=auDimensions.viewport, JSON.stringify(auDimensions));
                 await page.goto(site);
                 await page.locator('#homeschool-pathways').getByRole('link',{name:'Explore Australian homeschooling'}).focus();
                 await page.keyboard.press('Enter');
