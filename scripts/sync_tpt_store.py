@@ -16,6 +16,7 @@ from bs4 import BeautifulSoup
 import sync_missing_tpt_products as folders
 from topic_search_copy import resource_variant_description
 from product_detail_url import new_product_detail_url
+from annual_workbook_identity import load_identities, annual_metadata
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://skillrhub.com'
@@ -76,7 +77,7 @@ def phrase(p):
         if p.get('hasSlides') and p.get('hasPrintables') and not re.search(r'slides', base, re.I): base += ' — Slides & Worksheets'
     elif p.get('hasSlides'):
         if not re.search(r'slides?|powerpoint|presentation', base, re.I): base += ' Teaching Slides'
-    elif not re.search(r'worksheets?|workbooks?|printables?', base, re.I): base += ' Worksheets'
+    elif not re.search(r'worksheets?|workbooks?|printables?', base, re.I): base += ' Workbook' if p.get('resourceType') == 'workbook' else ' Worksheets'
     return re.sub(r'\s+', ' ', base).strip()
 
 
@@ -87,7 +88,7 @@ def metadata(p):
     brand = ' | SkillrHub'
     # Reserve the format/part before shortening the topic; otherwise a slide deck
     # and its worksheets can collapse to the same search title.
-    kind = 'Bundle' if p.get('isBundle') else 'Slides' if p.get('hasSlides') else 'Worksheets'
+    kind = 'Bundle' if p.get('isBundle') else 'Slides' if p.get('hasSlides') else 'Workbook' if p.get('resourceType') == 'workbook' else 'Worksheets'
     part = re.search(r'\bPart\s+\d+\b', base, re.I)
     topic = re.sub(r'\b(?:Teaching\s+)?(?:Slides?|Worksheets?|Workbooks?|Printables?|PowerPoint|Presentation|Bundle)\b', '', base, flags=re.I)
     topic = re.sub(r'\bPart\s+\d+\b', '', topic, flags=re.I)
@@ -103,7 +104,10 @@ def metadata(p):
     short = topic if len(topic) <= budget else topic[:budget - 1].rsplit(' ', 1)[0].rstrip(' ,:;&–-') + '…'
     title = short + tail + code_bit + brand
     # US pages name their own framework; no Australian equivalence is inferred.
-    context = ('Common Core ' + code if code else 'Common Core math' if codes else 'US math resource') if p['market'] == 'us' else code or 'Australian Curriculum v9'
+    if p['market'] == 'us' and p['subject'] == 'science':
+        context = 'NGSS ' + code if code else 'NGSS Science'
+    else:
+        context = ('Common Core ' + code if code else 'Common Core math' if codes else 'US math resource') if p['market'] == 'us' else code or 'Australian Curriculum v9'
     suffix = (f' ({context})' if context else '') + '. Preview contents and view the current price on TpT.'
     budget = 159 - len(suffix)
     stem = base
@@ -196,7 +200,7 @@ def patch_metadata(source, p):
     source = re.sub(r'(<div\b[^>]*class=["\'][^"\']*\bproduct-detail\b[^"\']*["\'][^>]*>\s*)(<img\b[^>]*>)',
                     lambda m: m[1] + set_attr(set_attr(m[2], 'src', p['image']), 'alt', display_title(p) + ' cover'), source, count=1, flags=re.I)
     source = re.sub(r'(<p class="eyebrow">).*?(</p>)', lambda m: m[1] + esc(p['yearLabel'] + ' · ' + p['subjectLabel']) + m[2], source, count=1, flags=re.S)
-    label = 'US Common Core' if p['market'] == 'us' else 'Australian Curriculum'
+    label = 'NGSS' if p['market'] == 'us' and p['subject'] == 'science' else 'US Common Core' if p['market'] == 'us' else 'Australian Curriculum'
     source = re.sub(r'<p class="small">Australian Curriculum:.*?</p>', lambda _: '<p class="small">' + label + ': ' + esc(' · '.join(p.get('curriculumCodes', []))) + '</p>', source, count=1, flags=re.S)
     source = source.replace('href="/print-and-go.html"', 'href="/products/"')
     source = source.replace('https://skillrhub.com/print-and-go.html', 'https://skillrhub.com/products/')
@@ -282,6 +286,9 @@ def new_page(p, units):
         us_note = '<p>' + esc(p['usCurriculumNote']) + '</p>' if p.get('usCurriculumNote') else ''
         related += '<section><h2>Resources by US standard</h2>' + us_note + '<ul>' + links + '</ul></section>'
 
+    if p.get('resourceType') == 'workbook' and p['market'] == 'us':
+        annual_hub = '/homeschool-science/' if p['subject'] == 'science' else '/homeschool-maths/'
+        related += '<section><h2>Annual homeschool learning</h2><p><a href="' + annual_hub + '">Browse full-year homeschool workbooks and real teaching examples</a>.</p></section>'
     framework = curriculum_framework(p)
     return f'''<!doctype html>
 <html lang="{'en-US' if p['market']=='us' else 'en-AU'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -289,7 +296,7 @@ def new_page(p, units):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:image" content="{esc(p['image'])}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icons/skillrhub-mark.svg"><link rel="stylesheet" href="/assets/print-and-go.css?v=5"><script defer src="/assets/site-analytics.js?v=20261112-coverage"></script><script type="application/ld+json">{json.dumps(graph,ensure_ascii=False,separators=(',',':')).replace('<', chr(92)+'u003c')}</script>
 </head><body><header><nav class="top-nav" aria-label="Main navigation"><a class="brand" href="/">SkillrHub</a><div class="nav-links"><a href="/learn/">Topic guides</a><a href="/products/">Resource library</a><a href="/us-resources/">US resources</a></div></nav></header>
-<main>{nav}<section aria-label="Product details"><div class="product-detail"><img src="{esc(p['image'])}" alt="{esc(display_title(p))} cover" width="525" height="525" style="width:100%;height:auto;object-fit:contain"><div><p class="eyebrow">{esc(p['yearLabel']+' · '+p['subjectLabel']+' · '+p['format'])}</p><h1>{esc(display_title(p))}</h1><p>{esc(p['description'])}</p><p>{framework}: {esc(' · '.join(p['curriculumCodes']))}</p><p>Check the actual listing for the complete preview, included files, answers and access conditions.</p><a class="button" href="{esc(p['tptUrl'])}" target="_blank" rel="noopener noreferrer">{'View free sample on TpT' if p.get('free') else 'View price on TpT'}</a><p>Teachers Pay Teachers handles checkout and file delivery. A bundle may include resources also sold individually.</p></div></div></section>{related}<section class="support"><h2>Online learning is separate</h2><p>SkillrHub topic explanations and available online practice are separate from these printable and teaching resources. Check the relevant curriculum and product preview before choosing.</p><p><a href="{esc(parent)}">Browse this resource folder</a> · <a href="/learn/">Explore topic guides</a></p></section></main><footer><a href="/products/">Resource library</a> · <a href="/contact.html">Contact</a></footer></body></html>
+<main>{nav}<section aria-label="Product details"><div class="product-detail"><img src="{esc(p['image'])}" alt="{esc(display_title(p))} cover" width="525" height="525" style="width:100%;height:auto;object-fit:contain"><div><p class="eyebrow">{esc(p['yearLabel']+' · '+p['subjectLabel']+' · '+p['format'])}</p><h1>{esc(display_title(p))}</h1><p>{esc(p['description'])}</p><p>{framework}: {esc(' · '.join(p['curriculumCodes']))}</p><p>Check the actual listing for the complete preview, included files, answers and access conditions.</p><a class="button" href="{esc(p['tptUrl'])}" target="_blank" rel="noopener noreferrer">{'View free sample on TpT' if p.get('free') else 'View price on TpT'}</a><p>Teachers Pay Teachers handles checkout and file delivery. {'A bundle may include resources also sold individually.' if p.get('isBundle') else 'This is a standalone printable workbook.' if p.get('resourceType') == 'workbook' else ''}</p></div></div></section>{related}<section class="support"><h2>Online learning is separate</h2><p>SkillrHub topic explanations and available online practice are separate from these printable and teaching resources. Check the relevant curriculum and product preview before choosing.</p><p><a href="{esc(parent)}">Browse this resource folder</a> · <a href="/learn/">Explore topic guides</a></p></section></main><footer><a href="/products/">Resource library</a> · <a href="/contact.html">Contact</a></footer></body></html>
 '''
 
 
@@ -387,18 +394,24 @@ def main():
     existing = {pid(p): p for p in products}; assert len(existing) == len(products)
     units = {u['code']: u for u in read(ROOT/'data/curriculum-units.json')['units']}
     new = []
+    annual_identities = load_identities()
     for row in rows:
         ident = row['productId']; text = row['title'] + ' ' + row['description']
+        annual = annual_metadata(row, annual_identities, existing.get(ident))
         ac = sorted({c for c in AC.findall(text) if c in units})
         us = sorted({'.'.join(match) for match in US_LISTING.findall(text)})
         if ident in bundles and bundles[ident].get('commonCoreCodes'):
             us = bundles[ident]['commonCoreCodes']
         if ident not in existing:
             ac = bundles.get(ident, {}).get('curriculumCodes', ac)
+            if annual:
+                ac, us = [], annual['curriculumCodes']
             assert ac or us, ('Missing verified curriculum reference', ident)
             assert not row['free'], ('New free resource requires collection reconciliation', ident)
             market = 'au' if ac else 'us'
-            if ac:
+            if annual:
+                year = annual['year']
+            elif ac:
                 year = units[ac[0]]['yearNumber']
             elif us[0].startswith('HS'):
                 grades = bundles.get(ident, {}).get('grades', [])
@@ -417,13 +430,19 @@ def main():
                  'url':new_product_detail_url(row['title'], ident, ac or us), 'description':clean_copy(desc), 'resourceType':'bundle' if row['isBundle'] else 'teaching-slides' if slides else 'worksheet',
                  'isBundle':row['isBundle'],'hasSlides':slides,'hasPrintables':printables,'available':True,'listingConfirmedAt':date,
                  'topics':sorted(set(re.findall(r'\b[a-z]{3,}\b',row['title'].lower())))}
-            if row.get('packCount'): p['packCount']=row['packCount']
+            if annual:
+                p.update(annual)
+            elif row.get('packCount'): p['packCount']=row['packCount']
             new.append(p); products.append(p); existing[ident]=p
         else: p = existing[ident]
         p.update(title=row['title'], tptUrl=row['url'], image=row['image'], free=row['free'], tptObservedAt=row['observedAt'])
         if not p['url'].startswith('/'): p['url']=row['url']
+        if annual:
+            p.update(annual)  # Preserve existing URL, preview and provenance fields.
         if p['market']=='us':
-            p['curriculumCodes'] = sorted({c for c in p.get('curriculumCodes', []) if US.fullmatch(c)} or set(us))
+            # NGSS uses hyphens; the Common Core-only filter would delete existing Science codes.
+            if not annual and p.get('subject') != 'science':
+                p['curriculumCodes'] = sorted({c for c in p.get('curriculumCodes', []) if US.fullmatch(c)} or set(us))
             p['usGrade']='K' if int(p['year'])==0 else str(p['year'])
             p['usUseNote']='US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.'
         else:
@@ -434,7 +453,7 @@ def main():
                 if len(positions)==1: p['year'],p['subject']=next(iter(positions))
         p['yearLabel']=('Kindergarten' if int(p['year'])==0 else 'Grade '+str(p['year'])) if p['market']=='us' else ('Foundation' if int(p['year'])==0 else 'Year '+str(p['year']))
         p['subjectLabel']={'maths':'Math' if p['market']=='us' else 'Maths','science':'Science','english':'English'}[p['subject']]
-        p['format']='Teaching slides and printable worksheets' if p.get('hasSlides') and p.get('hasPrintables') else 'Teaching slides' if p.get('hasSlides') else 'Printable worksheets'
+        p['format']='Printable workbook' if annual else 'Teaching slides and printable worksheets' if p.get('hasSlides') and p.get('hasPrintables') else 'Teaching slides' if p.get('hasSlides') else 'Printable worksheets'
         if ident=='17593166':p['verifiedListingFacts']={'slides':60,'fileFormat':'PDF'}
     for p in products:
         p.setdefault('market', 'au')
