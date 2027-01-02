@@ -65,10 +65,35 @@ class PrioritySEOTests(unittest.TestCase):
         current = {p['id']: p for p in products}
         self.assertTrue(set(previous).issubset(current), 'Existing product disappeared')
         inventory = {r['productId']:r for r in json.loads((ROOT / 'data/tpt-active-product-inventory.json').read_text())['products']}
+        retired_replacements = {
+            'tpt-18028311': 'tpt-19083262',
+            'tpt-18029471': 'tpt-19083470',
+            'tpt-18035388': 'tpt-19083746',
+            'tpt-18035869': 'tpt-19084289',
+            'tpt-18048259': 'tpt-19084442',
+        }
+        manifest_ids = {r['productId'] for r in json.loads((ROOT / 'data/tpt-product-preview-manifest.json').read_text())['products']}
         for product in products:
             if product['id'] in previous:
-                for field in ['id', 'title', 'price', 'currency', 'tptUrl', 'url', 'curriculumCodes', 'available']:
+                for field in ['id', 'title', 'price', 'currency', 'tptUrl', 'url', 'curriculumCodes']:
                     self.assertEqual(product.get(field), previous[product['id']].get(field), (product['id'], field))
+                if product['id'] in retired_replacements:
+                    replacement = current[retired_replacements[product['id']]]
+                    prior = previous[product['id']]
+                    self.assertIs(product.get('available'), False)
+                    self.assertTrue(replacement.get('available'))
+                    self.assertEqual((replacement['market'], replacement['year'], replacement['subject']), (product['market'], product['year'], product['subject']))
+                    self.assertEqual(replacement['url'], product['replacementUrl'])
+                    self.assertEqual(product['retiredAt'], '2027-01-02')
+                    self.assertNotIn(product['id'].removeprefix('tpt-'), inventory)
+                    self.assertNotIn(product['id'].removeprefix('tpt-'), manifest_ids)
+                    self.assertNotIn('previewImages', product)
+                    path = ROOT / ('products/' + product['id']) / 'index.html'
+                    notice = path.read_text()
+                    self.assertIn('content="noindex,follow"', notice)
+                    self.assertIn('href="' + replacement['url'] + '"', notice)
+                else:
+                    self.assertEqual(product.get('available'), previous[product['id']].get('available'), (product['id'], 'available'))
             else:
                 pid = product['tptUrl'].rsplit('-',1)[-1]
                 self.assertEqual(product['id'], 'tpt-'+pid)
