@@ -41,6 +41,16 @@ class PrioritySEOTests(unittest.TestCase):
         self.assertEqual(transform(source, 'how-to-use-skillr.html'), source)
         self.assertNotEqual(transform('<a href="/worksheets/">Free worksheets</a>', 'example.html'), '<a href="/worksheets/">Free worksheets</a>')
 
+    def test_annual_books_do_not_replace_single_topic_worksheet_fallback(self):
+        from normalize_resource_messaging import pack_for, transform, ANNUAL_IDS
+        for code in ('AC9SFH01', 'AC9SFI01', 'AC9S1U03', 'AC9MFN01'):
+            product = pack_for(code)
+            if product:
+                self.assertNotIn(product['tptUrl'].rsplit('-', 1)[-1], ANNUAL_IDS)
+        html = '<a href="/worksheets/#free-tpt-samples">Free worksheet samples</a>'
+        self.assertEqual(transform(html, 'blogs/full-year-homeschool-math-workbook.html'), html)
+        self.assertNotEqual(transform('<a href="/worksheets/">Free worksheet samples</a>', 'example.html'), '<a href="/worksheets/">Free worksheet samples</a>')
+
     def test_all_worksheet_rows_match_published_bank_availability(self):
         banks = {b['code']: b for b in json.loads((ROOT / 'data/app-question-banks.json').read_text())['codes']}
         rows = 0

@@ -19,7 +19,10 @@ SKIP = {'backup', 'reports', 'artifacts', 'exports', 'screenshots', 'docs',
         'tests', 'scripts', '.github', 'curriculum-question-banks', 'node_modules'}
 CATALOGUE = json.loads((ROOT / 'data/print-and-go-products.json').read_text())
 BANKS = {b['code']: b for b in json.loads((ROOT / 'data/app-question-banks.json').read_text())['codes']}
+ANNUAL_IDS = set(json.loads((ROOT / 'data/annual-workbook-identities.json').read_text()))
+# Full-year workbooks are a distinct purchase pathway, not a substitute for an exact topic worksheet.
 PAID = [p for p in CATALOGUE if p.get('available') and p.get('hasPrintables')
+        and p.get('tptUrl', '').rsplit('-', 1)[-1] not in ANNUAL_IDS
         and not p.get('free') and str(p.get('price', '')) != '0'
         and p.get('tptUrl', '').startswith('https://www.teacherspayteachers.com/Product/')]
 SAMPLE_ROUTES = {p['url'].rstrip('/') + '/index.html' for p in CATALOGUE
@@ -229,6 +232,9 @@ def transform(source, name):
             return m[0]
         u = urlparse(html.unescape(a[3]))
         if u.netloc in ('', 'skillrhub.com', 'www.skillrhub.com') and u.path.rstrip('/') in FREE_SAMPLE_URLS:
+            return protect(m)
+        # Explicit verified free sample collection, not the broader paid worksheet hub.
+        if u.netloc in ('', 'skillrhub.com', 'www.skillrhub.com') and u.path == '/worksheets/' and u.fragment == 'free-tpt-samples' and html.unescape(m[2]).strip() == 'Free worksheet samples':
             return protect(m)
         return m[0]
     source = ANCHOR.sub(preserve_local_sample, source)
