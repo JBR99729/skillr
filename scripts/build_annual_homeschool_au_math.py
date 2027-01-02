@@ -20,9 +20,23 @@ def render():
         assert sku.isdigit() and sku not in RETIRED
         assert re.fullmatch(r'https://www\.teacherspayteachers\.com/Product/[^/]+-' + sku, url)
         assert re.fullmatch(r'Foundation|Year [1-9][0-9]*', b['grade'])
-        assert all(type(b[k]) is int and b[k] > 0 for k in ('pages', 'days', 'weeks', 'originalUnits', 'revisedDescriptions', 'bridgeTasks'))
+        assert all(type(b[k]) is int and b[k] > 0 for k in ('pages', 'days', 'weeks', 'originalUnits'))
+        assert b['days'] == b['weeks'] * 5
+        if 'previewSha256' in b:
+            assert re.fullmatch(r'[0-9a-f]{64}', b['previewSha256'])
+        grade_level = 0 if b['grade'] == 'Foundation' else int(b['grade'].split()[1])
+        assert b['slug'] == ('foundation' if grade_level == 0 else f'year-{grade_level}')
+        if b['coverageType'] == 'revised-f2':
+            assert grade_level <= 2
+            assert all(type(b[k]) is int and b[k] > 0 for k in ('revisedDescriptions', 'bridgeTasks'))
+            coverage = f'{b["originalUnits"]} original Australian Curriculum v9 units plus {b["bridgeTasks"]} revised-scope bridge tasks, mapped to {b["revisedDescriptions"]} revised F–2 content descriptions.'
+        elif b['coverageType'] == 'original-v9':
+            assert grade_level >= 3 and not ({'revisedDescriptions', 'bridgeTasks'} & b.keys())
+            coverage = f'{b["originalUnits"]} original Australian Curriculum v9 units, covering {b["originalUnits"]} Year {grade_level} content descriptions.'
+        else:
+            raise AssertionError(f'Unknown coverage type for {b["grade"]}')
         grade = html.escape(b['grade'])
-        cards.append(f'<article class="hs-annual-card"><h3>{grade} Maths</h3><p>{b["weeks"]} weeks · {b["days"]} planned learning days · {b["pages"]} pages.</p><p>{b["originalUnits"]} original Australian Curriculum v9 units plus {b["bridgeTasks"]} revised-scope bridge tasks, mapped to {b["revisedDescriptions"]} revised F–2 content descriptions.</p><a class="hs-primary" href="{html.escape(url, quote=True)}">View {grade} Maths workbook on TpT</a></article>')
+        cards.append(f'<article class="hs-annual-card"><h3>{grade} Maths</h3><p>{b["weeks"]} weeks · {b["days"]} planned learning days · {b["pages"]} pages.</p><p>{coverage}</p><a class="hs-primary" href="{html.escape(url, quote=True)}">View {grade} Maths workbook on TpT</a></article>')
     return '<!-- annual-au-maths-books:start -->\n' + '\n'.join(cards) + '\n<!-- annual-au-maths-books:end -->'
 
 
