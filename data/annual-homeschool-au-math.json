@@ -80,5 +80,23 @@
     ],
     "tpt": "https://www.teacherspayteachers.com/Product/Year-5-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084775",
     "previewSha256": "d937d7ec945ea89c3ef2cf9feb44ceb53556b005e5ea91df396dd0a778ff50ac"
+  },
+  {
+    "grade": "Year 6",
+    "slug": "year-6",
+    "sku": "19084969",
+    "pages": 2433,
+    "days": 200,
+    "weeks": 40,
+    "coverageType": "original-v9",
+    "originalUnits": 24,
+    "learnerBankSheets": 1176,
+    "adultAnswerPages": 675,
+    "coreQuestionRange": [
+      4,
+      6
+    ],
+    "tpt": "https://www.teacherspayteachers.com/Product/Year-6-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084969",
+    "previewSha256": "e178df2008ad1a525b28213421726c918ccd4ec0b9f3698429e82983ed898ccc"
   }
 ]
