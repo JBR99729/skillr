@@ -50,6 +50,12 @@ class PrioritySEOTests(unittest.TestCase):
         html = '<a href="/worksheets/#free-tpt-samples">Free worksheet samples</a>'
         self.assertEqual(transform(html, 'blogs/full-year-homeschool-math-workbook.html'), html)
         self.assertNotEqual(transform('<a href="/worksheets/">Free worksheet samples</a>', 'example.html'), '<a href="/worksheets/">Free worksheet samples</a>')
+        page = (ROOT / 'us-resources/index.html').read_text()
+        section = re.search(r'<section\b[^>]*id="free-science-worksheets"[^>]*>[\s\S]*?</section>', page)[0]
+        self.assertEqual(transform(section, 'us-resources/index.html'), section)
+        paid = section.replace('/products/free-kindergarten-pushes-pulls-science-mini-lesson-k-ps2-1-19066490/', '/products/foundation-maths-homeschool-curriculum-19083262/')
+        self.assertNotEqual(transform(paid, 'us-resources/index.html'), paid)
+
 
     def test_all_worksheet_rows_match_published_bank_availability(self):
         banks = {b['code']: b for b in json.loads((ROOT / 'data/app-question-banks.json').read_text())['codes']}

@@ -218,6 +218,17 @@ def transform(source, name):
     # These are real store listings, not generic claims about website access.
     # The owned sample block is built only from observed zero-price TpT listings.
     source = re.sub(r'<!-- free-tpt-samples:start -->[\s\S]*?<!-- free-tpt-samples:end -->', protect, source)
+    # The US science free-sample panel was independently verified against four
+    # active free listings. Retain its truthful headings and separate free link
+    # only when all linked product destinations still identify active free rows.
+    if name == 'us-resources/index.html':
+        def preserve_us_science_samples(match):
+            urls = {urlparse(html.unescape(link)).path.rstrip('/') for link in re.findall(r'href="([^"]+)"', match[0]) if link.startswith('/products/')}
+            if len(urls) == 4 and urls <= FREE_SAMPLE_URLS and '/worksheets/#free-worksheets-us' in match[0]:
+                return protect(match)
+            return match[0]
+        source = re.sub(r'<section\b[^>]*id="free-science-worksheets"[^>]*>[\s\S]*?</section>', preserve_us_science_samples, source)
+
     # Owner-reviewed homepage block links only to public sample PDFs, the
     # observed-free TpT directories and the existing free app entry points.
     if name == 'index.html':
