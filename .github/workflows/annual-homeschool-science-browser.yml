@@ -33,7 +33,7 @@ jobs:
                 const page=await browser.newPage({viewport:{width,height:900},javaScriptEnabled:false});
                 const site='http://127.0.0.1:8080';
                 assert.equal((await page.goto(site)).status(),200);
-                await page.getByRole('link',{name:'View the US Kindergarten and Grade 1 Science workbooks'}).click();
+                await page.getByRole('link',{name:'View the US Kindergarten through Grade 2 Science workbooks'}).click();
                 assert.equal(page.url(),site+'/homeschool-science/');
                 assert.equal(await page.locator('main article').count(),books.length);
                 for(const book of books) assert.equal(await page.locator('main a[href="'+book.tpt+'"]').count(),1);
