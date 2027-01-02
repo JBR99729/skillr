@@ -1,9 +1,9 @@
 {
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
   "auditedAt": "2027-01-02",
-  "expectedCount": 1790,
+  "expectedCount": 1799,
   "pages": 0,
-  "source": "Prior verified Jan 1 inventory retained unchanged plus nine individually native-verified active annual homeschool workbooks (Jan 2). Narrow incremental update, not a fresh complete storefront rescan.",
+  "source": "Prior verified inventory, plus 14 individually verified annual homeschool releases and five confirmed retired editions; not a complete fresh storefront rescan.",
   "priorSnapshot": "tpt-observed-store-20270101.json",
   "duplicateListings": {},
   "products": [
@@ -2882,19 +2882,6 @@
       "text": "Kindergarten Math Quarter 4 Worksheets Bundle | Make 10, Teens & Shapes\nMake Kindergarten math practice easier to plan with 5 linked US Common Core worksheet packs. Connect partners that make 10 with teen numbers as ten ones and extra ones. Extend earlier shape work through comparison, building, drawing and composition. WHAT IS INCLUDED5 individual printable PDF worksheet packs; 339 total source-pack pages, including covers, teaching guidance and answers. 300 practice tasks across 30 flexible daily sets, plus 5 separate 15-task tests (75 test tasks total). Teaching",
       "observedAt": "2026-12-19",
       "storePage": 4
-    },
-    {
-      "productId": "18028311",
-      "title": "Foundation Maths Yearly Workbook | AC v9",
-      "url": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Yearly-Workbook-AC-v9-18028311",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Foundation-Maths-Yearly-Workbook-All-12-AC9-Codes-136-Pages-18028311-1796150020/original-18028311-1.jpg",
-      "free": false,
-      "isBundle": false,
-      "packCount": null,
-      "description": "Foundation Maths Yearly Workbook | All 12 AC9 Codes | 136 Pages Help your child build early maths understanding through clear teaching models, hands-on activities and manageable daily practice. Maths Made Clear – Foundation brings number, patterns, measurement, shapes, position and data together in one colourful workbook. Follow a consistent  Learn → Day 1–5 Practice → Unit Check → Mixed Review sequence, with complete answers to help you identify what to revisit. Designed for flexible home learn",
-      "text": "Foundation Maths Yearly Workbook | AC v9\nFoundation Maths Yearly Workbook | All 12 AC9 Codes | 136 Pages Help your child build early maths understanding through clear teaching models, hands-on activities and manageable daily practice. Maths Made Clear – Foundation brings number, patterns, measurement, shapes, position and data together in one colourful workbook. Follow a consistent  Learn → Day 1–5 Practice → Unit Check → Mixed Review sequence, with complete answers to help you identify what to revisit. Designed for flexible home learn",
-      "observedAt": "2026-12-19",
-      "storePage": 5
     },
     {
       "productId": "18068830",
@@ -18224,32 +18211,6 @@
       "storePage": 2
     },
     {
-      "productId": "18035388",
-      "title": "Year 2 Maths Year Book | AC v9 | Workbook",
-      "url": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Year-Book-AC-v9-Workbook-18035388",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-2-Maths-Year-Book-AC-v9-204-Page-Workbook-Answers-18035388-1796149942/original-18035388-1.jpg",
-      "free": false,
-      "isBundle": false,
-      "packCount": null,
-      "description": "Build understanding across Year 2 Maths with  Maths Made Clear – Year 2 from SkillrHub. This  204-page printable book brings together explicit teaching, worked examples, manageable daily practice, separate checks and mixed reviews. Organised into  18 units covering all 18 Australian Curriculum v9 Year 2 Mathematics content codes, the book includes  496 numbered tasks, complete explained answers and progress records. Selected activities also support US Grade 2 Common Core skills, including place",
-      "text": "Year 2 Maths Year Book | AC v9 | Workbook\nBuild understanding across Year 2 Maths with  Maths Made Clear – Year 2 from SkillrHub. This  204-page printable book brings together explicit teaching, worked examples, manageable daily practice, separate checks and mixed reviews. Organised into  18 units covering all 18 Australian Curriculum v9 Year 2 Mathematics content codes, the book includes  496 numbered tasks, complete explained answers and progress records. Selected activities also support US Grade 2 Common Core skills, including place",
-      "observedAt": "2026-12-19",
-      "storePage": 4
-    },
-    {
-      "productId": "18029471",
-      "title": "Year 1 Maths Yearly Workbook | Australian Curriculum v9",
-      "url": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Yearly-Workbook-Australian-Curriculum-v9-18029471",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-1-Maths-Yearly-Workbook-Australian-Curriculum-v9-168-Pages-18029471-1796149971/original-18029471-1.jpg",
-      "free": false,
-      "isBundle": false,
-      "packCount": null,
-      "description": "Build Year 1 maths understanding with clear teaching, visual worked examples and manageable daily practice. This  168-page printable workbook brings together  15 curriculum units, 36 worked models and 412 student questions across Number, Algebra, Measurement, Space and Statistics. Designed around all  15 Australian Curriculum v9 Year 1 Mathematics content descriptions, the book moves from explanation and modelling to practice, separate unit checks and mixed revision. It also supports selected  U",
-      "text": "Year 1 Maths Yearly Workbook | Australian Curriculum v9\nBuild Year 1 maths understanding with clear teaching, visual worked examples and manageable daily practice. This  168-page printable workbook brings together  15 curriculum units, 36 worked models and 412 student questions across Number, Algebra, Measurement, Space and Statistics. Designed around all  15 Australian Curriculum v9 Year 1 Mathematics content descriptions, the book moves from explanation and modelling to practice, separate unit checks and mixed revision. It also supports selected  U",
-      "observedAt": "2026-12-19",
-      "storePage": 4
-    },
-    {
       "productId": "17991527",
       "title": "Year 2 Maths Term 1 Worksheets Bundle | Place Value, Patterns & Measurement",
       "url": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Term-1-Worksheets-Bundle-Place-Value-Patterns-Measurement-17991527",
@@ -18402,32 +18363,6 @@
       "packCount": 5,
       "description": "Save 20% on 5 Year 3 Maths worksheet and test packs. A suggested Term 3 focus on estimation, word problems, units of time, analogue and digital clocks, and Australian money. Pairs with free digital practice and teaching notes available at skillrhub.com INCLUDED PACKS • AC9M3N05 — Estimation and reasonableness • AC9M3N06 — Word problems and financial contexts • AC9M3M03 — Time units, estimation and duration • AC9M3M04 — Analogue and digital clocks • AC9M3M06 — Australian dollars and cents WHAT YO",
       "text": "Year 3 Maths Term 3 Worksheets & Tests Bundle | Estimation, Time & Money\nSave 20% on 5 Year 3 Maths worksheet and test packs. A suggested Term 3 focus on estimation, word problems, units of time, analogue and digital clocks, and Australian money. Pairs with free digital practice and teaching notes available at skillrhub.com INCLUDED PACKS • AC9M3N05 — Estimation and reasonableness • AC9M3N06 — Word problems and financial contexts • AC9M3M03 — Time units, estimation and duration • AC9M3M04 — Analogue and digital clocks • AC9M3M06 — Australian dollars and cents WHAT YO",
-      "observedAt": "2026-12-19",
-      "storePage": 3
-    },
-    {
-      "productId": "18035869",
-      "title": "Year 3 Maths Yearly Workbook | Australian Curriculum v9",
-      "url": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Yearly-Workbook-Australian-Curriculum-v9-18035869",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-3-Maths-Yearly-Workbook-Australian-Curriculum-v9-261-Pages-18035869-1796149899/original-18035869-1.jpg",
-      "free": false,
-      "isBundle": false,
-      "packCount": null,
-      "description": "Make Year 3 maths clearer with  Maths Made Clear — Year 3, a  261-page printable workbook covering all  23 Australian Curriculum v9 Year 3 Mathematics content codes. Clear worked models, practical activities and connected practice help children understand the maths, explain their thinking and apply what they have learnt. The book includes  460 daily practice tasks, 92 separate unit-check tasks, 32 mixed-review tasks and a four-task starting check. Complete answers, explanations and progress reco",
-      "text": "Year 3 Maths Yearly Workbook | Australian Curriculum v9\nMake Year 3 maths clearer with  Maths Made Clear — Year 3, a  261-page printable workbook covering all  23 Australian Curriculum v9 Year 3 Mathematics content codes. Clear worked models, practical activities and connected practice help children understand the maths, explain their thinking and apply what they have learnt. The book includes  460 daily practice tasks, 92 separate unit-check tasks, 32 mixed-review tasks and a four-task starting check. Complete answers, explanations and progress reco",
-      "observedAt": "2026-12-19",
-      "storePage": 3
-    },
-    {
-      "productId": "18048259",
-      "title": "Year 4 Maths Yearly Workbook | Australian Curriculum v9 | 620 Tasks & Answers",
-      "url": "https://www.teacherspayteachers.com/Product/Year-4-Maths-Yearly-Workbook-Australian-Curriculum-v9-620-Tasks-Answers-18048259",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-4-Maths-Yearly-Workbook-Australian-Curriculum-v9-620-Tasks-Answers-18048259-1792708901/original-18048259-1.jpg",
-      "free": false,
-      "isBundle": false,
-      "packCount": null,
-      "description": "Help your child connect mathematical ideas, practise with purpose and recognise what to revisit. Maths Made Clear – Year 4 brings worked teaching, guided activities, daily practice and separate checks together in one colourful, organised workbook. This 305-page resource contains a unit for each of the 23 Australian Curriculum v9 Year 4 Mathematics codes. It includes 620 scored tasks and supports selected US Grade 4 skills, including decimal notation under 4.NF.C.6. The sequence is flexible: Lear",
-      "text": "Year 4 Maths Yearly Workbook | Australian Curriculum v9 | 620 Tasks & Answers\nHelp your child connect mathematical ideas, practise with purpose and recognise what to revisit. Maths Made Clear – Year 4 brings worked teaching, guided activities, daily practice and separate checks together in one colourful, organised workbook. This 305-page resource contains a unit for each of the 23 Australian Curriculum v9 Year 4 Mathematics codes. It includes 620 scored tasks and supports selected US Grade 4 skills, including decimal notation under 4.NF.C.6. The sequence is flexible: Lear",
       "observedAt": "2026-12-19",
       "storePage": 3
     },
@@ -22604,6 +22539,194 @@
       "text": "2nd Grade Science Homeschool Curriculum | Full-Year Workbook | NGSS\nA 162-page US Grade 2 homeschool Science workbook with 36 weekly investigations, dated evidence records and printable practice, aligned to all 11 Grade 2 NGSS expectations and three shared K–2 engineering expectations.",
       "observedAt": "2027-01-02",
       "observedEvidence": "Native seller listing active and exact buyer/preview downloads verified; cover is the owner-submitted approved original thumbnail rendered locally, not a new native CDN observation."
+    },
+    {
+      "productId": "19083262",
+      "title": "Foundation Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083262",
+      "image": "/assets/product-covers/19083262/cover.webp",
+      "free": false,
+      "isBundle": false,
+      "description": "A 671-page Australian Foundation Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+      "text": "Foundation Maths Homeschool Curriculum | Full-Year Workbook | Australian v9\nA 671-page Australian Foundation Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+      "observedAt": "2027-01-02",
+      "observedEvidence": "Exact seller listing active, approved original cover, and byte-matched publicly delivered preview."
+    },
+    {
+      "productId": "19083470",
+      "title": "Year 1 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083470",
+      "image": "/assets/product-covers/19083470/cover.webp",
+      "free": false,
+      "isBundle": false,
+      "description": "A 714-page Australian Year 1 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+      "text": "Year 1 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9\nA 714-page Australian Year 1 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+      "observedAt": "2027-01-02",
+      "observedEvidence": "Exact seller listing active, approved original cover, and byte-matched publicly delivered preview."
+    },
+    {
+      "productId": "19083746",
+      "title": "Year 2 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083746",
+      "image": "/assets/product-covers/19083746/cover.webp",
+      "free": false,
+      "isBundle": false,
+      "description": "A 1,003-page Australian Year 2 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+      "text": "Year 2 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9\nA 1,003-page Australian Year 2 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+      "observedAt": "2027-01-02",
+      "observedEvidence": "Exact seller listing active, approved original cover, and byte-matched publicly delivered preview."
+    },
+    {
+      "productId": "19084289",
+      "title": "Year 3 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084289",
+      "image": "/assets/product-covers/19084289/cover.webp",
+      "free": false,
+      "isBundle": false,
+      "description": "A 1,583-page Australian Year 3 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+      "text": "Year 3 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9\nA 1,583-page Australian Year 3 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+      "observedAt": "2027-01-02",
+      "observedEvidence": "Exact seller listing active, approved original cover, and byte-matched publicly delivered preview."
+    },
+    {
+      "productId": "19084442",
+      "title": "Year 4 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Year-4-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084442",
+      "image": "/assets/product-covers/19084442/cover.webp",
+      "free": false,
+      "isBundle": false,
+      "description": "A 1,869-page Australian Year 4 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+      "text": "Year 4 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9\nA 1,869-page Australian Year 4 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+      "observedAt": "2027-01-02",
+      "observedEvidence": "Exact seller listing active, approved original cover, and byte-matched publicly delivered preview."
+    },
+    {
+      "productId": "19084775",
+      "title": "Year 5 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Year-5-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084775",
+      "image": "/assets/product-covers/19084775/cover.webp",
+      "free": false,
+      "isBundle": false,
+      "description": "A 2,928-page Australian Year 5 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+      "text": "Year 5 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9\nA 2,928-page Australian Year 5 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+      "observedAt": "2027-01-02",
+      "observedEvidence": "Exact seller listing active, approved original cover, and byte-matched publicly delivered preview."
+    },
+    {
+      "productId": "19084969",
+      "title": "Year 6 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Year-6-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084969",
+      "image": "/assets/product-covers/19084969/cover.webp",
+      "free": false,
+      "isBundle": false,
+      "description": "A 2,433-page Australian Year 6 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+      "text": "Year 6 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9\nA 2,433-page Australian Year 6 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+      "observedAt": "2027-01-02",
+      "observedEvidence": "Exact seller listing active, approved original cover, and byte-matched publicly delivered preview."
+    },
+    {
+      "productId": "19085338",
+      "title": "Foundation Science Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Foundation-Science-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19085338",
+      "image": "/assets/product-covers/19085338/cover.webp",
+      "free": false,
+      "isBundle": false,
+      "description": "A 170-page Australian Foundation homeschool Science workbook, organised into 36 weekly hands-on learning experiences with dated records and printable learner practice.",
+      "text": "Foundation Science Homeschool Curriculum | Full-Year Workbook | Australian v9\nA 170-page Australian Foundation homeschool Science workbook, organised into 36 weekly hands-on learning experiences with dated records and printable learner practice.",
+      "observedAt": "2027-01-02",
+      "observedEvidence": "Exact seller listing active, approved original cover, and byte-matched publicly delivered preview."
+    },
+    {
+      "productId": "19085362",
+      "title": "Year 1 Science Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Year-1-Science-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19085362",
+      "image": "/assets/product-covers/19085362/cover.webp",
+      "free": false,
+      "isBundle": false,
+      "description": "A 161-page Australian Year 1 homeschool Science workbook, organised into 36 weekly hands-on learning experiences with dated records and printable learner practice.",
+      "text": "Year 1 Science Homeschool Curriculum | Full-Year Workbook | Australian v9\nA 161-page Australian Year 1 homeschool Science workbook, organised into 36 weekly hands-on learning experiences with dated records and printable learner practice.",
+      "observedAt": "2027-01-02",
+      "observedEvidence": "Exact seller listing active, approved original cover, and byte-matched publicly delivered preview."
+    },
+    {
+      "productId": "19082719",
+      "title": "Kindergarten Math & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+      "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Math-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19082719",
+      "image": "/assets/product-covers/19082719/cover.webp",
+      "free": false,
+      "isBundle": true,
+      "description": "Two separately organised, printable Kindergarten homeschool workbooks for Math and Science, 841 pages in total. The Maths learning plan and weekly Science investigations can be scheduled independently.",
+      "text": "Kindergarten Math & Science Homeschool Curriculum | Full-Year Workbook Bundle\nTwo separately organised, printable Kindergarten homeschool workbooks for Math and Science, 841 pages in total. The Maths learning plan and weekly Science investigations can be scheduled independently.",
+      "observedAt": "2027-01-02",
+      "observedEvidence": "Exact seller listing active, approved original cover, and byte-matched publicly delivered preview.",
+      "memberIds": [
+        "19079419",
+        "19082075"
+      ]
+    },
+    {
+      "productId": "19082770",
+      "title": "1st Grade Math & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+      "url": "https://www.teacherspayteachers.com/Product/1st-Grade-Math-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19082770",
+      "image": "/assets/product-covers/19082770/cover.webp",
+      "free": false,
+      "isBundle": true,
+      "description": "Two separately organised, printable Grade 1 homeschool workbooks for Math and Science, 975 pages in total. The Maths learning plan and weekly Science investigations can be scheduled independently.",
+      "text": "1st Grade Math & Science Homeschool Curriculum | Full-Year Workbook Bundle\nTwo separately organised, printable Grade 1 homeschool workbooks for Math and Science, 975 pages in total. The Maths learning plan and weekly Science investigations can be scheduled independently.",
+      "observedAt": "2027-01-02",
+      "observedEvidence": "Exact seller listing active, approved original cover, and byte-matched publicly delivered preview.",
+      "memberIds": [
+        "19080035",
+        "19082352"
+      ]
+    },
+    {
+      "productId": "19082818",
+      "title": "2nd Grade Math & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Math-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19082818",
+      "image": "/assets/product-covers/19082818/cover.webp",
+      "free": false,
+      "isBundle": true,
+      "description": "Two separately organised, printable Grade 2 homeschool workbooks for Math and Science, 1,515 pages in total. The Maths learning plan and weekly Science investigations can be scheduled independently.",
+      "text": "2nd Grade Math & Science Homeschool Curriculum | Full-Year Workbook Bundle\nTwo separately organised, printable Grade 2 homeschool workbooks for Math and Science, 1,515 pages in total. The Maths learning plan and weekly Science investigations can be scheduled independently.",
+      "observedAt": "2027-01-02",
+      "observedEvidence": "Exact seller listing active, approved original cover, and byte-matched publicly delivered preview.",
+      "memberIds": [
+        "19080311",
+        "19082509"
+      ]
+    },
+    {
+      "productId": "19085371",
+      "title": "Foundation Maths & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+      "url": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19085371",
+      "image": "/assets/product-covers/19085371/cover.webp",
+      "free": false,
+      "isBundle": true,
+      "description": "Two separately organised, printable Foundation homeschool workbooks for Maths and Science, 841 pages in total. The Maths learning plan and weekly Science investigations can be scheduled independently.",
+      "text": "Foundation Maths & Science Homeschool Curriculum | Full-Year Workbook Bundle\nTwo separately organised, printable Foundation homeschool workbooks for Maths and Science, 841 pages in total. The Maths learning plan and weekly Science investigations can be scheduled independently.",
+      "observedAt": "2027-01-02",
+      "observedEvidence": "Exact seller listing active, approved original cover, and byte-matched publicly delivered preview.",
+      "memberIds": [
+        "19083262",
+        "19085338"
+      ]
+    },
+    {
+      "productId": "19085401",
+      "title": "Year 1 Maths & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+      "url": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19085401",
+      "image": "/assets/product-covers/19085401/cover.webp",
+      "free": false,
+      "isBundle": true,
+      "description": "Two separately organised, printable Year 1 homeschool workbooks for Maths and Science, 875 pages in total. The Maths learning plan and weekly Science investigations can be scheduled independently.",
+      "text": "Year 1 Maths & Science Homeschool Curriculum | Full-Year Workbook Bundle\nTwo separately organised, printable Year 1 homeschool workbooks for Maths and Science, 875 pages in total. The Maths learning plan and weekly Science investigations can be scheduled independently.",
+      "observedAt": "2027-01-02",
+      "observedEvidence": "Exact seller listing active, approved original cover, and byte-matched publicly delivered preview.",
+      "memberIds": [
+        "19083470",
+        "19085362"
+      ]
     }
   ],
   "previousSnapshot": "data/tpt-observed-store-20270101.json",

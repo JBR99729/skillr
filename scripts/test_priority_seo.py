@@ -41,6 +41,22 @@ class PrioritySEOTests(unittest.TestCase):
         self.assertEqual(transform(source, 'how-to-use-skillr.html'), source)
         self.assertNotEqual(transform('<a href="/worksheets/">Free worksheets</a>', 'example.html'), '<a href="/worksheets/">Free worksheets</a>')
 
+    def test_annual_books_do_not_replace_single_topic_worksheet_fallback(self):
+        from normalize_resource_messaging import pack_for, transform, ANNUAL_IDS
+        for code in ('AC9SFH01', 'AC9SFI01', 'AC9S1U03', 'AC9MFN01'):
+            product = pack_for(code)
+            if product:
+                self.assertNotIn(product['tptUrl'].rsplit('-', 1)[-1], ANNUAL_IDS)
+        html = '<a href="/worksheets/#free-tpt-samples">Free worksheet samples</a>'
+        self.assertEqual(transform(html, 'blogs/full-year-homeschool-math-workbook.html'), html)
+        self.assertNotEqual(transform('<a href="/worksheets/">Free worksheet samples</a>', 'example.html'), '<a href="/worksheets/">Free worksheet samples</a>')
+        page = (ROOT / 'us-resources/index.html').read_text()
+        section = re.search(r'<section\b[^>]*id="free-science-worksheets"[^>]*>[\s\S]*?</section>', page)[0]
+        self.assertEqual(transform(section, 'us-resources/index.html'), section)
+        paid = section.replace('/products/free-kindergarten-pushes-pulls-science-mini-lesson-k-ps2-1-19066490/', '/products/foundation-maths-homeschool-curriculum-19083262/')
+        self.assertNotEqual(transform(paid, 'us-resources/index.html'), paid)
+
+
     def test_all_worksheet_rows_match_published_bank_availability(self):
         banks = {b['code']: b for b in json.loads((ROOT / 'data/app-question-banks.json').read_text())['codes']}
         rows = 0
@@ -65,10 +81,35 @@ class PrioritySEOTests(unittest.TestCase):
         current = {p['id']: p for p in products}
         self.assertTrue(set(previous).issubset(current), 'Existing product disappeared')
         inventory = {r['productId']:r for r in json.loads((ROOT / 'data/tpt-active-product-inventory.json').read_text())['products']}
+        retired_replacements = {
+            'tpt-18028311': 'tpt-19083262',
+            'tpt-18029471': 'tpt-19083470',
+            'tpt-18035388': 'tpt-19083746',
+            'tpt-18035869': 'tpt-19084289',
+            'tpt-18048259': 'tpt-19084442',
+        }
+        manifest_ids = {r['productId'] for r in json.loads((ROOT / 'data/tpt-product-preview-manifest.json').read_text())['products']}
         for product in products:
             if product['id'] in previous:
-                for field in ['id', 'title', 'price', 'currency', 'tptUrl', 'url', 'curriculumCodes', 'available']:
+                for field in ['id', 'title', 'price', 'currency', 'tptUrl', 'url', 'curriculumCodes']:
                     self.assertEqual(product.get(field), previous[product['id']].get(field), (product['id'], field))
+                if product['id'] in retired_replacements:
+                    replacement = current[retired_replacements[product['id']]]
+                    prior = previous[product['id']]
+                    self.assertIs(product.get('available'), False)
+                    self.assertTrue(replacement.get('available'))
+                    self.assertEqual((replacement['market'], replacement['year'], replacement['subject']), (product['market'], product['year'], product['subject']))
+                    self.assertEqual(replacement['url'], product['replacementUrl'])
+                    self.assertEqual(product['retiredAt'], '2027-01-02')
+                    self.assertNotIn(product['id'].removeprefix('tpt-'), inventory)
+                    self.assertNotIn(product['id'].removeprefix('tpt-'), manifest_ids)
+                    self.assertNotIn('previewImages', product)
+                    path = ROOT / ('products/' + product['id']) / 'index.html'
+                    notice = path.read_text()
+                    self.assertIn('content="noindex,follow"', notice)
+                    self.assertIn('href="' + replacement['url'] + '"', notice)
+                else:
+                    self.assertEqual(product.get('available'), previous[product['id']].get('available'), (product['id'], 'available'))
             else:
                 pid = product['tptUrl'].rsplit('-',1)[-1]
                 self.assertEqual(product['id'], 'tpt-'+pid)

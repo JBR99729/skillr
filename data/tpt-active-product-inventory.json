@@ -1,11 +1,16 @@
 {
   "auditedAt": "2027-01-02",
   "storefront": "https://www.teacherspayteachers.com/store/skillrhub",
-  "activeProductCount": 1790,
+  "activeProductCount": 1799,
   "pricePolicy": "View price on TpT; no numerical prices published.",
   "retainedCatalogueIdsNotInStore": [
     "17273907",
     "17593120",
+    "18028311",
+    "18029471",
+    "18035388",
+    "18035869",
+    "18048259",
     "18984198"
   ],
   "products": [
@@ -2022,14 +2027,6 @@
       "title": "Kindergarten Math Quarter 4 Worksheets Bundle | Make 10, Teens & Shapes",
       "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Math-Quarter-4-Worksheets-Bundle-Make-10-Teens-Shapes-18068836",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/Kindergarten-Math-Quarter-4-Worksheets-Bundle-Make-10-Teens-Shapes-18068836-1793667446/original-18068836-1.jpg",
-      "free": false,
-      "observedAt": "2026-12-19"
-    },
-    {
-      "productId": "18028311",
-      "title": "Foundation Maths Yearly Workbook | AC v9",
-      "url": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Yearly-Workbook-AC-v9-18028311",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Foundation-Maths-Yearly-Workbook-All-12-AC9-Codes-136-Pages-18028311-1796150020/original-18028311-1.jpg",
       "free": false,
       "observedAt": "2026-12-19"
     },
@@ -11466,22 +11463,6 @@
       "observedAt": "2026-12-19"
     },
     {
-      "productId": "18035388",
-      "title": "Year 2 Maths Year Book | AC v9 | Workbook",
-      "url": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Year-Book-AC-v9-Workbook-18035388",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-2-Maths-Year-Book-AC-v9-204-Page-Workbook-Answers-18035388-1796149942/original-18035388-1.jpg",
-      "free": false,
-      "observedAt": "2026-12-19"
-    },
-    {
-      "productId": "18029471",
-      "title": "Year 1 Maths Yearly Workbook | Australian Curriculum v9",
-      "url": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Yearly-Workbook-Australian-Curriculum-v9-18029471",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-1-Maths-Yearly-Workbook-Australian-Curriculum-v9-168-Pages-18029471-1796149971/original-18029471-1.jpg",
-      "free": false,
-      "observedAt": "2026-12-19"
-    },
-    {
       "productId": "17991527",
       "title": "Year 2 Maths Term 1 Worksheets Bundle | Place Value, Patterns & Measurement",
       "url": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Term-1-Worksheets-Bundle-Place-Value-Patterns-Measurement-17991527",
@@ -11574,22 +11555,6 @@
       "title": "Year 3 Maths Term 3 Worksheets & Tests Bundle | Estimation, Time & Money",
       "url": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Term-3-Worksheets-Tests-Bundle-Estimation-Time-Money-18028572",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-3-Maths-Term-3-Worksheets-Tests-Bundle-Estimation-Time-Money-18028572-1794814344/original-18028572-1.jpg",
-      "free": false,
-      "observedAt": "2026-12-19"
-    },
-    {
-      "productId": "18035869",
-      "title": "Year 3 Maths Yearly Workbook | Australian Curriculum v9",
-      "url": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Yearly-Workbook-Australian-Curriculum-v9-18035869",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-3-Maths-Yearly-Workbook-Australian-Curriculum-v9-261-Pages-18035869-1796149899/original-18035869-1.jpg",
-      "free": false,
-      "observedAt": "2026-12-19"
-    },
-    {
-      "productId": "18048259",
-      "title": "Year 4 Maths Yearly Workbook | Australian Curriculum v9 | 620 Tasks & Answers",
-      "url": "https://www.teacherspayteachers.com/Product/Year-4-Maths-Yearly-Workbook-Australian-Curriculum-v9-620-Tasks-Answers-18048259",
-      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Year-4-Maths-Yearly-Workbook-Australian-Curriculum-v9-620-Tasks-Answers-18048259-1792708901/original-18048259-1.jpg",
       "free": false,
       "observedAt": "2026-12-19"
     },
@@ -14328,10 +14293,142 @@
       "image": "/assets/product-covers/19082509/cover.webp",
       "free": false,
       "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19083262",
+      "title": "Foundation Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083262",
+      "image": "/assets/product-covers/19083262/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19083470",
+      "title": "Year 1 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083470",
+      "image": "/assets/product-covers/19083470/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19083746",
+      "title": "Year 2 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083746",
+      "image": "/assets/product-covers/19083746/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19084289",
+      "title": "Year 3 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084289",
+      "image": "/assets/product-covers/19084289/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19084442",
+      "title": "Year 4 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Year-4-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084442",
+      "image": "/assets/product-covers/19084442/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19084775",
+      "title": "Year 5 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Year-5-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084775",
+      "image": "/assets/product-covers/19084775/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19084969",
+      "title": "Year 6 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Year-6-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084969",
+      "image": "/assets/product-covers/19084969/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19085338",
+      "title": "Foundation Science Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Foundation-Science-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19085338",
+      "image": "/assets/product-covers/19085338/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19085362",
+      "title": "Year 1 Science Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "url": "https://www.teacherspayteachers.com/Product/Year-1-Science-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19085362",
+      "image": "/assets/product-covers/19085362/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02"
+    },
+    {
+      "productId": "19082719",
+      "title": "Kindergarten Math & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+      "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Math-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19082719",
+      "image": "/assets/product-covers/19082719/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02",
+      "memberIds": [
+        "19079419",
+        "19082075"
+      ]
+    },
+    {
+      "productId": "19082770",
+      "title": "1st Grade Math & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+      "url": "https://www.teacherspayteachers.com/Product/1st-Grade-Math-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19082770",
+      "image": "/assets/product-covers/19082770/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02",
+      "memberIds": [
+        "19080035",
+        "19082352"
+      ]
+    },
+    {
+      "productId": "19082818",
+      "title": "2nd Grade Math & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+      "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Math-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19082818",
+      "image": "/assets/product-covers/19082818/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02",
+      "memberIds": [
+        "19080311",
+        "19082509"
+      ]
+    },
+    {
+      "productId": "19085371",
+      "title": "Foundation Maths & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+      "url": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19085371",
+      "image": "/assets/product-covers/19085371/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02",
+      "memberIds": [
+        "19083262",
+        "19085338"
+      ]
+    },
+    {
+      "productId": "19085401",
+      "title": "Year 1 Maths & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+      "url": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19085401",
+      "image": "/assets/product-covers/19085401/cover.webp",
+      "free": false,
+      "observedAt": "2027-01-02",
+      "memberIds": [
+        "19083470",
+        "19085362"
+      ]
     }
   ],
   "duplicateListings": {
     "18863083": "18864209"
   },
-  "captureScope": "Prior verified Jan 1 inventory plus nine exact native-verified annual workbooks; not a complete fresh storefront rescan."
+  "captureScope": "Prior verified inventory, plus 14 individually verified annual homeschool releases and five confirmed retired editions; not a complete fresh storefront rescan."
 }

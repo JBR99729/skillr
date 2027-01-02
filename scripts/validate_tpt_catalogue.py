@@ -117,17 +117,22 @@ def validate():
     for p in products:
         copy=' '.join([p.get('description',''),*p.get('includes',[])])
         if re.search(r'\bSave\s+\d+(?:\.\d+)?%|US\s*\$\s*\d',copy,re.I):errors.append(p['id']+': retail amount/saving in catalogue copy')
+    by_id={ident(p):p for p in active}
     units={u['code']:u for u in json.loads((ROOT/'data/curriculum-units.json').read_text())['units']}
     for p in active:
         row=observed[ident(p)]
         if p['title']!=row['title'] or p['tptUrl']!=row['url'] or p['image']!=row['image'] or p.get('free')!=row['free']:errors.append(p['id']+': stale observed listing facts')
+        if p['subject']=='maths-science':
+            members=[by_id.get(i) for i in p.get('memberIds',[])]
+            if p.get('subjects')!=['maths','science'] or len(members)!=2 or not all(members) or {m['subject'] for m in members}!={'maths','science'} or any(m['market']!=p['market'] or m['year']!=p['year'] for m in members) or set(p['curriculumCodes'])!=set().union(*(m['curriculumCodes'] for m in members)) or not p.get('isBundle') or p.get('hasSlides'):
+                errors.append(p['id']+': invalid mixed annual bundle')
         if p['market']=='us':
             if any(c.startswith('AC9') for c in p.get('curriculumCodes',[])):errors.append(p['id']+': Australian code on US product')
             if re.search(r'Australian|AC9|\bYear\s+\d',p['seoTitle']+' '+p['metaDescription']):errors.append(p['id']+': Australian metadata on US product')
             if not p['yearLabel'].startswith(('Grade ','Kindergarten')):errors.append(p['id']+': wrong US grade label')
         else:
             for c in p.get('curriculumCodes',[]):
-                if c in units and (p['year']!=units[c]['yearNumber'] or p['subject']!=units[c]['subjectSlug']):errors.append(p['id']+': curriculum folder mismatch '+c)
+                if c in units and (p['year']!=units[c]['yearNumber'] or units[c]['subjectSlug'] not in p.get('subjects',[p['subject']])):errors.append(p['id']+': curriculum folder mismatch '+c)
         if not (p['url'].startswith('/') and p['url'].endswith('/')):continue
         path=ROOT/p['url'].lstrip('/')/'index.html'
         if not path.is_file():errors.append(p['id']+': missing static product page');continue

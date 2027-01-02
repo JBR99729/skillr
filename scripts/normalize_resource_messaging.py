@@ -19,7 +19,10 @@ SKIP = {'backup', 'reports', 'artifacts', 'exports', 'screenshots', 'docs',
         'tests', 'scripts', '.github', 'curriculum-question-banks', 'node_modules'}
 CATALOGUE = json.loads((ROOT / 'data/print-and-go-products.json').read_text())
 BANKS = {b['code']: b for b in json.loads((ROOT / 'data/app-question-banks.json').read_text())['codes']}
+ANNUAL_IDS = set(json.loads((ROOT / 'data/annual-workbook-identities.json').read_text()))
+# Full-year workbooks are a distinct purchase pathway, not a substitute for an exact topic worksheet.
 PAID = [p for p in CATALOGUE if p.get('available') and p.get('hasPrintables')
+        and p.get('tptUrl', '').rsplit('-', 1)[-1] not in ANNUAL_IDS
         and not p.get('free') and str(p.get('price', '')) != '0'
         and p.get('tptUrl', '').startswith('https://www.teacherspayteachers.com/Product/')]
 SAMPLE_ROUTES = {p['url'].rstrip('/') + '/index.html' for p in CATALOGUE
@@ -215,6 +218,17 @@ def transform(source, name):
     # These are real store listings, not generic claims about website access.
     # The owned sample block is built only from observed zero-price TpT listings.
     source = re.sub(r'<!-- free-tpt-samples:start -->[\s\S]*?<!-- free-tpt-samples:end -->', protect, source)
+    # The US science free-sample panel was independently verified against four
+    # active free listings. Retain its truthful headings and separate free link
+    # only when all linked product destinations still identify active free rows.
+    if name == 'us-resources/index.html':
+        def preserve_us_science_samples(match):
+            urls = {urlparse(html.unescape(link)).path.rstrip('/') for link in re.findall(r'href="([^"]+)"', match[0]) if link.startswith('/products/')}
+            if len(urls) == 4 and urls <= FREE_SAMPLE_URLS and '/worksheets/#free-worksheets-us' in match[0]:
+                return protect(match)
+            return match[0]
+        source = re.sub(r'<section\b[^>]*id="free-science-worksheets"[^>]*>[\s\S]*?</section>', preserve_us_science_samples, source)
+
     # Owner-reviewed homepage block links only to public sample PDFs, the
     # observed-free TpT directories and the existing free app entry points.
     if name == 'index.html':
@@ -229,6 +243,9 @@ def transform(source, name):
             return m[0]
         u = urlparse(html.unescape(a[3]))
         if u.netloc in ('', 'skillrhub.com', 'www.skillrhub.com') and u.path.rstrip('/') in FREE_SAMPLE_URLS:
+            return protect(m)
+        # Explicit verified free sample collection, not the broader paid worksheet hub.
+        if u.netloc in ('', 'skillrhub.com', 'www.skillrhub.com') and u.path == '/worksheets/' and u.fragment == 'free-tpt-samples' and html.unescape(m[2]).strip() == 'Free worksheet samples':
             return protect(m)
         return m[0]
     source = ANCHOR.sub(preserve_local_sample, source)

@@ -115,6 +115,9 @@ def card(p):
     detail_url = p.get('previewUrl') or p['url']
     label = 'Look inside' if p.get('previewImages') else 'Resource details'
     details = '<a class="rl-product-link" href="' + ESC(detail_url, quote=True) + '">' + label + '</a> · ' if detail_url.startswith(('/products/', '/teach-and-explain/')) and detail_url.endswith('/') else ''
+    # A hosted teaching resource remains available even when its paid gallery has a separate route.
+    if detail_url != p['url'] and p['url'].startswith(('/products/', '/teach-and-explain/')) and p['url'].endswith('/'):
+        details += '<a class="rl-product-link" href="' + ESC(p['url'], quote=True) + '">Resource details</a> · '
     display_title = re.sub(r'^FREE\s+', '', p['title'], flags=re.I) if not p.get('free') else p['title']
     description = '<p class="rl-product-description">' + ESC(p['description']) + '</p>' if not details and p.get('description') else ''
     return f'''<article class="rl-product" data-product-id="{pid(p)}"><a class="rl-cover" href="{ESC(p['tptUrl'], quote=True)}" target="_blank" rel="noopener noreferrer"><img src="{ESC(p['image'], quote=True)}" alt="{ESC(display_title, quote=True)} cover" width="525" height="525" loading="lazy"></a><div class="rl-product-copy"><p class="rl-product-meta">{ESC(p['yearLabel'] + ' · ' + p['subjectLabel'])}</p><h3><a href="{ESC(p['tptUrl'], quote=True)}" target="_blank" rel="noopener noreferrer">{ESC(display_title)}</a></h3>{description}{details}<a class="rl-product-link" href="{ESC(p['tptUrl'], quote=True)}" target="_blank" rel="noopener noreferrer">{'Free sample on TpT' if p.get('free') else 'View price on TpT'} ↗</a></div></article>'''
@@ -129,7 +132,7 @@ def native_folders(products, market='', format=''):
         years = ''
         for year in sorted(set(p['year'] for p in subset), key=int):
             rows = [p for p in subset if p['year'] == year]; subjects = ''
-            for subject in ['maths', 'english', 'science']:
+            for subject in ['maths', 'english', 'science', 'maths-science']:
                 items = [p for p in rows if p['subject'] == subject]
                 if not items:
                     continue
@@ -138,7 +141,7 @@ def native_folders(products, market='', format=''):
                     group = sorted([p for p in items if resource_format(p) == kind], key=lambda p: p['title'])
                     if group:
                         formats += detail(label + ' (' + str(len(group)) + ')', '<div class="rl-products">' + ''.join(card(p) for p in group) + '</div>')
-                subjects += detail('Math' if country == 'us' and subject == 'maths' else {'maths': 'Maths', 'english': 'English', 'science': 'Science'}[subject], formats)
+                subjects += detail(('Math & Science' if country == 'us' else 'Maths & Science') if subject == 'maths-science' else 'Math' if country == 'us' and subject == 'maths' else {'maths': 'Maths', 'english': 'English', 'science': 'Science'}[subject], formats)
             years += detail(('Kindergarten' if country == 'us' else 'Foundation') if int(year) == 0 else ('Grade ' if country == 'us' else 'Year ') + str(year), subjects)
         body += detail(('United States · Common Core & NGSS' if country == 'us' else 'Australia · Australian Curriculum') + ' (' + str(len(subset)) + ')', years)
     return '<h2 class="rl-heading">Browse resource folders</h2><p class="rl-helper">Choose a curriculum, year or grade, subject and format. Paid worksheets, teaching slides and bundles are separate listings; genuine TpT samples are labelled.</p>' + body

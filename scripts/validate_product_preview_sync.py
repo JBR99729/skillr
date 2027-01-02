@@ -178,6 +178,17 @@ def main():
             assert len(reference_images) == len(r["images"]), pid
         elif pid in NATIVE_BUNDLE_PREVIEW_PROOFS:
             validate_native_bundle_preview(r,p,active_by_id[pid])
+        elif p.get("isBundle") and p.get("subject") == "maths-science":
+            identities = json.loads((ROOT / "data/annual-workbook-identities.json").read_text())
+            identity = identities[pid]
+            source = r["source"]
+            assert identity["memberIds"] == p["memberIds"] == source["memberIds"] == active_by_id[pid]["memberIds"], pid
+            assert identity["previewSha256"] == source["sha256"] and identity["pageCount"] == source["resourcePageCount"], pid
+            assert source["nativeProductId"] == pid and source["nativeListingTitle"] == p["title"], pid
+            assert source["nativeListingEvidence"] == "byte-identical-native-download-and-approved-promotional-source", pid
+            assert len(r["images"]) == 5 and len({a["sourcePage"] for a in r["images"]}) == 5 and not r.get("topicPreviewUrl"), pid
+            for a in r["images"]:
+                assert hashlib.sha256((ROOT/a["src"].lstrip("/")).read_bytes()).hexdigest() == a["sha256"], pid
         else:
             assert not p.get("isBundle"), pid
         assert re.fullmatch("[a-f0-9]{64}", r["source"]["sha256"]), pid

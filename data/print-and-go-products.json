@@ -18529,7 +18529,7 @@
     "url": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Yearly-Workbook-AC-v9-18028311",
     "image": "https://ecdn.teacherspayteachers.com/thumbitem/Foundation-Maths-Yearly-Workbook-All-12-AC9-Codes-136-Pages-18028311-1796150020/original-18028311-1.jpg",
     "currency": "USD",
-    "available": true,
+    "available": false,
     "resourceType": "workbook",
     "tptUrl": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Yearly-Workbook-AC-v9-18028311",
     "free": false,
@@ -18546,41 +18546,8 @@
     },
     "seoTitle": "Foundation Maths Yearly Worksheets | SkillrHub",
     "metaDescription": "Foundation Maths Yearly Workbook | All 12 AC9 Codes | 136 Pages Help your child build early maths understanding.",
-    "previewSource": {
-      "fileName": "demoFoundationMathsYearlyWorkbookAll12AC9Codes136Pages18028311.pdf",
-      "sha256": "bb6e8be57ea090f96864e5a6325de14875c7de6f86e8f9ea14793cab799c7167",
-      "sourceType": "seller-product-preview-pdf",
-      "sourcePageCount": 13,
-      "reviewedAt": "2026-12-30",
-      "resourcePageCount": 136
-    },
-    "previewImages": [
-      {
-        "src": "/assets/product-previews/18028311/preview-04.webp",
-        "alt": "AC9MFN01 yearly workbook preview: Numbers to 20 unit: worked models and practical activity",
-        "caption": "Numbers to 20 unit: worked models and practical activity",
-        "width": 1200,
-        "height": 1698,
-        "sourcePage": 4
-      },
-      {
-        "src": "/assets/product-previews/18028311/preview-06.webp",
-        "alt": "AC9MFA01 yearly workbook preview: Repeating patterns unit: find the repeating part",
-        "caption": "Repeating patterns unit: find the repeating part",
-        "width": 1200,
-        "height": 1698,
-        "sourcePage": 6
-      },
-      {
-        "src": "/assets/product-previews/18028311/preview-09.webp",
-        "alt": "AC9MFST01 yearly workbook preview: Data unit: read and compare choices in picture records",
-        "caption": "Data unit: read and compare choices in picture records",
-        "width": 1200,
-        "height": 1698,
-        "sourcePage": 9
-      }
-    ],
-    "previewUrl": "/products/tpt-18028311/"
+    "retiredAt": "2027-01-02",
+    "replacementUrl": "/products/foundation-maths-homeschool-curriculum-19083262/"
   },
   {
     "id": "tpt-18015380",
@@ -21141,7 +21108,7 @@
     "description": "Help your child connect mathematical ideas, practise with purpose and recognise what to revisit. Maths Made Clear – Year 4 brings worked teaching, guided activities, daily practice and separate checks together in one colourful, organised workbook.",
     "url": "https://www.teacherspayteachers.com/Product/Year-4-Maths-Yearly-Workbook-Australian-Curriculum-v9-620-Tasks-Answers-18048259",
     "tptUrl": "https://www.teacherspayteachers.com/Product/Year-4-Maths-Yearly-Workbook-Australian-Curriculum-v9-620-Tasks-Answers-18048259",
-    "available": true,
+    "available": false,
     "resourceType": "workbook",
     "free": false,
     "isBundle": false,
@@ -21157,49 +21124,8 @@
     },
     "seoTitle": "Year 4 Maths Yearly Worksheets | SkillrHub",
     "metaDescription": "Year 4 worksheets. Help your child connect mathematical ideas, practise with purpose and recognise what to revisit.",
-    "previewUrl": "/products/tpt-18048259/",
-    "previewSource": {
-      "fileName": "demoYear4MathsYearlyWorkbookAustralianCurriculumv9620TasksAnswers18048259.pdf",
-      "sha256": "0c04f9f52310e908c31d43f256501bbdb23c2298b3472f27012a28dfa70b33b6",
-      "sourceType": "seller-product-preview-pdf",
-      "sourcePageCount": 16,
-      "reviewedAt": "2026-12-29",
-      "resourcePageCount": 305
-    },
-    "previewImages": [
-      {
-        "src": "/assets/product-previews/18048259/preview-04.webp",
-        "alt": "Year 4 Maths year book resource preview: Year book: model tenths and hundredths",
-        "caption": "Year book: model tenths and hundredths",
-        "width": 1200,
-        "height": 1756,
-        "sourcePage": 4
-      },
-      {
-        "src": "/assets/product-previews/18048259/preview-06.webp",
-        "alt": "Year 4 Maths year book resource preview: Year book: read measuring tools",
-        "caption": "Year book: read measuring tools",
-        "width": 1200,
-        "height": 1756,
-        "sourcePage": 6
-      },
-      {
-        "src": "/assets/product-previews/18048259/preview-09.webp",
-        "alt": "Year 4 Maths year book resource preview: Year book: read grid references",
-        "caption": "Year book: read grid references",
-        "width": 1200,
-        "height": 1756,
-        "sourcePage": 9
-      },
-      {
-        "src": "/assets/product-previews/18048259/preview-10.webp",
-        "alt": "Year 4 Maths year book resource preview: Year book: check fair graphical encoding",
-        "caption": "Year book: check fair graphical encoding",
-        "width": 1200,
-        "height": 1756,
-        "sourcePage": 10
-      }
-    ]
+    "retiredAt": "2027-01-02",
+    "replacementUrl": "/products/year-4-maths-homeschool-curriculum-19084442/"
   },
   {
     "id": "tpt-18029471",
@@ -21239,7 +21165,7 @@
     "description": "Build Year 1 maths understanding with clear teaching, visual worked examples and manageable daily practice. This 168-page printable workbook brings together 15 curriculum units, 36 worked models and 412 student questions across Number, Algebra, Measurement, Space and Statistics.",
     "url": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Yearly-Workbook-Australian-Curriculum-v9-18029471",
     "tptUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Yearly-Workbook-Australian-Curriculum-v9-18029471",
-    "available": true,
+    "available": false,
     "resourceType": "workbook",
     "free": false,
     "isBundle": false,
@@ -21255,41 +21181,8 @@
     },
     "seoTitle": "Year 1 Maths Yearly Worksheets | SkillrHub",
     "metaDescription": "Worksheets. Build Year 1 maths understanding with clear teaching, visual worked examples and manageable daily practice.",
-    "previewSource": {
-      "fileName": "demoYear1MathsYearlyWorkbookAustralianCurriculumv9168Pages18029471.pdf",
-      "sha256": "4928909d8d0c241f42aed2918d11123827d2f9e4743b12c6a2844c670e2eb95f",
-      "sourceType": "seller-product-preview-pdf",
-      "sourcePageCount": 14,
-      "reviewedAt": "2026-12-31",
-      "resourcePageCount": 168
-    },
-    "previewImages": [
-      {
-        "src": "/assets/product-previews/18029471/preview-02.webp",
-        "alt": "Year 1 Maths yearly workbook resource preview: Year 1 workbook overview: fifteen curriculum units",
-        "caption": "Year 1 workbook overview: fifteen curriculum units",
-        "width": 1200,
-        "height": 1698,
-        "sourcePage": 2
-      },
-      {
-        "src": "/assets/product-previews/18029471/preview-05.webp",
-        "alt": "Year 1 Maths yearly workbook resource preview: Numbers to 120 (AC9M1N01): representations and worked models",
-        "caption": "Numbers to 120 (AC9M1N01): representations and worked models",
-        "width": 1200,
-        "height": 1698,
-        "sourcePage": 5
-      },
-      {
-        "src": "/assets/product-previews/18029471/preview-06.webp",
-        "alt": "Year 1 Maths yearly workbook resource preview: Numbers to 120 (AC9M1N01): chart patterns and practice",
-        "caption": "Numbers to 120 (AC9M1N01): chart patterns and practice",
-        "width": 1200,
-        "height": 1698,
-        "sourcePage": 6
-      }
-    ],
-    "previewUrl": "/products/tpt-18029471/"
+    "retiredAt": "2027-01-02",
+    "replacementUrl": "/products/year-1-maths-homeschool-curriculum-19083470/"
   },
   {
     "id": "tpt-18035388",
@@ -21331,7 +21224,7 @@
     "description": "Build understanding across Year 2 Maths with Maths Made Clear – Year 2 from SkillrHub. This 204-page printable book brings together explicit teaching, worked examples, manageable daily practice, separate checks and mixed reviews.",
     "url": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Year-Book-AC-v9-Workbook-18035388",
     "tptUrl": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Year-Book-AC-v9-Workbook-18035388",
-    "available": true,
+    "available": false,
     "resourceType": "workbook",
     "free": false,
     "isBundle": false,
@@ -21347,49 +21240,8 @@
     },
     "seoTitle": "Year 2 Maths Year Book Worksheets | SkillrHub",
     "metaDescription": "Worksheets. Build understanding across Year 2 Maths with Maths Made Clear – Year 2 from SkillrHub.",
-    "previewUrl": "/products/tpt-18035388/",
-    "previewSource": {
-      "fileName": "demoYear2MathsYearBookACv9204PageWorkbookAnswers18035388.pdf",
-      "sha256": "eedc729f861797e9b8109847ee7c157e9bd875645476d094bacca9388e37e17d",
-      "sourceType": "seller-product-preview-pdf",
-      "sourcePageCount": 20,
-      "resourcePageCount": 204,
-      "reviewedAt": "2026-12-29"
-    },
-    "previewImages": [
-      {
-        "src": "/assets/product-previews/18035388/preview-05.webp",
-        "alt": "Year 2 Maths year book resource preview: Year book: rename and regroup using place value",
-        "caption": "Year book: rename and regroup using place value",
-        "width": 1200,
-        "height": 1756,
-        "sourcePage": 5
-      },
-      {
-        "src": "/assets/product-previews/18035388/preview-06.webp",
-        "alt": "Year 2 Maths year book resource preview: Year book: quarters become eighths",
-        "caption": "Year book: quarters become eighths",
-        "width": 1200,
-        "height": 1756,
-        "sourcePage": 6
-      },
-      {
-        "src": "/assets/product-previews/18035388/preview-10.webp",
-        "alt": "Year 2 Maths year book resource preview: Year book: halve and share",
-        "caption": "Year book: halve and share",
-        "width": 1200,
-        "height": 1756,
-        "sourcePage": 10
-      },
-      {
-        "src": "/assets/product-previews/18035388/preview-12.webp",
-        "alt": "Year 2 Maths year book resource preview: Year book: read dates on calendars",
-        "caption": "Year book: read dates on calendars",
-        "width": 1200,
-        "height": 1756,
-        "sourcePage": 12
-      }
-    ]
+    "retiredAt": "2027-01-02",
+    "replacementUrl": "/products/year-2-maths-homeschool-curriculum-19083746/"
   },
   {
     "id": "tpt-18035869",
@@ -21437,7 +21289,7 @@
     "description": "Make Year 3 maths clearer with Maths Made Clear — Year 3, a 261-page printable workbook covering all 23 Australian Curriculum v9 Year 3 Mathematics content codes. Clear worked models, practical activities and connected practice help children understand the maths, explain their thinking and apply what they have learnt.",
     "url": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Yearly-Workbook-Australian-Curriculum-v9-18035869",
     "tptUrl": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Yearly-Workbook-Australian-Curriculum-v9-18035869",
-    "available": true,
+    "available": false,
     "resourceType": "workbook",
     "free": false,
     "isBundle": false,
@@ -21453,49 +21305,8 @@
     },
     "seoTitle": "Year 3 Maths Yearly Worksheets | SkillrHub",
     "metaDescription": "Worksheets. Make Year 3 maths clearer with Maths Made Clear — Year 3.",
-    "previewUrl": "/products/tpt-18035869/",
-    "previewSource": {
-      "fileName": "demoYear3MathsYearlyWorkbookAustralianCurriculumv9261Pages18035869.pdf",
-      "sha256": "4a832e20a19b27ee90b411452ce260b42c68215f39191564a292e47e8601fb28",
-      "sourceType": "seller-product-preview-pdf",
-      "sourcePageCount": 14,
-      "resourcePageCount": 261,
-      "reviewedAt": "2026-12-29"
-    },
-    "previewImages": [
-      {
-        "src": "/assets/product-previews/18035869/preview-05.webp",
-        "alt": "Year 3 Maths year book resource preview: Year book: work with numbers beyond ten thousand",
-        "caption": "Year book: work with numbers beyond ten thousand",
-        "width": 1200,
-        "height": 1756,
-        "sourcePage": 5
-      },
-      {
-        "src": "/assets/product-previews/18035869/preview-07.webp",
-        "alt": "Year 3 Maths year book resource preview: Year book: explore fraction representations",
-        "caption": "Year book: explore fraction representations",
-        "width": 1200,
-        "height": 1756,
-        "sourcePage": 7
-      },
-      {
-        "src": "/assets/product-previews/18035869/preview-08.webp",
-        "alt": "Year 3 Maths year book resource preview: Year book: read time to the minute",
-        "caption": "Year book: read time to the minute",
-        "width": 1200,
-        "height": 1756,
-        "sourcePage": 8
-      },
-      {
-        "src": "/assets/product-previews/18035869/preview-09.webp",
-        "alt": "Year 3 Maths year book resource preview: Year book: notice features of solid objects",
-        "caption": "Year book: notice features of solid objects",
-        "width": 1200,
-        "height": 1756,
-        "sourcePage": 9
-      }
-    ]
+    "retiredAt": "2027-01-02",
+    "replacementUrl": "/products/year-3-maths-homeschool-curriculum-19084289/"
   },
   {
     "id": "tpt-18058457",
@@ -136030,6 +135841,1930 @@
         "width": 1200,
         "height": 1553,
         "sourcePage": 8
+      }
+    ]
+  },
+  {
+    "market": "au",
+    "subject": "maths",
+    "year": 0,
+    "curriculumCodes": [
+      "AC9MFA01",
+      "AC9MFM01",
+      "AC9MFM02",
+      "AC9MFN01",
+      "AC9MFN02",
+      "AC9MFN03",
+      "AC9MFN04",
+      "AC9MFN05",
+      "AC9MFN06",
+      "AC9MFSP01",
+      "AC9MFSP02",
+      "AC9MFST01"
+    ],
+    "yearLabel": "Foundation",
+    "subjectLabel": "Maths",
+    "resourceType": "workbook",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable workbook",
+    "pageCount": 671,
+    "previewSha256": "b851c44a609eae01dd4940fbadff689a8b88cb3f2b9d594a7accc8939cc4e849",
+    "curriculumCoverage": "12 original v9 units; 16 revised F–2 descriptions via 33 supplementary bridge tasks",
+    "id": "tpt-19083262",
+    "title": "Foundation Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083262",
+    "image": "/assets/product-covers/19083262/cover.webp",
+    "free": false,
+    "description": "A 671-page Australian Foundation Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+    "available": true,
+    "listingConfirmedAt": "2027-01-02",
+    "tptObservedAt": "2027-01-02",
+    "topics": [
+      "australian",
+      "curriculum",
+      "foundation",
+      "full",
+      "homeschool",
+      "maths",
+      "v",
+      "workbook",
+      "year"
+    ],
+    "verifiedListingFacts": {
+      "pages": 671,
+      "fileFormat": "PDF",
+      "answers": "Answer guidance included"
+    },
+    "includes": [
+      "40 weeks / 200 planned flexible learning days; teach at your learner’s pace",
+      "Front learning plan and topic index; adult answers grouped at the back",
+      "Print only the selected learner sheets needed for each day",
+      "12 original v9 units; 16 revised F–2 descriptions via 33 supplementary bridge tasks",
+      "Original v9 units plus separately identified revised F–2 bridge activities and curriculum crosswalk; confirm local implementation requirements."
+    ],
+    "url": "/products/foundation-maths-homeschool-curriculum-19083262/",
+    "seoTitle": "Foundation Maths Homeschool Curriculum Workbook | SkillrHub",
+    "metaDescription": "Foundation Maths Homeschool Curriculum Workbook (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "SkillrHub_AU_Foundation_Maths_Homeschool_Preview.pdf",
+      "sha256": "b851c44a609eae01dd4940fbadff689a8b88cb3f2b9d594a7accc8939cc4e849",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 671,
+      "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+      "reviewedAt": "2027-01-02",
+      "nativeProductId": "19083262",
+      "nativeListingTitle": "Foundation Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19083262/preview-07.webp",
+        "alt": "Australian Foundation Maths annual workbook preview: See and name model",
+        "caption": "See and name model",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 7,
+        "sha256": "e277d4dcda782d44678ad65cf2a2c58fb9b786ad1f4f49cd1cd967e6937ed29f"
+      },
+      {
+        "src": "/assets/product-previews/19083262/preview-08.webp",
+        "alt": "Australian Foundation Maths annual workbook preview: See and name practice",
+        "caption": "See and name practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 8,
+        "sha256": "f39659abcdeab24977068f743e01c6bc79e5d25ca8eed7b1604a93a63484f23a"
+      },
+      {
+        "src": "/assets/product-previews/19083262/preview-10.webp",
+        "alt": "Australian Foundation Maths annual workbook preview: Length comparison model",
+        "caption": "Length comparison model",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 10,
+        "sha256": "75d8f8c6b21feed936c298379114aa487ab872b5b3d9540efb4ad2c11f58d2ec"
+      },
+      {
+        "src": "/assets/product-previews/19083262/preview-11.webp",
+        "alt": "Australian Foundation Maths annual workbook preview: Length practice",
+        "caption": "Length practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 11,
+        "sha256": "777e1b3addfec25408e97b04a00d5e7b2f63bddff9ed5b118b1a8ddba144cf8f"
+      },
+      {
+        "src": "/assets/product-previews/19083262/preview-13.webp",
+        "alt": "Australian Foundation Maths annual workbook preview: Share and trade practice",
+        "caption": "Share and trade practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 13,
+        "sha256": "7ef9f71128b82258c2b4a888294eea8c9c4aa9419d725408613bf71c74a7b88b"
+      }
+    ]
+  },
+  {
+    "market": "au",
+    "subject": "maths",
+    "year": 1,
+    "curriculumCodes": [
+      "AC9M1A01",
+      "AC9M1A02",
+      "AC9M1M01",
+      "AC9M1M02",
+      "AC9M1M03",
+      "AC9M1N01",
+      "AC9M1N02",
+      "AC9M1N03",
+      "AC9M1N04",
+      "AC9M1N05",
+      "AC9M1N06",
+      "AC9M1SP01",
+      "AC9M1SP02",
+      "AC9M1ST01",
+      "AC9M1ST02"
+    ],
+    "yearLabel": "Year 1",
+    "subjectLabel": "Maths",
+    "resourceType": "workbook",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable workbook",
+    "pageCount": 714,
+    "previewSha256": "3441a01cc1aebeb4fe3cd6df786c3e9b3d484f9aa3e9c1eff7ed285da5a8935a",
+    "curriculumCoverage": "15 original v9 units; 20 revised F–2 descriptions via 75 supplementary bridge tasks",
+    "id": "tpt-19083470",
+    "title": "Year 1 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083470",
+    "image": "/assets/product-covers/19083470/cover.webp",
+    "free": false,
+    "description": "A 714-page Australian Year 1 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+    "available": true,
+    "listingConfirmedAt": "2027-01-02",
+    "tptObservedAt": "2027-01-02",
+    "topics": [
+      "australian",
+      "curriculum",
+      "full",
+      "homeschool",
+      "maths",
+      "v",
+      "workbook",
+      "year"
+    ],
+    "verifiedListingFacts": {
+      "pages": 714,
+      "fileFormat": "PDF",
+      "answers": "Answer guidance included"
+    },
+    "includes": [
+      "40 weeks / 200 planned flexible learning days; teach at your learner’s pace",
+      "Front learning plan and topic index; adult answers grouped at the back",
+      "Print only the selected learner sheets needed for each day",
+      "15 original v9 units; 20 revised F–2 descriptions via 75 supplementary bridge tasks",
+      "Original v9 units plus separately identified revised F–2 bridge activities and curriculum crosswalk; confirm local implementation requirements."
+    ],
+    "url": "/products/year-1-maths-homeschool-curriculum-19083470/",
+    "seoTitle": "Year 1 Maths Homeschool Curriculum Workbook | SkillrHub",
+    "metaDescription": "Year 1 Maths Homeschool Curriculum Workbook (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "SkillrHub_AU_Year1_Maths_Homeschool_Preview.pdf",
+      "sha256": "3441a01cc1aebeb4fe3cd6df786c3e9b3d484f9aa3e9c1eff7ed285da5a8935a",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 714,
+      "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+      "reviewedAt": "2027-01-02",
+      "nativeProductId": "19083470",
+      "nativeListingTitle": "Year 1 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19083470/preview-06.webp",
+        "alt": "Australian Year 1 Maths annual workbook preview: Number vocabulary and place value models",
+        "caption": "Number vocabulary and place value models",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 6,
+        "sha256": "80cd458b6cdcd5aeb36be48f3108b4876fea4acc9e2d1251586821fa83a6ff80"
+      },
+      {
+        "src": "/assets/product-previews/19083470/preview-07.webp",
+        "alt": "Australian Year 1 Maths annual workbook preview: Read and write numbers practice",
+        "caption": "Read and write numbers practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 7,
+        "sha256": "d025b61eb262044cde5c1b3f6b16542e2c8802d597cedec534ba7048959589c8"
+      },
+      {
+        "src": "/assets/product-previews/19083470/preview-09.webp",
+        "alt": "Australian Year 1 Maths annual workbook preview: Halves model",
+        "caption": "Halves model",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 9,
+        "sha256": "7eeeecaeea85097d7143fdb1c39c12df9f55c422dbec39c220ec03d2958092a6"
+      },
+      {
+        "src": "/assets/product-previews/19083470/preview-10.webp",
+        "alt": "Australian Year 1 Maths annual workbook preview: Halves of shapes practice",
+        "caption": "Halves of shapes practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 10,
+        "sha256": "6fb8103341930cce4ccf2cb5671c3b53ffdd00a1d8b481968aaaf22b856978d7"
+      },
+      {
+        "src": "/assets/product-previews/19083470/preview-12.webp",
+        "alt": "Australian Year 1 Maths annual workbook preview: Australian coin values practice",
+        "caption": "Australian coin values practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 12,
+        "sha256": "61d6358eaa99e8b3cc8536450ae7639c757ebb6951167619352d769f256202a9"
+      }
+    ]
+  },
+  {
+    "market": "au",
+    "subject": "maths",
+    "year": 2,
+    "curriculumCodes": [
+      "AC9M2A01",
+      "AC9M2A02",
+      "AC9M2A03",
+      "AC9M2M01",
+      "AC9M2M02",
+      "AC9M2M03",
+      "AC9M2M04",
+      "AC9M2M05",
+      "AC9M2N01",
+      "AC9M2N02",
+      "AC9M2N03",
+      "AC9M2N04",
+      "AC9M2N05",
+      "AC9M2N06",
+      "AC9M2SP01",
+      "AC9M2SP02",
+      "AC9M2ST01",
+      "AC9M2ST02"
+    ],
+    "yearLabel": "Year 2",
+    "subjectLabel": "Maths",
+    "resourceType": "workbook",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable workbook",
+    "pageCount": 1003,
+    "previewSha256": "6525800c5a6aa774b07564d502bbf1c97d5e177adb34b93c2e6e11ccdd7a52ea",
+    "curriculumCoverage": "18 original v9 units; 21 revised F–2 descriptions via 63 supplementary bridge tasks",
+    "id": "tpt-19083746",
+    "title": "Year 2 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083746",
+    "image": "/assets/product-covers/19083746/cover.webp",
+    "free": false,
+    "description": "A 1,003-page Australian Year 2 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+    "available": true,
+    "listingConfirmedAt": "2027-01-02",
+    "tptObservedAt": "2027-01-02",
+    "topics": [
+      "australian",
+      "curriculum",
+      "full",
+      "homeschool",
+      "maths",
+      "v",
+      "workbook",
+      "year"
+    ],
+    "verifiedListingFacts": {
+      "pages": 1003,
+      "fileFormat": "PDF",
+      "answers": "Answer guidance included"
+    },
+    "includes": [
+      "40 weeks / 200 planned flexible learning days; teach at your learner’s pace",
+      "Front learning plan and topic index; adult answers grouped at the back",
+      "Print only the selected learner sheets needed for each day",
+      "18 original v9 units; 21 revised F–2 descriptions via 63 supplementary bridge tasks",
+      "Original v9 units plus separately identified revised F–2 bridge activities and curriculum crosswalk; confirm local implementation requirements."
+    ],
+    "url": "/products/year-2-maths-homeschool-curriculum-19083746/",
+    "seoTitle": "Year 2 Maths Homeschool Curriculum Workbook | SkillrHub",
+    "metaDescription": "Year 2 Maths Homeschool Curriculum Workbook (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "SkillrHub_AU_Year2_Maths_Homeschool_Preview.pdf",
+      "sha256": "6525800c5a6aa774b07564d502bbf1c97d5e177adb34b93c2e6e11ccdd7a52ea",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 1003,
+      "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+      "reviewedAt": "2027-01-02",
+      "nativeProductId": "19083746",
+      "nativeListingTitle": "Year 2 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19083746/preview-06.webp",
+        "alt": "Australian Year 2 Maths annual workbook preview: Models and number names",
+        "caption": "Models and number names",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 6,
+        "sha256": "ef42229cf456c3fc167d3b7649e832f23271211e5151165de66895e6418f478c"
+      },
+      {
+        "src": "/assets/product-previews/19083746/preview-07.webp",
+        "alt": "Australian Year 2 Maths annual workbook preview: Build and read number models",
+        "caption": "Build and read number models",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 7,
+        "sha256": "7f0154cdaa81e073315b50cf49e95a97b81830872246e786e72fe6ad28c79b86"
+      },
+      {
+        "src": "/assets/product-previews/19083746/preview-08.webp",
+        "alt": "Australian Year 2 Maths annual workbook preview: Division by equal sharing",
+        "caption": "Division by equal sharing",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 8,
+        "sha256": "d05727d3d249e0f85893c77d48567ffd42ed7e37d41608ab9d79f6c0011a30b3"
+      },
+      {
+        "src": "/assets/product-previews/19083746/preview-10.webp",
+        "alt": "Australian Year 2 Maths annual workbook preview: Fraction connections",
+        "caption": "Fraction connections",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 10,
+        "sha256": "b32a95fb9e8f2c6a95564fe222ae0e4480bb1febd8c4d6c0f59fe27c6c230d37"
+      },
+      {
+        "src": "/assets/product-previews/19083746/preview-12.webp",
+        "alt": "Australian Year 2 Maths annual workbook preview: Recognise and describe three-dimensional objects",
+        "caption": "Recognise and describe three-dimensional objects",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 12,
+        "sha256": "e5352cb8b32215762e4f8bc4361cce9de113740a755e6c49cf08e4f4a7b2b136"
+      }
+    ]
+  },
+  {
+    "market": "au",
+    "subject": "maths",
+    "year": 3,
+    "curriculumCodes": [
+      "AC9M3A01",
+      "AC9M3A02",
+      "AC9M3A03",
+      "AC9M3M01",
+      "AC9M3M02",
+      "AC9M3M03",
+      "AC9M3M04",
+      "AC9M3M05",
+      "AC9M3M06",
+      "AC9M3N01",
+      "AC9M3N02",
+      "AC9M3N03",
+      "AC9M3N04",
+      "AC9M3N05",
+      "AC9M3N06",
+      "AC9M3N07",
+      "AC9M3P01",
+      "AC9M3P02",
+      "AC9M3SP01",
+      "AC9M3SP02",
+      "AC9M3ST01",
+      "AC9M3ST02",
+      "AC9M3ST03"
+    ],
+    "yearLabel": "Year 3",
+    "subjectLabel": "Maths",
+    "resourceType": "workbook",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable workbook",
+    "pageCount": 1583,
+    "previewSha256": "8901ca2709b93119a033e2a88191a4fddf74f7a9943a737b0ed74fbef8bdccb1",
+    "curriculumCoverage": "23 original v9 units",
+    "id": "tpt-19084289",
+    "title": "Year 3 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084289",
+    "image": "/assets/product-covers/19084289/cover.webp",
+    "free": false,
+    "description": "A 1,583-page Australian Year 3 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+    "available": true,
+    "listingConfirmedAt": "2027-01-02",
+    "tptObservedAt": "2027-01-02",
+    "topics": [
+      "australian",
+      "curriculum",
+      "full",
+      "homeschool",
+      "maths",
+      "v",
+      "workbook",
+      "year"
+    ],
+    "verifiedListingFacts": {
+      "pages": 1583,
+      "fileFormat": "PDF",
+      "answers": "Answer guidance included"
+    },
+    "includes": [
+      "40 weeks / 200 planned flexible learning days; teach at your learner’s pace",
+      "Front learning plan and topic index; adult answers grouped at the back",
+      "Print only the selected learner sheets needed for each day",
+      "23 original v9 units"
+    ],
+    "url": "/products/year-3-maths-homeschool-curriculum-19084289/",
+    "seoTitle": "Year 3 Maths Homeschool Curriculum Workbook | SkillrHub",
+    "metaDescription": "Year 3 Maths Homeschool Curriculum Workbook (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "SkillrHub_AU_Year3_Maths_Homeschool_Preview.pdf",
+      "sha256": "8901ca2709b93119a033e2a88191a4fddf74f7a9943a737b0ed74fbef8bdccb1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 1583,
+      "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+      "reviewedAt": "2027-01-02",
+      "nativeProductId": "19084289",
+      "nativeListingTitle": "Year 3 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19084289/preview-07.webp",
+        "alt": "Australian Year 3 Maths annual workbook preview: Read groups and write places model",
+        "caption": "Read groups and write places model",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 7,
+        "sha256": "d023ac20b8e615039f2c71413eb4548fd2072846dfd4bebfc6c79336e0e6082d"
+      },
+      {
+        "src": "/assets/product-previews/19084289/preview-08.webp",
+        "alt": "Australian Year 3 Maths annual workbook preview: Read and write large numbers practice",
+        "caption": "Read and write large numbers practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 8,
+        "sha256": "9e6302888b855a4bdb6675c64bf8220361286f5b2245d63bec8712961da9c0f9"
+      },
+      {
+        "src": "/assets/product-previews/19084289/preview-09.webp",
+        "alt": "Australian Year 3 Maths annual workbook preview: Equal parts and unit fractions practice",
+        "caption": "Equal parts and unit fractions practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 9,
+        "sha256": "7a28cf9a5dbc3eda4eb523e0930f93fd6970d7b17d3ecf513558b18b77155106"
+      },
+      {
+        "src": "/assets/product-previews/19084289/preview-11.webp",
+        "alt": "Australian Year 3 Maths annual workbook preview: Choose and prepare measuring tools",
+        "caption": "Choose and prepare measuring tools",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 11,
+        "sha256": "38445609c5f0a808114fb851f1e1fb0171ce35ba906f67476b2c4d7da3a36d76"
+      },
+      {
+        "src": "/assets/product-previews/19084289/preview-12.webp",
+        "alt": "Australian Year 3 Maths annual workbook preview: Build column and bar graphs",
+        "caption": "Build column and bar graphs",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 12,
+        "sha256": "bc2f6805dbc3ead4706d13b1e14804689a4fe74015338787c3d41e89801118e2"
+      }
+    ]
+  },
+  {
+    "market": "au",
+    "subject": "maths",
+    "year": 4,
+    "curriculumCodes": [
+      "AC9M4A01",
+      "AC9M4A02",
+      "AC9M4M01",
+      "AC9M4M02",
+      "AC9M4M03",
+      "AC9M4M04",
+      "AC9M4N01",
+      "AC9M4N02",
+      "AC9M4N03",
+      "AC9M4N04",
+      "AC9M4N05",
+      "AC9M4N06",
+      "AC9M4N07",
+      "AC9M4N08",
+      "AC9M4N09",
+      "AC9M4P01",
+      "AC9M4P02",
+      "AC9M4SP01",
+      "AC9M4SP02",
+      "AC9M4SP03",
+      "AC9M4ST01",
+      "AC9M4ST02",
+      "AC9M4ST03"
+    ],
+    "yearLabel": "Year 4",
+    "subjectLabel": "Maths",
+    "resourceType": "workbook",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable workbook",
+    "pageCount": 1869,
+    "previewSha256": "179a6cea3a1d872c5e26ac03594debc9b042bf84635c344c81311d5dbfa7767e",
+    "curriculumCoverage": "23 original v9 units",
+    "id": "tpt-19084442",
+    "title": "Year 4 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Year-4-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084442",
+    "image": "/assets/product-covers/19084442/cover.webp",
+    "free": false,
+    "description": "A 1,869-page Australian Year 4 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+    "available": true,
+    "listingConfirmedAt": "2027-01-02",
+    "tptObservedAt": "2027-01-02",
+    "topics": [
+      "australian",
+      "curriculum",
+      "full",
+      "homeschool",
+      "maths",
+      "v",
+      "workbook",
+      "year"
+    ],
+    "verifiedListingFacts": {
+      "pages": 1869,
+      "fileFormat": "PDF",
+      "answers": "Answer guidance included"
+    },
+    "includes": [
+      "40 weeks / 200 planned flexible learning days; teach at your learner’s pace",
+      "Front learning plan and topic index; adult answers grouped at the back",
+      "Print only the selected learner sheets needed for each day",
+      "23 original v9 units"
+    ],
+    "url": "/products/year-4-maths-homeschool-curriculum-19084442/",
+    "seoTitle": "Year 4 Maths Homeschool Curriculum Workbook | SkillrHub",
+    "metaDescription": "Year 4 Maths Homeschool Curriculum Workbook (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "SkillrHub_AU_Year4_Maths_Homeschool_Preview.pdf",
+      "sha256": "179a6cea3a1d872c5e26ac03594debc9b042bf84635c344c81311d5dbfa7767e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 1869,
+      "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+      "reviewedAt": "2027-01-02",
+      "nativeProductId": "19084442",
+      "nativeListingTitle": "Year 4 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19084442/preview-07.webp",
+        "alt": "Australian Year 4 Maths annual workbook preview: Wholes and parts model",
+        "caption": "Wholes and parts model",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 7,
+        "sha256": "9ce15521ca97085ec6127f16935faae302396cd6e08e9511692dc0bac93e8e70"
+      },
+      {
+        "src": "/assets/product-previews/19084442/preview-08.webp",
+        "alt": "Australian Year 4 Maths annual workbook preview: Decimal and fraction practice",
+        "caption": "Decimal and fraction practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 8,
+        "sha256": "b6e15aa67064908ffa688dd5fe0cbfcf6ef48b67fa58e003506ac98098523a31"
+      },
+      {
+        "src": "/assets/product-previews/19084442/preview-09.webp",
+        "alt": "Australian Year 4 Maths annual workbook preview: Equivalent fraction models",
+        "caption": "Equivalent fraction models",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 9,
+        "sha256": "c78f6295fce289d0bbdf6c0d668e5d48023db2d3842b70b440a00a3a22a5574a"
+      },
+      {
+        "src": "/assets/product-previews/19084442/preview-12.webp",
+        "alt": "Australian Year 4 Maths annual workbook preview: Read grid references practice",
+        "caption": "Read grid references practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 12,
+        "sha256": "a36e5500bb5317b89fd6be7efdca12ea8bfe651f8e01cb642ea6f60cc4d92112"
+      },
+      {
+        "src": "/assets/product-previews/19084442/preview-13.webp",
+        "alt": "Australian Year 4 Maths annual workbook preview: Build data displays",
+        "caption": "Build data displays",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 13,
+        "sha256": "2f42035de171fbbc13d01f2884910368dbb332227f8b28dc2abf82060ab16420"
+      }
+    ]
+  },
+  {
+    "market": "au",
+    "subject": "maths",
+    "year": 5,
+    "curriculumCodes": [
+      "AC9M5A01",
+      "AC9M5A02",
+      "AC9M5M01",
+      "AC9M5M02",
+      "AC9M5M03",
+      "AC9M5M04",
+      "AC9M5N01",
+      "AC9M5N02",
+      "AC9M5N03",
+      "AC9M5N04",
+      "AC9M5N05",
+      "AC9M5N06",
+      "AC9M5N07",
+      "AC9M5N08",
+      "AC9M5N09",
+      "AC9M5N10",
+      "AC9M5P01",
+      "AC9M5P02",
+      "AC9M5SP01",
+      "AC9M5SP02",
+      "AC9M5SP03",
+      "AC9M5ST01",
+      "AC9M5ST02",
+      "AC9M5ST03"
+    ],
+    "yearLabel": "Year 5",
+    "subjectLabel": "Maths",
+    "resourceType": "workbook",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable workbook",
+    "pageCount": 2928,
+    "previewSha256": "d937d7ec945ea89c3ef2cf9feb44ceb53556b005e5ea91df396dd0a778ff50ac",
+    "curriculumCoverage": "24 original v9 units",
+    "id": "tpt-19084775",
+    "title": "Year 5 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Year-5-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084775",
+    "image": "/assets/product-covers/19084775/cover.webp",
+    "free": false,
+    "description": "A 2,928-page Australian Year 5 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+    "available": true,
+    "listingConfirmedAt": "2027-01-02",
+    "tptObservedAt": "2027-01-02",
+    "topics": [
+      "australian",
+      "curriculum",
+      "full",
+      "homeschool",
+      "maths",
+      "v",
+      "workbook",
+      "year"
+    ],
+    "verifiedListingFacts": {
+      "pages": 2928,
+      "fileFormat": "PDF",
+      "answers": "Answer guidance included"
+    },
+    "includes": [
+      "40 weeks / 200 planned flexible learning days; teach at your learner’s pace",
+      "Front learning plan and topic index; adult answers grouped at the back",
+      "Print only the selected learner sheets needed for each day",
+      "24 original v9 units",
+      "Choose 4–6 core questions per practice day; remaining bank questions optional (1,443 learner bank sheets, 757 adult answer pages)."
+    ],
+    "url": "/products/year-5-maths-homeschool-curriculum-19084775/",
+    "seoTitle": "Year 5 Maths Homeschool Curriculum Workbook | SkillrHub",
+    "metaDescription": "Year 5 Maths Homeschool Curriculum Workbook (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "SkillrHub_AU_Year5_Maths_Homeschool_Preview.pdf",
+      "sha256": "d937d7ec945ea89c3ef2cf9feb44ceb53556b005e5ea91df396dd0a778ff50ac",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 2928,
+      "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+      "reviewedAt": "2027-01-02",
+      "nativeProductId": "19084775",
+      "nativeListingTitle": "Year 5 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19084775/preview-07.webp",
+        "alt": "Australian Year 5 Maths annual workbook preview: Keep the whole fixed model",
+        "caption": "Keep the whole fixed model",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 7,
+        "sha256": "95d910683d7a624ee78076f8662401e3adf074a16489d2e5d5885526ecabe9fc"
+      },
+      {
+        "src": "/assets/product-previews/19084775/preview-08.webp",
+        "alt": "Australian Year 5 Maths annual workbook preview: Place units and models practice",
+        "caption": "Place units and models practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 8,
+        "sha256": "48ede0f0c66a4a2e0dbab1a4d522b0bd38d6a82ccea795699ce979d04fd1b666"
+      },
+      {
+        "src": "/assets/product-previews/19084775/preview-09.webp",
+        "alt": "Australian Year 5 Maths annual workbook preview: Unknown factor from a product model",
+        "caption": "Unknown factor from a product model",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 9,
+        "sha256": "49b62b08649fa815a48e507d1c9e2e6f09ca71ca787f4b7dabaefbe16e643288"
+      },
+      {
+        "src": "/assets/product-previews/19084775/preview-11.webp",
+        "alt": "Australian Year 5 Maths annual workbook preview: Match graphs to contexts model",
+        "caption": "Match graphs to contexts model",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 11,
+        "sha256": "ca098dba64e61c00b8a7563d0cdb50585aba8986068efc5a8fac11daad32bcd0"
+      },
+      {
+        "src": "/assets/product-previews/19084775/preview-12.webp",
+        "alt": "Australian Year 5 Maths annual workbook preview: Statistics graph practice",
+        "caption": "Statistics graph practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 12,
+        "sha256": "f779ec12717ee0ce171fb8a6518ed6591d29d620826a2f9f6ce4f68e7580ee7b"
+      }
+    ]
+  },
+  {
+    "market": "au",
+    "subject": "maths",
+    "year": 6,
+    "curriculumCodes": [
+      "AC9M6A01",
+      "AC9M6A02",
+      "AC9M6A03",
+      "AC9M6M01",
+      "AC9M6M02",
+      "AC9M6M03",
+      "AC9M6M04",
+      "AC9M6N01",
+      "AC9M6N02",
+      "AC9M6N03",
+      "AC9M6N04",
+      "AC9M6N05",
+      "AC9M6N06",
+      "AC9M6N07",
+      "AC9M6N08",
+      "AC9M6N09",
+      "AC9M6P01",
+      "AC9M6P02",
+      "AC9M6SP01",
+      "AC9M6SP02",
+      "AC9M6SP03",
+      "AC9M6ST01",
+      "AC9M6ST02",
+      "AC9M6ST03"
+    ],
+    "yearLabel": "Year 6",
+    "subjectLabel": "Maths",
+    "resourceType": "workbook",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable workbook",
+    "pageCount": 2433,
+    "previewSha256": "740eccde2376cea3615c0d35adec1cc7adf0ee51c13e342a325c6f8edead5e1e",
+    "curriculumCoverage": "24 original v9 units",
+    "id": "tpt-19084969",
+    "title": "Year 6 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Year-6-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084969",
+    "image": "/assets/product-covers/19084969/cover.webp",
+    "free": false,
+    "description": "A 2,433-page Australian Year 6 Maths homeschool workbook organised into 40 weeks and 200 planned flexible learning days with real worked examples and printable practice.",
+    "available": true,
+    "listingConfirmedAt": "2027-01-02",
+    "tptObservedAt": "2027-01-02",
+    "topics": [
+      "australian",
+      "curriculum",
+      "full",
+      "homeschool",
+      "maths",
+      "v",
+      "workbook",
+      "year"
+    ],
+    "verifiedListingFacts": {
+      "pages": 2433,
+      "fileFormat": "PDF",
+      "answers": "Answer guidance included"
+    },
+    "includes": [
+      "40 weeks / 200 planned flexible learning days; teach at your learner’s pace",
+      "Front learning plan and topic index; adult answers grouped at the back",
+      "Print only the selected learner sheets needed for each day",
+      "24 original v9 units",
+      "Choose 4–6 core questions per practice day; remaining bank questions optional (1,176 learner bank sheets, 675 adult answer pages)."
+    ],
+    "url": "/products/year-6-maths-homeschool-curriculum-19084969/",
+    "seoTitle": "Year 6 Maths Homeschool Curriculum Workbook | SkillrHub",
+    "metaDescription": "Year 6 Maths Homeschool Curriculum Workbook (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "SkillrHub_AU_Year6_Maths_Homeschool_Preview_Updated.pdf",
+      "sha256": "740eccde2376cea3615c0d35adec1cc7adf0ee51c13e342a325c6f8edead5e1e",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourcePageCount": 2433,
+      "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+      "reviewedAt": "2027-01-02",
+      "nativeProductId": "19084969",
+      "nativeListingTitle": "Year 6 Maths Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19084969/preview-07.webp",
+        "alt": "Australian Year 6 Maths annual workbook preview: Signed temperatures model",
+        "caption": "Signed temperatures model",
+        "width": 1200,
+        "height": 1703,
+        "sourcePage": 7,
+        "sha256": "0fb04cf2eac8b421c397beadc10627f5f558bae128165a4e6f19d75b524c5548"
+      },
+      {
+        "src": "/assets/product-previews/19084969/preview-08.webp",
+        "alt": "Australian Year 6 Maths annual workbook preview: Signed temperatures practice",
+        "caption": "Signed temperatures practice",
+        "width": 1200,
+        "height": 1703,
+        "sourcePage": 8,
+        "sha256": "42fc5f4c0193b6afdc7ccac7fad2c6f20c84fc67036db2f661c10a8ffaa0c89e"
+      },
+      {
+        "src": "/assets/product-previews/19084969/preview-11.webp",
+        "alt": "Australian Year 6 Maths annual workbook preview: Identify parallel cross-sections model",
+        "caption": "Identify parallel cross-sections model",
+        "width": 1200,
+        "height": 1703,
+        "sourcePage": 11,
+        "sha256": "656bce69c3ab603d14f13c725da8a8f29b290b9a7ba8da9d7cbba31bf9da7687"
+      },
+      {
+        "src": "/assets/product-previews/19084969/preview-12.webp",
+        "alt": "Australian Year 6 Maths annual workbook preview: Geometry cross-sections practice",
+        "caption": "Geometry cross-sections practice",
+        "width": 1200,
+        "height": 1703,
+        "sourcePage": 12,
+        "sha256": "8c4fdeecc4cb4a88d661b5710973f4a0af74b134d8fa9e5d826bfed68bd02587"
+      },
+      {
+        "src": "/assets/product-previews/19084969/preview-13.webp",
+        "alt": "Australian Year 6 Maths annual workbook preview: Data and graph practice",
+        "caption": "Data and graph practice",
+        "width": 1200,
+        "height": 1703,
+        "sourcePage": 13,
+        "sha256": "3456d8b39ff18b7f2a57e5b95ff31cbcc8db803ff6dd09b1548f94334a33110b"
+      }
+    ]
+  },
+  {
+    "market": "au",
+    "subject": "science",
+    "year": 0,
+    "curriculumCodes": [
+      "AC9SFH01",
+      "AC9SFI01",
+      "AC9SFI02",
+      "AC9SFI03",
+      "AC9SFI04",
+      "AC9SFI05",
+      "AC9SFU01",
+      "AC9SFU02",
+      "AC9SFU03"
+    ],
+    "yearLabel": "Foundation",
+    "subjectLabel": "Science",
+    "resourceType": "workbook",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable workbook",
+    "pageCount": 170,
+    "previewSha256": "acd100f9c86154ea832d57755352b5599ea4ef2d8cec2066c0d64b346b6333d7",
+    "curriculumCoverage": "9 original Australian Curriculum v9 Science descriptions",
+    "id": "tpt-19085338",
+    "title": "Foundation Science Homeschool Curriculum | Full-Year Workbook | Australian v9",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Foundation-Science-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19085338",
+    "image": "/assets/product-covers/19085338/cover.webp",
+    "free": false,
+    "description": "A 170-page Australian Foundation homeschool Science workbook, organised into 36 weekly hands-on learning experiences with dated records and printable learner practice.",
+    "available": true,
+    "listingConfirmedAt": "2027-01-02",
+    "tptObservedAt": "2027-01-02",
+    "topics": [
+      "australian",
+      "curriculum",
+      "foundation",
+      "full",
+      "homeschool",
+      "science",
+      "v",
+      "workbook",
+      "year"
+    ],
+    "verifiedListingFacts": {
+      "pages": 170,
+      "fileFormat": "PDF",
+      "answers": "Answer guidance included"
+    },
+    "includes": [
+      "36 weekly guided investigations and dated evidence records",
+      "Parent guidance, materials and safe investigations",
+      "Select and print pages as needed; keep completed dated work samples",
+      "9 original Australian Curriculum v9 Science descriptions",
+      "Adult answers and observation guidance at the back"
+    ],
+    "url": "/products/foundation-science-homeschool-curriculum-19085338/",
+    "seoTitle": "Foundation Science Homeschool Curriculum Workbook | SkillrHub",
+    "metaDescription": "Foundation Science Homeschool Curriculum Workbook (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "SkillrHub_AU_Foundation_Science_Annual_Preview.pdf",
+      "sha256": "acd100f9c86154ea832d57755352b5599ea4ef2d8cec2066c0d64b346b6333d7",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourcePageCount": 170,
+      "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+      "reviewedAt": "2027-01-02",
+      "nativeProductId": "19085338",
+      "nativeListingTitle": "Foundation Science Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19085338/preview-06.webp",
+        "alt": "Foundation Science Homeschool Curriculum preview: Look and ask questions model",
+        "caption": "Look and ask questions model",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 6,
+        "sha256": "134fb1b05d8c0242cf8e290eddcf09636d1f6ac120fc310ccb5ff7008b2a5915"
+      },
+      {
+        "src": "/assets/product-previews/19085338/preview-07.webp",
+        "alt": "Foundation Science Homeschool Curriculum preview: Visual practice",
+        "caption": "Visual practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 7,
+        "sha256": "925edeb37e420314c21376cfd804e40e41995302e61709ea29d3fba9b1152fec"
+      },
+      {
+        "src": "/assets/product-previews/19085338/preview-08.webp",
+        "alt": "Foundation Science Homeschool Curriculum preview: Dated science record",
+        "caption": "Dated science record",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 8,
+        "sha256": "f5d6d8de10d5d50b8ee0f16ae0f56efe113c59131d0bd1b929ac6321b3858628"
+      },
+      {
+        "src": "/assets/product-previews/19085338/preview-10.webp",
+        "alt": "Foundation Science Homeschool Curriculum preview: Compare ball sizes",
+        "caption": "Compare ball sizes",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 10,
+        "sha256": "d1ccd520226a9c9c22545aa67fec516ef3762423fd2ae0dc29ebb785cb6fd5e6"
+      },
+      {
+        "src": "/assets/product-previews/19085338/preview-13.webp",
+        "alt": "Foundation Science Homeschool Curriculum preview: Material patterns practice",
+        "caption": "Material patterns practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 13,
+        "sha256": "d0e34eef0fe976799773a2e5175f3738a0548761cd88e94bc64a59711b738e73"
+      }
+    ]
+  },
+  {
+    "market": "au",
+    "subject": "science",
+    "year": 1,
+    "curriculumCodes": [
+      "AC9S1H01",
+      "AC9S1I01",
+      "AC9S1I02",
+      "AC9S1I03",
+      "AC9S1I04",
+      "AC9S1I05",
+      "AC9S1I06",
+      "AC9S1U01",
+      "AC9S1U02",
+      "AC9S1U03"
+    ],
+    "yearLabel": "Year 1",
+    "subjectLabel": "Science",
+    "resourceType": "workbook",
+    "isBundle": false,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable workbook",
+    "pageCount": 161,
+    "previewSha256": "594bc940822ac10fddcec544ad2065540c5704a2efdaeeed6c5f24b0ef7df9a2",
+    "curriculumCoverage": "10 original Australian Curriculum v9 Science descriptions",
+    "id": "tpt-19085362",
+    "title": "Year 1 Science Homeschool Curriculum | Full-Year Workbook | Australian v9",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Year-1-Science-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19085362",
+    "image": "/assets/product-covers/19085362/cover.webp",
+    "free": false,
+    "description": "A 161-page Australian Year 1 homeschool Science workbook, organised into 36 weekly hands-on learning experiences with dated records and printable learner practice.",
+    "available": true,
+    "listingConfirmedAt": "2027-01-02",
+    "tptObservedAt": "2027-01-02",
+    "topics": [
+      "australian",
+      "curriculum",
+      "full",
+      "homeschool",
+      "science",
+      "v",
+      "workbook",
+      "year"
+    ],
+    "verifiedListingFacts": {
+      "pages": 161,
+      "fileFormat": "PDF",
+      "answers": "Answer guidance included"
+    },
+    "includes": [
+      "36 weekly guided investigations and dated evidence records",
+      "Parent guidance, materials and safe investigations",
+      "Select and print pages as needed; keep completed dated work samples",
+      "10 original Australian Curriculum v9 Science descriptions",
+      "Adult answers and observation guidance at the back"
+    ],
+    "url": "/products/year-1-science-homeschool-curriculum-19085362/",
+    "seoTitle": "Year 1 Science Homeschool Curriculum Workbook | SkillrHub",
+    "metaDescription": "Year 1 Science Homeschool Curriculum Workbook (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "SkillrHub_AU_Year1_Science_Annual_Preview.pdf",
+      "sha256": "594bc940822ac10fddcec544ad2065540c5704a2efdaeeed6c5f24b0ef7df9a2",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 14,
+      "resourcePageCount": 161,
+      "resourceCountSource": "native-listing-and-byte-verified-buyer-page-count",
+      "reviewedAt": "2027-01-02",
+      "nativeProductId": "19085362",
+      "nativeListingTitle": "Year 1 Science Homeschool Curriculum | Full-Year Workbook | Australian v9",
+      "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source"
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19085362/preview-06.webp",
+        "alt": "Year 1 Science Homeschool Curriculum preview: Picture vocabulary: plant needs",
+        "caption": "Picture vocabulary: plant needs",
+        "width": 1200,
+        "height": 1746,
+        "sourcePage": 6,
+        "sha256": "03edd350b8cb6e99649aa3b0219ea713b07bc5a05a6cf9df66d3df14e2bf710b"
+      },
+      {
+        "src": "/assets/product-previews/19085362/preview-07.webp",
+        "alt": "Year 1 Science Homeschool Curriculum preview: Plant evidence record",
+        "caption": "Plant evidence record",
+        "width": 1200,
+        "height": 1746,
+        "sourcePage": 7,
+        "sha256": "961e8f62136e598172f215951ae00335c957fe8475770dc6a89de9e8b36bc592"
+      },
+      {
+        "src": "/assets/product-previews/19085362/preview-08.webp",
+        "alt": "Year 1 Science Homeschool Curriculum preview: Plant needs practice",
+        "caption": "Plant needs practice",
+        "width": 1200,
+        "height": 1746,
+        "sourcePage": 8,
+        "sha256": "709a9b2b02aee6f51eeb6472884b77ddc82cd43e0a5f5af3f4e1955c6e942f8c"
+      },
+      {
+        "src": "/assets/product-previews/19085362/preview-10.webp",
+        "alt": "Year 1 Science Homeschool Curriculum preview: Force and direction model",
+        "caption": "Force and direction model",
+        "width": 1200,
+        "height": 1746,
+        "sourcePage": 10,
+        "sha256": "4814da9dbbc3ee7a3d222bcba3c8873978327204942794820846ce4497bf9ffd"
+      },
+      {
+        "src": "/assets/product-previews/19085362/preview-12.webp",
+        "alt": "Year 1 Science Homeschool Curriculum preview: Force direction practice",
+        "caption": "Force direction practice",
+        "width": 1200,
+        "height": 1746,
+        "sourcePage": 12,
+        "sha256": "ce24da89b2560b9369308783e6dab0344acdd95fe5b3bbcf7bb78c24b0497606"
+      }
+    ]
+  },
+  {
+    "market": "us",
+    "subject": "maths-science",
+    "year": 0,
+    "curriculumCodes": [
+      "K-2-ETS1-1",
+      "K-2-ETS1-2",
+      "K-2-ETS1-3",
+      "K-ESS2-1",
+      "K-ESS2-2",
+      "K-ESS3-1",
+      "K-ESS3-2",
+      "K-ESS3-3",
+      "K-LS1-1",
+      "K-PS2-1",
+      "K-PS2-2",
+      "K-PS3-1",
+      "K-PS3-2",
+      "K.CC.A.1",
+      "K.CC.A.2",
+      "K.CC.A.3",
+      "K.CC.B.4",
+      "K.CC.B.5",
+      "K.CC.C.6",
+      "K.CC.C.7",
+      "K.G.A.1",
+      "K.G.A.2",
+      "K.G.A.3",
+      "K.G.B.4",
+      "K.G.B.5",
+      "K.G.B.6",
+      "K.MD.A.1",
+      "K.MD.A.2",
+      "K.MD.B.3",
+      "K.NBT.A.1",
+      "K.OA.A.1",
+      "K.OA.A.2",
+      "K.OA.A.3",
+      "K.OA.A.4",
+      "K.OA.A.5"
+    ],
+    "yearLabel": "Kindergarten",
+    "subjectLabel": "Math & Science",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable workbook bundle",
+    "usGrade": "K",
+    "subjects": [
+      "maths",
+      "science"
+    ],
+    "memberIds": [
+      "19079419",
+      "19082075"
+    ],
+    "pageCount": 841,
+    "previewSha256": "8da225feee05333356811220a76e8db0d7cc9f1c1a4b5b2f2c6bde69cfd0e5de",
+    "curriculumCoverage": "Common Core Maths + NGSS Science",
+    "id": "tpt-19082719",
+    "title": "Kindergarten Math & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Kindergarten-Math-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19082719",
+    "image": "/assets/product-covers/19082719/cover.webp",
+    "free": false,
+    "description": "Two separately organised, printable Kindergarten homeschool workbooks for Math and Science, 841 pages in total. The Maths learning plan and weekly Science investigations can be scheduled independently.",
+    "available": true,
+    "listingConfirmedAt": "2027-01-02",
+    "tptObservedAt": "2027-01-02",
+    "topics": [
+      "bundle",
+      "curriculum",
+      "full",
+      "homeschool",
+      "kindergarten",
+      "math",
+      "science",
+      "workbook",
+      "year"
+    ],
+    "verifiedListingFacts": {
+      "pages": 841,
+      "fileFormat": "PDF",
+      "answers": "Answer guidance included"
+    },
+    "includes": [
+      "Two exact included annual workbooks; separate calendars, topic indexes and adult answer guidance",
+      "Print selected learner pages as needed, not the entire collection",
+      "Worked teaching models, guided practice, topic checks and dated science observations",
+      "Common Core Maths + NGSS Science",
+      "Check both component listings to avoid buying an overlapping workbook twice"
+    ],
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "url": "/products/kindergarten-math-science-homeschool-curriculum-19082719/",
+    "seoTitle": "Kindergarten Math & Science Homeschool Curriculum Bundle | SkillrHub",
+    "metaDescription": "Kindergarten Math & Science Homeschool Curriculum Bundle (Common Core math & NGSS Science). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "Bundle_Preview.pdf",
+      "sha256": "8da225feee05333356811220a76e8db0d7cc9f1c1a4b5b2f2c6bde69cfd0e5de",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "resourcePageCount": 841,
+      "resourceCountSource": "native-listing-and-byte-verified-component-page-count",
+      "reviewedAt": "2027-01-02",
+      "nativeProductId": "19082719",
+      "nativeListingTitle": "Kindergarten Math & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+      "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source",
+      "memberIds": [
+        "19079419",
+        "19082075"
+      ]
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19082719/preview-10.webp",
+        "alt": "Kindergarten Math & Science Homeschool Curriculum preview: Sunlight and shade investigation",
+        "caption": "Sunlight and shade investigation",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 10,
+        "sha256": "f4e36140fe7c0b0b0645934882367a85a79e456af5757e02cad5e356ffd19598"
+      },
+      {
+        "src": "/assets/product-previews/19082719/preview-11.webp",
+        "alt": "Kindergarten Math & Science Homeschool Curriculum preview: Sunlight and shade record",
+        "caption": "Sunlight and shade record",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 11,
+        "sha256": "8df15b5fe3d2e36bcc6287b90844bb9ad34f7e6e53790f5f8cb37227a6f40d00"
+      },
+      {
+        "src": "/assets/product-previews/19082719/preview-12.webp",
+        "alt": "Kindergarten Math & Science Homeschool Curriculum preview: Read after marks",
+        "caption": "Read after marks",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 12,
+        "sha256": "5fa095ad8bd8850c2d18a97a5dbf9a126fe18ceef46b502091512e5fc4a6280c"
+      },
+      {
+        "src": "/assets/product-previews/19082719/preview-04.webp",
+        "alt": "Kindergarten Math & Science Homeschool Curriculum preview: Count 1–3",
+        "caption": "Count 1–3",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4,
+        "sha256": "965b56428f4498ce49444c609b0791451dd9469f552b5d987197b1f7dc95a76d"
+      },
+      {
+        "src": "/assets/product-previews/19082719/preview-05.webp",
+        "alt": "Kindergarten Math & Science Homeschool Curriculum preview: Count 4–5",
+        "caption": "Count 4–5",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5,
+        "sha256": "14ebebbd1eab379da97dbaf2d8abf8a7761751a7ea05fe513f8311ef8e169255"
+      }
+    ]
+  },
+  {
+    "market": "us",
+    "subject": "maths-science",
+    "year": 1,
+    "curriculumCodes": [
+      "1-ESS1-1",
+      "1-ESS1-2",
+      "1-LS1-1",
+      "1-LS1-2",
+      "1-LS3-1",
+      "1-PS4-1",
+      "1-PS4-2",
+      "1-PS4-3",
+      "1-PS4-4",
+      "1.G.A.1",
+      "1.G.A.2",
+      "1.G.A.3",
+      "1.MD.A.1",
+      "1.MD.A.2",
+      "1.MD.B.3",
+      "1.MD.C.4",
+      "1.NBT.A.1",
+      "1.NBT.B.2",
+      "1.NBT.B.3",
+      "1.NBT.C.4",
+      "1.NBT.C.5",
+      "1.NBT.C.6",
+      "1.OA.A.1",
+      "1.OA.A.2",
+      "1.OA.B.3",
+      "1.OA.B.4",
+      "1.OA.C.5",
+      "1.OA.C.6",
+      "1.OA.D.7",
+      "1.OA.D.8",
+      "K-2-ETS1-1",
+      "K-2-ETS1-2",
+      "K-2-ETS1-3"
+    ],
+    "yearLabel": "Grade 1",
+    "subjectLabel": "Math & Science",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable workbook bundle",
+    "usGrade": "1",
+    "subjects": [
+      "maths",
+      "science"
+    ],
+    "memberIds": [
+      "19080035",
+      "19082352"
+    ],
+    "pageCount": 975,
+    "previewSha256": "d67c34194cbd0deed64c3c5f1d428a0821e55c0a554f441bc5c2067901314ca1",
+    "curriculumCoverage": "Common Core Maths + NGSS Science",
+    "id": "tpt-19082770",
+    "title": "1st Grade Math & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/1st-Grade-Math-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19082770",
+    "image": "/assets/product-covers/19082770/cover.webp",
+    "free": false,
+    "description": "Two separately organised, printable Grade 1 homeschool workbooks for Math and Science, 975 pages in total. The Maths learning plan and weekly Science investigations can be scheduled independently.",
+    "available": true,
+    "listingConfirmedAt": "2027-01-02",
+    "tptObservedAt": "2027-01-02",
+    "topics": [
+      "bundle",
+      "curriculum",
+      "full",
+      "grade",
+      "homeschool",
+      "math",
+      "science",
+      "st",
+      "workbook",
+      "year"
+    ],
+    "verifiedListingFacts": {
+      "pages": 975,
+      "fileFormat": "PDF",
+      "answers": "Answer guidance included"
+    },
+    "includes": [
+      "Two exact included annual workbooks; separate calendars, topic indexes and adult answer guidance",
+      "Print selected learner pages as needed, not the entire collection",
+      "Worked teaching models, guided practice, topic checks and dated science observations",
+      "Common Core Maths + NGSS Science",
+      "Check both component listings to avoid buying an overlapping workbook twice"
+    ],
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "url": "/products/1st-grade-math-science-homeschool-curriculum-19082770/",
+    "seoTitle": "1st Grade Math & Science Homeschool Curriculum Bundle | SkillrHub",
+    "metaDescription": "1st Grade Math & Science Homeschool Curriculum Bundle (Common Core math & NGSS Science). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "Bundle_Preview.pdf",
+      "sha256": "d67c34194cbd0deed64c3c5f1d428a0821e55c0a554f441bc5c2067901314ca1",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "resourcePageCount": 975,
+      "resourceCountSource": "native-listing-and-byte-verified-component-page-count",
+      "reviewedAt": "2027-01-02",
+      "nativeProductId": "19082770",
+      "nativeListingTitle": "1st Grade Math & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+      "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source",
+      "memberIds": [
+        "19080035",
+        "19082352"
+      ]
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19082770/preview-04.webp",
+        "alt": "1st Grade Math & Science Homeschool Curriculum preview: Count on by ones",
+        "caption": "Count on by ones",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4,
+        "sha256": "85d58d2d6f7adbdb6fd9c38d11baa983b43df8ce294e9f52170e1a84c5a722ba"
+      },
+      {
+        "src": "/assets/product-previews/19082770/preview-05.webp",
+        "alt": "1st Grade Math & Science Homeschool Curriculum preview: Counting practice",
+        "caption": "Counting practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5,
+        "sha256": "ec7643b26f160bd3ebc8fd404d927816e3a72bf075f73a268648a44714ae46c6"
+      },
+      {
+        "src": "/assets/product-previews/19082770/preview-06.webp",
+        "alt": "1st Grade Math & Science Homeschool Curriculum preview: Read whole hours",
+        "caption": "Read whole hours",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 6,
+        "sha256": "85101dcf375c3a820732b9a233d5259d0c4a6fa2252b34ddf51865dc1979be03"
+      },
+      {
+        "src": "/assets/product-previews/19082770/preview-10.webp",
+        "alt": "1st Grade Math & Science Homeschool Curriculum preview: Light helps us see investigation",
+        "caption": "Light helps us see investigation",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 10,
+        "sha256": "2c74332c4462c448a22923a2e8342402ad5d4b587c566f38f3bc2eaa612a4719"
+      },
+      {
+        "src": "/assets/product-previews/19082770/preview-11.webp",
+        "alt": "1st Grade Math & Science Homeschool Curriculum preview: Light helps us see record",
+        "caption": "Light helps us see record",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 11,
+        "sha256": "05e3ce64540ab651d063c8704c43846da34ff3d6e88d9fbf87b6dccb6d4f6dd4"
+      }
+    ]
+  },
+  {
+    "market": "us",
+    "subject": "maths-science",
+    "year": 2,
+    "curriculumCodes": [
+      "2-ESS1-1",
+      "2-ESS2-1",
+      "2-ESS2-2",
+      "2-ESS2-3",
+      "2-LS2-1",
+      "2-LS2-2",
+      "2-LS4-1",
+      "2-PS1-1",
+      "2-PS1-2",
+      "2-PS1-3",
+      "2-PS1-4",
+      "2.G.A.1",
+      "2.G.A.2",
+      "2.G.A.3",
+      "2.MD.A.1",
+      "2.MD.A.2",
+      "2.MD.A.3",
+      "2.MD.A.4",
+      "2.MD.B.5",
+      "2.MD.B.6",
+      "2.MD.C.7",
+      "2.MD.C.8",
+      "2.MD.D.10",
+      "2.MD.D.9",
+      "2.NBT.A.1",
+      "2.NBT.A.2",
+      "2.NBT.A.3",
+      "2.NBT.A.4",
+      "2.NBT.B.5",
+      "2.NBT.B.6",
+      "2.NBT.B.7",
+      "2.NBT.B.8",
+      "2.NBT.B.9",
+      "2.OA.A.1",
+      "2.OA.B.2",
+      "2.OA.C.3",
+      "2.OA.C.4",
+      "K-2-ETS1-1",
+      "K-2-ETS1-2",
+      "K-2-ETS1-3"
+    ],
+    "yearLabel": "Grade 2",
+    "subjectLabel": "Math & Science",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable workbook bundle",
+    "usGrade": "2",
+    "subjects": [
+      "maths",
+      "science"
+    ],
+    "memberIds": [
+      "19080311",
+      "19082509"
+    ],
+    "pageCount": 1515,
+    "previewSha256": "06fe45dd81485359fa11db9b94dea6639df2f047403ac0c970efc35a9bfc4aff",
+    "curriculumCoverage": "Common Core Maths + NGSS Science",
+    "id": "tpt-19082818",
+    "title": "2nd Grade Math & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/2nd-Grade-Math-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19082818",
+    "image": "/assets/product-covers/19082818/cover.webp",
+    "free": false,
+    "description": "Two separately organised, printable Grade 2 homeschool workbooks for Math and Science, 1,515 pages in total. The Maths learning plan and weekly Science investigations can be scheduled independently.",
+    "available": true,
+    "listingConfirmedAt": "2027-01-02",
+    "tptObservedAt": "2027-01-02",
+    "topics": [
+      "bundle",
+      "curriculum",
+      "full",
+      "grade",
+      "homeschool",
+      "math",
+      "nd",
+      "science",
+      "workbook",
+      "year"
+    ],
+    "verifiedListingFacts": {
+      "pages": 1515,
+      "fileFormat": "PDF",
+      "answers": "Answer guidance included"
+    },
+    "includes": [
+      "Two exact included annual workbooks; separate calendars, topic indexes and adult answer guidance",
+      "Print selected learner pages as needed, not the entire collection",
+      "Worked teaching models, guided practice, topic checks and dated science observations",
+      "Common Core Maths + NGSS Science",
+      "Check both component listings to avoid buying an overlapping workbook twice"
+    ],
+    "usUseNote": "US curriculum resource. Check the exact standard and preview on TpT; Australian curriculum equivalence is not claimed.",
+    "url": "/products/2nd-grade-math-science-homeschool-curriculum-19082818/",
+    "seoTitle": "2nd Grade Math & Science Homeschool Curriculum Bundle | SkillrHub",
+    "metaDescription": "2nd Grade Math & Science Homeschool Curriculum Bundle (Common Core math & NGSS Science). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "Bundle_Preview.pdf",
+      "sha256": "06fe45dd81485359fa11db9b94dea6639df2f047403ac0c970efc35a9bfc4aff",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 13,
+      "resourcePageCount": 1515,
+      "resourceCountSource": "native-listing-and-byte-verified-component-page-count",
+      "reviewedAt": "2027-01-02",
+      "nativeProductId": "19082818",
+      "nativeListingTitle": "2nd Grade Math & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+      "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source",
+      "memberIds": [
+        "19080311",
+        "19082509"
+      ]
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19082818/preview-04.webp",
+        "alt": "2nd Grade Math & Science Homeschool Curriculum preview: Add each place",
+        "caption": "Add each place",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 4,
+        "sha256": "e0197e9816a1d4422261f00f060841d2a6719e4515a13b2538af87a738172155"
+      },
+      {
+        "src": "/assets/product-previews/19082818/preview-05.webp",
+        "alt": "2nd Grade Math & Science Homeschool Curriculum preview: Addition practice",
+        "caption": "Addition practice",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 5,
+        "sha256": "4c3c30701ac9a2f85054b56202ac9b02e7453b4cc4e1e62928acb4f6d7428b3b"
+      },
+      {
+        "src": "/assets/product-previews/19082818/preview-06.webp",
+        "alt": "2nd Grade Math & Science Homeschool Curriculum preview: Read analog clocks",
+        "caption": "Read analog clocks",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 6,
+        "sha256": "d52be1a627c785b7a64fc762fadc5e35ad4abae496f8e0e6de6064e51c0da2b5"
+      },
+      {
+        "src": "/assets/product-previews/19082818/preview-10.webp",
+        "alt": "2nd Grade Math & Science Homeschool Curriculum preview: Sort by flexibility investigation",
+        "caption": "Sort by flexibility investigation",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 10,
+        "sha256": "2a38f1b94e11a7b63a513ccb96227613d889d31d52ad705802f267a5a60f21f5"
+      },
+      {
+        "src": "/assets/product-previews/19082818/preview-11.webp",
+        "alt": "2nd Grade Math & Science Homeschool Curriculum preview: Sort by flexibility record",
+        "caption": "Sort by flexibility record",
+        "width": 1200,
+        "height": 1553,
+        "sourcePage": 11,
+        "sha256": "d3360bdda553ac7141064e35cc9943d8824a31ec86827cdc9e3d6a9605aff208"
+      }
+    ]
+  },
+  {
+    "market": "au",
+    "subject": "maths-science",
+    "year": 0,
+    "curriculumCodes": [
+      "AC9MFA01",
+      "AC9MFM01",
+      "AC9MFM02",
+      "AC9MFN01",
+      "AC9MFN02",
+      "AC9MFN03",
+      "AC9MFN04",
+      "AC9MFN05",
+      "AC9MFN06",
+      "AC9MFSP01",
+      "AC9MFSP02",
+      "AC9MFST01",
+      "AC9SFH01",
+      "AC9SFI01",
+      "AC9SFI02",
+      "AC9SFI03",
+      "AC9SFI04",
+      "AC9SFI05",
+      "AC9SFU01",
+      "AC9SFU02",
+      "AC9SFU03"
+    ],
+    "yearLabel": "Foundation",
+    "subjectLabel": "Maths & Science",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable workbook bundle",
+    "subjects": [
+      "maths",
+      "science"
+    ],
+    "memberIds": [
+      "19083262",
+      "19085338"
+    ],
+    "pageCount": 841,
+    "previewSha256": "88322621c00993c58a7832206ac901c5b95b151dc74a2d67424ba2fa4199ecb0",
+    "curriculumCoverage": "12 original v9 units; 16 revised F–2 descriptions via 33 supplementary bridge tasks + 9 original Australian Curriculum v9 Science descriptions",
+    "id": "tpt-19085371",
+    "title": "Foundation Maths & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19085371",
+    "image": "/assets/product-covers/19085371/cover.webp",
+    "free": false,
+    "description": "Two separately organised, printable Foundation homeschool workbooks for Maths and Science, 841 pages in total. The Maths learning plan and weekly Science investigations can be scheduled independently.",
+    "available": true,
+    "listingConfirmedAt": "2027-01-02",
+    "tptObservedAt": "2027-01-02",
+    "topics": [
+      "bundle",
+      "curriculum",
+      "foundation",
+      "full",
+      "homeschool",
+      "maths",
+      "science",
+      "workbook",
+      "year"
+    ],
+    "verifiedListingFacts": {
+      "pages": 841,
+      "fileFormat": "PDF",
+      "answers": "Answer guidance included"
+    },
+    "includes": [
+      "Two exact included annual workbooks; separate calendars, topic indexes and adult answer guidance",
+      "Print selected learner pages as needed, not the entire collection",
+      "Worked teaching models, guided practice, topic checks and dated science observations",
+      "12 original v9 units; 16 revised F–2 descriptions via 33 supplementary bridge tasks + 9 original Australian Curriculum v9 Science descriptions",
+      "Check both component listings to avoid buying an overlapping workbook twice"
+    ],
+    "url": "/products/foundation-maths-science-homeschool-curriculum-19085371/",
+    "seoTitle": "Foundation Maths & Science Homeschool Curriculum Bundle | SkillrHub",
+    "metaDescription": "Foundation Maths & Science Homeschool Curriculum Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "SkillrHub_AU_Foundation_Maths_Science_Bundle_Preview.pdf",
+      "sha256": "88322621c00993c58a7832206ac901c5b95b151dc74a2d67424ba2fa4199ecb0",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourcePageCount": 841,
+      "resourceCountSource": "native-listing-and-byte-verified-component-page-count",
+      "reviewedAt": "2027-01-02",
+      "nativeProductId": "19085371",
+      "nativeListingTitle": "Foundation Maths & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+      "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source",
+      "memberIds": [
+        "19083262",
+        "19085338"
+      ]
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19085371/preview-11.webp",
+        "alt": "Foundation Maths & Science Homeschool Curriculum preview: Science model: look and ask",
+        "caption": "Science model: look and ask",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 11,
+        "sha256": "5e85faa5b545ec5b42a2162db227eb96eaed534786a531deb364e39acb9eda12"
+      },
+      {
+        "src": "/assets/product-previews/19085371/preview-12.webp",
+        "alt": "Foundation Maths & Science Homeschool Curriculum preview: Science visual practice",
+        "caption": "Science visual practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 12,
+        "sha256": "7fd0fd48c221c5d59a14bfe970346b8d030c850a5964c50a0ee1fcc40d5147ae"
+      },
+      {
+        "src": "/assets/product-previews/19085371/preview-04.webp",
+        "alt": "Foundation Maths & Science Homeschool Curriculum preview: Maths model: see and name",
+        "caption": "Maths model: see and name",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 4,
+        "sha256": "9a87b95f6b2df4d5ec1b243b86ef1497d91d3a6304c7bad440ca9e5e0d54dbbe"
+      },
+      {
+        "src": "/assets/product-previews/19085371/preview-05.webp",
+        "alt": "Foundation Maths & Science Homeschool Curriculum preview: Maths practice: count",
+        "caption": "Maths practice: count",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 5,
+        "sha256": "3088c539733b2beac3cf5c41b88b648c051113d84e19ef42967d45588a7918b3"
+      },
+      {
+        "src": "/assets/product-previews/19085371/preview-07.webp",
+        "alt": "Foundation Maths & Science Homeschool Curriculum preview: Maths length practice",
+        "caption": "Maths length practice",
+        "width": 1200,
+        "height": 1698,
+        "sourcePage": 7,
+        "sha256": "def032fbaa65ab6640a551189ac87c272fa4a81df9522c7ba16e8b094aaad55f"
+      }
+    ]
+  },
+  {
+    "market": "au",
+    "subject": "maths-science",
+    "year": 1,
+    "curriculumCodes": [
+      "AC9M1A01",
+      "AC9M1A02",
+      "AC9M1M01",
+      "AC9M1M02",
+      "AC9M1M03",
+      "AC9M1N01",
+      "AC9M1N02",
+      "AC9M1N03",
+      "AC9M1N04",
+      "AC9M1N05",
+      "AC9M1N06",
+      "AC9M1SP01",
+      "AC9M1SP02",
+      "AC9M1ST01",
+      "AC9M1ST02",
+      "AC9S1H01",
+      "AC9S1I01",
+      "AC9S1I02",
+      "AC9S1I03",
+      "AC9S1I04",
+      "AC9S1I05",
+      "AC9S1I06",
+      "AC9S1U01",
+      "AC9S1U02",
+      "AC9S1U03"
+    ],
+    "yearLabel": "Year 1",
+    "subjectLabel": "Maths & Science",
+    "resourceType": "bundle",
+    "isBundle": true,
+    "hasSlides": false,
+    "hasPrintables": true,
+    "format": "Printable workbook bundle",
+    "subjects": [
+      "maths",
+      "science"
+    ],
+    "memberIds": [
+      "19083470",
+      "19085362"
+    ],
+    "pageCount": 875,
+    "previewSha256": "4965e7399c344b1eacb60cf3d5bc54c2336f79fed8c6ef371a3407173669b76f",
+    "curriculumCoverage": "15 original v9 units; 20 revised F–2 descriptions via 75 supplementary bridge tasks + 10 original Australian Curriculum v9 Science descriptions",
+    "id": "tpt-19085401",
+    "title": "Year 1 Maths & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+    "tptUrl": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Science-Homeschool-Curriculum-Full-Year-Workbook-Bundle-19085401",
+    "image": "/assets/product-covers/19085401/cover.webp",
+    "free": false,
+    "description": "Two separately organised, printable Year 1 homeschool workbooks for Maths and Science, 875 pages in total. The Maths learning plan and weekly Science investigations can be scheduled independently.",
+    "available": true,
+    "listingConfirmedAt": "2027-01-02",
+    "tptObservedAt": "2027-01-02",
+    "topics": [
+      "bundle",
+      "curriculum",
+      "full",
+      "homeschool",
+      "maths",
+      "science",
+      "workbook",
+      "year"
+    ],
+    "verifiedListingFacts": {
+      "pages": 875,
+      "fileFormat": "PDF",
+      "answers": "Answer guidance included"
+    },
+    "includes": [
+      "Two exact included annual workbooks; separate calendars, topic indexes and adult answer guidance",
+      "Print selected learner pages as needed, not the entire collection",
+      "Worked teaching models, guided practice, topic checks and dated science observations",
+      "15 original v9 units; 20 revised F–2 descriptions via 75 supplementary bridge tasks + 10 original Australian Curriculum v9 Science descriptions",
+      "Check both component listings to avoid buying an overlapping workbook twice"
+    ],
+    "url": "/products/year-1-maths-science-homeschool-curriculum-19085401/",
+    "seoTitle": "Year 1 Maths & Science Homeschool Curriculum Bundle | SkillrHub",
+    "metaDescription": "Year 1 Maths & Science Homeschool Curriculum Bundle (Australian Curriculum v9). Preview contents and view the current price on TpT.",
+    "previewSource": {
+      "fileName": "SkillrHub_AU_Year1_Maths_Science_Homeschool_Bundle_Preview.pdf",
+      "sha256": "4965e7399c344b1eacb60cf3d5bc54c2336f79fed8c6ef371a3407173669b76f",
+      "sourceType": "seller-product-preview-pdf",
+      "sourcePageCount": 15,
+      "resourcePageCount": 875,
+      "resourceCountSource": "native-listing-and-byte-verified-component-page-count",
+      "reviewedAt": "2027-01-02",
+      "nativeProductId": "19085401",
+      "nativeListingTitle": "Year 1 Maths & Science Homeschool Curriculum | Full-Year Workbook Bundle",
+      "nativeListingEvidence": "byte-identical-native-download-and-approved-promotional-source",
+      "memberIds": [
+        "19083470",
+        "19085362"
+      ]
+    },
+    "previewImages": [
+      {
+        "src": "/assets/product-previews/19085401/preview-12.webp",
+        "alt": "Year 1 Maths & Science Homeschool Curriculum preview: Science force and direction concepts",
+        "caption": "Science force and direction concepts",
+        "width": 1200,
+        "height": 1786,
+        "sourcePage": 12,
+        "sha256": "f0ae57ff44dee360ba4f2a112810693c212d820471148761e41f39d84de4bdd9"
+      },
+      {
+        "src": "/assets/product-previews/19085401/preview-14.webp",
+        "alt": "Year 1 Maths & Science Homeschool Curriculum preview: Science direction practice",
+        "caption": "Science direction practice",
+        "width": 1200,
+        "height": 1786,
+        "sourcePage": 14,
+        "sha256": "150b7a62c5f1cc8e42e88c302f5c3250efc9c3f595f855d417ec76a39a29efe6"
+      },
+      {
+        "src": "/assets/product-previews/19085401/preview-04.webp",
+        "alt": "Year 1 Maths & Science Homeschool Curriculum preview: Maths number vocabulary",
+        "caption": "Maths number vocabulary",
+        "width": 1200,
+        "height": 1738,
+        "sourcePage": 4,
+        "sha256": "25abd9db2815a407cf7776f3317bbd09fb920fada3c984ec428e0374c6428260"
+      },
+      {
+        "src": "/assets/product-previews/19085401/preview-05.webp",
+        "alt": "Year 1 Maths & Science Homeschool Curriculum preview: Maths read and write numbers practice",
+        "caption": "Maths read and write numbers practice",
+        "width": 1200,
+        "height": 1738,
+        "sourcePage": 5,
+        "sha256": "3a7694fefe623482b3bb080ecdeee1250180b1d1d93b6ed3b6a152686822118b"
+      },
+      {
+        "src": "/assets/product-previews/19085401/preview-06.webp",
+        "alt": "Year 1 Maths & Science Homeschool Curriculum preview: Maths equal halves model",
+        "caption": "Maths equal halves model",
+        "width": 1200,
+        "height": 1738,
+        "sourcePage": 6,
+        "sha256": "f8a3af0959a7d20ccb0f8734082d6f93356c875571983843673fd4a3e88ec5f3"
       }
     ]
   }
