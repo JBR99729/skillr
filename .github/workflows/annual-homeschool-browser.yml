@@ -72,6 +72,10 @@ jobs:
                 assert.equal(page.url(),site+'/homeschooling-australia/#annual-maths-workbooks');
                 const annual=page.locator('#annual-maths-workbooks');
                 assert.equal(await annual.locator('article').count(),auBooks.length);
+                assert.equal(await annual.locator('a[href*="19084969"]').count(),1);
+                assert.ok((await annual.locator('.hs-section__heading').innerText()).includes('flexible 200-day learning plan'));
+                assert.ok((await annual.locator('.hs-section__heading').innerText()).includes('Print only the sheets your child needs'));
+                assert.equal(await annual.getByRole('link',{name:'View Year 6 Maths workbook on TpT'}).getAttribute('href'),'https://www.teacherspayteachers.com/Product/Year-6-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084969');
                 for(const book of auBooks){
                   const link=annual.getByRole('link',{name:'View '+book.grade+' Maths workbook on TpT'});
                   assert.equal(await link.getAttribute('href'),book.tpt);
@@ -96,6 +100,8 @@ jobs:
                 assert.equal(await annual.getByRole('link',{name:'try free digital practice'}).getAttribute('href'),'https://app.skillrhub.com/?try=1');
                 await annual.scrollIntoViewIfNeeded();
                 await page.screenshot({path:'country-path-screenshots/au-'+width+'.png'});
+                await annual.getByRole('link',{name:'View Year 6 Maths workbook on TpT'}).scrollIntoViewIfNeeded();
+                await page.screenshot({path:'country-path-screenshots/au-year6-'+width+'.png'});
                 const auDimensions=await page.evaluate(()=>({viewport:innerWidth,scrollWidth:document.documentElement.scrollWidth,overflow:[...document.querySelectorAll('body *')].filter(el=>{const r=el.getBoundingClientRect();return r.width>0 && r.right>innerWidth+1 && !el.closest('.hs-planner-table')}).slice(0,12).map(el=>({tag:el.tagName,id:el.id,className:typeof el.className==='string'?el.className:'',right:el.getBoundingClientRect().right}))}));
                 assert.ok(auDimensions.scrollWidth<=auDimensions.viewport, JSON.stringify(auDimensions));
                 if(width===375){
