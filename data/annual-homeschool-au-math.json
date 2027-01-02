@@ -9,7 +9,8 @@
     "originalUnits": 12,
     "revisedDescriptions": 16,
     "bridgeTasks": 33,
-    "tpt": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083262"
+    "tpt": "https://www.teacherspayteachers.com/Product/Foundation-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083262",
+    "coverageType": "revised-f2"
   },
   {
     "grade": "Year 1",
@@ -21,6 +22,33 @@
     "originalUnits": 15,
     "revisedDescriptions": 20,
     "bridgeTasks": 75,
-    "tpt": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083470"
+    "tpt": "https://www.teacherspayteachers.com/Product/Year-1-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083470",
+    "coverageType": "revised-f2"
+  },
+  {
+    "grade": "Year 2",
+    "slug": "year-2",
+    "sku": "19083746",
+    "pages": 1003,
+    "days": 200,
+    "weeks": 40,
+    "coverageType": "revised-f2",
+    "originalUnits": 18,
+    "revisedDescriptions": 21,
+    "bridgeTasks": 63,
+    "tpt": "https://www.teacherspayteachers.com/Product/Year-2-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19083746",
+    "previewSha256": "6525800c5a6aa774b07564d502bbf1c97d5e177adb34b93c2e6e11ccdd7a52ea"
+  },
+  {
+    "grade": "Year 3",
+    "slug": "year-3",
+    "sku": "19084289",
+    "pages": 1583,
+    "days": 200,
+    "weeks": 40,
+    "coverageType": "original-v9",
+    "originalUnits": 23,
+    "tpt": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084289",
+    "previewSha256": "8901ca2709b93119a033e2a88191a4fddf74f7a9943a737b0ed74fbef8bdccb1"
   }
 ]
