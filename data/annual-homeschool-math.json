@@ -25,5 +25,14 @@
     "standards": 26,
     "sku": "19080311",
     "tpt": "https://www.teacherspayteachers.com/Product/2nd-Grade-Math-Homeschool-Curriculum-Full-Year-Workbook-Common-Core-19080311"
+  },
+  {
+    "name": "Grade 3",
+    "slug": "grade-3",
+    "pages": 2382,
+    "days": 180,
+    "standards": 25,
+    "sku": "19080626",
+    "tpt": "https://www.teacherspayteachers.com/Product/3rd-Grade-Math-Homeschool-Curriculum-Full-Year-Workbook-Common-Core-19080626"
   }
 ]
