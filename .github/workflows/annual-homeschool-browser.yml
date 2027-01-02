@@ -86,6 +86,11 @@ jobs:
                     assert.ok(details.includes(book.originalUnits+' '+book.grade+' content descriptions'));
                     assert.ok(!details.includes('revised F–2') && !details.includes('bridge tasks'));
                   }
+                  if(book.coreQuestionRange){
+                    assert.ok(details.includes('choose '+book.coreQuestionRange.join('–')+' core questions per focus bank'));
+                    assert.ok(details.includes(book.learnerBankSheets.toLocaleString('en-AU')+' learner bank sheets'));
+                    assert.ok(details.includes(book.adultAnswerPages.toLocaleString('en-AU')+' adult answer pages'));
+                  }
                 }
                 assert.equal(await annual.locator('a[href*="18028311"],a[href*="18029471"]').count(),0);
                 assert.equal(await annual.getByRole('link',{name:'try free digital practice'}).getAttribute('href'),'https://app.skillrhub.com/?try=1');
@@ -101,6 +106,8 @@ jobs:
                   assert.equal(await annual.getByRole('link',{name:'View Year 2 Maths workbook on TpT'}).getAttribute('href'),auBooks.find(b=>b.grade==='Year 2').tpt);
                   assert.equal(await annual.getByRole('link',{name:'View Year 3 Maths workbook on TpT'}).getAttribute('href'),auBooks.find(b=>b.grade==='Year 3').tpt);
                   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+                  await annual.getByRole('link',{name:'View Year 5 Maths workbook on TpT'}).scrollIntoViewIfNeeded();
+                  await page.screenshot({path:'country-path-screenshots/au-year5-'+width+'.png'});
                   await annual.getByRole('link',{name:'View Year 2 Maths workbook on TpT'}).scrollIntoViewIfNeeded();
                   await page.screenshot({path:'country-path-screenshots/au-tagged-year2-'+width+'.png'});
                 }

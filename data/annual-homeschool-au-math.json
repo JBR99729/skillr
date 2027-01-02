@@ -50,5 +50,35 @@
     "originalUnits": 23,
     "tpt": "https://www.teacherspayteachers.com/Product/Year-3-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084289",
     "previewSha256": "8901ca2709b93119a033e2a88191a4fddf74f7a9943a737b0ed74fbef8bdccb1"
+  },
+  {
+    "grade": "Year 4",
+    "slug": "year-4",
+    "sku": "19084442",
+    "pages": 1869,
+    "days": 200,
+    "weeks": 40,
+    "coverageType": "original-v9",
+    "originalUnits": 23,
+    "tpt": "https://www.teacherspayteachers.com/Product/Year-4-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084442",
+    "previewSha256": "179a6cea3a1d872c5e26ac03594debc9b042bf84635c344c81311d5dbfa7767e"
+  },
+  {
+    "grade": "Year 5",
+    "slug": "year-5",
+    "sku": "19084775",
+    "pages": 2928,
+    "days": 200,
+    "weeks": 40,
+    "coverageType": "original-v9",
+    "originalUnits": 24,
+    "learnerBankSheets": 1443,
+    "adultAnswerPages": 757,
+    "coreQuestionRange": [
+      4,
+      6
+    ],
+    "tpt": "https://www.teacherspayteachers.com/Product/Year-5-Maths-Homeschool-Curriculum-Full-Year-Workbook-Australian-v9-19084775",
+    "previewSha256": "d937d7ec945ea89c3ef2cf9feb44ceb53556b005e5ea91df396dd0a778ff50ac"
   }
 ]

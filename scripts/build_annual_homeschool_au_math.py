@@ -35,8 +35,18 @@ def render():
             coverage = f'{b["originalUnits"]} original Australian Curriculum v9 units, covering {b["originalUnits"]} Year {grade_level} content descriptions.'
         else:
             raise AssertionError(f'Unknown coverage type for {b["grade"]}')
+        bank_keys = {'learnerBankSheets', 'adultAnswerPages', 'coreQuestionRange'}
+        bank_details = ''
+        if bank_keys & b.keys():
+            assert bank_keys <= b.keys() and b['coverageType'] == 'original-v9'
+            assert all(type(b[k]) is int and b[k] > 0 for k in ('learnerBankSheets', 'adultAnswerPages'))
+            assert b['learnerBankSheets'] + b['adultAnswerPages'] <= b['pages']
+            bounds = b['coreQuestionRange']
+            assert isinstance(bounds, list) and len(bounds) == 2 and all(type(n) is int for n in bounds)
+            assert 0 < bounds[0] <= bounds[1]
+            bank_details = f'<p>Flexible resource bank: choose {bounds[0]}–{bounds[1]} core questions per focus bank. Includes {b["learnerBankSheets"]:,} learner bank sheets and {b["adultAnswerPages"]:,} adult answer pages.</p>'
         grade = html.escape(b['grade'])
-        cards.append(f'<article class="hs-annual-card"><h3>{grade} Maths</h3><p>{b["weeks"]} weeks · {b["days"]} planned learning days · {b["pages"]} pages.</p><p>{coverage}</p><a class="hs-primary" href="{html.escape(url, quote=True)}">View {grade} Maths workbook on TpT</a></article>')
+        cards.append(f'<article class="hs-annual-card"><h3>{grade} Maths</h3><p>{b["weeks"]} weeks · {b["days"]} planned learning days · {b["pages"]} pages.</p><p>{coverage}</p>{bank_details}<a class="hs-primary" href="{html.escape(url, quote=True)}">View {grade} Maths workbook on TpT</a></article>')
     return '<!-- annual-au-maths-books:start -->\n' + '\n'.join(cards) + '\n<!-- annual-au-maths-books:end -->'
 
 
